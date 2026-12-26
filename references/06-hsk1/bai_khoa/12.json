@@ -1,0 +1,21 @@
+{"lesson":12,"titleZh":"明天天气怎么样？","titlePinyin":"Míngtiān tiānqì zěnmeyàng?","titleVi":"Ngày mai thời tiết thế nào?","page":102,
+"texts":[
+ {"n":1,"sceneZh":"在路上","sceneVi":"Trên đường","lines":[{"s":"A","zh":"昨天北京的天气怎么样？","py":"Zuótiān Běijīng de tiānqì zěnmeyàng?","vi":"Hôm qua thời tiết ở Bắc Kinh thế nào?"},{"s":"B","zh":"太热了。","py":"Tài rè le.","vi":"Nóng lắm."},{"s":"A","zh":"明天呢？明天天气怎么样？","py":"Míngtiān ne? Míngtiān tiānqì zěnmeyàng?","vi":"Còn ngày mai thì sao? Thời tiết thế nào?"},{"s":"B","zh":"明天天气很好，不冷不热。","py":"Míngtiān tiānqì hěn hǎo, bù lěng bú rè.","vi":"Ngày mai thời tiết rất đẹp, không lạnh cũng không nóng."}],
+  "words":[["天气","tiānqì","dt.","thời tiết"],["怎么样","zěnmeyàng","đt.","(chỉ tính chất, tình trạng, cách thức...) như thế nào"],["太","tài","phó.","quá, lắm"],["太……了","tài……le","","quá, lắm"],["热","rè","tt.","nóng"],["冷","lěng","tt.","lạnh"]]},
+ {"n":2,"sceneZh":"在健身房","sceneVi":"Ở phòng tập thể dục","lines":[{"s":"A","zh":"今天会下雨吗？","py":"Jīntiān huì xià yǔ ma?","vi":"Hôm nay có mưa không nhỉ?"},{"s":"B","zh":"今天不会下雨。","py":"Jīntiān bú huì xià yǔ.","vi":"Hôm nay không mưa đâu."},{"s":"A","zh":"王小姐今天会来吗？","py":"Wáng xiǎojiě jīntiān huì lái ma?","vi":"Hôm nay cô Vương có đến không nhỉ?"},{"s":"B","zh":"不会来，天气太冷了。","py":"Bú huì lái, tiānqì tài lěng le.","vi":"Cô ấy không đến đâu, trời lạnh quá mà."}],
+  "words":[["下雨","xià yǔ","","có mưa, đổ mưa"],["下","xià","đgt.","(mưa, tuyết...) rơi"],["雨","yǔ","dt.","mưa"],["小姐","xiǎojiě","dt.","cô"],["来","lái","đgt.","đến, tới"]]},
+ {"n":3,"sceneZh":"在病房","sceneVi":"Trong phòng bệnh","lines":[{"s":"A","zh":"你身体怎么样？","py":"Nǐ shēntǐ zěnmeyàng?","vi":"Sức khỏe của anh thế nào?"},{"s":"B","zh":"我身体不太好。天气太热了，不爱吃饭。","py":"Wǒ shēntǐ bú tài hǎo. Tiānqì tài rè le, bú ài chī fàn.","vi":"Tôi không được khỏe lắm. Trời nóng quá, tôi chẳng muốn ăn cơm."},{"s":"A","zh":"你多吃些水果，多喝水。","py":"Nǐ duō chī xiē shuǐguǒ, duō hē shuǐ.","vi":"Anh hãy ăn thêm một ít trái cây và uống thêm nước nhé."},{"s":"B","zh":"谢谢你，医生。","py":"Xièxie nǐ, yīshēng.","vi":"Cảm ơn bác sĩ."}],
+  "words":[["*身体","shēntǐ","dt.","sức khỏe, cơ thể"],["爱","ài","đgt.","yêu, thích"],["些","xiē","lượng.","một ít, một vài"],["水果","shuǐguǒ","dt.","trái cây"],["水","shuǐ","dt.","nước"]]}
+],
+"notes":[
+ {"titleZh":"疑问代词“怎么样”","titleVi":"Đại từ nghi vấn 怎么样","vi":"怎么样 được dùng để hỏi tình hình/tình trạng.",
+  "examples":[{"zh":"你的汉语怎么样？"},{"zh":"你妈妈身体怎么样？"},{"zh":"明天天气怎么样？"}]},
+ {"titleZh":"主谓谓语句","titleVi":"Câu có vị ngữ là kết cấu chủ-vị","vi":"Trong loại câu này, vị ngữ là một cụm từ có kết cấu chủ-vị. Cấu trúc của câu là: Chủ ngữ của cả câu + Vị ngữ của cả câu (Chủ ngữ + Vị ngữ). Chú ý: Chủ ngữ trong kết cấu chủ-vị (vị ngữ của cả câu) thường là một bộ phận thuộc chủ ngữ của cả câu hoặc có liên quan đến nó.",
+  "table":{"head":["Chủ ngữ","Chủ ngữ (trong vị ngữ)","Vị ngữ (trong vị ngữ)"],"rows":[["我","身体","不太好。"],["明天","天气","很好。"],["你","身体","怎么样？"]]}},
+ {"titleZh":"程度副词“太”","titleVi":"Phó từ chỉ mức độ 太","vi":"Phó từ 太 diễn tả mức độ cao hơn mức thông thường. Khi câu có từ 太 ở thể khẳng định, người ta thường dùng 了 ở cuối câu; khi câu ở thể phủ định, người ta không dùng 了.",
+  "examples":[{"zh":"太热了。"},{"zh":"天气太冷了。"},{"zh":"我身体不太好。"}]},
+ {"titleZh":"能愿动词“会”(2)","titleVi":"Động từ năng nguyện 会 (2)","vi":"会 được dùng để diễn tả một tình huống có khả năng xảy ra.",
+  "examples":[{"zh":"爸爸八点前会回家吗？——会。"},{"zh":"明天她会来吗？——她会来。"},{"zh":"今天会下雨吗？——今天不会下雨。"}]}
+],
+"questionsKind":"comprehension",
+"questions":[["昨天北京的天气怎么样？","Zuótiān Běijīng de tiānqì zěnmeyàng?"],["明天天气怎么样？","Míngtiān tiānqì zěnmeyàng?"],["今天会下雨吗？","Jīntiān huì xià yǔ ma?"],["王小姐会来吗？","Wáng xiǎojiě huì lái ma?"],["他的身体怎么样？","Tā de shēntǐ zěnmeyàng?"]]}

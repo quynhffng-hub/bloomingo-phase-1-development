@@ -1,0 +1,9 @@
+{"lesson":1,"titleZh":"你好！","titlePinyin":"Nǐ hǎo!","titleVi":"Chào anh!","page":14,
+"texts":[
+ {"n":1,"lines":[{"s":"A","zh":"你好！","py":"Nǐ hǎo!","vi":"Chào anh!"},{"s":"B","zh":"你好！","py":"Nǐ hǎo!","vi":"Chào anh!"}],
+  "words":[["你","nǐ","đt.","(số ít) anh, chị, bạn..."],["好","hǎo","tt.","khỏe, tốt"]]},
+ {"n":2,"lines":[{"s":"A","zh":"您好！","py":"Nín hǎo!","vi":"Chào ông!"},{"s":"B","zh":"你们好！","py":"Nǐmen hǎo!","vi":"Chào anh chị!"}],
+  "words":[["*您","nín","đt.","(lịch sự) ông, bà, ngài..."],["你们","nǐmen","đt.","(số nhiều) các anh, các chị, các bạn..."]]},
+ {"n":3,"lines":[{"s":"A","zh":"对不起！","py":"Duìbuqǐ!","vi":"Xin lỗi!"},{"s":"B","zh":"没关系！","py":"Méi guānxi!","vi":"Không sao đâu!"}],
+  "words":[["对不起","duìbuqǐ","đgt.","xin lỗi"],["没关系","méi guānxi","","không sao đâu, không có vấn đề gì đâu"]]}
+],"notes":[]}

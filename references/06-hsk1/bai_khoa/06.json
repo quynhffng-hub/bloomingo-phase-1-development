@@ -1,0 +1,18 @@
+{"lesson":6,"titleZh":"我会说汉语。","titlePinyin":"Wǒ huì shuō Hànyǔ.","titleVi":"Tôi biết nói tiếng Trung Quốc.","page":52,
+"texts":[
+ {"n":1,"sceneZh":"在学校","sceneVi":"Ở trường","lines":[{"s":"A","zh":"你会说汉语吗？","py":"Nǐ huì shuō Hànyǔ ma?","vi":"Em có biết nói tiếng Trung Quốc không?"},{"s":"B","zh":"我会说汉语。","py":"Wǒ huì shuō Hànyǔ.","vi":"Em có biết."},{"s":"A","zh":"你妈妈会说汉语吗？","py":"Nǐ māma huì shuō Hànyǔ ma?","vi":"Mẹ em biết nói tiếng Trung Quốc không?"},{"s":"B","zh":"她不会说。","py":"Tā bú huì shuō.","vi":"Mẹ em thì không."}],
+  "words":[["会","huì","đtnn.","biết"],["说","shuō","đgt.","nói"],["妈妈","māma","dt.","mẹ"]]},
+ {"n":2,"sceneZh":"在厨房","sceneVi":"Trong nhà bếp","lines":[{"s":"A","zh":"中国菜好吃吗？","py":"Zhōngguó cài hǎochī ma?","vi":"Món ăn Trung Quốc có ngon không?"},{"s":"B","zh":"中国菜很好吃。","py":"Zhōngguó cài hěn hǎochī.","vi":"Rất ngon."},{"s":"A","zh":"你会做中国菜吗？","py":"Nǐ huì zuò Zhōngguó cài ma?","vi":"Anh có biết nấu món Trung Quốc không?"},{"s":"B","zh":"我不会做。","py":"Wǒ bú huì zuò.","vi":"Tôi không biết."}],
+  "words":[["菜","cài","dt.","món ăn, thức ăn"],["很","hěn","phó.","rất"],["*好吃","hǎochī","tt.","ngon"],["做","zuò","đgt.","làm, nấu"]]},
+ {"n":3,"sceneZh":"在图书馆","sceneVi":"Ở thư viện","lines":[{"s":"A","zh":"你会写汉字吗？","py":"Nǐ huì xiě Hànzì ma?","vi":"Anh có biết viết chữ Hán không?"},{"s":"B","zh":"我会写。","py":"Wǒ huì xiě.","vi":"Tôi có biết."},{"s":"A","zh":"这个字怎么写？","py":"Zhège zì zěnme xiě?","vi":"Vậy chữ này anh viết thế nào?"},{"s":"B","zh":"对不起，这个字我会读，不会写。","py":"Duìbuqǐ, zhège zì wǒ huì dú, bú huì xiě.","vi":"Xin lỗi, chữ này tôi biết đọc chứ không biết viết."}],
+  "words":[["写","xiě","đgt.","viết"],["汉字","Hànzì","dt.","chữ Hán"],["字","zì","dt.","chữ"],["怎么","zěnme","đt.","(chỉ tính chất, tình trạng, cách thức...) như thế nào"],["读","dú","đgt.","đọc"]]}
+],
+"notes":[
+ {"titleZh":"能愿动词“会”(1)","titleVi":"Động từ năng nguyện 会 (1)","vi":"Động từ năng nguyện 会 được dùng trước động từ khác để diễn tả việc có được khả năng nào đó thông qua việc học. Dạng phủ định của nó là 不会.",
+  "table":{"head":["Chủ ngữ","(不)会","Động từ"],"rows":[["我","会","写汉字。"],["我","不会","做中国菜。"],["你妈妈","会","说汉语吗？"]]}},
+ {"titleZh":"形容词谓语句","titleVi":"Câu có vị ngữ là tính từ","vi":"Tính từ được dùng để miêu tả tính chất, trạng thái của người hay sự vật, thường đi cùng phó từ chỉ mức độ 很 và được sử dụng trong câu theo cấu trúc: chủ ngữ + phó từ chỉ mức độ + tính từ. Dạng phủ định của câu này là: chủ ngữ + 不 + tính từ.",
+  "table":{"head":["Chủ ngữ","Phó từ chỉ mức độ/不","Tính từ"],"rows":[["我","很","好。"],["我妈妈的汉语","不","好。"],["中国菜","很","好吃。"]]}},
+ {"titleZh":"疑问代词“怎么”(1)","titleVi":"Đại từ nghi vấn 怎么 (1)","vi":"Đại từ nghi vấn 怎么 được dùng trước động từ để hỏi về cách thức thực hiện hành động.",
+  "examples":[{"zh":"这个汉字怎么读？"},{"zh":"你的汉语名字怎么写？"},{"zh":"这个字怎么写？"}]}
+],
+"questions":[["你会说汉语吗？","Nǐ huì shuō Hànyǔ ma?"],["你会写汉字吗？","Nǐ huì xiě Hànzì ma?"],["你会做中国菜吗？","Nǐ huì zuò Zhōngguó cài ma?"],["你有汉语名字吗？","Nǐ yǒu Hànyǔ míngzi ma?"],["你会写你的汉语名字吗？","Nǐ huì xiě nǐ de Hànyǔ míngzi ma?"]]}

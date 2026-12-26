@@ -1,0 +1,8827 @@
+[
+ {
+  "no": 1,
+  "hanzi": "啊",
+  "pinyin": "a",
+  "senses": [
+   [
+    "trợ từ",
+    "à, này, nhé (trợ từ ngữ khí)"
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "hanzi": "爱情",
+  "pinyin": "àiqíng",
+  "senses": [
+   [
+    "danh từ",
+    "tình yêu"
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "hanzi": "爱人",
+  "pinyin": "àiren",
+  "senses": [
+   [
+    "danh từ",
+    "người yêu, vợ hoặc chồng"
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "hanzi": "安静",
+  "pinyin": "ānjìng",
+  "senses": [
+   [
+    "tính từ",
+    "yên tĩnh, yên lặng"
+   ],
+   [
+    "động từ",
+    "im lặng lại, yên ổn lại"
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "hanzi": "安全",
+  "pinyin": "ānquán",
+  "senses": [
+   [
+    "tính từ",
+    "an toàn"
+   ],
+   [
+    "danh từ",
+    "sự an toàn"
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "hanzi": "白色",
+  "pinyin": "báisè",
+  "senses": [
+   [
+    "danh từ",
+    "màu trắng"
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "hanzi": "班长",
+  "pinyin": "bānzhǎng",
+  "senses": [
+   [
+    "danh từ",
+    "lớp trưởng"
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "hanzi": "办",
+  "pinyin": "bàn",
+  "senses": [
+   [
+    "động từ",
+    "làm, xử lý"
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "hanzi": "办法",
+  "pinyin": "bànfǎ",
+  "senses": [
+   [
+    "danh từ",
+    "biện pháp, cách làm"
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "hanzi": "办公室",
+  "pinyin": "bàngōngshì",
+  "senses": [
+   [
+    "danh từ",
+    "văn phòng"
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "hanzi": "半夜",
+  "pinyin": "bànyè",
+  "senses": [
+   [
+    "danh từ",
+    "nửa đêm"
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "hanzi": "帮助",
+  "pinyin": "bāngzhù",
+  "senses": [
+   [
+    "động từ",
+    "giúp đỡ"
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "hanzi": "饱",
+  "pinyin": "bǎo",
+  "senses": [
+   [
+    "tính từ",
+    "no"
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "hanzi": "报名",
+  "pinyin": "bàomíng",
+  "senses": [
+   [
+    null,
+    "đăng ký"
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "hanzi": "报纸",
+  "pinyin": "bàozhǐ",
+  "senses": [
+   [
+    "danh từ",
+    "báo giấy"
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "hanzi": "北方",
+  "pinyin": "běifāng",
+  "senses": [
+   [
+    "danh từ",
+    "miền Bắc"
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "hanzi": "背",
+  "pinyin": "bèi",
+  "senses": [
+   [
+    "động từ",
+    "ghi nhớ, học thuộc / cõng"
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "hanzi": "比如",
+  "pinyin": "bǐrú",
+  "senses": [
+   [
+    "động từ",
+    "ví dụ"
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "hanzi": "比如说",
+  "pinyin": "bǐrú shuō",
+  "senses": [
+   [
+    null,
+    "ví dụ như"
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "hanzi": "笔",
+  "pinyin": "bǐ",
+  "senses": [
+   [
+    "danh từ",
+    "cái bút"
+   ],
+   [
+    "lượng từ",
+    "khoản, món"
+   ]
+  ]
+ },
+ {
+  "no": 21,
+  "hanzi": "笔记",
+  "pinyin": "bǐjì",
+  "senses": [
+   [
+    "danh từ",
+    "ghi chép"
+   ]
+  ]
+ },
+ {
+  "no": 22,
+  "hanzi": "笔记本",
+  "pinyin": "bǐjìběn",
+  "senses": [
+   [
+    "danh từ",
+    "sổ ghi chép"
+   ]
+  ]
+ },
+ {
+  "no": 23,
+  "hanzi": "必须",
+  "pinyin": "bìxū",
+  "senses": [
+   [
+    "phó từ",
+    "phải, bắt buộc"
+   ]
+  ]
+ },
+ {
+  "no": 24,
+  "hanzi": "边",
+  "pinyin": "biān",
+  "senses": [
+   [
+    "danh từ",
+    "bên, cạnh"
+   ]
+  ]
+ },
+ {
+  "no": 25,
+  "hanzi": "变",
+  "pinyin": "biàn",
+  "senses": [
+   [
+    "động từ",
+    "thay đổi"
+   ]
+  ]
+ },
+ {
+  "no": 26,
+  "hanzi": "变成",
+  "pinyin": "biànchéng",
+  "senses": [
+   [
+    "lượng từ",
+    "trở thành"
+   ]
+  ]
+ },
+ {
+  "no": 27,
+  "hanzi": "遍",
+  "pinyin": "biàn",
+  "senses": [
+   [
+    "lượng từ",
+    "lần (từ chỉ số lần)"
+   ]
+  ]
+ },
+ {
+  "no": 28,
+  "hanzi": "表",
+  "pinyin": "biǎo",
+  "senses": [
+   [
+    "danh từ",
+    "đồng hồ / bảng biểu"
+   ]
+  ]
+ },
+ {
+  "no": 29,
+  "hanzi": "表示",
+  "pinyin": "biǎoshì",
+  "senses": [
+   [
+    "danh từ",
+    "dấu hiệu, biểu hiện"
+   ],
+   [
+    "động từ",
+    "biểu thị, thể hiện, bày tỏ"
+   ]
+  ]
+ },
+ {
+  "no": 30,
+  "hanzi": "不错",
+  "pinyin": "búcuò",
+  "senses": [
+   [
+    "tính từ",
+    "không tệ, khá tốt"
+   ]
+  ]
+ },
+ {
+  "no": 31,
+  "hanzi": "不但",
+  "pinyin": "búdàn",
+  "senses": [
+   [
+    "liên từ",
+    "không những"
+   ]
+  ]
+ },
+ {
+  "no": 32,
+  "hanzi": "不够",
+  "pinyin": "búgòu",
+  "senses": [
+   [
+    "động từ",
+    "không đủ, thiếu"
+   ],
+   [
+    "phó từ",
+    "chưa đủ, chưa đạt mức"
+   ]
+  ]
+ },
+ {
+  "no": 33,
+  "hanzi": "不过",
+  "pinyin": "búguò",
+  "senses": [
+   [
+    "liên từ",
+    "nhưng, tuy nhiên"
+   ]
+  ]
+ },
+ {
+  "no": 34,
+  "hanzi": "不太",
+  "pinyin": "bú tài",
+  "senses": [
+   [
+    null,
+    "không… lắm"
+   ]
+  ]
+ },
+ {
+  "no": 35,
+  "hanzi": "不要",
+  "pinyin": "búyào",
+  "senses": [
+   [
+    "phó từ",
+    "đừng, không được"
+   ]
+  ]
+ },
+ {
+  "no": 36,
+  "hanzi": "不好意思",
+  "pinyin": "bù hǎoyìsi",
+  "senses": [
+   [
+    "tính từ",
+    "ngại, xin lỗi"
+   ]
+  ]
+ },
+ {
+  "no": 37,
+  "hanzi": "不久",
+  "pinyin": "bùjiǔ",
+  "senses": [
+   [
+    "tính từ",
+    "không lâu, chẳng bao lâu"
+   ]
+  ]
+ },
+ {
+  "no": 38,
+  "hanzi": "不满",
+  "pinyin": "bùmǎn",
+  "senses": [
+   [
+    "tính từ",
+    "bất mãn, không hài lòng"
+   ]
+  ]
+ },
+ {
+  "no": 39,
+  "hanzi": "不如",
+  "pinyin": "bùrú",
+  "senses": [
+   [
+    "động từ",
+    "không bằng"
+   ]
+  ]
+ },
+ {
+  "no": 40,
+  "hanzi": "不少",
+  "pinyin": "bù shǎo",
+  "senses": [
+   [
+    null,
+    "không ít"
+   ]
+  ]
+ },
+ {
+  "no": 41,
+  "hanzi": "不同",
+  "pinyin": "bù tóng",
+  "senses": [
+   [
+    null,
+    "khác nhau"
+   ]
+  ]
+ },
+ {
+  "no": 42,
+  "hanzi": "不行",
+  "pinyin": "bùxíng",
+  "senses": [
+   [
+    "động từ",
+    "không được, không cho phép"
+   ],
+   [
+    "tính từ",
+    "không tốt, không đạt yêu cầu"
+   ]
+  ]
+ },
+ {
+  "no": 43,
+  "hanzi": "不一定",
+  "pinyin": "bùyídìng",
+  "senses": [
+   [
+    "phó từ",
+    "chưa chắc, không nhất định"
+   ]
+  ]
+ },
+ {
+  "no": 44,
+  "hanzi": "不一会儿",
+  "pinyin": "bù yíhuìr",
+  "senses": [
+   [
+    null,
+    "chẳng bao lâu"
+   ]
+  ]
+ },
+ {
+  "no": 45,
+  "hanzi": "部分",
+  "pinyin": "bùfen",
+  "senses": [
+   [
+    "danh từ",
+    "bộ phận, phần"
+   ]
+  ]
+ },
+ {
+  "no": 46,
+  "hanzi": "才",
+  "pinyin": "cái",
+  "senses": [
+   [
+    "phó từ",
+    "mới, vừa"
+   ]
+  ]
+ },
+ {
+  "no": 47,
+  "hanzi": "菜单",
+  "pinyin": "càidān",
+  "senses": [
+   [
+    "danh từ",
+    "thực đơn"
+   ]
+  ]
+ },
+ {
+  "no": 48,
+  "hanzi": "参观",
+  "pinyin": "cānguān",
+  "senses": [
+   [
+    "động từ",
+    "tham quan"
+   ]
+  ]
+ },
+ {
+  "no": 49,
+  "hanzi": "参加",
+  "pinyin": "cānjiā",
+  "senses": [
+   [
+    "động từ",
+    "tham gia"
+   ]
+  ]
+ },
+ {
+  "no": 50,
+  "hanzi": "草",
+  "pinyin": "cǎo",
+  "senses": [
+   [
+    "danh từ",
+    "cỏ"
+   ]
+  ]
+ },
+ {
+  "no": 51,
+  "hanzi": "草地",
+  "pinyin": "cǎodì",
+  "senses": [
+   [
+    "danh từ",
+    "bãi cỏ"
+   ]
+  ]
+ },
+ {
+  "no": 52,
+  "hanzi": "层",
+  "pinyin": "céng",
+  "senses": [
+   [
+    "lượng từ",
+    "tầng, lớp"
+   ]
+  ]
+ },
+ {
+  "no": 53,
+  "hanzi": "查",
+  "pinyin": "chá",
+  "senses": [
+   [
+    "động từ",
+    "tra, kiểm tra"
+   ]
+  ]
+ },
+ {
+  "no": 54,
+  "hanzi": "差不多",
+  "pinyin": "chàbuduō",
+  "senses": [
+   [
+    "tính từ",
+    "gần như giống nhau, xấp xỉ"
+   ],
+   [
+    "phó từ",
+    "gần như, hầu như, suýt"
+   ]
+  ]
+ },
+ {
+  "no": 55,
+  "hanzi": "长",
+  "pinyin": "cháng",
+  "senses": [
+   [
+    "tính từ",
+    "dài (chiều dài) / lâu (thời gian)"
+   ]
+  ]
+ },
+ {
+  "no": 56,
+  "hanzi": "常见",
+  "pinyin": "cháng jiàn",
+  "senses": [
+   [
+    null,
+    "thường gặp"
+   ]
+  ]
+ },
+ {
+  "no": 57,
+  "hanzi": "常用",
+  "pinyin": "cháng yòng",
+  "senses": [
+   [
+    null,
+    "thường dùng"
+   ]
+  ]
+ },
+ {
+  "no": 58,
+  "hanzi": "场",
+  "pinyin": "chǎng",
+  "senses": [
+   [
+    "lượng từ",
+    "trận, cuộc"
+   ]
+  ]
+ },
+ {
+  "no": 59,
+  "hanzi": "超过",
+  "pinyin": "chāoguò",
+  "senses": [
+   [
+    "động từ",
+    "vượt quá"
+   ]
+  ]
+ },
+ {
+  "no": 60,
+  "hanzi": "超市",
+  "pinyin": "chāoshì",
+  "senses": [
+   [
+    "danh từ",
+    "siêu thị"
+   ]
+  ]
+ },
+ {
+  "no": 61,
+  "hanzi": "车辆",
+  "pinyin": "chēliàng",
+  "senses": [
+   [
+    "danh từ",
+    "xe cộ"
+   ]
+  ]
+ },
+ {
+  "no": 62,
+  "hanzi": "称（称一称）",
+  "pinyin": "chēng",
+  "senses": [
+   [
+    "động từ",
+    "cân / gọi là"
+   ]
+  ]
+ },
+ {
+  "no": 63,
+  "hanzi": "成",
+  "pinyin": "chéng",
+  "senses": [
+   [
+    "động từ",
+    "trở thành / thành công"
+   ]
+  ]
+ },
+ {
+  "no": 64,
+  "hanzi": "成绩",
+  "pinyin": "chéngjì",
+  "senses": [
+   [
+    "danh từ",
+    "thành tích, điểm số"
+   ]
+  ]
+ },
+ {
+  "no": 65,
+  "hanzi": "成为",
+  "pinyin": "chéngwéi",
+  "senses": [
+   [
+    "động từ",
+    "trở thành"
+   ]
+  ]
+ },
+ {
+  "no": 66,
+  "hanzi": "重复",
+  "pinyin": "chóngfù",
+  "senses": [
+   [
+    "động từ",
+    "lặp lại"
+   ]
+  ]
+ },
+ {
+  "no": 67,
+  "hanzi": "重新",
+  "pinyin": "chóngxīn",
+  "senses": [
+   [
+    "phó từ",
+    "làm lại từ đầu"
+   ]
+  ]
+ },
+ {
+  "no": 68,
+  "hanzi": "出发",
+  "pinyin": "chūfā",
+  "senses": [
+   [
+    "động từ",
+    "xuất phát"
+   ]
+  ]
+ },
+ {
+  "no": 69,
+  "hanzi": "出国",
+  "pinyin": "chūguó",
+  "senses": [
+   [
+    null,
+    "ra nước ngoài"
+   ]
+  ]
+ },
+ {
+  "no": 70,
+  "hanzi": "出口",
+  "pinyin": "chūkǒu",
+  "senses": [
+   [
+    "danh từ",
+    "xuất khẩu"
+   ]
+  ]
+ },
+ {
+  "no": 71,
+  "hanzi": "出门",
+  "pinyin": "chūmén",
+  "senses": [
+   [
+    null,
+    "ra ngoài"
+   ]
+  ]
+ },
+ {
+  "no": 72,
+  "hanzi": "出生",
+  "pinyin": "chūshēng",
+  "senses": [
+   [
+    "động từ",
+    "sinh ra"
+   ]
+  ]
+ },
+ {
+  "no": 73,
+  "hanzi": "出现",
+  "pinyin": "chūxiàn",
+  "senses": [
+   [
+    "động từ",
+    "xuất hiện"
+   ]
+  ]
+ },
+ {
+  "no": 74,
+  "hanzi": "出院",
+  "pinyin": "chūyuàn",
+  "senses": [
+   [
+    null,
+    "xuất viện"
+   ]
+  ]
+ },
+ {
+  "no": 75,
+  "hanzi": "出租",
+  "pinyin": "chūzū",
+  "senses": [
+   [
+    "động từ",
+    "cho thuê"
+   ]
+  ]
+ },
+ {
+  "no": 76,
+  "hanzi": "出租车",
+  "pinyin": "chūzūchē",
+  "senses": [
+   [
+    "danh từ",
+    "taxi"
+   ]
+  ]
+ },
+ {
+  "no": 77,
+  "hanzi": "船",
+  "pinyin": "chuán",
+  "senses": [
+   [
+    "danh từ",
+    "thuyền, tàu"
+   ]
+  ]
+ },
+ {
+  "no": 78,
+  "hanzi": "吹",
+  "pinyin": "chuī",
+  "senses": [
+   [
+    "động từ",
+    "thổi"
+   ]
+  ]
+ },
+ {
+  "no": 79,
+  "hanzi": "春节",
+  "pinyin": "Chūnjié",
+  "senses": [
+   [
+    "danh từ",
+    "Tết Nguyên Đán"
+   ]
+  ]
+ },
+ {
+  "no": 80,
+  "hanzi": "春天",
+  "pinyin": "chūntiān",
+  "senses": [
+   [
+    "danh từ",
+    "mùa xuân"
+   ]
+  ]
+ },
+ {
+  "no": 81,
+  "hanzi": "词",
+  "pinyin": "cí",
+  "senses": [
+   [
+    "danh từ",
+    "từ"
+   ]
+  ]
+ },
+ {
+  "no": 82,
+  "hanzi": "词典",
+  "pinyin": "cídiǎn",
+  "senses": [
+   [
+    "danh từ",
+    "từ điển"
+   ]
+  ]
+ },
+ {
+  "no": 83,
+  "hanzi": "词语",
+  "pinyin": "cíyǔ",
+  "senses": [
+   [
+    "danh từ",
+    "từ ngữ"
+   ]
+  ]
+ },
+ {
+  "no": 84,
+  "hanzi": "从小",
+  "pinyin": "cóngxiǎo",
+  "senses": [
+   [
+    "phó từ",
+    "từ nhỏ"
+   ]
+  ]
+ },
+ {
+  "no": 85,
+  "hanzi": "答应",
+  "pinyin": "dāying",
+  "senses": [
+   [
+    "động từ",
+    "đồng ý"
+   ]
+  ]
+ },
+ {
+  "no": 86,
+  "hanzi": "打工",
+  "pinyin": "dǎgōng",
+  "senses": [
+   [
+    null,
+    "làm thuê, làm thêm"
+   ]
+  ]
+ },
+ {
+  "no": 87,
+  "hanzi": "打算",
+  "pinyin": "dǎsuàn",
+  "senses": [
+   [
+    "động từ",
+    "dự định, tính làm gì đó"
+   ]
+  ],
+  "clipped": true
+ },
+ {
+  "no": 88,
+  "hanzi": "打印",
+  "pinyin": "dǎyìn",
+  "senses": [
+   [
+    null,
+    "d h          (d h) d đị h kế h h đị h"
+   ],
+   [
+    "động từ",
+    "in"
+   ]
+  ]
+ },
+ {
+  "no": 89,
+  "hanzi": "大部分",
+  "pinyin": "dàbùfen",
+  "senses": [
+   [
+    null,
+    "phần lớn"
+   ]
+  ]
+ },
+ {
+  "no": 90,
+  "hanzi": "大大",
+  "pinyin": "dàdà",
+  "senses": [
+   [
+    "phó từ",
+    "rất, cực kỳ"
+   ]
+  ]
+ },
+ {
+  "no": 91,
+  "hanzi": "大多数",
+  "pinyin": "dàduōshù",
+  "senses": [
+   [
+    "danh từ",
+    "đa số"
+   ]
+  ]
+ },
+ {
+  "no": 92,
+  "hanzi": "大海",
+  "pinyin": "dàhǎi",
+  "senses": [
+   [
+    "danh từ",
+    "biển lớn"
+   ]
+  ]
+ },
+ {
+  "no": 93,
+  "hanzi": "大家",
+  "pinyin": "dàjiā",
+  "senses": [
+   [
+    "đại từ",
+    "mọi người"
+   ]
+  ]
+ },
+ {
+  "no": 94,
+  "hanzi": "大量",
+  "pinyin": "dàliàng",
+  "senses": [
+   [
+    "tính từ",
+    "số lượng lớn / rộng lượng"
+   ]
+  ]
+ },
+ {
+  "no": 95,
+  "hanzi": "大门",
+  "pinyin": "dàmén",
+  "senses": [
+   [
+    "danh từ",
+    "cổng lớn"
+   ]
+  ]
+ },
+ {
+  "no": 96,
+  "hanzi": "大人",
+  "pinyin": "dàren",
+  "senses": [
+   [
+    "danh từ",
+    "người lớn"
+   ]
+  ]
+ },
+ {
+  "no": 97,
+  "hanzi": "大声",
+  "pinyin": "dà shēng",
+  "senses": [
+   [
+    "danh từ",
+    "tiếng to, lớn tiếng"
+   ]
+  ]
+ },
+ {
+  "no": 98,
+  "hanzi": "大小",
+  "pinyin": "dàxiǎo",
+  "senses": [
+   [
+    "danh từ",
+    "kích thước"
+   ]
+  ]
+ },
+ {
+  "no": 99,
+  "hanzi": "大衣",
+  "pinyin": "dàyī",
+  "senses": [
+   [
+    "danh từ",
+    "áo khoác"
+   ]
+  ]
+ },
+ {
+  "no": 100,
+  "hanzi": "大自然",
+  "pinyin": "dàzìrán",
+  "senses": [
+   [
+    "danh từ",
+    "thiên nhiên"
+   ]
+  ]
+ },
+ {
+  "no": 101,
+  "hanzi": "带",
+  "pinyin": "dài",
+  "senses": [
+   [
+    "động từ",
+    "mang, đem theo"
+   ]
+  ]
+ },
+ {
+  "no": 102,
+  "hanzi": "带来",
+  "pinyin": "dài  lái",
+  "senses": [
+   [
+    "động từ",
+    "mang đến"
+   ]
+  ]
+ },
+ {
+  "no": 103,
+  "hanzi": "单位",
+  "pinyin": "dānwèi",
+  "senses": [
+   [
+    "danh từ",
+    "đơn vị"
+   ]
+  ]
+ },
+ {
+  "no": 104,
+  "hanzi": "但",
+  "pinyin": "dàn",
+  "senses": [
+   [
+    "liên từ",
+    "nhưng"
+   ]
+  ]
+ },
+ {
+  "no": 105,
+  "hanzi": "但是",
+  "pinyin": "dànshì",
+  "senses": [
+   [
+    "liên từ",
+    "nhưng, tuy nhiên"
+   ]
+  ]
+ },
+ {
+  "no": 106,
+  "hanzi": "蛋",
+  "pinyin": "dàn",
+  "senses": [
+   [
+    "danh từ",
+    "trứng"
+   ]
+  ]
+ },
+ {
+  "no": 107,
+  "hanzi": "当",
+  "pinyin": "dāng",
+  "senses": [
+   [
+    "động từ",
+    "làm, đảm nhiệm, trở thành"
+   ]
+  ],
+  "clipped": true
+ },
+ {
+  "no": 108,
+  "hanzi": "当时",
+  "pinyin": "dāngshí",
+  "senses": [
+   [
+    null,
+    "i i          ( i i) khi      l"
+   ],
+   [
+    "danh từ",
+    "lúc đó"
+   ]
+  ]
+ },
+ {
+  "no": 109,
+  "hanzi": "倒",
+  "pinyin": "dǎo",
+  "senses": [
+   [
+    "động từ",
+    "ngã, đổ"
+   ]
+  ]
+ },
+ {
+  "no": 110,
+  "hanzi": "到处",
+  "pinyin": "dàochù",
+  "senses": [
+   [
+    "phó từ",
+    "khắp nơi"
+   ]
+  ]
+ },
+ {
+  "no": 111,
+  "hanzi": "倒",
+  "pinyin": "dào",
+  "senses": [
+   [
+    "động từ",
+    "rót / đảo ngược"
+   ]
+  ]
+ },
+ {
+  "no": 112,
+  "hanzi": "道",
+  "pinyin": "dào",
+  "senses": [
+   [
+    "lượng từ",
+    "món (lượng từ của món ăn)"
+   ]
+  ]
+ },
+ {
+  "no": 113,
+  "hanzi": "道理",
+  "pinyin": "dào  lǐ",
+  "senses": [
+   [
+    "danh từ",
+    "đạo lý, lý lẽ"
+   ]
+  ]
+ },
+ {
+  "no": 114,
+  "hanzi": "道路",
+  "pinyin": "dàolù",
+  "senses": [
+   [
+    "danh từ",
+    "con đường"
+   ]
+  ]
+ },
+ {
+  "no": 115,
+  "hanzi": "得",
+  "pinyin": "dé",
+  "senses": [
+   [
+    "động từ",
+    "được, đạt"
+   ]
+  ]
+ },
+ {
+  "no": 116,
+  "hanzi": "得出",
+  "pinyin": "déchū",
+  "senses": [
+   [
+    "động từ",
+    "rút ra (kết luận)"
+   ]
+  ]
+ },
+ {
+  "no": 117,
+  "hanzi": "的话",
+  "pinyin": "dehuà",
+  "senses": [
+   [
+    "trợ từ",
+    "nếu…"
+   ]
+  ]
+ },
+ {
+  "no": 118,
+  "hanzi": "得",
+  "pinyin": "de",
+  "senses": [
+   [
+    "trợ từ",
+    "được (trợ từ kết cấu)"
+   ]
+  ]
+ },
+ {
+  "no": 119,
+  "hanzi": "灯",
+  "pinyin": "dēng",
+  "senses": [
+   [
+    "danh từ",
+    "đèn"
+   ]
+  ]
+ },
+ {
+  "no": 120,
+  "hanzi": "等",
+  "pinyin": "děng",
+  "senses": [
+   [
+    "trợ từ",
+    "vân vân; v.v (liệt kê)"
+   ],
+   [
+    "danh từ",
+    "cấp bậc, đẳng cấp"
+   ]
+  ]
+ },
+ {
+  "no": 121,
+  "hanzi": "等到",
+  "pinyin": "děngdào",
+  "senses": [
+   [
+    "giới từ",
+    "cho đến khi"
+   ]
+  ]
+ },
+ {
+  "no": 122,
+  "hanzi": "等于",
+  "pinyin": "děngyú",
+  "senses": [
+   [
+    "động từ",
+    "bằng, tương đương"
+   ]
+  ]
+ },
+ {
+  "no": 123,
+  "hanzi": "低",
+  "pinyin": "dī",
+  "senses": [
+   [
+    "tính từ",
+    "thấp"
+   ],
+   [
+    "động từ",
+    "cúi xuống, hạ xuống"
+   ]
+  ]
+ },
+ {
+  "no": 124,
+  "hanzi": "地球",
+  "pinyin": "dìqiú",
+  "senses": [
+   [
+    "danh từ",
+    "trái đất"
+   ]
+  ]
+ },
+ {
+  "no": 125,
+  "hanzi": "地铁",
+  "pinyin": "dìtiě",
+  "senses": [
+   [
+    "danh từ",
+    "tàu điện ngầm"
+   ]
+  ]
+ },
+ {
+  "no": 126,
+  "hanzi": "地铁站",
+  "pinyin": "dìtiězhàn",
+  "senses": [
+   [
+    "danh từ",
+    "ga tàu điện ngầm"
+   ]
+  ]
+ },
+ {
+  "no": 127,
+  "hanzi": "点头",
+  "pinyin": "diǎntóu",
+  "senses": [
+   [
+    "danh từ",
+    "gật đầu"
+   ]
+  ]
+ },
+ {
+  "no": 128,
+  "hanzi": "店",
+  "pinyin": "diàn",
+  "senses": [
+   [
+    "danh từ",
+    "cửa hàng"
+   ]
+  ]
+ },
+ {
+  "no": 129,
+  "hanzi": "掉",
+  "pinyin": "diào",
+  "senses": [
+   [
+    "động từ",
+    "rơi, mất"
+   ]
+  ]
+ },
+ {
+  "no": 130,
+  "hanzi": "东北",
+  "pinyin": "dōngběi",
+  "senses": [
+   [
+    "danh từ",
+    "đông bắc, hướng đông bắc"
+   ]
+  ]
+ },
+ {
+  "no": 131,
+  "hanzi": "东方",
+  "pinyin": "dōngfāng",
+  "senses": [
+   [
+    "danh từ",
+    "phía đông, phương đông"
+   ]
+  ]
+ },
+ {
+  "no": 132,
+  "hanzi": "东南",
+  "pinyin": "dōngnán",
+  "senses": [
+   [
+    "danh từ",
+    "đông nam, hướng đông nam"
+   ]
+  ]
+ },
+ {
+  "no": 133,
+  "hanzi": "冬天",
+  "pinyin": "dōngtiān",
+  "senses": [
+   [
+    "danh từ",
+    "mùa đông"
+   ]
+  ]
+ },
+ {
+  "no": 134,
+  "hanzi": "懂",
+  "pinyin": "dǒng",
+  "senses": [
+   [
+    "động từ",
+    "hiểu"
+   ]
+  ]
+ },
+ {
+  "no": 135,
+  "hanzi": "懂得",
+  "pinyin": "dǒngde",
+  "senses": [
+   [
+    "động từ",
+    "biết, hiểu được"
+   ]
+  ]
+ },
+ {
+  "no": 136,
+  "hanzi": "动物",
+  "pinyin": "dòngwù",
+  "senses": [
+   [
+    "danh từ",
+    "động vật"
+   ]
+  ]
+ },
+ {
+  "no": 137,
+  "hanzi": "动物园",
+  "pinyin": "dòngwùyuán",
+  "senses": [
+   [
+    "danh từ",
+    "sở thú"
+   ]
+  ]
+ },
+ {
+  "no": 138,
+  "hanzi": "读音",
+  "pinyin": "dúyīn",
+  "senses": [
+   [
+    "danh từ",
+    "cách đọc"
+   ]
+  ]
+ },
+ {
+  "no": 139,
+  "hanzi": "度",
+  "pinyin": "dù",
+  "senses": [
+   [
+    "danh từ",
+    "mức độ, trình độ"
+   ]
+  ],
+  "clipped": true
+ },
+ {
+  "no": 140,
+  "hanzi": "短",
+  "pinyin": "duǎn",
+  "senses": [
+   [
+    null,
+    "l             (l    ) lầ dị đ"
+   ],
+   [
+    "tính từ",
+    "ngắn"
+   ]
+  ]
+ },
+ {
+  "no": 141,
+  "hanzi": "短信",
+  "pinyin": "duǎnxìn",
+  "senses": [
+   [
+    "danh từ",
+    "tin nhắn"
+   ]
+  ]
+ },
+ {
+  "no": 142,
+  "hanzi": "段",
+  "pinyin": "duàn",
+  "senses": [
+   [
+    "lượng từ",
+    "đoạn, khúc"
+   ]
+  ]
+ },
+ {
+  "no": 143,
+  "hanzi": "队",
+  "pinyin": "duì",
+  "senses": [
+   [
+    "danh từ",
+    "đội"
+   ]
+  ]
+ },
+ {
+  "no": 144,
+  "hanzi": "队长",
+  "pinyin": "duìzhǎng",
+  "senses": [
+   [
+    "danh từ",
+    "đội trưởng"
+   ]
+  ]
+ },
+ {
+  "no": 145,
+  "hanzi": "对",
+  "pinyin": "duì",
+  "senses": [
+   [
+    "giới từ",
+    "đối với…, với…, dành cho…"
+   ],
+   [
+    "động từ",
+    "đối đãi, hướng về"
+   ]
+  ]
+ },
+ {
+  "no": 146,
+  "hanzi": "对话",
+  "pinyin": "duìhuà",
+  "senses": [
+   [
+    "động từ",
+    "đối thoại, trò chuyện"
+   ],
+   [
+    "danh từ",
+    "cuộc đối thoại, đoạn hội thoại"
+   ]
+  ]
+ },
+ {
+  "no": 147,
+  "hanzi": "对面",
+  "pinyin": "duìmiàn",
+  "senses": [
+   [
+    "danh từ",
+    "đối diện"
+   ]
+  ]
+ },
+ {
+  "no": 148,
+  "hanzi": "多",
+  "pinyin": "duō",
+  "senses": [
+   [
+    "phó từ",
+    "nhiều"
+   ]
+  ]
+ },
+ {
+  "no": 149,
+  "hanzi": "多久",
+  "pinyin": "duōjiǔ",
+  "senses": [
+   [
+    "đại từ",
+    "bao lâu"
+   ]
+  ]
+ },
+ {
+  "no": 150,
+  "hanzi": "多么",
+  "pinyin": "duōme",
+  "senses": [
+   [
+    "phó từ",
+    "biết bao, đến mức nào"
+   ]
+  ]
+ },
+ {
+  "no": 151,
+  "hanzi": "多数",
+  "pinyin": "duōshù",
+  "senses": [
+   [
+    "danh từ",
+    "đa số"
+   ]
+  ]
+ },
+ {
+  "no": 152,
+  "hanzi": "多云",
+  "pinyin": "duōyún",
+  "senses": [
+   [
+    "danh từ",
+    "nhiều mây"
+   ]
+  ]
+ },
+ {
+  "no": 153,
+  "hanzi": "而且",
+  "pinyin": "érqiě",
+  "senses": [
+   [
+    "liên từ",
+    "hơn nữa"
+   ]
+  ]
+ },
+ {
+  "no": 154,
+  "hanzi": "发",
+  "pinyin": "fā",
+  "senses": [
+   [
+    "động từ",
+    "phát ra, gửi"
+   ]
+  ]
+ },
+ {
+  "no": 155,
+  "hanzi": "发现",
+  "pinyin": "fāxiàn",
+  "senses": [
+   [
+    "động từ",
+    "phát hiện, nhận ra"
+   ],
+   [
+    "danh từ",
+    "sự phát hiện"
+   ]
+  ]
+ },
+ {
+  "no": 156,
+  "hanzi": "饭馆",
+  "pinyin": "fànguǎn",
+  "senses": [
+   [
+    "danh từ",
+    "quán ăn"
+   ]
+  ]
+ },
+ {
+  "no": 157,
+  "hanzi": "方便",
+  "pinyin": "fāngbiàn",
+  "senses": [
+   [
+    "tính từ",
+    "tiện lợi"
+   ]
+  ]
+ },
+ {
+  "no": 158,
+  "hanzi": "方便面",
+  "pinyin": "fāngbiànmiàn",
+  "senses": [
+   [
+    "danh từ",
+    "mì ăn liền"
+   ]
+  ]
+ },
+ {
+  "no": 159,
+  "hanzi": "方法",
+  "pinyin": "fāngfǎ",
+  "senses": [
+   [
+    "danh từ",
+    "phương pháp"
+   ]
+  ]
+ },
+ {
+  "no": 160,
+  "hanzi": "方面",
+  "pinyin": "fāngmiàn",
+  "senses": [
+   [
+    "danh từ",
+    "phương diện"
+   ]
+  ]
+ },
+ {
+  "no": 161,
+  "hanzi": "方向",
+  "pinyin": "fāngxiàng",
+  "senses": [
+   [
+    "danh từ",
+    "phương hướng"
+   ]
+  ]
+ },
+ {
+  "no": 162,
+  "hanzi": "放下",
+  "pinyin": "fàngxia",
+  "senses": [
+   [
+    "động từ",
+    "đặt xuống, buông xuống"
+   ]
+  ]
+ },
+ {
+  "no": 163,
+  "hanzi": "放心",
+  "pinyin": "fàngxīn",
+  "senses": [
+   [
+    "động từ",
+    "yên tâm"
+   ]
+  ]
+ },
+ {
+  "no": 164,
+  "hanzi": "分",
+  "pinyin": "fēn",
+  "senses": [
+   [
+    "động từ",
+    "chia, phân"
+   ]
+  ]
+ },
+ {
+  "no": 165,
+  "hanzi": "分开",
+  "pinyin": "fēnkāi",
+  "senses": [
+   [
+    "động từ",
+    "tách ra, chia ra"
+   ]
+  ]
+ },
+ {
+  "no": 166,
+  "hanzi": "分数",
+  "pinyin": "fēnshù",
+  "senses": [
+   [
+    "danh từ",
+    "điểm số, phân số"
+   ]
+  ]
+ },
+ {
+  "no": 167,
+  "hanzi": "分钟",
+  "pinyin": "fēnzhōng",
+  "senses": [
+   [
+    "lượng từ",
+    "phút"
+   ]
+  ]
+ },
+ {
+  "no": 168,
+  "hanzi": "份",
+  "pinyin": "fèn",
+  "senses": [
+   [
+    "lượng từ",
+    "suất, phần"
+   ]
+  ]
+ },
+ {
+  "no": 169,
+  "hanzi": "封",
+  "pinyin": "fēng",
+  "senses": [
+   [
+    "lượng từ",
+    "lá (thư)"
+   ]
+  ]
+ },
+ {
+  "no": 170,
+  "hanzi": "服务",
+  "pinyin": "fúwù",
+  "senses": [
+   [
+    "động từ",
+    "phục vụ"
+   ],
+   [
+    "danh từ",
+    "dịch vụ, sự phục vụ"
+   ]
+  ]
+ },
+ {
+  "no": 171,
+  "hanzi": "复习",
+  "pinyin": "fùxí",
+  "senses": [
+   [
+    "động từ",
+    "ôn tập"
+   ]
+  ]
+ },
+ {
+  "no": 172,
+  "hanzi": "该",
+  "pinyin": "gāi",
+  "senses": [
+   [
+    "động từ",
+    "nên"
+   ]
+  ]
+ },
+ {
+  "no": 173,
+  "hanzi": "改",
+  "pinyin": "gǎi",
+  "senses": [
+   [
+    "động từ",
+    "sửa, thay đổi"
+   ]
+  ]
+ },
+ {
+  "no": 174,
+  "hanzi": "改变",
+  "pinyin": "gǎibiàn",
+  "senses": [
+   [
+    "động từ",
+    "thay đổi, biến đổi"
+   ],
+   [
+    "danh từ",
+    "sự thay đổi, sự biến đổi"
+   ]
+  ]
+ },
+ {
+  "no": 175,
+  "hanzi": "干杯",
+  "pinyin": "gānbēi",
+  "senses": [
+   [
+    "động từ",
+    "cạn ly"
+   ]
+  ]
+ },
+ {
+  "no": 176,
+  "hanzi": "感到",
+  "pinyin": "gǎndào",
+  "senses": [
+   [
+    "động từ",
+    "cảm thấy"
+   ]
+  ]
+ },
+ {
+  "no": 177,
+  "hanzi": "感动",
+  "pinyin": "gǎndòng",
+  "senses": [
+   [
+    "tính từ",
+    "cảm động, xúc động"
+   ],
+   [
+    "động từ",
+    "làm cho cảm động"
+   ]
+  ]
+ },
+ {
+  "no": 178,
+  "hanzi": "感觉",
+  "pinyin": "gǎnjué",
+  "senses": [
+   [
+    "động từ",
+    "cảm thấy"
+   ],
+   [
+    "danh từ",
+    "cảm giác"
+   ]
+  ]
+ },
+ {
+  "no": 179,
+  "hanzi": "感谢",
+  "pinyin": "gǎnxiè",
+  "senses": [
+   [
+    "động từ",
+    "cảm ơn"
+   ]
+  ]
+ },
+ {
+  "no": 180,
+  "hanzi": "干活儿",
+  "pinyin": "gànhuór",
+  "senses": [
+   [
+    "động từ",
+    "làm việc"
+   ]
+  ]
+ },
+ {
+  "no": 181,
+  "hanzi": "刚",
+  "pinyin": "gāng",
+  "senses": [
+   [
+    "phó từ",
+    "vừa, mới"
+   ]
+  ]
+ },
+ {
+  "no": 182,
+  "hanzi": "刚才",
+  "pinyin": "gāngcái",
+  "senses": [
+   [
+    "danh từ",
+    "vừa nãy"
+   ]
+  ]
+ },
+ {
+  "no": 183,
+  "hanzi": "刚刚",
+  "pinyin": "gānggāng",
+  "senses": [
+   [
+    "phó từ",
+    "vừa mới, mới xong"
+   ]
+  ]
+ },
+ {
+  "no": 184,
+  "hanzi": "高级",
+  "pinyin": "gāojí",
+  "senses": [
+   [
+    "tính từ",
+    "cao cấp"
+   ]
+  ]
+ },
+ {
+  "no": 185,
+  "hanzi": "高中",
+  "pinyin": "gāozhōng",
+  "senses": [
+   [
+    "danh từ",
+    "trung học phổ thông"
+   ]
+  ]
+ },
+ {
+  "no": 186,
+  "hanzi": "个子",
+  "pinyin": "gèzi",
+  "senses": [
+   [
+    "danh từ",
+    "chiều cao"
+   ]
+  ]
+ },
+ {
+  "no": 187,
+  "hanzi": "更",
+  "pinyin": "gèng",
+  "senses": [
+   [
+    "phó từ",
+    "càng"
+   ]
+  ]
+ },
+ {
+  "no": 188,
+  "hanzi": "公共汽车",
+  "pinyin": "gōnggòng qìchē",
+  "senses": [
+   [
+    "danh từ",
+    "xe buýt công cộng"
+   ]
+  ]
+ },
+ {
+  "no": 189,
+  "hanzi": "公交车",
+  "pinyin": "gōngjiāochē",
+  "senses": [
+   [
+    "danh từ",
+    "xe buýt công cộng"
+   ]
+  ]
+ },
+ {
+  "no": 190,
+  "hanzi": "公斤",
+  "pinyin": "gōngjīn",
+  "senses": [
+   [
+    "lượng từ",
+    "kilôgam"
+   ]
+  ]
+ },
+ {
+  "no": 191,
+  "hanzi": "公里",
+  "pinyin": "gōnglǐ",
+  "senses": [
+   [
+    "lượng từ",
+    "kilômét"
+   ]
+  ]
+ },
+ {
+  "no": 192,
+  "hanzi": "公路",
+  "pinyin": "gōnglù",
+  "senses": [
+   [
+    "danh từ",
+    "đường bộ"
+   ]
+  ]
+ },
+ {
+  "no": 193,
+  "hanzi": "公平",
+  "pinyin": "gōngpíng",
+  "senses": [
+   [
+    "tính từ",
+    "công bằng"
+   ]
+  ]
+ },
+ {
+  "no": 194,
+  "hanzi": "公司",
+  "pinyin": "gōngsī",
+  "senses": [
+   [
+    "danh từ",
+    "công ty"
+   ]
+  ]
+ },
+ {
+  "no": 195,
+  "hanzi": "公园",
+  "pinyin": "gōngyuán",
+  "senses": [
+   [
+    "danh từ",
+    "công viên"
+   ]
+  ]
+ },
+ {
+  "no": 196,
+  "hanzi": "狗",
+  "pinyin": "gǒu",
+  "senses": [
+   [
+    "danh từ",
+    "chó"
+   ]
+  ]
+ },
+ {
+  "no": 197,
+  "hanzi": "够",
+  "pinyin": "gòu",
+  "senses": [
+   [
+    "động từ",
+    "đủ, đạt đến mức"
+   ],
+   [
+    "phó từ",
+    "đủ … (nhấn mạnh mức độ)"
+   ]
+  ]
+ },
+ {
+  "no": 198,
+  "hanzi": "故事",
+  "pinyin": "gùshi",
+  "senses": [
+   [
+    "danh từ",
+    "câu chuyện"
+   ]
+  ]
+ },
+ {
+  "no": 199,
+  "hanzi": "故意",
+  "pinyin": "gùyì",
+  "senses": [
+   [
+    "phó từ",
+    "cố ý"
+   ]
+  ]
+ },
+ {
+  "no": 200,
+  "hanzi": "顾客",
+  "pinyin": "gùkè",
+  "senses": [
+   [
+    "danh từ",
+    "khách hàng"
+   ]
+  ]
+ },
+ {
+  "no": 201,
+  "hanzi": "关机",
+  "pinyin": "guānjī",
+  "senses": [
+   [
+    null,
+    "tắt máy, tắt nguồn"
+   ]
+  ]
+ },
+ {
+  "no": 202,
+  "hanzi": "关心",
+  "pinyin": "guānxīn",
+  "senses": [
+   [
+    "động từ",
+    "quan tâm"
+   ]
+  ]
+ },
+ {
+  "no": 203,
+  "hanzi": "观点",
+  "pinyin": "guāndiǎn",
+  "senses": [
+   [
+    "danh từ",
+    "quan điểm"
+   ]
+  ]
+ },
+ {
+  "no": 204,
+  "hanzi": "广场",
+  "pinyin": "guǎngchǎng",
+  "senses": [
+   [
+    "danh từ",
+    "quảng trường"
+   ]
+  ]
+ },
+ {
+  "no": 205,
+  "hanzi": "广告",
+  "pinyin": "guǎnggào",
+  "senses": [
+   [
+    "danh từ",
+    "quảng cáo"
+   ]
+  ]
+ },
+ {
+  "no": 206,
+  "hanzi": "国际",
+  "pinyin": "guójì",
+  "senses": [
+   [
+    "danh từ",
+    "quốc tế"
+   ]
+  ]
+ },
+ {
+  "no": 207,
+  "hanzi": "过来",
+  "pinyin": "guòlái",
+  "senses": [
+   [
+    "động từ",
+    "đi tới"
+   ]
+  ]
+ },
+ {
+  "no": 208,
+  "hanzi": "过年",
+  "pinyin": "guònián",
+  "senses": [
+   [
+    null,
+    "ăn Tết"
+   ]
+  ]
+ },
+ {
+  "no": 209,
+  "hanzi": "过去",
+  "pinyin": "guòqù",
+  "senses": [
+   [
+    "động từ",
+    "đi qua, đã qua"
+   ]
+  ]
+ },
+ {
+  "no": 210,
+  "hanzi": "过",
+  "pinyin": "guo",
+  "senses": [
+   [
+    "trợ từ",
+    "đã từng"
+   ]
+  ]
+ },
+ {
+  "no": 211,
+  "hanzi": "海",
+  "pinyin": "hǎi",
+  "senses": [
+   [
+    "danh từ",
+    "biển"
+   ]
+  ]
+ },
+ {
+  "no": 212,
+  "hanzi": "海边",
+  "pinyin": "hǎi biān",
+  "senses": [
+   [
+    null,
+    "bờ biển"
+   ]
+  ]
+ },
+ {
+  "no": 213,
+  "hanzi": "喊",
+  "pinyin": "hǎn",
+  "senses": [
+   [
+    "động từ",
+    "gọi, hét"
+   ]
+  ]
+ },
+ {
+  "no": 214,
+  "hanzi": "好",
+  "pinyin": "hǎo",
+  "senses": [
+   [
+    "phó từ",
+    "lắm, quá, rất, thật"
+   ]
+  ]
+ },
+ {
+  "no": 215,
+  "hanzi": "好处",
+  "pinyin": "hǎochù",
+  "senses": [
+   [
+    "danh từ",
+    "lợi ích"
+   ]
+  ]
+ },
+ {
+  "no": 216,
+  "hanzi": "好多",
+  "pinyin": "hǎoduō",
+  "senses": [
+   [
+    "số từ",
+    "rất nhiều"
+   ]
+  ]
+ },
+ {
+  "no": 217,
+  "hanzi": "好久",
+  "pinyin": "hǎojiǔ",
+  "senses": [
+   [
+    "tính từ",
+    "lâu lắm"
+   ]
+  ]
+ },
+ {
+  "no": 218,
+  "hanzi": "好人",
+  "pinyin": "hǎorén",
+  "senses": [
+   [
+    "danh từ",
+    "người tốt"
+   ]
+  ]
+ },
+ {
+  "no": 219,
+  "hanzi": "好事",
+  "pinyin": "hǎoshì",
+  "senses": [
+   [
+    "danh từ",
+    "việc tốt"
+   ]
+  ]
+ },
+ {
+  "no": 220,
+  "hanzi": "好像",
+  "pinyin": "hǎoxiàng",
+  "senses": [
+   [
+    "tính từ",
+    "hình như"
+   ]
+  ]
+ },
+ {
+  "no": 221,
+  "hanzi": "合适",
+  "pinyin": "héshì",
+  "senses": [
+   [
+    "tính từ",
+    "phù hợp"
+   ]
+  ]
+ },
+ {
+  "no": 222,
+  "hanzi": "河",
+  "pinyin": "hé",
+  "senses": [
+   [
+    "danh từ",
+    "sông"
+   ]
+  ]
+ },
+ {
+  "no": 223,
+  "hanzi": "黑",
+  "pinyin": "hēi",
+  "senses": [
+   [
+    "tính từ",
+    "đen"
+   ]
+  ]
+ },
+ {
+  "no": 224,
+  "hanzi": "黑板",
+  "pinyin": "hēibǎn",
+  "senses": [
+   [
+    "danh từ",
+    "bảng đen"
+   ]
+  ]
+ },
+ {
+  "no": 225,
+  "hanzi": "黑色",
+  "pinyin": "hēisè",
+  "senses": [
+   [
+    "danh từ",
+    "màu đen"
+   ]
+  ]
+ },
+ {
+  "no": 226,
+  "hanzi": "红",
+  "pinyin": "hóng",
+  "senses": [
+   [
+    "tính từ",
+    "đỏ"
+   ]
+  ]
+ },
+ {
+  "no": 227,
+  "hanzi": "红色",
+  "pinyin": "hóngsè",
+  "senses": [
+   [
+    "danh từ",
+    "màu đỏ"
+   ]
+  ]
+ },
+ {
+  "no": 228,
+  "hanzi": "后来",
+  "pinyin": "hòulái",
+  "senses": [
+   [
+    "danh từ",
+    "về sau"
+   ]
+  ]
+ },
+ {
+  "no": 229,
+  "hanzi": "忽然",
+  "pinyin": "hūrán",
+  "senses": [
+   [
+    "phó từ",
+    "đột nhiên"
+   ]
+  ]
+ },
+ {
+  "no": 230,
+  "hanzi": "湖",
+  "pinyin": "hú",
+  "senses": [
+   [
+    "danh từ",
+    "hồ"
+   ]
+  ]
+ },
+ {
+  "no": 231,
+  "hanzi": "护照",
+  "pinyin": "hùzhào",
+  "senses": [
+   [
+    "danh từ",
+    "hộ chiếu"
+   ]
+  ]
+ },
+ {
+  "no": 232,
+  "hanzi": "花",
+  "pinyin": "huā",
+  "senses": [
+   [
+    "động từ",
+    "tiêu, dùng (tiền, thời gian)"
+   ]
+  ]
+ },
+ {
+  "no": 233,
+  "hanzi": "花园",
+  "pinyin": "huāyuán",
+  "senses": [
+   [
+    "danh từ",
+    "vườn hoa"
+   ]
+  ]
+ },
+ {
+  "no": 234,
+  "hanzi": "画",
+  "pinyin": "huà",
+  "senses": [
+   [
+    "động từ",
+    "vẽ"
+   ]
+  ]
+ },
+ {
+  "no": 235,
+  "hanzi": "画家",
+  "pinyin": "huàjiā",
+  "senses": [
+   [
+    "danh từ",
+    "họa sĩ"
+   ]
+  ]
+ },
+ {
+  "no": 236,
+  "hanzi": "画儿",
+  "pinyin": "huàr",
+  "senses": [
+   [
+    "danh từ",
+    "tranh vẽ"
+   ]
+  ]
+ },
+ {
+  "no": 237,
+  "hanzi": "坏处",
+  "pinyin": "huàichù",
+  "senses": [
+   [
+    "danh từ",
+    "điều xấu, điều có hại"
+   ]
+  ]
+ },
+ {
+  "no": 238,
+  "hanzi": "坏人",
+  "pinyin": "huàirén",
+  "senses": [
+   [
+    "danh từ",
+    "người xấu"
+   ]
+  ]
+ },
+ {
+  "no": 239,
+  "hanzi": "欢迎",
+  "pinyin": "huānyíng",
+  "senses": [
+   [
+    "động từ",
+    "hoan nghênh, chào mừng"
+   ]
+  ]
+ },
+ {
+  "no": 240,
+  "hanzi": "换",
+  "pinyin": "huàn",
+  "senses": [
+   [
+    "động từ",
+    "đổi"
+   ]
+  ]
+ },
+ {
+  "no": 241,
+  "hanzi": "黄",
+  "pinyin": "huáng",
+  "senses": [
+   [
+    "tính từ",
+    "vàng"
+   ]
+  ]
+ },
+ {
+  "no": 242,
+  "hanzi": "黄色",
+  "pinyin": "huángsè",
+  "senses": [
+   [
+    "danh từ",
+    "màu vàng"
+   ]
+  ]
+ },
+ {
+  "no": 243,
+  "hanzi": "回",
+  "pinyin": "huí",
+  "senses": [
+   [
+    "lượng từ",
+    "lần"
+   ]
+  ]
+ },
+ {
+  "no": 244,
+  "hanzi": "回国",
+  "pinyin": "huí guó",
+  "senses": [
+   [
+    null,
+    "về nước"
+   ]
+  ]
+ },
+ {
+  "no": 245,
+  "hanzi": "会",
+  "pinyin": "huì",
+  "senses": [
+   [
+    "động từ",
+    "biết / sẽ"
+   ]
+  ]
+ },
+ {
+  "no": 246,
+  "hanzi": "活动",
+  "pinyin": "huódòng",
+  "senses": [
+   [
+    "danh từ, động từ",
+    "hoạt động"
+   ]
+  ]
+ },
+ {
+  "no": 247,
+  "hanzi": "或",
+  "pinyin": "huò",
+  "senses": [
+   [
+    "liên từ",
+    "hoặc"
+   ]
+  ]
+ },
+ {
+  "no": 248,
+  "hanzi": "或者",
+  "pinyin": "huòzhě",
+  "senses": [
+   [
+    "liên từ",
+    "hoặc là"
+   ]
+  ]
+ },
+ {
+  "no": 249,
+  "hanzi": "机会",
+  "pinyin": "jīhuì",
+  "senses": [
+   [
+    "danh từ",
+    "cơ hội"
+   ]
+  ]
+ },
+ {
+  "no": 250,
+  "hanzi": "鸡",
+  "pinyin": "jī",
+  "senses": [
+   [
+    "danh từ",
+    "gà"
+   ]
+  ]
+ },
+ {
+  "no": 251,
+  "hanzi": "级",
+  "pinyin": "jí",
+  "senses": [
+   [
+    "danh từ",
+    "cấp, bậc"
+   ]
+  ]
+ },
+ {
+  "no": 252,
+  "hanzi": "急",
+  "pinyin": "jí",
+  "senses": [
+   [
+    "tính từ",
+    "gấp, vội"
+   ]
+  ]
+ },
+ {
+  "no": 253,
+  "hanzi": "计划",
+  "pinyin": "jìhuà",
+  "senses": [
+   [
+    "danh từ",
+    "kế hoạch"
+   ],
+   [
+    "động từ",
+    "lên kế hoạch, dự định"
+   ]
+  ]
+ },
+ {
+  "no": 254,
+  "hanzi": "计算机",
+  "pinyin": "jìsuànjī",
+  "senses": [
+   [
+    "danh từ",
+    "máy tính"
+   ]
+  ]
+ },
+ {
+  "no": 255,
+  "hanzi": "加",
+  "pinyin": "jiā",
+  "senses": [
+   [
+    "động từ",
+    "thêm"
+   ]
+  ]
+ },
+ {
+  "no": 256,
+  "hanzi": "加油",
+  "pinyin": "jiāyóu",
+  "senses": [
+   [
+    null,
+    "cố lên / đổ xăng"
+   ]
+  ]
+ },
+ {
+  "no": 257,
+  "hanzi": "家（科学家）",
+  "pinyin": "jiā(kēxuéjiā)",
+  "senses": [
+   [
+    "hậu tố",
+    "nhà (nhà khoa học)"
+   ]
+  ]
+ },
+ {
+  "no": 258,
+  "hanzi": "家庭",
+  "pinyin": "jiātíng",
+  "senses": [
+   [
+    "danh từ",
+    "gia đình"
+   ]
+  ]
+ },
+ {
+  "no": 259,
+  "hanzi": "家长",
+  "pinyin": "jiāzhǎng",
+  "senses": [
+   [
+    "danh từ",
+    "phụ huynh"
+   ]
+  ]
+ },
+ {
+  "no": 260,
+  "hanzi": "假",
+  "pinyin": "jià",
+  "senses": [
+   [
+    "tính từ",
+    "giả"
+   ]
+  ]
+ },
+ {
+  "no": 261,
+  "hanzi": "假期",
+  "pinyin": "jiàqī",
+  "senses": [
+   [
+    "danh từ",
+    "kỳ nghỉ"
+   ]
+  ]
+ },
+ {
+  "no": 262,
+  "hanzi": "检查",
+  "pinyin": "jiǎnchá",
+  "senses": [
+   [
+    "động từ, danh từ",
+    "kiểm tra"
+   ]
+  ]
+ },
+ {
+  "no": 263,
+  "hanzi": "见到",
+  "pinyin": "jiàndào",
+  "senses": [
+   [
+    null,
+    "gặp, nhìn thấy"
+   ]
+  ]
+ },
+ {
+  "no": 264,
+  "hanzi": "见过",
+  "pinyin": "jiànguo",
+  "senses": [
+   [
+    null,
+    "gặp qua, từng thấy"
+   ]
+  ]
+ },
+ {
+  "no": 265,
+  "hanzi": "件",
+  "pinyin": "jiàn",
+  "senses": [
+   [
+    "lượng từ",
+    "chiếc, cái, bộ"
+   ]
+  ]
+ },
+ {
+  "no": 266,
+  "hanzi": "健康",
+  "pinyin": "jiànkāng",
+  "senses": [
+   [
+    "tính từ",
+    "khỏe mạnh, lành mạnh"
+   ],
+   [
+    "danh từ",
+    "sức khỏe"
+   ]
+  ]
+ },
+ {
+  "no": 267,
+  "hanzi": "讲",
+  "pinyin": "jiǎng",
+  "senses": [
+   [
+    "động từ",
+    "nói"
+   ]
+  ]
+ },
+ {
+  "no": 268,
+  "hanzi": "讲话",
+  "pinyin": "jiǎnghuà",
+  "senses": [
+   [
+    null,
+    "phát biểu"
+   ]
+  ]
+ },
+ {
+  "no": 269,
+  "hanzi": "交",
+  "pinyin": "jiāo",
+  "senses": [
+   [
+    "động từ",
+    "giao, trao"
+   ]
+  ]
+ },
+ {
+  "no": 270,
+  "hanzi": "交给",
+  "pinyin": "jiāo gěi",
+  "senses": [
+   [
+    null,
+    "giao cho"
+   ]
+  ]
+ },
+ {
+  "no": 271,
+  "hanzi": "交朋友",
+  "pinyin": "jiāo péngyou",
+  "senses": [
+   [
+    null,
+    "kết bạn"
+   ]
+  ]
+ },
+ {
+  "no": 272,
+  "hanzi": "交通",
+  "pinyin": "jiāotōng",
+  "senses": [
+   [
+    "danh từ",
+    "giao thông"
+   ]
+  ]
+ },
+ {
+  "no": 273,
+  "hanzi": "角",
+  "pinyin": "jiǎo",
+  "senses": [
+   [
+    "lượng từ",
+    "miếng, góc (chỉ một phần tư), hào (đơn vị tiền)"
+   ],
+   [
+    "danh từ",
+    "góc, vai, sừng"
+   ]
+  ],
+  "clipped": true
+ },
+ {
+  "no": 274,
+  "hanzi": "角度",
+  "pinyin": "jiǎodù",
+  "senses": [
+   [
+    "danh từ",
+    "góc độ"
+   ]
+  ]
+ },
+ {
+  "no": 275,
+  "hanzi": "饺子",
+  "pinyin": "jiǎozi",
+  "senses": [
+   [
+    "danh từ",
+    "há cảo"
+   ]
+  ]
+ },
+ {
+  "no": 276,
+  "hanzi": "脚",
+  "pinyin": "jiǎo",
+  "senses": [
+   [
+    "danh từ",
+    "chân"
+   ]
+  ]
+ },
+ {
+  "no": 277,
+  "hanzi": "叫作",
+  "pinyin": "jiàozuò",
+  "senses": [
+   [
+    "động từ",
+    "gọi là"
+   ]
+  ]
+ },
+ {
+  "no": 278,
+  "hanzi": "教师",
+  "pinyin": "jiàoshī",
+  "senses": [
+   [
+    "danh từ",
+    "giáo viên"
+   ]
+  ]
+ },
+ {
+  "no": 279,
+  "hanzi": "教室",
+  "pinyin": "jiàoshì",
+  "senses": [
+   [
+    "danh từ",
+    "lớp học"
+   ]
+  ]
+ },
+ {
+  "no": 280,
+  "hanzi": "教学",
+  "pinyin": "jiàoxué",
+  "senses": [
+   [
+    "danh từ",
+    "việc giảng dạy, hoạt động dạy học"
+   ],
+   [
+    "động từ",
+    "giảng dạy, dạy học"
+   ]
+  ]
+ },
+ {
+  "no": 281,
+  "hanzi": "教育",
+  "pinyin": "jiàoyù",
+  "senses": [
+   [
+    "động từ",
+    "giáo dục, dạy dỗ, uốn nắn"
+   ],
+   [
+    "danh từ",
+    "giáo dục"
+   ]
+  ]
+ },
+ {
+  "no": 282,
+  "hanzi": "接",
+  "pinyin": "jiē",
+  "senses": [
+   [
+    "động từ",
+    "nhận, đón"
+   ]
+  ]
+ },
+ {
+  "no": 283,
+  "hanzi": "接到",
+  "pinyin": "jiēdào",
+  "senses": [
+   [
+    null,
+    "nhận được"
+   ]
+  ]
+ },
+ {
+  "no": 284,
+  "hanzi": "接受",
+  "pinyin": "jiēshòu",
+  "senses": [
+   [
+    "động từ",
+    "tiếp nhận"
+   ]
+  ]
+ },
+ {
+  "no": 285,
+  "hanzi": "接下来",
+  "pinyin": "jiēxiàlái",
+  "senses": [
+   [
+    null,
+    "tiếp theo"
+   ]
+  ]
+ },
+ {
+  "no": 286,
+  "hanzi": "接着",
+  "pinyin": "jiēzhe",
+  "senses": [
+   [
+    "động từ",
+    "tiếp nhận, nối, cầm lấy"
+   ],
+   [
+    "phó từ",
+    "tiếp theo, sau đó, ngay sau"
+   ]
+  ]
+ },
+ {
+  "no": 287,
+  "hanzi": "街",
+  "pinyin": "jiē",
+  "senses": [
+   [
+    "danh từ",
+    "đường phố"
+   ]
+  ]
+ },
+ {
+  "no": 288,
+  "hanzi": "节",
+  "pinyin": "jié",
+  "senses": [
+   [
+    "danh từ",
+    "lễ, ngày lễ"
+   ],
+   [
+    "lượng từ",
+    "tiết, đoạn"
+   ]
+  ]
+ },
+ {
+  "no": 289,
+  "hanzi": "节目",
+  "pinyin": "jiémù",
+  "senses": [
+   [
+    "danh từ",
+    "chương trình"
+   ]
+  ]
+ },
+ {
+  "no": 290,
+  "hanzi": "节日",
+  "pinyin": "jiérì",
+  "senses": [
+   [
+    "danh từ",
+    "ngày lễ"
+   ]
+  ]
+ },
+ {
+  "no": 291,
+  "hanzi": "结果",
+  "pinyin": "jiéguǒ",
+  "senses": [
+   [
+    "danh từ",
+    "kết quả"
+   ],
+   [
+    "liên từ",
+    "kết quả là"
+   ]
+  ]
+ },
+ {
+  "no": 292,
+  "hanzi": "借",
+  "pinyin": "jiè",
+  "senses": [
+   [
+    "động từ",
+    "mượn"
+   ]
+  ]
+ },
+ {
+  "no": 293,
+  "hanzi": "斤",
+  "pinyin": "jīn",
+  "senses": [
+   [
+    "lượng từ",
+    "cân (0.5kg)"
+   ]
+  ]
+ },
+ {
+  "no": 294,
+  "hanzi": "今后",
+  "pinyin": "jīnhòu",
+  "senses": [
+   [
+    "phó từ",
+    "từ nay về sau"
+   ]
+  ]
+ },
+ {
+  "no": 295,
+  "hanzi": "进入",
+  "pinyin": "jìnrù",
+  "senses": [
+   [
+    "động từ",
+    "tiến vào"
+   ]
+  ]
+ },
+ {
+  "no": 296,
+  "hanzi": "进行",
+  "pinyin": "jìnxíng",
+  "senses": [
+   [
+    "động từ",
+    "tiến hành"
+   ]
+  ]
+ },
+ {
+  "no": 297,
+  "hanzi": "近",
+  "pinyin": "jìn",
+  "senses": [
+   [
+    "tính từ",
+    "gần"
+   ]
+  ]
+ },
+ {
+  "no": 298,
+  "hanzi": "经常",
+  "pinyin": "jīngcháng",
+  "senses": [
+   [
+    "phó từ",
+    "thường xuyên"
+   ]
+  ]
+ },
+ {
+  "no": 299,
+  "hanzi": "经过",
+  "pinyin": "jīngguò",
+  "senses": [
+   [
+    "động từ",
+    "đi qua, trải qua"
+   ],
+   [
+    "danh từ",
+    "quá trình, diễn biến"
+   ]
+  ]
+ },
+ {
+  "no": 300,
+  "hanzi": "经理",
+  "pinyin": "jīnglǐ",
+  "senses": [
+   [
+    "danh từ",
+    "giám đốc, quản lý"
+   ]
+  ]
+ },
+ {
+  "no": 301,
+  "hanzi": "酒",
+  "pinyin": "jiǔ",
+  "senses": [
+   [
+    "danh từ",
+    "rượu"
+   ]
+  ]
+ },
+ {
+  "no": 302,
+  "hanzi": "酒店",
+  "pinyin": "jiǔdiàn",
+  "senses": [
+   [
+    "danh từ",
+    "khách sạn"
+   ]
+  ]
+ },
+ {
+  "no": 303,
+  "hanzi": "就要",
+  "pinyin": "jiùyào",
+  "senses": [
+   [
+    "phó từ",
+    "sắp"
+   ]
+  ]
+ },
+ {
+  "no": 304,
+  "hanzi": "举",
+  "pinyin": "jǔ",
+  "senses": [
+   [
+    "động từ",
+    "giơ lên"
+   ]
+  ]
+ },
+ {
+  "no": 305,
+  "hanzi": "举手",
+  "pinyin": "jǔshǒu",
+  "senses": [
+   [
+    "động từ",
+    "giơ tay"
+   ]
+  ]
+ },
+ {
+  "no": 306,
+  "hanzi": "举行",
+  "pinyin": "jǔxíng",
+  "senses": [
+   [
+    "động từ",
+    "tổ chức"
+   ]
+  ]
+ },
+ {
+  "no": 307,
+  "hanzi": "句",
+  "pinyin": "jù",
+  "senses": [
+   [
+    "lượng từ",
+    "câu"
+   ]
+  ]
+ },
+ {
+  "no": 308,
+  "hanzi": "句子",
+  "pinyin": "jùzi",
+  "senses": [
+   [
+    "danh từ",
+    "câu văn"
+   ]
+  ]
+ },
+ {
+  "no": 309,
+  "hanzi": "卡",
+  "pinyin": "kǎ",
+  "senses": [
+   [
+    "danh từ",
+    "thẻ, card"
+   ]
+  ]
+ },
+ {
+  "no": 310,
+  "hanzi": "开机",
+  "pinyin": "kāijī",
+  "senses": [
+   [
+    null,
+    "khởi động máy"
+   ]
+  ]
+ },
+ {
+  "no": 311,
+  "hanzi": "开心",
+  "pinyin": "kāixīn",
+  "senses": [
+   [
+    "động từ",
+    "làm cho vui, khiến (ai đó) vui"
+   ],
+   [
+    "tính từ",
+    "vui vẻ, vui, hạnh phúc"
+   ]
+  ]
+ },
+ {
+  "no": 312,
+  "hanzi": "开学",
+  "pinyin": "kāixué",
+  "senses": [
+   [
+    null,
+    "khai giảng"
+   ]
+  ]
+ },
+ {
+  "no": 313,
+  "hanzi": "看法",
+  "pinyin": "kàn·fǎ",
+  "senses": [
+   [
+    "danh từ",
+    "quan điểm"
+   ]
+  ]
+ },
+ {
+  "no": 314,
+  "hanzi": "考生",
+  "pinyin": "kǎoshēng",
+  "senses": [
+   [
+    "danh từ",
+    "thí sinh"
+   ]
+  ]
+ },
+ {
+  "no": 315,
+  "hanzi": "靠",
+  "pinyin": "kào",
+  "senses": [
+   [
+    "động từ",
+    "dựa vào"
+   ]
+  ]
+ },
+ {
+  "no": 316,
+  "hanzi": "科",
+  "pinyin": "kē",
+  "senses": [
+   [
+    "danh từ",
+    "môn, khoa"
+   ]
+  ]
+ },
+ {
+  "no": 317,
+  "hanzi": "科学",
+  "pinyin": "kēxué",
+  "senses": [
+   [
+    "danh từ",
+    "khoa học"
+   ],
+   [
+    "tính từ",
+    "khoa học, có tính khoa học, có kỹ thuật"
+   ]
+  ]
+ },
+ {
+  "no": 318,
+  "hanzi": "可爱",
+  "pinyin": "kě’ài",
+  "senses": [
+   [
+    "tính từ",
+    "dễ thương"
+   ]
+  ]
+ },
+ {
+  "no": 319,
+  "hanzi": "可能",
+  "pinyin": "kěnéng",
+  "senses": [
+   [
+    "động từ",
+    "có lẽ, chắc là"
+   ],
+   [
+    "tính từ",
+    "khả thi, có thể, có khả năng"
+   ],
+   [
+    "danh từ",
+    "khả năng, có thể"
+   ]
+  ]
+ },
+ {
+  "no": 320,
+  "hanzi": "可怕",
+  "pinyin": "kěpà",
+  "senses": [
+   [
+    "tính từ",
+    "đáng sợ"
+   ]
+  ]
+ },
+ {
+  "no": 321,
+  "hanzi": "可是",
+  "pinyin": "kěshì",
+  "senses": [
+   [
+    "liên từ",
+    "nhưng mà"
+   ]
+  ]
+ },
+ {
+  "no": 322,
+  "hanzi": "可以",
+  "pinyin": "kěyǐ",
+  "senses": [
+   [
+    "động từ",
+    "có thể"
+   ]
+  ]
+ },
+ {
+  "no": 323,
+  "hanzi": "克",
+  "pinyin": "kè",
+  "senses": [
+   [
+    "lượng từ",
+    "gram"
+   ]
+  ]
+ },
+ {
+  "no": 324,
+  "hanzi": "刻",
+  "pinyin": "kè",
+  "senses": [
+   [
+    "lượng từ",
+    "khắc, 15 phút"
+   ]
+  ]
+ },
+ {
+  "no": 325,
+  "hanzi": "客人",
+  "pinyin": "kèrén",
+  "senses": [
+   [
+    "danh từ",
+    "khách"
+   ]
+  ]
+ },
+ {
+  "no": 326,
+  "hanzi": "课堂",
+  "pinyin": "kètáng",
+  "senses": [
+   [
+    "danh từ",
+    "lớp học"
+   ]
+  ]
+ },
+ {
+  "no": 327,
+  "hanzi": "空气",
+  "pinyin": "kōngqì",
+  "senses": [
+   [
+    "danh từ",
+    "không khí"
+   ]
+  ]
+ },
+ {
+  "no": 328,
+  "hanzi": "哭",
+  "pinyin": "kū",
+  "senses": [
+   [
+    "động từ",
+    "khóc"
+   ]
+  ]
+ },
+ {
+  "no": 329,
+  "hanzi": "快餐",
+  "pinyin": "kuàicān",
+  "senses": [
+   [
+    "danh từ",
+    "đồ ăn nhanh"
+   ]
+  ]
+ },
+ {
+  "no": 330,
+  "hanzi": "快点儿",
+  "pinyin": "kuài diǎnr",
+  "senses": [
+   [
+    null,
+    "nhanh lên"
+   ]
+  ]
+ },
+ {
+  "no": 331,
+  "hanzi": "快乐",
+  "pinyin": "kuàilè",
+  "senses": [
+   [
+    "tính từ",
+    "hạnh phúc"
+   ]
+  ]
+ },
+ {
+  "no": 332,
+  "hanzi": "快要",
+  "pinyin": "kuàiyào",
+  "senses": [
+   [
+    "phó từ",
+    "sắp"
+   ]
+  ]
+ },
+ {
+  "no": 333,
+  "hanzi": "筷子",
+  "pinyin": "kuàizi",
+  "senses": [
+   [
+    "danh từ",
+    "đũa"
+   ]
+  ]
+ },
+ {
+  "no": 334,
+  "hanzi": "拉",
+  "pinyin": "lā",
+  "senses": [
+   [
+    "động từ",
+    "kéo"
+   ]
+  ]
+ },
+ {
+  "no": 335,
+  "hanzi": "来自",
+  "pinyin": "láizì",
+  "senses": [
+   [
+    "động từ",
+    "đến từ"
+   ]
+  ]
+ },
+ {
+  "no": 336,
+  "hanzi": "蓝",
+  "pinyin": "lán",
+  "senses": [
+   [
+    "tính từ",
+    "xanh biển"
+   ]
+  ]
+ },
+ {
+  "no": 337,
+  "hanzi": "蓝色",
+  "pinyin": "lánsè",
+  "senses": [
+   [
+    "danh từ",
+    "màu xanh biển"
+   ]
+  ]
+ },
+ {
+  "no": 338,
+  "hanzi": "篮球",
+  "pinyin": "lánqiú",
+  "senses": [
+   [
+    "danh từ",
+    "bóng rổ"
+   ]
+  ]
+ },
+ {
+  "no": 339,
+  "hanzi": "老",
+  "pinyin": "lǎo",
+  "senses": [
+   [
+    "phó từ",
+    "già"
+   ]
+  ]
+ },
+ {
+  "no": 340,
+  "hanzi": "老（老王）",
+  "pinyin": "lǎo (Lǎo Wáng)",
+  "senses": [
+   [
+    "tiền tố",
+    "ông ..."
+   ]
+  ]
+ },
+ {
+  "no": 341,
+  "hanzi": "老年",
+  "pinyin": "lǎonián",
+  "senses": [
+   [
+    "danh từ",
+    "tuổi già"
+   ]
+  ]
+ },
+ {
+  "no": 342,
+  "hanzi": "老朋友",
+  "pinyin": "lǎo péngyou",
+  "senses": [
+   [
+    null,
+    "bạn cũ"
+   ]
+  ]
+ },
+ {
+  "no": 343,
+  "hanzi": "老是",
+  "pinyin": "lǎo·shì",
+  "senses": [
+   [
+    "phó từ",
+    "luôn luôn"
+   ]
+  ]
+ },
+ {
+  "no": 344,
+  "hanzi": "离",
+  "pinyin": "lí",
+  "senses": [
+   [
+    "động từ",
+    "rời khỏi, rời xa"
+   ],
+   [
+    "giới từ",
+    "cách, cách xa"
+   ]
+  ]
+ },
+ {
+  "no": 345,
+  "hanzi": "离开",
+  "pinyin": "líkāi",
+  "senses": [
+   [
+    null,
+    "rời khỏi"
+   ]
+  ]
+ },
+ {
+  "no": 346,
+  "hanzi": "礼物",
+  "pinyin": "lǐwù",
+  "senses": [
+   [
+    "danh từ",
+    "quà"
+   ]
+  ]
+ },
+ {
+  "no": 347,
+  "hanzi": "里头",
+  "pinyin": "lǐtou",
+  "senses": [
+   [
+    "danh từ",
+    "bên trong"
+   ]
+  ]
+ },
+ {
+  "no": 348,
+  "hanzi": "理想",
+  "pinyin": "lǐxiǎng",
+  "senses": [
+   [
+    "danh từ",
+    "lý tưởng"
+   ]
+  ]
+ },
+ {
+  "no": 349,
+  "hanzi": "例如",
+  "pinyin": "lìrú",
+  "senses": [
+   [
+    "động từ",
+    "ví dụ"
+   ]
+  ]
+ },
+ {
+  "no": 350,
+  "hanzi": "例子",
+  "pinyin": "lìzi",
+  "senses": [
+   [
+    "danh từ",
+    "ví dụ"
+   ]
+  ]
+ },
+ {
+  "no": 351,
+  "hanzi": "脸",
+  "pinyin": "liǎn",
+  "senses": [
+   [
+    "danh từ",
+    "khuôn mặt"
+   ]
+  ]
+ },
+ {
+  "no": 352,
+  "hanzi": "练",
+  "pinyin": "liàn",
+  "senses": [
+   [
+    "động từ",
+    "luyện"
+   ]
+  ]
+ },
+ {
+  "no": 353,
+  "hanzi": "练习",
+  "pinyin": "liànxí",
+  "senses": [
+   [
+    "động từ",
+    "luyện tập, thực hành"
+   ],
+   [
+    "danh từ",
+    "bài tập, sự luyện tập"
+   ]
+  ]
+ },
+ {
+  "no": 354,
+  "hanzi": "凉",
+  "pinyin": "liáng",
+  "senses": [
+   [
+    "tính từ",
+    "mát"
+   ]
+  ]
+ },
+ {
+  "no": 355,
+  "hanzi": "凉快",
+  "pinyin": "liángkuai",
+  "senses": [
+   [
+    "tính từ",
+    "mát mẻ"
+   ]
+  ]
+ },
+ {
+  "no": 356,
+  "hanzi": "两",
+  "pinyin": "liǎng",
+  "senses": [
+   [
+    "lượng từ",
+    "hai"
+   ]
+  ]
+ },
+ {
+  "no": 357,
+  "hanzi": "亮",
+  "pinyin": "liàng",
+  "senses": [
+   [
+    "tính từ",
+    "sáng, sáng sủa"
+   ],
+   [
+    "động từ",
+    "phát sáng / bày tỏ"
+   ]
+  ]
+ },
+ {
+  "no": 358,
+  "hanzi": "辆",
+  "pinyin": "liàng",
+  "senses": [
+   [
+    "lượng từ",
+    "chiếc (xe)"
+   ]
+  ]
+ },
+ {
+  "no": 359,
+  "hanzi": "零下",
+  "pinyin": "líng xià",
+  "senses": [
+   [
+    null,
+    "âm độ"
+   ]
+  ]
+ },
+ {
+  "no": 360,
+  "hanzi": "留",
+  "pinyin": "liú",
+  "senses": [
+   [
+    "động từ",
+    "ở lại"
+   ]
+  ]
+ },
+ {
+  "no": 361,
+  "hanzi": "留下",
+  "pinyin": "liúxia",
+  "senses": [
+   [
+    null,
+    "để lại"
+   ]
+  ]
+ },
+ {
+  "no": 362,
+  "hanzi": "留学生",
+  "pinyin": "liúxuéshēng",
+  "senses": [
+   [
+    "danh từ",
+    "du học sinh"
+   ]
+  ]
+ },
+ {
+  "no": 363,
+  "hanzi": "流",
+  "pinyin": "liú",
+  "senses": [
+   [
+    "động từ",
+    "chảy"
+   ]
+  ]
+ },
+ {
+  "no": 364,
+  "hanzi": "流利",
+  "pinyin": "liúlì",
+  "senses": [
+   [
+    "tính từ",
+    "trôi chảy"
+   ]
+  ]
+ },
+ {
+  "no": 365,
+  "hanzi": "流行",
+  "pinyin": "liúxíng",
+  "senses": [
+   [
+    "động từ",
+    "thịnh hành, lan truyền, trở nên phổ biến"
+   ],
+   [
+    "tính từ",
+    "phổ biến, hợp mốt, thịnh hành"
+   ]
+  ]
+ },
+ {
+  "no": 366,
+  "hanzi": "路边",
+  "pinyin": "lù biān",
+  "senses": [
+   [
+    null,
+    "ven đường"
+   ]
+  ]
+ },
+ {
+  "no": 367,
+  "hanzi": "旅客",
+  "pinyin": "lǚkè",
+  "senses": [
+   [
+    "danh từ",
+    "hành khách"
+   ]
+  ]
+ },
+ {
+  "no": 368,
+  "hanzi": "旅行",
+  "pinyin": "lǚxíng",
+  "senses": [
+   [
+    "động từ",
+    "du lịch"
+   ]
+  ]
+ },
+ {
+  "no": 369,
+  "hanzi": "旅游",
+  "pinyin": "lǚyóu",
+  "senses": [
+   [
+    "động từ",
+    "du lịch"
+   ]
+  ]
+ },
+ {
+  "no": 370,
+  "hanzi": "绿",
+  "pinyin": "lǜ",
+  "senses": [
+   [
+    "tính từ",
+    "xanh lá cây"
+   ]
+  ]
+ },
+ {
+  "no": 371,
+  "hanzi": "绿色",
+  "pinyin": "lǜsè",
+  "senses": [
+   [
+    "danh từ",
+    "màu xanh lá"
+   ]
+  ]
+ },
+ {
+  "no": 372,
+  "hanzi": "卖",
+  "pinyin": "mài",
+  "senses": [
+   [
+    "động từ",
+    "bán"
+   ]
+  ]
+ },
+ {
+  "no": 373,
+  "hanzi": "满",
+  "pinyin": "mǎn",
+  "senses": [
+   [
+    "tính từ",
+    "đầy"
+   ]
+  ]
+ },
+ {
+  "no": 374,
+  "hanzi": "满意",
+  "pinyin": "mǎnyì",
+  "senses": [
+   [
+    "động từ",
+    "hài lòng"
+   ]
+  ]
+ },
+ {
+  "no": 375,
+  "hanzi": "猫",
+  "pinyin": "māo",
+  "senses": [
+   [
+    "danh từ",
+    "mèo"
+   ]
+  ]
+ },
+ {
+  "no": 376,
+  "hanzi": "米",
+  "pinyin": "mǐ",
+  "senses": [
+   [
+    "lượng từ",
+    "mét"
+   ]
+  ]
+ },
+ {
+  "no": 377,
+  "hanzi": "面1（见面）",
+  "pinyin": "miàn",
+  "senses": [
+   [
+    "danh từ",
+    "mặt, khuôn mặt"
+   ],
+   [
+    "lượng từ",
+    "cái, chiếc"
+   ]
+  ]
+ },
+ {
+  "no": 378,
+  "hanzi": "面2（面条儿）",
+  "pinyin": "miàn",
+  "senses": [
+   [
+    "danh từ",
+    "mì"
+   ]
+  ]
+ },
+ {
+  "no": 379,
+  "hanzi": "面前",
+  "pinyin": "miànqián",
+  "senses": [
+   [
+    "danh từ",
+    "trước mặt"
+   ]
+  ]
+ },
+ {
+  "no": 380,
+  "hanzi": "名",
+  "pinyin": "míng",
+  "senses": [
+   [
+    "danh từ",
+    "tên, danh tiếng"
+   ],
+   [
+    "lượng từ",
+    "dùng cho người (tôn trọng)"
+   ]
+  ]
+ },
+ {
+  "no": 381,
+  "hanzi": "名称",
+  "pinyin": "míngchēng",
+  "senses": [
+   [
+    "danh từ",
+    "tên gọi"
+   ]
+  ]
+ },
+ {
+  "no": 382,
+  "hanzi": "名单",
+  "pinyin": "míngdān",
+  "senses": [
+   [
+    "danh từ",
+    "danh sách"
+   ]
+  ]
+ },
+ {
+  "no": 383,
+  "hanzi": "明星",
+  "pinyin": "míngxīng",
+  "senses": [
+   [
+    "danh từ",
+    "ngôi sao"
+   ]
+  ]
+ },
+ {
+  "no": 384,
+  "hanzi": "目的",
+  "pinyin": "mùdì",
+  "senses": [
+   [
+    "danh từ",
+    "mục đích"
+   ]
+  ]
+ },
+ {
+  "no": 385,
+  "hanzi": "拿出",
+  "pinyin": "náchū",
+  "senses": [
+   [
+    null,
+    "lấy ra"
+   ]
+  ]
+ },
+ {
+  "no": 386,
+  "hanzi": "拿到",
+  "pinyin": "nádào",
+  "senses": [
+   [
+    null,
+    "lấy được"
+   ]
+  ]
+ },
+ {
+  "no": 387,
+  "hanzi": "那",
+  "pinyin": "nà",
+  "senses": [
+   [
+    "liên từ",
+    "kia, đó"
+   ]
+  ]
+ },
+ {
+  "no": 388,
+  "hanzi": "那会儿",
+  "pinyin": "nàhuìr",
+  "senses": [
+   [
+    "đại từ",
+    "lúc đó"
+   ]
+  ]
+ },
+ {
+  "no": 389,
+  "hanzi": "那么",
+  "pinyin": "nàme",
+  "senses": [
+   [
+    "đại từ",
+    "như vậy, như thế"
+   ]
+  ]
+ },
+ {
+  "no": 390,
+  "hanzi": "那时候",
+  "pinyin": "nà shíhou",
+  "senses": [
+   [
+    null,
+    "lúc đó, khi đó"
+   ]
+  ],
+  "variant": {
+   "hanzi": "那时",
+   "pinyin": "nà shí"
+  }
+ },
+ {
+  "no": 391,
+  "hanzi": "那样",
+  "pinyin": "nàyàng",
+  "senses": [
+   [
+    "đại từ",
+    "như vậy, như thế, kiểu đó"
+   ]
+  ]
+ },
+ {
+  "no": 392,
+  "hanzi": "南方",
+  "pinyin": "nánfāng",
+  "senses": [
+   [
+    "danh từ",
+    "phía nam, miền nam"
+   ]
+  ]
+ },
+ {
+  "no": 393,
+  "hanzi": "难过",
+  "pinyin": "nánguò",
+  "senses": [
+   [
+    "tính từ",
+    "buồn, khó chịu"
+   ]
+  ]
+ },
+ {
+  "no": 394,
+  "hanzi": "难看",
+  "pinyin": "nánkàn",
+  "senses": [
+   [
+    "tính từ",
+    "xấu"
+   ]
+  ]
+ },
+ {
+  "no": 395,
+  "hanzi": "难受",
+  "pinyin": "nánshòu",
+  "senses": [
+   [
+    "tính từ",
+    "khó chịu"
+   ]
+  ]
+ },
+ {
+  "no": 396,
+  "hanzi": "难题",
+  "pinyin": "nántí",
+  "senses": [
+   [
+    "danh từ",
+    "vấn đề khó"
+   ]
+  ]
+ },
+ {
+  "no": 397,
+  "hanzi": "难听",
+  "pinyin": "nántīng",
+  "senses": [
+   [
+    "tính từ",
+    "khó nghe"
+   ]
+  ]
+ },
+ {
+  "no": 398,
+  "hanzi": "能够",
+  "pinyin": "nénggòu",
+  "senses": [
+   [
+    "động từ",
+    "có thể"
+   ]
+  ]
+ },
+ {
+  "no": 399,
+  "hanzi": "年级",
+  "pinyin": "niánjí",
+  "senses": [
+   [
+    "danh từ",
+    "khối lớp"
+   ]
+  ]
+ },
+ {
+  "no": 400,
+  "hanzi": "年轻",
+  "pinyin": "niánqīng",
+  "senses": [
+   [
+    "tính từ",
+    "trẻ"
+   ]
+  ]
+ },
+ {
+  "no": 401,
+  "hanzi": "鸟",
+  "pinyin": "niǎo",
+  "senses": [
+   [
+    "danh từ",
+    "chim"
+   ]
+  ]
+ },
+ {
+  "no": 402,
+  "hanzi": "弄",
+  "pinyin": "nòng",
+  "senses": [
+   [
+    "động từ",
+    "làm, khiến"
+   ]
+  ]
+ },
+ {
+  "no": 403,
+  "hanzi": "努力",
+  "pinyin": "nǔlì",
+  "senses": [
+   [
+    "tính từ",
+    "nỗ lực"
+   ]
+  ]
+ },
+ {
+  "no": 404,
+  "hanzi": "爬",
+  "pinyin": "pá",
+  "senses": [
+   [
+    "động từ",
+    "trèo"
+   ]
+  ]
+ },
+ {
+  "no": 405,
+  "hanzi": "爬山",
+  "pinyin": "pá shān",
+  "senses": [
+   [
+    null,
+    "leo núi"
+   ]
+  ]
+ },
+ {
+  "no": 406,
+  "hanzi": "怕",
+  "pinyin": "pà",
+  "senses": [
+   [
+    "động từ",
+    "sợ"
+   ]
+  ]
+ },
+ {
+  "no": 407,
+  "hanzi": "排",
+  "pinyin": "pái",
+  "senses": [
+   [
+    "danh từ",
+    "hàng"
+   ],
+   [
+    "lượng từ",
+    "hàng, dãy"
+   ]
+  ]
+ },
+ {
+  "no": 408,
+  "hanzi": "排队",
+  "pinyin": "páiduì",
+  "senses": [
+   [
+    null,
+    "xếp hàng"
+   ]
+  ]
+ },
+ {
+  "no": 409,
+  "hanzi": "排球",
+  "pinyin": "páiqiú",
+  "senses": [
+   [
+    "danh từ",
+    "bóng chuyền"
+   ]
+  ]
+ },
+ {
+  "no": 410,
+  "hanzi": "碰",
+  "pinyin": "pèng",
+  "senses": [
+   [
+    "động từ",
+    "chạm vào"
+   ]
+  ]
+ },
+ {
+  "no": 411,
+  "hanzi": "碰到",
+  "pinyin": "pèngdào",
+  "senses": [
+   [
+    null,
+    "đụng phải"
+   ]
+  ]
+ },
+ {
+  "no": 412,
+  "hanzi": "碰见",
+  "pinyin": "pèngjiàn",
+  "senses": [
+   [
+    null,
+    "gặp phải"
+   ]
+  ]
+ },
+ {
+  "no": 413,
+  "hanzi": "篇",
+  "pinyin": "piān",
+  "senses": [
+   [
+    "lượng từ",
+    "bài, mẩu"
+   ]
+  ]
+ },
+ {
+  "no": 414,
+  "hanzi": "便宜",
+  "pinyin": "piányi",
+  "senses": [
+   [
+    "tính từ",
+    "rẻ, giá thấp"
+   ],
+   [
+    "danh từ",
+    "món hời, lợi thế, phần lợi"
+   ]
+  ]
+ },
+ {
+  "no": 415,
+  "hanzi": "片",
+  "pinyin": "piàn",
+  "senses": [
+   [
+    "lượng từ",
+    "miếng, tấm"
+   ]
+  ]
+ },
+ {
+  "no": 416,
+  "hanzi": "漂亮",
+  "pinyin": "piàoliang",
+  "senses": [
+   [
+    "tính từ",
+    "đẹp"
+   ]
+  ]
+ },
+ {
+  "no": 417,
+  "hanzi": "平",
+  "pinyin": "píng",
+  "senses": [
+   [
+    "tính từ",
+    "bằng phẳng"
+   ]
+  ]
+ },
+ {
+  "no": 418,
+  "hanzi": "平安",
+  "pinyin": "píng’ān",
+  "senses": [
+   [
+    "tính từ",
+    "bình an"
+   ]
+  ]
+ },
+ {
+  "no": 419,
+  "hanzi": "平常",
+  "pinyin": "píngcháng",
+  "senses": [
+   [
+    "danh từ",
+    "ngày thường, lúc bình thường"
+   ],
+   [
+    "tính từ",
+    "bình thường, không có gì đặc biệt"
+   ]
+  ]
+ },
+ {
+  "no": 420,
+  "hanzi": "平等",
+  "pinyin": "píngděng",
+  "senses": [
+   [
+    "tính từ",
+    "bình đẳng"
+   ]
+  ]
+ },
+ {
+  "no": 421,
+  "hanzi": "平时",
+  "pinyin": "píngshí",
+  "senses": [
+   [
+    "danh từ",
+    "lúc bình thường"
+   ]
+  ]
+ },
+ {
+  "no": 422,
+  "hanzi": "瓶",
+  "pinyin": "píng",
+  "senses": [
+   [
+    "danh từ",
+    "chai, lọ"
+   ],
+   [
+    "lượng từ",
+    "bình, lọ, chai, hộp"
+   ]
+  ]
+ },
+ {
+  "no": 423,
+  "hanzi": "瓶子",
+  "pinyin": "píngzi",
+  "senses": [
+   [
+    "danh từ",
+    "cái chai"
+   ]
+  ]
+ },
+ {
+  "no": 424,
+  "hanzi": "普通",
+  "pinyin": "pǔtōng",
+  "senses": [
+   [
+    "tính từ",
+    "phổ thông"
+   ]
+  ]
+ },
+ {
+  "no": 425,
+  "hanzi": "普通话",
+  "pinyin": "pǔtōnghuà",
+  "senses": [
+   [
+    "danh từ",
+    "tiếng Phổ Thông"
+   ]
+  ]
+ },
+ {
+  "no": 426,
+  "hanzi": "其他",
+  "pinyin": "qítā",
+  "senses": [
+   [
+    "đại từ",
+    "khác"
+   ]
+  ]
+ },
+ {
+  "no": 427,
+  "hanzi": "其中",
+  "pinyin": "qízhōng",
+  "senses": [
+   [
+    "danh từ",
+    "trong đó"
+   ]
+  ]
+ },
+ {
+  "no": 428,
+  "hanzi": "骑",
+  "pinyin": "qí",
+  "senses": [
+   [
+    "động từ",
+    "cưỡi"
+   ]
+  ]
+ },
+ {
+  "no": 429,
+  "hanzi": "骑车",
+  "pinyin": "qí chē",
+  "senses": [
+   [
+    null,
+    "đi xe đạp"
+   ]
+  ]
+ },
+ {
+  "no": 430,
+  "hanzi": "起飞",
+  "pinyin": "qǐfēi",
+  "senses": [
+   [
+    "động từ",
+    "cất cánh"
+   ]
+  ]
+ },
+ {
+  "no": 431,
+  "hanzi": "气",
+  "pinyin": "qì",
+  "senses": [
+   [
+    "động từ",
+    "làm cho tức giận"
+   ],
+   [
+    "danh từ",
+    "khí, hơi, không khí"
+   ]
+  ]
+ },
+ {
+  "no": 432,
+  "hanzi": "气温",
+  "pinyin": "qìwēn",
+  "senses": [
+   [
+    "danh từ",
+    "nhiệt độ không khí"
+   ]
+  ]
+ },
+ {
+  "no": 433,
+  "hanzi": "千",
+  "pinyin": "qiān",
+  "senses": [
+   [
+    "số từ",
+    "nghìn"
+   ]
+  ]
+ },
+ {
+  "no": 434,
+  "hanzi": "千克",
+  "pinyin": "qiānkè",
+  "senses": [
+   [
+    "lượng từ",
+    "kilogram"
+   ]
+  ]
+ },
+ {
+  "no": 435,
+  "hanzi": "前年",
+  "pinyin": "qiánnián",
+  "senses": [
+   [
+    "danh từ",
+    "năm kia"
+   ]
+  ]
+ },
+ {
+  "no": 436,
+  "hanzi": "墙",
+  "pinyin": "qiáng",
+  "senses": [
+   [
+    "danh từ",
+    "tường"
+   ]
+  ]
+ },
+ {
+  "no": 437,
+  "hanzi": "青年",
+  "pinyin": "qīngnián",
+  "senses": [
+   [
+    "danh từ",
+    "thanh niên"
+   ]
+  ]
+ },
+ {
+  "no": 438,
+  "hanzi": "青少年",
+  "pinyin": "qīng-shàonián",
+  "senses": [
+   [
+    "danh từ",
+    "thanh thiếu niên"
+   ]
+  ]
+ },
+ {
+  "no": 439,
+  "hanzi": "轻",
+  "pinyin": "qīng",
+  "senses": [
+   [
+    "tính từ",
+    "nhẹ"
+   ]
+  ]
+ },
+ {
+  "no": 440,
+  "hanzi": "清楚",
+  "pinyin": "qīngchu",
+  "senses": [
+   [
+    "tính từ",
+    "rõ ràng"
+   ]
+  ]
+ },
+ {
+  "no": 441,
+  "hanzi": "晴",
+  "pinyin": "qíng",
+  "senses": [
+   [
+    "tính từ",
+    "trời nắng"
+   ]
+  ]
+ },
+ {
+  "no": 442,
+  "hanzi": "晴天",
+  "pinyin": "qíngtiān",
+  "senses": [
+   [
+    "danh từ",
+    "ngày nắng"
+   ]
+  ]
+ },
+ {
+  "no": 443,
+  "hanzi": "请客",
+  "pinyin": "qǐngkè",
+  "senses": [
+   [
+    null,
+    "mời khách"
+   ]
+  ]
+ },
+ {
+  "no": 444,
+  "hanzi": "请求",
+  "pinyin": "qǐngqiú",
+  "senses": [
+   [
+    "động từ",
+    "yêu cầu, đề nghị"
+   ],
+   [
+    "danh từ",
+    "yêu cầu"
+   ]
+  ]
+ },
+ {
+  "no": 445,
+  "hanzi": "秋天",
+  "pinyin": "qiūtiān",
+  "senses": [
+   [
+    "danh từ",
+    "mùa thu"
+   ]
+  ]
+ },
+ {
+  "no": 446,
+  "hanzi": "求",
+  "pinyin": "qiú",
+  "senses": [
+   [
+    "động từ",
+    "cầu, xin"
+   ]
+  ]
+ },
+ {
+  "no": 447,
+  "hanzi": "球场",
+  "pinyin": "qiúchǎng",
+  "senses": [
+   [
+    "danh từ",
+    "sân bóng"
+   ]
+  ]
+ },
+ {
+  "no": 448,
+  "hanzi": "球队",
+  "pinyin": "qiúduì",
+  "senses": [
+   [
+    "danh từ",
+    "đội bóng"
+   ]
+  ]
+ },
+ {
+  "no": 449,
+  "hanzi": "球鞋",
+  "pinyin": "qiúxié",
+  "senses": [
+   [
+    "danh từ",
+    "giày thể thao"
+   ]
+  ]
+ },
+ {
+  "no": 450,
+  "hanzi": "取",
+  "pinyin": "qǔ",
+  "senses": [
+   [
+    "động từ",
+    "lấy"
+   ]
+  ]
+ },
+ {
+  "no": 451,
+  "hanzi": "取得",
+  "pinyin": "qǔdé",
+  "senses": [
+   [
+    "động từ",
+    "đạt được"
+   ]
+  ]
+ },
+ {
+  "no": 452,
+  "hanzi": "全",
+  "pinyin": "quán",
+  "senses": [
+   [
+    "phó từ",
+    "hoàn toàn, hết sức, đầy đủ"
+   ],
+   [
+    "tính từ",
+    "toàn bộ, đầy đủ, sẵn sàng"
+   ]
+  ]
+ },
+ {
+  "no": 453,
+  "hanzi": "全部",
+  "pinyin": "quánbù",
+  "senses": [
+   [
+    "danh từ",
+    "tất cả"
+   ]
+  ]
+ },
+ {
+  "no": 454,
+  "hanzi": "全国",
+  "pinyin": "quánguó",
+  "senses": [
+   [
+    "danh từ",
+    "toàn quốc"
+   ]
+  ]
+ },
+ {
+  "no": 455,
+  "hanzi": "全家",
+  "pinyin": "quánjiā",
+  "senses": [
+   [
+    "danh từ",
+    "cả nhà"
+   ]
+  ]
+ },
+ {
+  "no": 456,
+  "hanzi": "全年",
+  "pinyin": "quánnián",
+  "senses": [
+   [
+    "danh từ",
+    "cả năm"
+   ]
+  ]
+ },
+ {
+  "no": 457,
+  "hanzi": "全身",
+  "pinyin": "quánshēn",
+  "senses": [
+   [
+    "danh từ",
+    "toàn thân"
+   ]
+  ]
+ },
+ {
+  "no": 458,
+  "hanzi": "全体",
+  "pinyin": "quántǐ",
+  "senses": [
+   [
+    "danh từ",
+    "toàn thể"
+   ]
+  ]
+ },
+ {
+  "no": 459,
+  "hanzi": "然后",
+  "pinyin": "ránhòu",
+  "senses": [
+   [
+    "liên từ",
+    "sau đó"
+   ]
+  ]
+ },
+ {
+  "no": 460,
+  "hanzi": "让",
+  "pinyin": "ràng",
+  "senses": [
+   [
+    "động từ",
+    "bảo, yêu cầu, khiến ai làm gì"
+   ],
+   [
+    "giới từ",
+    "bị, do, bởi"
+   ]
+  ]
+ },
+ {
+  "no": 461,
+  "hanzi": "热情",
+  "pinyin": "rèqíng",
+  "senses": [
+   [
+    "danh từ",
+    "sự nhiệt tình, lòng nhiệt tình"
+   ],
+   [
+    "tính từ",
+    "nhiệt tình, thân thiện, niềm nở"
+   ]
+  ]
+ },
+ {
+  "no": 462,
+  "hanzi": "人口",
+  "pinyin": "rénkǒu",
+  "senses": [
+   [
+    "danh từ",
+    "dân số"
+   ]
+  ]
+ },
+ {
+  "no": 463,
+  "hanzi": "人们",
+  "pinyin": "rénmen",
+  "senses": [
+   [
+    "danh từ",
+    "mọi người"
+   ]
+  ]
+ },
+ {
+  "no": 464,
+  "hanzi": "人数",
+  "pinyin": "rénshù",
+  "senses": [
+   [
+    "danh từ",
+    "số người"
+   ]
+  ]
+ },
+ {
+  "no": 465,
+  "hanzi": "认为",
+  "pinyin": "rènwéi",
+  "senses": [
+   [
+    "động từ",
+    "cho rằng"
+   ]
+  ]
+ },
+ {
+  "no": 466,
+  "hanzi": "日报",
+  "pinyin": "rìbào",
+  "senses": [
+   [
+    "danh từ",
+    "báo ngày, nhật báo"
+   ]
+  ]
+ },
+ {
+  "no": 467,
+  "hanzi": "日子",
+  "pinyin": "rìzi",
+  "senses": [
+   [
+    "danh từ",
+    "ngày tháng"
+   ]
+  ]
+ },
+ {
+  "no": 468,
+  "hanzi": "如果",
+  "pinyin": "rúguǒ",
+  "senses": [
+   [
+    "liên từ",
+    "nếu như"
+   ]
+  ]
+ },
+ {
+  "no": 469,
+  "hanzi": "入口",
+  "pinyin": "rùkǒu",
+  "senses": [
+   [
+    "danh từ",
+    "lối vào"
+   ]
+  ]
+ },
+ {
+  "no": 470,
+  "hanzi": "商量",
+  "pinyin": "shāngliang",
+  "senses": [
+   [
+    "động từ",
+    "thảo luận"
+   ]
+  ]
+ },
+ {
+  "no": 471,
+  "hanzi": "商人",
+  "pinyin": "shāngrén",
+  "senses": [
+   [
+    "danh từ",
+    "thương nhân"
+   ]
+  ]
+ },
+ {
+  "no": 472,
+  "hanzi": "上周",
+  "pinyin": "shàng zhōu",
+  "senses": [
+   [
+    null,
+    "tuần trước"
+   ]
+  ]
+ },
+ {
+  "no": 473,
+  "hanzi": "少数",
+  "pinyin": "shǎoshù",
+  "senses": [
+   [
+    "danh từ",
+    "thiểu số"
+   ]
+  ]
+ },
+ {
+  "no": 474,
+  "hanzi": "少年",
+  "pinyin": "shàonián",
+  "senses": [
+   [
+    "danh từ",
+    "thiếu niên"
+   ]
+  ]
+ },
+ {
+  "no": 475,
+  "hanzi": "身边",
+  "pinyin": "shēnbiān",
+  "senses": [
+   [
+    "danh từ",
+    "bên cạnh"
+   ]
+  ]
+ },
+ {
+  "no": 476,
+  "hanzi": "什么样",
+  "pinyin": "shénmeyàng",
+  "senses": [
+   [
+    "đại từ",
+    "như thế nào"
+   ]
+  ]
+ },
+ {
+  "no": 477,
+  "hanzi": "生",
+  "pinyin": "shēng",
+  "senses": [
+   [
+    "động từ",
+    "sinh, sống"
+   ]
+  ]
+ },
+ {
+  "no": 478,
+  "hanzi": "生词",
+  "pinyin": "shēngcí",
+  "senses": [
+   [
+    "danh từ",
+    "từ mới"
+   ]
+  ]
+ },
+ {
+  "no": 479,
+  "hanzi": "生活",
+  "pinyin": "shēnghuó",
+  "senses": [
+   [
+    "danh từ",
+    "cuộc sống, đời sống, sinh hoạt"
+   ],
+   [
+    "động từ",
+    "sống, sinh sống, sinh hoạt"
+   ]
+  ]
+ },
+ {
+  "no": 480,
+  "hanzi": "声音",
+  "pinyin": "shēngyīn",
+  "senses": [
+   [
+    "danh từ",
+    "âm thanh"
+   ]
+  ]
+ },
+ {
+  "no": 481,
+  "hanzi": "省①",
+  "pinyin": "shěng",
+  "senses": [
+   [
+    "danh từ",
+    "tỉnh"
+   ]
+  ]
+ },
+ {
+  "no": 482,
+  "hanzi": "省②",
+  "pinyin": "shěng",
+  "senses": [
+   [
+    "động từ",
+    "tiết kiệm"
+   ]
+  ]
+ },
+ {
+  "no": 483,
+  "hanzi": "十分",
+  "pinyin": "shífēn",
+  "senses": [
+   [
+    "phó từ",
+    "rất, vô cùng"
+   ]
+  ]
+ },
+ {
+  "no": 484,
+  "hanzi": "实际",
+  "pinyin": "shíjì",
+  "senses": [
+   [
+    "danh từ",
+    "thực tế, tình hình thực tế"
+   ],
+   [
+    "tính từ",
+    "thực tế, thực tiễn, có thật"
+   ]
+  ]
+ },
+ {
+  "no": 485,
+  "hanzi": "实习",
+  "pinyin": "shíxí",
+  "senses": [
+   [
+    "động từ",
+    "thực tập"
+   ],
+   [
+    "danh từ",
+    "kỳ thực tập, đợt thực tập"
+   ]
+  ]
+ },
+ {
+  "no": 486,
+  "hanzi": "实现",
+  "pinyin": "shíxiàn",
+  "senses": [
+   [
+    "động từ",
+    "thực hiện"
+   ]
+  ]
+ },
+ {
+  "no": 487,
+  "hanzi": "实在",
+  "pinyin": "shízài",
+  "senses": [
+   [
+    "phó từ",
+    "thực sự"
+   ]
+  ]
+ },
+ {
+  "no": 488,
+  "hanzi": "实在",
+  "pinyin": "shízai",
+  "senses": [
+   [
+    "tính từ",
+    "chân thật"
+   ]
+  ]
+ },
+ {
+  "no": 489,
+  "hanzi": "食物",
+  "pinyin": "shíwù",
+  "senses": [
+   [
+    "danh từ",
+    "thức ăn"
+   ]
+  ]
+ },
+ {
+  "no": 490,
+  "hanzi": "使用",
+  "pinyin": "shǐyòng",
+  "senses": [
+   [
+    "động từ",
+    "sử dụng"
+   ]
+  ]
+ },
+ {
+  "no": 491,
+  "hanzi": "市",
+  "pinyin": "shì",
+  "senses": [
+   [
+    "danh từ",
+    "thành phố"
+   ]
+  ]
+ },
+ {
+  "no": 492,
+  "hanzi": "市长",
+  "pinyin": "shìzhǎng",
+  "senses": [
+   [
+    "danh từ",
+    "thị trưởng"
+   ]
+  ]
+ },
+ {
+  "no": 493,
+  "hanzi": "事情",
+  "pinyin": "shìqing",
+  "senses": [
+   [
+    "danh từ",
+    "sự việc"
+   ]
+  ]
+ },
+ {
+  "no": 494,
+  "hanzi": "收",
+  "pinyin": "shōu",
+  "senses": [
+   [
+    "động từ",
+    "thu, nhận"
+   ]
+  ]
+ },
+ {
+  "no": 495,
+  "hanzi": "收到",
+  "pinyin": "shōudào",
+  "senses": [
+   [
+    null,
+    "nhận được"
+   ]
+  ]
+ },
+ {
+  "no": 496,
+  "hanzi": "收入",
+  "pinyin": "shōurù",
+  "senses": [
+   [
+    "động từ",
+    "thu vào, nhận vào"
+   ],
+   [
+    "danh từ",
+    "thu nhập"
+   ]
+  ]
+ },
+ {
+  "no": 497,
+  "hanzi": "手表",
+  "pinyin": "shǒubiǎo",
+  "senses": [
+   [
+    "danh từ",
+    "đồng hồ đeo tay"
+   ]
+  ]
+ },
+ {
+  "no": 498,
+  "hanzi": "受到",
+  "pinyin": "shòudào",
+  "senses": [
+   [
+    null,
+    "chịu, nhận"
+   ]
+  ]
+ },
+ {
+  "no": 499,
+  "hanzi": "舒服",
+  "pinyin": "shūfu",
+  "senses": [
+   [
+    "tính từ",
+    "thoải mái"
+   ]
+  ]
+ },
+ {
+  "no": 500,
+  "hanzi": "熟",
+  "pinyin": "shú / shóu",
+  "senses": [
+   [
+    "tính từ",
+    "quen / chín / thành thạo, thuần thục"
+   ]
+  ]
+ },
+ {
+  "no": 501,
+  "hanzi": "数",
+  "pinyin": "shǔ",
+  "senses": [
+   [
+    "động từ",
+    "đếm"
+   ]
+  ]
+ },
+ {
+  "no": 502,
+  "hanzi": "数字",
+  "pinyin": "shùzì",
+  "senses": [
+   [
+    "danh từ",
+    "chữ số"
+   ]
+  ]
+ },
+ {
+  "no": 503,
+  "hanzi": "水平",
+  "pinyin": "shuǐpíng",
+  "senses": [
+   [
+    "danh từ",
+    "trình độ"
+   ]
+  ]
+ },
+ {
+  "no": 504,
+  "hanzi": "顺利",
+  "pinyin": "shùnlì",
+  "senses": [
+   [
+    "tính từ",
+    "thuận lợi"
+   ]
+  ]
+ },
+ {
+  "no": 505,
+  "hanzi": "说明",
+  "pinyin": "shuōmíng",
+  "senses": [
+   [
+    "động từ",
+    "giải thích, trình bày, làm rõ"
+   ],
+   [
+    "danh từ",
+    "lời giải thích, hướng dẫn"
+   ]
+  ]
+ },
+ {
+  "no": 506,
+  "hanzi": "司机",
+  "pinyin": "sījī",
+  "senses": [
+   [
+    "danh từ",
+    "tài xế"
+   ]
+  ]
+ },
+ {
+  "no": 507,
+  "hanzi": "送到",
+  "pinyin": "sòngdào",
+  "senses": [
+   [
+    null,
+    "gửi đến"
+   ]
+  ]
+ },
+ {
+  "no": 508,
+  "hanzi": "送给",
+  "pinyin": "sòng gěi",
+  "senses": [
+   [
+    null,
+    "tặng cho"
+   ]
+  ]
+ },
+ {
+  "no": 509,
+  "hanzi": "算",
+  "pinyin": "suàn",
+  "senses": [
+   [
+    "động từ",
+    "tính toán"
+   ]
+  ]
+ },
+ {
+  "no": 510,
+  "hanzi": "虽然",
+  "pinyin": "suīrán",
+  "senses": [
+   [
+    "liên từ",
+    "mặc dù"
+   ]
+  ]
+ },
+ {
+  "no": 511,
+  "hanzi": "随便",
+  "pinyin": "suíbiàn",
+  "senses": [
+   [
+    "tính từ",
+    "tuỳ ý"
+   ]
+  ]
+ },
+ {
+  "no": 512,
+  "hanzi": "随时",
+  "pinyin": "suíshí",
+  "senses": [
+   [
+    "phó từ",
+    "bất cứ lúc nào"
+   ]
+  ]
+ },
+ {
+  "no": 513,
+  "hanzi": "所以",
+  "pinyin": "suǒyǐ",
+  "senses": [
+   [
+    "liên từ",
+    "vì vậy"
+   ]
+  ]
+ },
+ {
+  "no": 514,
+  "hanzi": "所有",
+  "pinyin": "suǒyǒu",
+  "senses": [
+   [
+    "tính từ",
+    "tất cả"
+   ]
+  ]
+ },
+ {
+  "no": 515,
+  "hanzi": "它",
+  "pinyin": "tā",
+  "senses": [
+   [
+    "đại từ",
+    "nó"
+   ]
+  ]
+ },
+ {
+  "no": 516,
+  "hanzi": "它们",
+  "pinyin": "tāmen",
+  "senses": [
+   [
+    "đại từ",
+    "chúng nó"
+   ]
+  ]
+ },
+ {
+  "no": 517,
+  "hanzi": "太太",
+  "pinyin": "tàitai",
+  "senses": [
+   [
+    "danh từ",
+    "bà, vợ"
+   ]
+  ]
+ },
+ {
+  "no": 518,
+  "hanzi": "太阳",
+  "pinyin": "tàiyáng",
+  "senses": [
+   [
+    "danh từ",
+    "mặt trời"
+   ]
+  ]
+ },
+ {
+  "no": 519,
+  "hanzi": "态度",
+  "pinyin": "tàidù",
+  "senses": [
+   [
+    "danh từ",
+    "thái độ"
+   ]
+  ]
+ },
+ {
+  "no": 520,
+  "hanzi": "讨论",
+  "pinyin": "tǎolùn",
+  "senses": [
+   [
+    "động từ",
+    "thảo luận"
+   ]
+  ]
+ },
+ {
+  "no": 521,
+  "hanzi": "套",
+  "pinyin": "tào",
+  "senses": [
+   [
+    "lượng từ",
+    "bộ"
+   ]
+  ]
+ },
+ {
+  "no": 522,
+  "hanzi": "特别",
+  "pinyin": "tèbié",
+  "senses": [
+   [
+    "tính từ",
+    "đặc biệt"
+   ],
+   [
+    "phó từ",
+    "vô cùng, đặc biệt"
+   ]
+  ]
+ },
+ {
+  "no": 523,
+  "hanzi": "特点",
+  "pinyin": "tèdiǎn",
+  "senses": [
+   [
+    "danh từ",
+    "đặc điểm"
+   ]
+  ]
+ },
+ {
+  "no": 524,
+  "hanzi": "疼",
+  "pinyin": "téng",
+  "senses": [
+   [
+    "động từ",
+    "đau"
+   ]
+  ]
+ },
+ {
+  "no": 525,
+  "hanzi": "提",
+  "pinyin": "tí",
+  "senses": [
+   [
+    "động từ",
+    "xách, cầm, đề cập, nêu ra"
+   ]
+  ]
+ },
+ {
+  "no": 526,
+  "hanzi": "提出",
+  "pinyin": "tíchū",
+  "senses": [
+   [
+    null,
+    "đề xuất"
+   ]
+  ]
+ },
+ {
+  "no": 527,
+  "hanzi": "提到",
+  "pinyin": "tídào",
+  "senses": [
+   [
+    null,
+    "nhắc đến"
+   ]
+  ]
+ },
+ {
+  "no": 528,
+  "hanzi": "提高",
+  "pinyin": "tígāo",
+  "senses": [
+   [
+    null,
+    "nâng cao"
+   ]
+  ]
+ },
+ {
+  "no": 529,
+  "hanzi": "题",
+  "pinyin": "tí",
+  "senses": [
+   [
+    "danh từ",
+    "đề (bài)"
+   ]
+  ]
+ },
+ {
+  "no": 530,
+  "hanzi": "体育",
+  "pinyin": "tǐyù",
+  "senses": [
+   [
+    "danh từ",
+    "thể dục"
+   ]
+  ]
+ },
+ {
+  "no": 531,
+  "hanzi": "体育场",
+  "pinyin": "tǐyùchǎng",
+  "senses": [
+   [
+    "danh từ",
+    "sân vận động"
+   ]
+  ]
+ },
+ {
+  "no": 532,
+  "hanzi": "体育馆",
+  "pinyin": "tǐyùguǎn",
+  "senses": [
+   [
+    "danh từ",
+    "nhà thi đấu"
+   ]
+  ]
+ },
+ {
+  "no": 533,
+  "hanzi": "天上",
+  "pinyin": "tiānshàng",
+  "senses": [
+   [
+    "danh từ",
+    "trên trời"
+   ]
+  ]
+ },
+ {
+  "no": 534,
+  "hanzi": "条",
+  "pinyin": "tiáo",
+  "senses": [
+   [
+    "lượng từ",
+    "cái, chiếc (dài)"
+   ]
+  ]
+ },
+ {
+  "no": 535,
+  "hanzi": "条件",
+  "pinyin": "tiáojiàn",
+  "senses": [
+   [
+    "danh từ",
+    "điều kiện"
+   ]
+  ]
+ },
+ {
+  "no": 536,
+  "hanzi": "听讲",
+  "pinyin": "tīngjiǎng",
+  "senses": [
+   [
+    null,
+    "nghe giảng"
+   ]
+  ]
+ },
+ {
+  "no": 537,
+  "hanzi": "听说",
+  "pinyin": "tīngshuō",
+  "senses": [
+   [
+    "động từ",
+    "nghe nói"
+   ]
+  ]
+ },
+ {
+  "no": 538,
+  "hanzi": "停",
+  "pinyin": "tíng",
+  "senses": [
+   [
+    "động từ",
+    "dừng"
+   ]
+  ]
+ },
+ {
+  "no": 539,
+  "hanzi": "停车",
+  "pinyin": "tíngchē",
+  "senses": [
+   [
+    null,
+    "đỗ xe"
+   ]
+  ]
+ },
+ {
+  "no": 540,
+  "hanzi": "停车场",
+  "pinyin": "tíngchēchǎng",
+  "senses": [
+   [
+    "danh từ",
+    "bãi đỗ xe"
+   ]
+  ]
+ },
+ {
+  "no": 541,
+  "hanzi": "挺",
+  "pinyin": "tǐng",
+  "senses": [
+   [
+    "phó từ",
+    "rất/khá"
+   ]
+  ]
+ },
+ {
+  "no": 542,
+  "hanzi": "挺好",
+  "pinyin": "tǐng hǎo",
+  "senses": [
+   [
+    null,
+    "rất tốt"
+   ]
+  ]
+ },
+ {
+  "no": 543,
+  "hanzi": "通",
+  "pinyin": "tōng",
+  "senses": [
+   [
+    "động từ",
+    "thông qua, hiểu"
+   ],
+   [
+    "tính từ",
+    "thuận lợi"
+   ]
+  ]
+ },
+ {
+  "no": 544,
+  "hanzi": "通过",
+  "pinyin": "tōngguò",
+  "senses": [
+   [
+    "giới từ",
+    "thông qua, bằng cách, nhờ vào"
+   ],
+   [
+    "động từ",
+    "đi qua, vượt qua, đỗ"
+   ]
+  ]
+ },
+ {
+  "no": 545,
+  "hanzi": "通知",
+  "pinyin": "tōngzhī",
+  "senses": [
+   [
+    "động từ",
+    "thông báo, báo cho biết"
+   ],
+   [
+    "danh từ",
+    "thông báo (văn bản, nội dung thông báo)"
+   ]
+  ]
+ },
+ {
+  "no": 546,
+  "hanzi": "同时",
+  "pinyin": "tóngshí",
+  "senses": [
+   [
+    "liên từ",
+    "đồng thời, cùng lúc"
+   ],
+   [
+    "danh từ",
+    "cùng lúc, trong khi"
+   ]
+  ]
+ },
+ {
+  "no": 547,
+  "hanzi": "同事",
+  "pinyin": "tóngshì",
+  "senses": [
+   [
+    "danh từ",
+    "đồng nghiệp"
+   ]
+  ]
+ },
+ {
+  "no": 548,
+  "hanzi": "同样",
+  "pinyin": "tóngyàng",
+  "senses": [
+   [
+    "tính từ",
+    "giống nhau, như nhau, tương tự"
+   ],
+   [
+    "liên từ",
+    "cũng, tương tự như"
+   ]
+  ]
+ },
+ {
+  "no": 549,
+  "hanzi": "头",
+  "pinyin": "tóu",
+  "senses": [
+   [
+    "danh từ",
+    "đầu, phần đầu"
+   ],
+   [
+    "lượng từ",
+    "dùng để đếm gia súc, vật nuôi lớn"
+   ]
+  ],
+  "clipped": true
+ },
+ {
+  "no": 550,
+  "hanzi": "头（里头）",
+  "pinyin": "tou (lǐtou)",
+  "senses": [
+   [
+    "hậu tố",
+    "bên trong"
+   ]
+  ]
+ },
+ {
+  "no": 551,
+  "hanzi": "头发",
+  "pinyin": "tóufa",
+  "senses": [
+   [
+    "danh từ",
+    "tóc"
+   ]
+  ]
+ },
+ {
+  "no": 552,
+  "hanzi": "图片",
+  "pinyin": "túpiàn",
+  "senses": [
+   [
+    "danh từ",
+    "hình ảnh"
+   ]
+  ]
+ },
+ {
+  "no": 553,
+  "hanzi": "推",
+  "pinyin": "tuī",
+  "senses": [
+   [
+    "động từ",
+    "đẩy"
+   ]
+  ]
+ },
+ {
+  "no": 554,
+  "hanzi": "腿",
+  "pinyin": "tuǐ",
+  "senses": [
+   [
+    "danh từ",
+    "chân"
+   ]
+  ]
+ },
+ {
+  "no": 555,
+  "hanzi": "外地",
+  "pinyin": "wàidì",
+  "senses": [
+   [
+    "danh từ",
+    "ngoại tỉnh/nơi khác"
+   ]
+  ]
+ },
+ {
+  "no": 556,
+  "hanzi": "外卖",
+  "pinyin": "wàimài",
+  "senses": [
+   [
+    "danh từ",
+    "đồ ăn giao tận nơi, suất ăn mang về"
+   ],
+   [
+    "động từ",
+    "giao đồ ăn"
+   ]
+  ]
+ },
+ {
+  "no": 557,
+  "hanzi": "完",
+  "pinyin": "wán",
+  "senses": [
+   [
+    "động từ",
+    "xong"
+   ]
+  ]
+ },
+ {
+  "no": 558,
+  "hanzi": "完成",
+  "pinyin": "wánchéng",
+  "senses": [
+   [
+    null,
+    "hoàn thành"
+   ]
+  ]
+ },
+ {
+  "no": 559,
+  "hanzi": "完全",
+  "pinyin": "wánquán",
+  "senses": [
+   [
+    "tính từ",
+    "hoàn toàn, trọn vẹn, đầy đủ"
+   ],
+   [
+    "phó từ",
+    "hoàn toàn, tuyệt đối"
+   ]
+  ]
+ },
+ {
+  "no": 560,
+  "hanzi": "晚安",
+  "pinyin": "wǎn’ān",
+  "senses": [
+   [
+    "động từ",
+    "chúc ngủ ngon"
+   ]
+  ]
+ },
+ {
+  "no": 561,
+  "hanzi": "晚报",
+  "pinyin": "wǎnbào",
+  "senses": [
+   [
+    "danh từ",
+    "báo buổi tối"
+   ]
+  ]
+ },
+ {
+  "no": 562,
+  "hanzi": "晚餐",
+  "pinyin": "wǎncān",
+  "senses": [
+   [
+    "danh từ",
+    "bữa tối"
+   ]
+  ]
+ },
+ {
+  "no": 563,
+  "hanzi": "晚会",
+  "pinyin": "wǎnhuì",
+  "senses": [
+   [
+    "danh từ",
+    "dạ hội"
+   ]
+  ]
+ },
+ {
+  "no": 564,
+  "hanzi": "碗",
+  "pinyin": "wǎn",
+  "senses": [
+   [
+    "danh từ",
+    "bát"
+   ]
+  ]
+ },
+ {
+  "no": 565,
+  "hanzi": "万",
+  "pinyin": "wàn",
+  "senses": [
+   [
+    "số từ",
+    "mười nghìn"
+   ]
+  ]
+ },
+ {
+  "no": 566,
+  "hanzi": "网",
+  "pinyin": "wǎng",
+  "senses": [
+   [
+    "danh từ",
+    "mạng/lưới"
+   ]
+  ]
+ },
+ {
+  "no": 567,
+  "hanzi": "网球",
+  "pinyin": "wǎngqiú",
+  "senses": [
+   [
+    "danh từ",
+    "quần vợt"
+   ]
+  ]
+ },
+ {
+  "no": 568,
+  "hanzi": "网站",
+  "pinyin": "wǎngzhàn",
+  "senses": [
+   [
+    "danh từ",
+    "trang web"
+   ]
+  ]
+ },
+ {
+  "no": 569,
+  "hanzi": "往",
+  "pinyin": "wǎng",
+  "senses": [
+   [
+    "động từ",
+    "đi tới, hướng về"
+   ],
+   [
+    "giới từ",
+    "vào, tới (nói về phương hướng)"
+   ]
+  ]
+ },
+ {
+  "no": 570,
+  "hanzi": "为",
+  "pinyin": "wèi",
+  "senses": [
+   [
+    "giới từ",
+    "vì/cho"
+   ]
+  ]
+ },
+ {
+  "no": 571,
+  "hanzi": "为什么",
+  "pinyin": "wèi shénme",
+  "senses": [
+   [
+    null,
+    "tại sao"
+   ]
+  ]
+ },
+ {
+  "no": 572,
+  "hanzi": "位",
+  "pinyin": "wèi",
+  "senses": [
+   [
+    "lượng từ",
+    "dùng để chỉ người (vị, người)"
+   ]
+  ]
+ },
+ {
+  "no": 573,
+  "hanzi": "味道",
+  "pinyin": "wèi·dào",
+  "senses": [
+   [
+    "danh từ",
+    "mùi vị"
+   ]
+  ]
+ },
+ {
+  "no": 574,
+  "hanzi": "喂",
+  "pinyin": "wèi",
+  "senses": [
+   [
+    "thán từ",
+    "alo/này"
+   ]
+  ]
+ },
+ {
+  "no": 575,
+  "hanzi": "温度",
+  "pinyin": "wēndù",
+  "senses": [
+   [
+    "danh từ",
+    "nhiệt độ"
+   ]
+  ]
+ },
+ {
+  "no": 576,
+  "hanzi": "闻",
+  "pinyin": "wén",
+  "senses": [
+   [
+    "động từ",
+    "ngửi/nghe thấy"
+   ]
+  ]
+ },
+ {
+  "no": 577,
+  "hanzi": "问路",
+  "pinyin": "wènlù",
+  "senses": [
+   [
+    "động từ",
+    "hỏi đường"
+   ]
+  ]
+ },
+ {
+  "no": 578,
+  "hanzi": "问题",
+  "pinyin": "wèntí",
+  "senses": [
+   [
+    "danh từ",
+    "vấn đề"
+   ]
+  ]
+ },
+ {
+  "no": 579,
+  "hanzi": "午餐",
+  "pinyin": "wǔcān",
+  "senses": [
+   [
+    "danh từ",
+    "bữa trưa"
+   ]
+  ]
+ },
+ {
+  "no": 580,
+  "hanzi": "午睡",
+  "pinyin": "wǔshuì",
+  "senses": [
+   [
+    "danh từ",
+    "giấc ngủ trưa"
+   ],
+   [
+    "động từ",
+    "ngủ trưa"
+   ]
+  ]
+ },
+ {
+  "no": 581,
+  "hanzi": "西北",
+  "pinyin": "xīběi",
+  "senses": [
+   [
+    "danh từ",
+    "tây bắc, hướng tây bắc"
+   ]
+  ]
+ },
+ {
+  "no": 582,
+  "hanzi": "西餐",
+  "pinyin": "xīcān",
+  "senses": [
+   [
+    "danh từ",
+    "đồ ăn phương tây"
+   ]
+  ]
+ },
+ {
+  "no": 583,
+  "hanzi": "西方",
+  "pinyin": "xīfāng",
+  "senses": [
+   [
+    "danh từ",
+    "phía tây, phương tây"
+   ]
+  ]
+ },
+ {
+  "no": 584,
+  "hanzi": "西南",
+  "pinyin": "xīnán",
+  "senses": [
+   [
+    "danh từ",
+    "tây nam, hướng tây nam"
+   ]
+  ]
+ },
+ {
+  "no": 585,
+  "hanzi": "西医",
+  "pinyin": "xīyī",
+  "senses": [
+   [
+    "danh từ",
+    "tây y"
+   ]
+  ]
+ },
+ {
+  "no": 586,
+  "hanzi": "习惯",
+  "pinyin": "xíguàn",
+  "senses": [
+   [
+    "danh từ",
+    "thói quen, tập quán"
+   ],
+   [
+    "động từ",
+    "quen với, thích nghi với"
+   ]
+  ]
+ },
+ {
+  "no": 587,
+  "hanzi": "洗衣机",
+  "pinyin": "xǐyījī",
+  "senses": [
+   [
+    "danh từ",
+    "máy giặt"
+   ]
+  ]
+ },
+ {
+  "no": 588,
+  "hanzi": "洗澡",
+  "pinyin": "xǐzǎo",
+  "senses": [
+   [
+    null,
+    "tắm"
+   ]
+  ]
+ },
+ {
+  "no": 589,
+  "hanzi": "下",
+  "pinyin": "xià",
+  "senses": [
+   [
+    "lượng từ",
+    "lần"
+   ]
+  ]
+ },
+ {
+  "no": 590,
+  "hanzi": "下雪",
+  "pinyin": "xià xuě",
+  "senses": [
+   [
+    null,
+    "tuyết rơi"
+   ]
+  ]
+ },
+ {
+  "no": 591,
+  "hanzi": "下周",
+  "pinyin": "xià zhōu",
+  "senses": [
+   [
+    null,
+    "tuần sau"
+   ]
+  ]
+ },
+ {
+  "no": 592,
+  "hanzi": "夏天",
+  "pinyin": "xiàtiān",
+  "senses": [
+   [
+    "danh từ",
+    "mùa hè"
+   ]
+  ]
+ },
+ {
+  "no": 593,
+  "hanzi": "相同",
+  "pinyin": "xiāngtóng",
+  "senses": [
+   [
+    "tính từ",
+    "giống nhau"
+   ]
+  ]
+ },
+ {
+  "no": 594,
+  "hanzi": "相信",
+  "pinyin": "xiāngxìn",
+  "senses": [
+   [
+    "động từ",
+    "tin tưởng"
+   ]
+  ]
+ },
+ {
+  "no": 595,
+  "hanzi": "响",
+  "pinyin": "xiǎng",
+  "senses": [
+   [
+    "tính từ",
+    "to (âm thanh)"
+   ]
+  ]
+ },
+ {
+  "no": 596,
+  "hanzi": "想到",
+  "pinyin": "xiǎngdào",
+  "senses": [
+   [
+    "động từ",
+    "nghĩ đến"
+   ]
+  ]
+ },
+ {
+  "no": 597,
+  "hanzi": "想法",
+  "pinyin": "xiǎng·fǎ",
+  "senses": [
+   [
+    "danh từ",
+    "ý tưởng"
+   ]
+  ]
+ },
+ {
+  "no": 598,
+  "hanzi": "想起",
+  "pinyin": "xiǎngqǐ",
+  "senses": [
+   [
+    "động từ",
+    "nhớ lại"
+   ]
+  ]
+ },
+ {
+  "no": 599,
+  "hanzi": "向",
+  "pinyin": "xiàng",
+  "senses": [
+   [
+    "giới từ",
+    "về"
+   ],
+   [
+    "động từ",
+    "hướng về, nhìn về"
+   ]
+  ]
+ },
+ {
+  "no": 600,
+  "hanzi": "相机",
+  "pinyin": "xiàngjī",
+  "senses": [
+   [
+    "danh từ",
+    "máy ảnh"
+   ]
+  ]
+ },
+ {
+  "no": 601,
+  "hanzi": "像",
+  "pinyin": "xiàng",
+  "senses": [
+   [
+    "động từ",
+    "giống"
+   ]
+  ]
+ },
+ {
+  "no": 602,
+  "hanzi": "小（小王）",
+  "pinyin": "xiǎo (Xiǎo Wáng)",
+  "senses": [
+   [
+    "tiền tố",
+    "小 + họ, dùng để gọi thân mật"
+   ]
+  ]
+ },
+ {
+  "no": 603,
+  "hanzi": "小声",
+  "pinyin": "xiǎo shēng",
+  "senses": [
+   [
+    null,
+    "nói nhỏ, nói khẽ, nhỏ giọng"
+   ]
+  ]
+ },
+ {
+  "no": 604,
+  "hanzi": "小时候",
+  "pinyin": "xiǎoshíhou",
+  "senses": [
+   [
+    "danh từ",
+    "lúc nhỏ"
+   ]
+  ]
+ },
+ {
+  "no": 605,
+  "hanzi": "小说",
+  "pinyin": "xiǎoshuō",
+  "senses": [
+   [
+    "danh từ",
+    "tiểu thuyết"
+   ]
+  ]
+ },
+ {
+  "no": 606,
+  "hanzi": "小心",
+  "pinyin": "xiǎoxīn",
+  "senses": [
+   [
+    "tính từ",
+    "cẩn thận, thận trọng"
+   ],
+   [
+    "động từ",
+    "cẩn thận, coi chừng, đề phòng"
+   ]
+  ]
+ },
+ {
+  "no": 607,
+  "hanzi": "小组",
+  "pinyin": "xiǎozǔ",
+  "senses": [
+   [
+    "danh từ",
+    "nhóm"
+   ]
+  ]
+ },
+ {
+  "no": 608,
+  "hanzi": "校园",
+  "pinyin": "xiàoyuán",
+  "senses": [
+   [
+    "danh từ",
+    "khuôn viên trường"
+   ]
+  ]
+ },
+ {
+  "no": 609,
+  "hanzi": "校长",
+  "pinyin": "xiàozhǎng",
+  "senses": [
+   [
+    "danh từ",
+    "hiệu trưởng"
+   ]
+  ]
+ },
+ {
+  "no": 610,
+  "hanzi": "笑话",
+  "pinyin": "xiàohua",
+  "senses": [
+   [
+    "động từ",
+    "truyện cười"
+   ]
+  ]
+ },
+ {
+  "no": 611,
+  "hanzi": "笑话儿",
+  "pinyin": "xiàohuar",
+  "senses": [
+   [
+    "danh từ",
+    "trò đùa"
+   ]
+  ]
+ },
+ {
+  "no": 612,
+  "hanzi": "鞋",
+  "pinyin": "xié",
+  "senses": [
+   [
+    "danh từ",
+    "giày"
+   ]
+  ]
+ },
+ {
+  "no": 613,
+  "hanzi": "心里",
+  "pinyin": "xīn·lǐ",
+  "senses": [
+   [
+    "danh từ",
+    "trong lòng"
+   ]
+  ]
+ },
+ {
+  "no": 614,
+  "hanzi": "心情",
+  "pinyin": "xīnqíng",
+  "senses": [
+   [
+    "danh từ",
+    "tâm trạng"
+   ]
+  ]
+ },
+ {
+  "no": 615,
+  "hanzi": "心中",
+  "pinyin": "xīnzhōng",
+  "senses": [
+   [
+    "danh từ",
+    "trong tim"
+   ]
+  ]
+ },
+ {
+  "no": 616,
+  "hanzi": "新闻",
+  "pinyin": "xīnwén",
+  "senses": [
+   [
+    "danh từ",
+    "tin tức"
+   ]
+  ]
+ },
+ {
+  "no": 617,
+  "hanzi": "信",
+  "pinyin": "xìn",
+  "senses": [
+   [
+    "danh từ",
+    "tin"
+   ]
+  ]
+ },
+ {
+  "no": 618,
+  "hanzi": "信号",
+  "pinyin": "xìnhào",
+  "senses": [
+   [
+    "danh từ",
+    "tín hiệu"
+   ]
+  ]
+ },
+ {
+  "no": 619,
+  "hanzi": "信息",
+  "pinyin": "xìnxī",
+  "senses": [
+   [
+    "danh từ",
+    "thông tin"
+   ]
+  ]
+ },
+ {
+  "no": 620,
+  "hanzi": "信心",
+  "pinyin": "xìnxīn",
+  "senses": [
+   [
+    "danh từ",
+    "niềm tin"
+   ]
+  ]
+ },
+ {
+  "no": 621,
+  "hanzi": "信用卡",
+  "pinyin": "xìnyòngkǎ",
+  "senses": [
+   [
+    "danh từ",
+    "thẻ tín dụng"
+   ]
+  ]
+ },
+ {
+  "no": 622,
+  "hanzi": "星星",
+  "pinyin": "xīngxing",
+  "senses": [
+   [
+    "danh từ",
+    "ngôi sao"
+   ]
+  ]
+ },
+ {
+  "no": 623,
+  "hanzi": "行动",
+  "pinyin": "xíngdòng",
+  "senses": [
+   [
+    "động từ",
+    "hành động, bắt tay vào làm"
+   ],
+   [
+    "danh từ",
+    "hành động, hoạt động"
+   ]
+  ]
+ },
+ {
+  "no": 624,
+  "hanzi": "行人",
+  "pinyin": "xíngrén",
+  "senses": [
+   [
+    "danh từ",
+    "người đi đường"
+   ]
+  ]
+ },
+ {
+  "no": 625,
+  "hanzi": "行为",
+  "pinyin": "xíngwéi",
+  "senses": [
+   [
+    "danh từ",
+    "hành vi"
+   ]
+  ]
+ },
+ {
+  "no": 626,
+  "hanzi": "姓",
+  "pinyin": "xìng",
+  "senses": [
+   [
+    "danh từ",
+    "họ (tên họ)"
+   ],
+   [
+    "động từ",
+    "mang họ là…, họ là…"
+   ]
+  ]
+ },
+ {
+  "no": 627,
+  "hanzi": "姓名",
+  "pinyin": "xìngmíng",
+  "senses": [
+   [
+    "danh từ",
+    "họ tên"
+   ]
+  ]
+ },
+ {
+  "no": 628,
+  "hanzi": "休假",
+  "pinyin": "xiūjià",
+  "senses": [
+   [
+    null,
+    "nghỉ phép"
+   ]
+  ]
+ },
+ {
+  "no": 629,
+  "hanzi": "许多",
+  "pinyin": "xǔduō",
+  "senses": [
+   [
+    "số từ",
+    "nhiều"
+   ]
+  ]
+ },
+ {
+  "no": 630,
+  "hanzi": "选",
+  "pinyin": "xuǎn",
+  "senses": [
+   [
+    "động từ",
+    "chọn"
+   ]
+  ]
+ },
+ {
+  "no": 631,
+  "hanzi": "学期",
+  "pinyin": "xuéqī",
+  "senses": [
+   [
+    "danh từ",
+    "học kỳ"
+   ]
+  ]
+ },
+ {
+  "no": 632,
+  "hanzi": "雪",
+  "pinyin": "xuě",
+  "senses": [
+   [
+    "danh từ",
+    "tuyết"
+   ]
+  ]
+ },
+ {
+  "no": 633,
+  "hanzi": "颜色",
+  "pinyin": "yánsè",
+  "senses": [
+   [
+    "danh từ",
+    "màu sắc"
+   ]
+  ]
+ },
+ {
+  "no": 634,
+  "hanzi": "眼",
+  "pinyin": "yǎn",
+  "senses": [
+   [
+    "danh từ",
+    "mắt"
+   ],
+   [
+    "lượng từ",
+    "cái, miệng (dùng cho giếng)"
+   ]
+  ]
+ },
+ {
+  "no": 635,
+  "hanzi": "眼睛",
+  "pinyin": "yǎnjing",
+  "senses": [
+   [
+    "danh từ",
+    "đôi mắt"
+   ]
+  ]
+ },
+ {
+  "no": 636,
+  "hanzi": "养",
+  "pinyin": "yǎng",
+  "senses": [
+   [
+    "động từ",
+    "nuôi"
+   ]
+  ]
+ },
+ {
+  "no": 637,
+  "hanzi": "样子",
+  "pinyin": "yàngzi",
+  "senses": [
+   [
+    "danh từ",
+    "dáng vẻ"
+   ]
+  ]
+ },
+ {
+  "no": 638,
+  "hanzi": "要求",
+  "pinyin": "yāoqiú",
+  "senses": [
+   [
+    "động từ",
+    "yêu cầu, đòi hỏi"
+   ],
+   [
+    "danh từ",
+    "nguyện vọng, yêu cầu, đòi hỏi"
+   ]
+  ]
+ },
+ {
+  "no": 639,
+  "hanzi": "药",
+  "pinyin": "yào",
+  "senses": [
+   [
+    "danh từ",
+    "thuốc"
+   ]
+  ]
+ },
+ {
+  "no": 640,
+  "hanzi": "药店",
+  "pinyin": "yàodiàn",
+  "senses": [
+   [
+    "danh từ",
+    "hiệu thuốc"
+   ]
+  ]
+ },
+ {
+  "no": 641,
+  "hanzi": "药片",
+  "pinyin": "yàopiàn",
+  "senses": [
+   [
+    "danh từ",
+    "thuốc viên"
+   ]
+  ]
+ },
+ {
+  "no": 642,
+  "hanzi": "药水",
+  "pinyin": "yàoshuǐ",
+  "senses": [
+   [
+    "danh từ",
+    "thuốc nước"
+   ]
+  ]
+ },
+ {
+  "no": 643,
+  "hanzi": "也许",
+  "pinyin": "yěxǔ",
+  "senses": [
+   [
+    "phó từ",
+    "có lẽ"
+   ]
+  ]
+ },
+ {
+  "no": 644,
+  "hanzi": "夜",
+  "pinyin": "yè",
+  "senses": [
+   [
+    "danh từ",
+    "đêm"
+   ]
+  ]
+ },
+ {
+  "no": 645,
+  "hanzi": "夜里",
+  "pinyin": "yè·lǐ",
+  "senses": [
+   [
+    "danh từ",
+    "ban đêm"
+   ]
+  ]
+ },
+ {
+  "no": 646,
+  "hanzi": "一部分",
+  "pinyin": "yí bùfen",
+  "senses": [
+   [
+    "danh từ",
+    "một phần"
+   ]
+  ]
+ },
+ {
+  "no": 647,
+  "hanzi": "一定",
+  "pinyin": "yídìng",
+  "senses": [
+   [
+    "tính từ",
+    "nhất định, cố định, xác định"
+   ],
+   [
+    "phó từ",
+    "nhất định, chắc chắn"
+   ]
+  ]
+ },
+ {
+  "no": 648,
+  "hanzi": "一共",
+  "pinyin": "yígòng",
+  "senses": [
+   [
+    "phó từ",
+    "tổng cộng"
+   ]
+  ]
+ },
+ {
+  "no": 649,
+  "hanzi": "一会儿",
+  "pinyin": "yíhuìr",
+  "senses": [
+   [
+    "phó từ",
+    "một lúc"
+   ]
+  ]
+ },
+ {
+  "no": 650,
+  "hanzi": "一路平安",
+  "pinyin": "yílù-píng’ān",
+  "senses": [
+   [
+    null,
+    "thượng lộ bình an"
+   ]
+  ]
+ },
+ {
+  "no": 651,
+  "hanzi": "一路顺风",
+  "pinyin": "yílù-shùnfēng",
+  "senses": [
+   [
+    null,
+    "thuận buồm xuôi gió"
+   ]
+  ]
+ },
+ {
+  "no": 652,
+  "hanzi": "已经",
+  "pinyin": "yǐjīng",
+  "senses": [
+   [
+    "phó từ",
+    "đã"
+   ]
+  ]
+ },
+ {
+  "no": 653,
+  "hanzi": "以后",
+  "pinyin": "yǐhòu",
+  "senses": [
+   [
+    "danh từ",
+    "sau này"
+   ]
+  ]
+ },
+ {
+  "no": 654,
+  "hanzi": "以前",
+  "pinyin": "yǐqián",
+  "senses": [
+   [
+    "danh từ",
+    "trước đây"
+   ]
+  ]
+ },
+ {
+  "no": 655,
+  "hanzi": "以上",
+  "pinyin": "yǐshàng",
+  "senses": [
+   [
+    "danh từ",
+    "trở lên"
+   ]
+  ]
+ },
+ {
+  "no": 656,
+  "hanzi": "以外",
+  "pinyin": "yǐwài",
+  "senses": [
+   [
+    "danh từ",
+    "ngoài ra"
+   ]
+  ]
+ },
+ {
+  "no": 657,
+  "hanzi": "以为",
+  "pinyin": "yǐwéi",
+  "senses": [
+   [
+    "động từ",
+    "cho rằng"
+   ]
+  ]
+ },
+ {
+  "no": 658,
+  "hanzi": "以下",
+  "pinyin": "yǐxià",
+  "senses": [
+   [
+    "danh từ",
+    "phía dưới"
+   ]
+  ]
+ },
+ {
+  "no": 659,
+  "hanzi": "椅子",
+  "pinyin": "yǐzi",
+  "senses": [
+   [
+    "danh từ",
+    "ghế"
+   ]
+  ]
+ },
+ {
+  "no": 660,
+  "hanzi": "一般",
+  "pinyin": "yībān",
+  "senses": [
+   [
+    "tính từ",
+    "thông thường"
+   ]
+  ]
+ },
+ {
+  "no": 661,
+  "hanzi": "一点点",
+  "pinyin": "yìdiǎndiǎn",
+  "senses": [
+   [
+    null,
+    "một ít"
+   ]
+  ]
+ },
+ {
+  "no": 662,
+  "hanzi": "一生",
+  "pinyin": "yìshēng",
+  "senses": [
+   [
+    "danh từ",
+    "cả đời"
+   ]
+  ]
+ },
+ {
+  "no": 663,
+  "hanzi": "一直",
+  "pinyin": "yìzhí",
+  "senses": [
+   [
+    "phó từ",
+    "luôn luôn"
+   ]
+  ]
+ },
+ {
+  "no": 664,
+  "hanzi": "亿",
+  "pinyin": "yì",
+  "senses": [
+   [
+    "số từ",
+    "tỷ"
+   ]
+  ]
+ },
+ {
+  "no": 665,
+  "hanzi": "意见",
+  "pinyin": "yìjiàn",
+  "senses": [
+   [
+    "danh từ",
+    "ý kiến"
+   ]
+  ]
+ },
+ {
+  "no": 666,
+  "hanzi": "意思",
+  "pinyin": "yìsi",
+  "senses": [
+   [
+    "danh từ",
+    "ý nghĩa"
+   ]
+  ]
+ },
+ {
+  "no": 667,
+  "hanzi": "因为",
+  "pinyin": "yīnwèi",
+  "senses": [
+   [
+    "liên từ",
+    "vì, do, bởi vì"
+   ],
+   [
+    "giới từ",
+    "bởi vì"
+   ]
+  ]
+ },
+ {
+  "no": 668,
+  "hanzi": "阴",
+  "pinyin": "yīn",
+  "senses": [
+   [
+    "tính từ",
+    "âm u"
+   ]
+  ]
+ },
+ {
+  "no": 669,
+  "hanzi": "阴天",
+  "pinyin": "yīntiān",
+  "senses": [
+   [
+    "danh từ",
+    "trời âm u"
+   ]
+  ]
+ },
+ {
+  "no": 670,
+  "hanzi": "音乐节",
+  "pinyin": "yīnyuèjié",
+  "senses": [
+   [
+    "danh từ",
+    "lễ hội âm nhạc"
+   ]
+  ]
+ },
+ {
+  "no": 671,
+  "hanzi": "音乐",
+  "pinyin": "yīnyuè",
+  "senses": [
+   [
+    "danh từ",
+    "âm nhạc"
+   ]
+  ]
+ },
+ {
+  "no": 672,
+  "hanzi": "音乐会",
+  "pinyin": "yīnyuèhuì",
+  "senses": [
+   [
+    "danh từ",
+    "buổi hòa nhạc"
+   ]
+  ]
+ },
+ {
+  "no": 673,
+  "hanzi": "银行",
+  "pinyin": "yínháng",
+  "senses": [
+   [
+    "danh từ",
+    "ngân hàng"
+   ]
+  ]
+ },
+ {
+  "no": 674,
+  "hanzi": "银行卡",
+  "pinyin": "yínhángkǎ",
+  "senses": [
+   [
+    "danh từ",
+    "thẻ ngân hàng"
+   ]
+  ]
+ },
+ {
+  "no": 675,
+  "hanzi": "应该",
+  "pinyin": "yīnggāi",
+  "senses": [
+   [
+    "động từ",
+    "nên"
+   ]
+  ]
+ },
+ {
+  "no": 676,
+  "hanzi": "英文",
+  "pinyin": "yīngwén",
+  "senses": [
+   [
+    "danh từ",
+    "tiếng Anh (văn viết)"
+   ]
+  ]
+ },
+ {
+  "no": 677,
+  "hanzi": "英语",
+  "pinyin": "yīngyǔ",
+  "senses": [
+   [
+    "danh từ",
+    "tiếng Anh"
+   ]
+  ]
+ },
+ {
+  "no": 678,
+  "hanzi": "影片",
+  "pinyin": "yǐngpiàn",
+  "senses": [
+   [
+    "danh từ",
+    "phim"
+   ]
+  ]
+ },
+ {
+  "no": 679,
+  "hanzi": "影响",
+  "pinyin": "yǐngxiǎng",
+  "senses": [
+   [
+    "động từ",
+    "ảnh hưởng, tác động đến"
+   ],
+   [
+    "danh từ",
+    "sự ảnh hưởng, tác động"
+   ]
+  ]
+ },
+ {
+  "no": 680,
+  "hanzi": "永远",
+  "pinyin": "yǒngyuǎn",
+  "senses": [
+   [
+    "phó từ",
+    "mãi mãi"
+   ]
+  ]
+ },
+ {
+  "no": 681,
+  "hanzi": "油",
+  "pinyin": "yóu",
+  "senses": [
+   [
+    "danh từ",
+    "dầu"
+   ]
+  ]
+ },
+ {
+  "no": 682,
+  "hanzi": "游客",
+  "pinyin": "yóukè",
+  "senses": [
+   [
+    "danh từ",
+    "khách du lịch"
+   ]
+  ]
+ },
+ {
+  "no": 683,
+  "hanzi": "友好",
+  "pinyin": "yǒuhǎo",
+  "senses": [
+   [
+    "tính từ",
+    "thân thiện"
+   ]
+  ]
+ },
+ {
+  "no": 684,
+  "hanzi": "有空儿",
+  "pinyin": "yǒukòngr",
+  "senses": [
+   [
+    "động từ",
+    "rảnh"
+   ]
+  ]
+ },
+ {
+  "no": 685,
+  "hanzi": "有人",
+  "pinyin": "yǒurén",
+  "senses": [
+   [
+    null,
+    "có người"
+   ]
+  ]
+ },
+ {
+  "no": 686,
+  "hanzi": "有（一点儿）",
+  "pinyin": "yǒu(yì)diǎnr",
+  "senses": [
+   [
+    "phó từ",
+    "hơi, một chút"
+   ]
+  ]
+ },
+ {
+  "no": 687,
+  "hanzi": "有意思",
+  "pinyin": "yǒu yìsi",
+  "senses": [
+   [
+    null,
+    "thú vị"
+   ]
+  ]
+ },
+ {
+  "no": 688,
+  "hanzi": "又",
+  "pinyin": "yòu",
+  "senses": [
+   [
+    "phó từ",
+    "lại"
+   ]
+  ]
+ },
+ {
+  "no": 689,
+  "hanzi": "鱼",
+  "pinyin": "yú",
+  "senses": [
+   [
+    "danh từ",
+    "cá"
+   ]
+  ]
+ },
+ {
+  "no": 690,
+  "hanzi": "语言",
+  "pinyin": "yǔyán",
+  "senses": [
+   [
+    "danh từ",
+    "ngôn ngữ"
+   ]
+  ]
+ },
+ {
+  "no": 691,
+  "hanzi": "原来",
+  "pinyin": "yuánlái",
+  "senses": [
+   [
+    "tính từ",
+    "ban đầu, vốn dĩ"
+   ],
+   [
+    "phó từ",
+    "thì ra là…, hóa ra là…"
+   ]
+  ]
+ },
+ {
+  "no": 692,
+  "hanzi": "原因",
+  "pinyin": "yuányīn",
+  "senses": [
+   [
+    "danh từ",
+    "nguyên nhân"
+   ]
+  ]
+ },
+ {
+  "no": 693,
+  "hanzi": "院",
+  "pinyin": "yuàn",
+  "senses": [
+   [
+    "danh từ",
+    "viện"
+   ]
+  ]
+ },
+ {
+  "no": 694,
+  "hanzi": "院长",
+  "pinyin": "yuànzhǎng",
+  "senses": [
+   [
+    "danh từ",
+    "viện trưởng"
+   ]
+  ]
+ },
+ {
+  "no": 695,
+  "hanzi": "院子",
+  "pinyin": "yuànzi",
+  "senses": [
+   [
+    "danh từ",
+    "sân, sân nhà"
+   ]
+  ]
+ },
+ {
+  "no": 696,
+  "hanzi": "愿意",
+  "pinyin": "yuànyì",
+  "senses": [
+   [
+    "động từ",
+    "đồng ý, bằng lòng"
+   ]
+  ]
+ },
+ {
+  "no": 697,
+  "hanzi": "月份",
+  "pinyin": "yuèfèn",
+  "senses": [
+   [
+    "danh từ",
+    "tháng"
+   ]
+  ]
+ },
+ {
+  "no": 698,
+  "hanzi": "月亮",
+  "pinyin": "yuèliang",
+  "senses": [
+   [
+    "danh từ",
+    "mặt trăng"
+   ]
+  ]
+ },
+ {
+  "no": 699,
+  "hanzi": "越",
+  "pinyin": "yuè",
+  "senses": [
+   [
+    "phó từ",
+    "càng"
+   ]
+  ]
+ },
+ {
+  "no": 700,
+  "hanzi": "越来越",
+  "pinyin": "yuè lái yuè",
+  "senses": [
+   [
+    null,
+    "ngày càng"
+   ]
+  ]
+ },
+ {
+  "no": 701,
+  "hanzi": "云",
+  "pinyin": "yún",
+  "senses": [
+   [
+    "danh từ",
+    "mây"
+   ]
+  ]
+ },
+ {
+  "no": 702,
+  "hanzi": "运动",
+  "pinyin": "yùndòng",
+  "senses": [
+   [
+    "động từ",
+    "vận động, tập thể dục"
+   ],
+   [
+    "danh từ",
+    "thể thao, hoạt động thể thao / phong trào"
+   ]
+  ]
+ },
+ {
+  "no": 703,
+  "hanzi": "咱",
+  "pinyin": "zán",
+  "senses": [
+   [
+    "đại từ",
+    "chúng ta"
+   ]
+  ]
+ },
+ {
+  "no": 704,
+  "hanzi": "咱们",
+  "pinyin": "zánmen",
+  "senses": [
+   [
+    "đại từ",
+    "chúng ta"
+   ]
+  ]
+ },
+ {
+  "no": 705,
+  "hanzi": "脏",
+  "pinyin": "zāng",
+  "senses": [
+   [
+    "tính từ",
+    "bẩn"
+   ]
+  ]
+ },
+ {
+  "no": 706,
+  "hanzi": "早餐",
+  "pinyin": "zǎocān",
+  "senses": [
+   [
+    "danh từ",
+    "bữa sáng"
+   ]
+  ]
+ },
+ {
+  "no": 707,
+  "hanzi": "早晨",
+  "pinyin": "zǎochen",
+  "senses": [
+   [
+    "danh từ",
+    "buổi sáng sớm"
+   ]
+  ]
+ },
+ {
+  "no": 708,
+  "hanzi": "早就",
+  "pinyin": "zǎo jiù",
+  "senses": [
+   [
+    null,
+    "đã…từ lâu"
+   ]
+  ]
+ },
+ {
+  "no": 709,
+  "hanzi": "怎么办",
+  "pinyin": "zěnme bàn",
+  "senses": [
+   [
+    null,
+    "làm sao đây"
+   ]
+  ]
+ },
+ {
+  "no": 710,
+  "hanzi": "怎么样",
+  "pinyin": "zěnmeyàng",
+  "senses": [
+   [
+    "đại từ",
+    "như thế nào"
+   ]
+  ]
+ },
+ {
+  "no": 711,
+  "hanzi": "怎样",
+  "pinyin": "zěnyàng",
+  "senses": [
+   [
+    "đại từ",
+    "như thế nào"
+   ]
+  ]
+ },
+ {
+  "no": 712,
+  "hanzi": "占",
+  "pinyin": "zhàn",
+  "senses": [
+   [
+    "động từ",
+    "chiếm, giữ"
+   ]
+  ]
+ },
+ {
+  "no": 713,
+  "hanzi": "站",
+  "pinyin": "zhàn",
+  "senses": [
+   [
+    "động từ",
+    "đứng"
+   ]
+  ]
+ },
+ {
+  "no": 714,
+  "hanzi": "站住",
+  "pinyin": "zhànzhù",
+  "senses": [
+   [
+    null,
+    "đứng lại"
+   ]
+  ]
+ },
+ {
+  "no": 715,
+  "hanzi": "长",
+  "pinyin": "zhǎng",
+  "senses": [
+   [
+    "động từ",
+    "lớn lên"
+   ]
+  ]
+ },
+ {
+  "no": 716,
+  "hanzi": "长大",
+  "pinyin": "zhǎngdà",
+  "senses": [
+   [
+    null,
+    "trưởng thành"
+   ]
+  ]
+ },
+ {
+  "no": 717,
+  "hanzi": "找出",
+  "pinyin": "zhǎochū",
+  "senses": [
+   [
+    null,
+    "tìm ra"
+   ]
+  ]
+ },
+ {
+  "no": 718,
+  "hanzi": "照顾",
+  "pinyin": "zhàogù",
+  "senses": [
+   [
+    "động từ",
+    "chăm sóc"
+   ]
+  ]
+ },
+ {
+  "no": 719,
+  "hanzi": "照片",
+  "pinyin": "zhàopiàn",
+  "senses": [
+   [
+    "danh từ",
+    "ảnh"
+   ]
+  ]
+ },
+ {
+  "no": 720,
+  "hanzi": "照相",
+  "pinyin": "zhàoxiàng",
+  "senses": [
+   [
+    null,
+    "chụp ảnh"
+   ]
+  ]
+ },
+ {
+  "no": 721,
+  "hanzi": "这么",
+  "pinyin": "zhème",
+  "senses": [
+   [
+    "đại từ",
+    "như thế này"
+   ]
+  ]
+ },
+ {
+  "no": 722,
+  "hanzi": "这时候",
+  "pinyin": "zhè shíhou",
+  "senses": [
+   [
+    null,
+    "lúc này"
+   ]
+  ],
+  "variant": {
+   "hanzi": "这时",
+   "pinyin": "zhè shí"
+  }
+ },
+ {
+  "no": 723,
+  "hanzi": "这样",
+  "pinyin": "zhèyàng",
+  "senses": [
+   [
+    "đại từ",
+    "như vậy"
+   ]
+  ]
+ },
+ {
+  "no": 724,
+  "hanzi": "真正",
+  "pinyin": "zhēnzhèng",
+  "senses": [
+   [
+    "tính từ",
+    "chân chính, thật sự"
+   ]
+  ]
+ },
+ {
+  "no": 725,
+  "hanzi": "正常",
+  "pinyin": "zhèngcháng",
+  "senses": [
+   [
+    "tính từ",
+    "bình thường"
+   ]
+  ]
+ },
+ {
+  "no": 726,
+  "hanzi": "正好",
+  "pinyin": "zhènghǎo",
+  "senses": [
+   [
+    "tính từ",
+    "vừa đúng, vừa khít, vừa đủ"
+   ],
+   [
+    "phó từ",
+    "đúng lúc, đúng dịp, vừa hay"
+   ]
+  ]
+ },
+ {
+  "no": 727,
+  "hanzi": "正确",
+  "pinyin": "zhèngquè",
+  "senses": [
+   [
+    "tính từ",
+    "chính xác"
+   ]
+  ]
+ },
+ {
+  "no": 728,
+  "hanzi": "正是",
+  "pinyin": "zhèng shì",
+  "senses": [
+   [
+    null,
+    "chính là"
+   ]
+  ]
+ },
+ {
+  "no": 729,
+  "hanzi": "直接",
+  "pinyin": "zhíjiē",
+  "senses": [
+   [
+    "tính từ",
+    "trực tiếp"
+   ]
+  ]
+ },
+ {
+  "no": 730,
+  "hanzi": "只",
+  "pinyin": "zhǐ",
+  "senses": [
+   [
+    "phó từ",
+    "chỉ"
+   ]
+  ]
+ },
+ {
+  "no": 731,
+  "hanzi": "只能",
+  "pinyin": "zhǐ néng",
+  "senses": [
+   [
+    null,
+    "chỉ có thể"
+   ]
+  ]
+ },
+ {
+  "no": 732,
+  "hanzi": "只要",
+  "pinyin": "zhǐyào",
+  "senses": [
+   [
+    "liên từ",
+    "chỉ cần"
+   ]
+  ]
+ },
+ {
+  "no": 733,
+  "hanzi": "纸",
+  "pinyin": "zhǐ",
+  "senses": [
+   [
+    "danh từ",
+    "giấy"
+   ]
+  ]
+ },
+ {
+  "no": 734,
+  "hanzi": "中餐",
+  "pinyin": "zhōngcān",
+  "senses": [
+   [
+    "danh từ",
+    "món ăn Trung Quốc"
+   ]
+  ]
+ },
+ {
+  "no": 735,
+  "hanzi": "中级",
+  "pinyin": "zhōngjí",
+  "senses": [
+   [
+    "tính từ",
+    "trung cấp"
+   ]
+  ]
+ },
+ {
+  "no": 736,
+  "hanzi": "中年",
+  "pinyin": "zhōngnián",
+  "senses": [
+   [
+    "danh từ",
+    "trung niên"
+   ]
+  ]
+ },
+ {
+  "no": 737,
+  "hanzi": "中小学",
+  "pinyin": "zhōng-xiǎoxué",
+  "senses": [
+   [
+    null,
+    "trường tiểu học và trung học"
+   ]
+  ]
+ },
+ {
+  "no": 738,
+  "hanzi": "中心",
+  "pinyin": "zhōngxīn",
+  "senses": [
+   [
+    "danh từ",
+    "trung tâm"
+   ]
+  ]
+ },
+ {
+  "no": 739,
+  "hanzi": "中医",
+  "pinyin": "zhōngyī",
+  "senses": [
+   [
+    "danh từ",
+    "đông y"
+   ]
+  ]
+ },
+ {
+  "no": 740,
+  "hanzi": "重点",
+  "pinyin": "zhòngdiǎn",
+  "senses": [
+   [
+    "danh từ",
+    "trọng điểm, nội dung chính"
+   ],
+   [
+    "phó từ",
+    "nhấn mạnh, coi trọng, chú trọng"
+   ]
+  ]
+ },
+ {
+  "no": 741,
+  "hanzi": "重视",
+  "pinyin": "zhòngshì",
+  "senses": [
+   [
+    "động từ",
+    "coi trọng"
+   ]
+  ]
+ },
+ {
+  "no": 742,
+  "hanzi": "周",
+  "pinyin": "zhōu",
+  "senses": [
+   [
+    "lượng từ",
+    "tuần"
+   ]
+  ]
+ },
+ {
+  "no": 743,
+  "hanzi": "周末",
+  "pinyin": "zhōumò",
+  "senses": [
+   [
+    "danh từ",
+    "cuối tuần"
+   ]
+  ]
+ },
+ {
+  "no": 744,
+  "hanzi": "周年",
+  "pinyin": "zhōunián",
+  "senses": [
+   [
+    "danh từ",
+    "một năm tròn"
+   ]
+  ]
+ },
+ {
+  "no": 745,
+  "hanzi": "主人",
+  "pinyin": "zhǔrén",
+  "senses": [
+   [
+    "danh từ",
+    "chủ nhân"
+   ]
+  ]
+ },
+ {
+  "no": 746,
+  "hanzi": "主要",
+  "pinyin": "zhǔyào",
+  "senses": [
+   [
+    "tính từ",
+    "chủ yếu"
+   ]
+  ]
+ },
+ {
+  "no": 747,
+  "hanzi": "住房",
+  "pinyin": "zhùfáng",
+  "senses": [
+   [
+    "danh từ",
+    "nhà ở"
+   ]
+  ]
+ },
+ {
+  "no": 748,
+  "hanzi": "住院",
+  "pinyin": "zhùyuàn",
+  "senses": [
+   [
+    null,
+    "nhập viện"
+   ]
+  ]
+ },
+ {
+  "no": 749,
+  "hanzi": "装",
+  "pinyin": "zhuāng",
+  "senses": [
+   [
+    "động từ",
+    "trang trí, lắp đặt"
+   ]
+  ]
+ },
+ {
+  "no": 750,
+  "hanzi": "准确",
+  "pinyin": "zhǔnquè",
+  "senses": [
+   [
+    "tính từ",
+    "chính xác"
+   ]
+  ]
+ },
+ {
+  "no": 751,
+  "hanzi": "自己",
+  "pinyin": "zìjǐ",
+  "senses": [
+   [
+    "đại từ",
+    "tự mình"
+   ]
+  ]
+ },
+ {
+  "no": 752,
+  "hanzi": "自行车",
+  "pinyin": "zìxíngchē",
+  "senses": [
+   [
+    "danh từ",
+    "xe đạp"
+   ]
+  ]
+ },
+ {
+  "no": 753,
+  "hanzi": "自由",
+  "pinyin": "zìyóu",
+  "senses": [
+   [
+    "danh từ",
+    "sự tự do, quyền tự do"
+   ],
+   [
+    "tính từ",
+    "tự do, thoải mái"
+   ]
+  ]
+ },
+ {
+  "no": 754,
+  "hanzi": "字典",
+  "pinyin": "zìdiǎn",
+  "senses": [
+   [
+    "danh từ",
+    "tự điển"
+   ]
+  ]
+ },
+ {
+  "no": 755,
+  "hanzi": "走过",
+  "pinyin": "zǒuguò",
+  "senses": [
+   [
+    null,
+    "đi qua"
+   ]
+  ]
+ },
+ {
+  "no": 756,
+  "hanzi": "走进",
+  "pinyin": "zǒujìn",
+  "senses": [
+   [
+    null,
+    "đi vào"
+   ]
+  ]
+ },
+ {
+  "no": 757,
+  "hanzi": "走开",
+  "pinyin": "zǒukāi",
+  "senses": [
+   [
+    null,
+    "tránh ra"
+   ]
+  ]
+ },
+ {
+  "no": 758,
+  "hanzi": "租",
+  "pinyin": "zū",
+  "senses": [
+   [
+    "động từ",
+    "thuê"
+   ]
+  ]
+ },
+ {
+  "no": 759,
+  "hanzi": "组",
+  "pinyin": "zǔ",
+  "senses": [
+   [
+    "động từ",
+    "tổ chức, lập nhóm"
+   ],
+   [
+    "danh từ",
+    "nhóm, tổ, đội"
+   ]
+  ]
+ },
+ {
+  "no": 760,
+  "hanzi": "组成",
+  "pinyin": "zǔchéng",
+  "senses": [
+   [
+    "động từ",
+    "cấu thành"
+   ]
+  ]
+ },
+ {
+  "no": 761,
+  "hanzi": "组长",
+  "pinyin": "zǔzhǎng",
+  "senses": [
+   [
+    "danh từ",
+    "tổ trưởng"
+   ]
+  ]
+ },
+ {
+  "no": 762,
+  "hanzi": "嘴",
+  "pinyin": "zuǐ",
+  "senses": [
+   [
+    "danh từ",
+    "miệng"
+   ]
+  ]
+ },
+ {
+  "no": 763,
+  "hanzi": "最近",
+  "pinyin": "zuìjìn",
+  "senses": [
+   [
+    "danh từ",
+    "gần đây"
+   ]
+  ]
+ },
+ {
+  "no": 764,
+  "hanzi": "作家",
+  "pinyin": "zuòjiā",
+  "senses": [
+   [
+    "danh từ",
+    "nhà văn"
+   ]
+  ]
+ },
+ {
+  "no": 765,
+  "hanzi": "作文",
+  "pinyin": "zuòwén",
+  "senses": [
+   [
+    "danh từ",
+    "bài văn"
+   ]
+  ]
+ },
+ {
+  "no": 766,
+  "hanzi": "作业",
+  "pinyin": "zuòyè",
+  "senses": [
+   [
+    "danh từ",
+    "bài tập"
+   ]
+  ]
+ },
+ {
+  "no": 767,
+  "hanzi": "作用",
+  "pinyin": "zuòyòng",
+  "senses": [
+   [
+    "danh từ",
+    "tác dụng"
+   ]
+  ]
+ },
+ {
+  "no": 768,
+  "hanzi": "座",
+  "pinyin": "zuò",
+  "senses": [
+   [
+    "lượng từ",
+    "cái, tòa"
+   ]
+  ]
+ },
+ {
+  "no": 769,
+  "hanzi": "座位",
+  "pinyin": "zuòwèi",
+  "senses": [
+   [
+    "danh từ",
+    "chỗ ngồi"
+   ]
+  ]
+ },
+ {
+  "no": 770,
+  "hanzi": "做到",
+  "pinyin": "zuòdào",
+  "senses": [
+   [
+    null,
+    "làm được"
+   ]
+  ]
+ },
+ {
+  "no": 771,
+  "hanzi": "做法",
+  "pinyin": "zuòfǎ",
+  "senses": [
+   [
+    "danh từ",
+    "cách làm"
+   ]
+  ]
+ },
+ {
+  "no": 772,
+  "hanzi": "做饭",
+  "pinyin": "zuòfàn",
+  "senses": [
+   [
+    null,
+    "nấu ăn"
+   ]
+  ]
+ }
+]

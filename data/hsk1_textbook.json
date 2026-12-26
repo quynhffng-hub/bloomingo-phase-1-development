@@ -1,0 +1,8883 @@
+{
+ "meta": {
+  "title": "Giáo trình chuẩn HSK 1 — bài khóa, chú thích, câu hỏi, ngữ âm, chữ Hán và vận dụng",
+  "updatedAt": "2026-12-07",
+  "source": {
+   "id": "GTC-HSK1",
+   "title": "Giáo trình chuẩn HSK 1 (bản dịch tiếng Việt)",
+   "file": "references/06-hsk1/Giao_trinh_chuan_HSK1.pdf"
+  },
+  "usage": "Dùng cá nhân, phi thương mại, theo quyết định của chủ dự án (2026-12-07).",
+  "review": {
+   "status": "pinyin-aligned-with-cc-cedict",
+   "note": "Mọi câu có Pinyin (bài khóa, từ mới, câu hỏi, đầu đề) được căn theo từng chữ với CC-CEDICT; chấp nhận biến điệu của 不/一 và thanh nhẹ như sách in. 1 lỗi in đã sửa và ghi chú (bài 7, câu hỏi 5). Ví dụ trong phần Chú thích sách không in Pinyin — app chỉ hiện Pinyin khi câu trùng với một câu bài khóa. Phần mở rộng (ngữ âm, chữ Hán, bài tập tranh, vận dụng, văn hóa): 404 cặp chữ Hán–Pinyin căn khớp CC-CEDICT, 0 sai; 10 câu mẫu có lựa chọn “/” kiểm tra bằng mắt. Sách không in đáp án bài tập — app để dạng tự luyện, không chấm điểm."
+  },
+  "missing": "Bản scan thiếu tr. 44–45 (Chú thích bài 5)."
+ },
+ "lessons": [
+  {
+   "lesson": 1,
+   "titleZh": "你好！",
+   "titlePinyin": "Nǐ hǎo!",
+   "titleVi": "Chào anh!",
+   "bookPage": 14,
+   "texts": [
+    {
+     "n": 1,
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你好！",
+       "pinyin": "Nǐ hǎo!",
+       "vi": "Chào anh!"
+      },
+      {
+       "speaker": "B",
+       "zh": "你好！",
+       "pinyin": "Nǐ hǎo!",
+       "vi": "Chào anh!"
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "你",
+       "pinyin": "nǐ",
+       "pos": "đt.",
+       "vi": "(số ít) anh, chị, bạn...",
+       "supplementary": false
+      },
+      {
+       "hanzi": "好",
+       "pinyin": "hǎo",
+       "pos": "tt.",
+       "vi": "khỏe, tốt",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "您好！",
+       "pinyin": "Nín hǎo!",
+       "vi": "Chào ông!"
+      },
+      {
+       "speaker": "B",
+       "zh": "你们好！",
+       "pinyin": "Nǐmen hǎo!",
+       "vi": "Chào anh chị!"
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "您",
+       "pinyin": "nín",
+       "pos": "đt.",
+       "vi": "(lịch sự) ông, bà, ngài...",
+       "supplementary": true
+      },
+      {
+       "hanzi": "你们",
+       "pinyin": "nǐmen",
+       "pos": "đt.",
+       "vi": "(số nhiều) các anh, các chị, các bạn...",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "对不起！",
+       "pinyin": "Duìbuqǐ!",
+       "vi": "Xin lỗi!"
+      },
+      {
+       "speaker": "B",
+       "zh": "没关系！",
+       "pinyin": "Méi guānxi!",
+       "vi": "Không sao đâu!"
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "对不起",
+       "pinyin": "duìbuqǐ",
+       "pos": "đgt.",
+       "vi": "xin lỗi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "没关系",
+       "pinyin": "méi guānxi",
+       "pos": null,
+       "vi": "không sao đâu, không có vấn đề gì đâu",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [],
+   "readingList": [],
+   "questions": [],
+   "sections": [
+    {
+     "kind": "phonetics",
+     "page": 15,
+     "titleZh": "汉语拼音的声母和韵母（1）",
+     "titleVi": "Thanh mẫu và vận mẫu trong cách ghép âm của tiếng Trung Quốc (1)",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Thanh mẫu (1)",
+        "Vận mẫu (1)"
+       ],
+       "rows": [
+        [
+         "b p m f",
+         "i u ü er"
+        ],
+        [
+         "d t n l",
+         "a ia ua"
+        ],
+        [
+         "g k h",
+         "o uo"
+        ],
+        [
+         "j q x",
+         "e ie üe"
+        ],
+        [
+         "",
+         "ai uai"
+        ],
+        [
+         "",
+         "ei uei (ui)"
+        ],
+        [
+         "",
+         "ao iao"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 15,
+     "titleZh": "汉语的声调（四声）",
+     "titleVi": "Thanh điệu của tiếng Trung Quốc (bốn thanh)",
+     "bodyVi": "Tiếng Trung Quốc có bốn thanh cơ bản: thanh 1 (55), thanh 2 (35), thanh 3 (214) và thanh 4 (51). Thanh điệu của tiếng Trung Quốc đóng vai trò phân biệt nghĩa của từ.",
+     "items": [
+      {
+       "zh": "妈",
+       "pinyin": "mā",
+       "vi": "mẹ"
+      },
+      {
+       "zh": "麻",
+       "pinyin": "má",
+       "vi": "cây gai"
+      },
+      {
+       "zh": "马",
+       "pinyin": "mǎ",
+       "vi": "con ngựa"
+      },
+      {
+       "zh": "骂",
+       "pinyin": "mà",
+       "vi": "mắng"
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "Thanh 1",
+        "Thanh 2",
+        "Thanh 3",
+        "Thanh 4"
+       ],
+       "rows": [
+        [
+         "ā",
+         "á",
+         "ǎ",
+         "à"
+        ],
+        [
+         "ō",
+         "ó",
+         "ǒ",
+         "ò"
+        ],
+        [
+         "ē",
+         "é",
+         "ě",
+         "è"
+        ],
+        [
+         "ī",
+         "í",
+         "ǐ",
+         "ì"
+        ],
+        [
+         "ū",
+         "ú",
+         "ǔ",
+         "ù"
+        ],
+        [
+         "ǖ",
+         "ǘ",
+         "ǚ",
+         "ǜ"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 16,
+     "titleZh": "汉语的音节",
+     "titleVi": "Âm tiết của tiếng Trung Quốc",
+     "bodyVi": "Âm tiết của tiếng Trung Quốc thường được tạo thành bởi ba phần: thanh mẫu (phụ âm đầu), vận mẫu (vần) và thanh điệu. Nói chung, một chữ Trung Quốc tương ứng với một âm tiết. Một âm tiết có thể không có thanh mẫu nhưng bắt buộc phải có vận mẫu và thanh điệu.\nChú ý: Khi âm tiết được tạo thành bởi vận mẫu i, ü thì y được thêm vào trước vận mẫu, hai dấu chấm trong ü được lược bỏ; khi âm tiết được tạo thành bởi vận mẫu u thì w được thêm vào trước vận mẫu.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Âm tiết",
+        "Thanh mẫu",
+        "Vận mẫu",
+        "Thanh điệu"
+       ],
+       "rows": [
+        [
+         "māo (猫, mèo)",
+         "m",
+         "ao",
+         "thanh 1"
+        ],
+        [
+         "yú (鱼, cá)",
+         "",
+         "ü",
+         "thanh 2"
+        ],
+        [
+         "jiě (姐, chị)",
+         "j",
+         "ie",
+         "thanh 3"
+        ],
+        [
+         "èr (二, hai)",
+         "",
+         "er",
+         "thanh 4"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 16,
+     "titleZh": "看图片，朗读下列单音节词语",
+     "titleVi": "Từ có một âm tiết — xem hình và đọc to",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Pinyin",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "yī",
+         "wǔ",
+         "yú",
+         "ěr"
+        ],
+        [
+         "bǐ",
+         "māo",
+         "dǎo",
+         "huā"
+        ],
+        [
+         "jī",
+         "qī",
+         "xié",
+         "xuě"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 17,
+     "titleZh": "看图片，朗读下列双音节词语",
+     "titleVi": "Từ có hai âm tiết — xem hình và đọc to",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Pinyin",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "kāfēi",
+         "kělè",
+         "kǎoyā",
+         "huǒguō"
+        ],
+        [
+         "dìtú",
+         "fēijī",
+         "máobǐ",
+         "ěrjī"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 17,
+     "titleZh": "两个三声音节的连读变调",
+     "titleVi": "Sự biến đổi về thanh điệu khi hai âm tiết mang thanh 3 đi liền nhau",
+     "bodyVi": "Khi hai âm tiết mang thanh 3 được đọc liền nhau, thanh điệu của âm tiết thứ nhất được chuyển thành thanh 2. Ví dụ: “nǐ” (你) + “hǎo” (好) được chuyển thành “ní hǎo”. Tuy nhiên, khi ghi dấu thanh điệu, ta phải ghi thanh ban đầu của âm tiết đó.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Âm tiết 1",
+        "Âm tiết 2",
+        "Đọc thành"
+       ],
+       "rows": [
+        [
+         "nǐ (你)",
+         "hǎo (好)",
+         "ní hǎo"
+        ],
+        [
+         "kě (可)",
+         "yǐ (以)",
+         "ké yǐ"
+        ],
+        [
+         "fǔ (辅)",
+         "dǎo (导)",
+         "fú dǎo"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Đọc to (chú ý thanh 3)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "nǐ hǎo",
+         "kěyǐ",
+         "fǔdǎo",
+         "xiǎojiě"
+        ],
+        [
+         "kǒuyǔ",
+         "yǔfǎ",
+         "Fǎyǔ",
+         "tǎo hǎo"
+        ],
+        [
+         "liǎojiě",
+         "yǒuhǎo",
+         "yǔsǎn",
+         "shǒubiǎo"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "classroom",
+     "page": 18,
+     "titleZh": "课堂用语",
+     "titleVi": "Mẫu câu thường dùng trong lớp",
+     "items": [
+      {
+       "zh": "上课！",
+       "pinyin": "Shàng kè!",
+       "vi": "Vào học đi!"
+      },
+      {
+       "zh": "下课！",
+       "pinyin": "Xià kè!",
+       "vi": "Đã hết giờ học rồi!"
+      },
+      {
+       "zh": "现在休息！",
+       "pinyin": "Xiànzài xiūxi!",
+       "vi": "Nghỉ giải lao nhé!"
+      },
+      {
+       "zh": "看黑板！",
+       "pinyin": "Kàn hēibǎn!",
+       "vi": "Hãy nhìn lên bảng!"
+      },
+      {
+       "zh": "跟我读！",
+       "pinyin": "Gēn wǒ dú!",
+       "vi": "Hãy đọc theo tôi!"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 18,
+     "titleZh": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+     "titleVi": "Các nét của chữ Hán (1)",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nét",
+        "Tên nét",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "一",
+         "横 héng — ngang",
+         "一 yī (một), 二 èr (hai)"
+        ],
+        [
+         "丨",
+         "竖 shù — sổ",
+         "十 shí (mười), 工 gōng (công việc)"
+        ],
+        [
+         "丿",
+         "撇 piě — phẩy",
+         "人 rén (người), 八 bā (tám)"
+        ],
+        [
+         "丶",
+         "点 diǎn — chấm",
+         "不 bù (không), 六 liù (sáu)"
+        ],
+        [
+         "㇏",
+         "捺 nà — mác",
+         "大 dà (lớn), 天 tiān (bầu trời)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 18,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "一",
+       "pinyin": "yī",
+       "vi": "nét ngang là nét cơ bản của chữ Hán; nét ngang cũng chính là chữ “nhất”, tức là số 1"
+      },
+      {
+       "zh": "二",
+       "pinyin": "èr",
+       "vi": "số 2"
+      },
+      {
+       "zh": "三",
+       "pinyin": "sān",
+       "vi": "số 3"
+      },
+      {
+       "zh": "十",
+       "pinyin": "shí",
+       "vi": "số 10"
+      },
+      {
+       "zh": "八",
+       "pinyin": "bā",
+       "vi": "số 8"
+      },
+      {
+       "zh": "六",
+       "pinyin": "liù",
+       "vi": "số 6"
+      }
+     ],
+     "tables": []
+    }
+   ]
+  },
+  {
+   "lesson": 2,
+   "titleZh": "谢谢你！",
+   "titlePinyin": "Xièxie nǐ!",
+   "titleVi": "Cảm ơn anh!",
+   "bookPage": 20,
+   "texts": [
+    {
+     "n": 1,
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "谢谢！",
+       "pinyin": "Xièxie!",
+       "vi": "Cảm ơn!"
+      },
+      {
+       "speaker": "B",
+       "zh": "不谢！",
+       "pinyin": "Bú xiè!",
+       "vi": "Không cần cảm ơn đâu!"
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "谢谢",
+       "pinyin": "xièxie",
+       "pos": "đgt.",
+       "vi": "cảm ơn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "不",
+       "pinyin": "bù",
+       "pos": "phó.",
+       "vi": "không cần, không, đừng",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "谢谢你！",
+       "pinyin": "Xièxie nǐ!",
+       "vi": "Cảm ơn cô!"
+      },
+      {
+       "speaker": "B",
+       "zh": "不客气！",
+       "pinyin": "Bú kèqi!",
+       "vi": "Đừng khách sáo!"
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "不客气",
+       "pinyin": "bú kèqi",
+       "pos": null,
+       "vi": "đừng khách sáo",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "再见！",
+       "pinyin": "Zàijiàn!",
+       "vi": "Tạm biệt!"
+      },
+      {
+       "speaker": "B",
+       "zh": "再见！",
+       "pinyin": "Zàijiàn!",
+       "vi": "Tạm biệt!"
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "再见",
+       "pinyin": "zàijiàn",
+       "pos": "đgt.",
+       "vi": "tạm biệt",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [],
+   "readingList": [],
+   "questions": [],
+   "sections": [
+    {
+     "kind": "phonetics",
+     "page": 21,
+     "titleZh": "汉语拼音的声母和韵母（2）",
+     "titleVi": "Thanh mẫu và vận mẫu trong cách ghép âm của tiếng Trung Quốc (2)",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Thanh mẫu (2)",
+        "Vận mẫu (2)"
+       ],
+       "rows": [
+        [
+         "zh ch sh r",
+         "ou iou (iu)"
+        ],
+        [
+         "z c s",
+         "an ian uan üan"
+        ],
+        [
+         "",
+         "en in uen (un) ün"
+        ],
+        [
+         "",
+         "ang iang uang"
+        ],
+        [
+         "",
+         "eng ing ueng"
+        ],
+        [
+         "",
+         "ong iong"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 21,
+     "titleZh": "看图片，朗读下列单音节词语",
+     "titleVi": "Từ có một âm tiết — xem hình và đọc to",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Pinyin",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "sān",
+         "shān",
+         "zhōng",
+         "yáng"
+        ],
+        [
+         "líng",
+         "cài",
+         "shǒu",
+         "xióng"
+        ],
+        [
+         "yún",
+         "xīng",
+         "yuán",
+         "rén"
+        ],
+        [
+         "chuán",
+         "chuáng",
+         "chī",
+         "rè"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 22,
+     "titleZh": "看图片，朗读下列双音节词语",
+     "titleVi": "Từ có hai âm tiết — xem hình và đọc to",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Pinyin",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "bīngxiāng",
+         "jīdàn",
+         "sījī",
+         "zúqiú"
+        ],
+        [
+         "jīchǎng",
+         "pá shān",
+         "shǒubiǎo",
+         "xióngmāo"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 22,
+     "titleZh": "汉语的轻声",
+     "titleVi": "Thanh nhẹ trong tiếng Trung Quốc",
+     "bodyVi": "Trong tiếng Trung Quốc, ngoài bốn thanh cơ bản còn có một thanh được phát âm vừa ngắn vừa nhẹ, thanh đó được gọi là thanh nhẹ.",
+     "items": [
+      {
+       "zh": "妈妈",
+       "pinyin": "māma",
+       "vi": null
+      },
+      {
+       "zh": "爷爷",
+       "pinyin": "yéye",
+       "vi": null
+      },
+      {
+       "zh": "奶奶",
+       "pinyin": "nǎinai",
+       "vi": null
+      },
+      {
+       "zh": "爸爸",
+       "pinyin": "bàba",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "Đọc to (chú ý thanh nhẹ)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "zhuōzi",
+         "fángzi",
+         "yǐzi",
+         "guìzi"
+        ],
+        [
+         "tāmen",
+         "rénmen",
+         "wǒmen",
+         "dìdi"
+        ],
+        [
+         "yīfu",
+         "érzi",
+         "xǐhuan",
+         "rènshi"
+        ],
+        [
+         "xiānsheng",
+         "péngyou",
+         "wǎnshang",
+         "piàoliang"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 23,
+     "titleZh": "拼音规则（1）：标调法和省写",
+     "titleVi": "Các quy tắc ghép âm (1): cách ghi dấu thanh điệu và cách viết giản lược",
+     "bodyVi": "Cách ghi dấu thanh điệu: dấu thanh điệu phải được ghi trên nguyên âm. Nếu vận mẫu có hai nguyên âm hoặc nhiều hơn, dấu thanh điệu được ghi trên nguyên âm đòi hỏi phải mở miệng rộng hơn khi phát âm. Trật tự của các nguyên âm chủ yếu khi ghi dấu thanh điệu là a, o, e, i, u, ü; nhưng iu là trường hợp ngoại lệ – iu là hình thức giản lược của iou, dấu thanh điệu được ghi trên u. Các âm tiết mang thanh nhẹ không có dấu thanh điệu.\nCách viết giản lược: khi thanh mẫu được thêm vào trước iou, uei, uen thì các vận mẫu này được viết giản lược thành: iu, ui, un. Ví dụ: niu, gui, lun.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Đọc to (chú ý vị trí dấu thanh)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "xuéxiào",
+         "bāng máng",
+         "lánqiú",
+         "nǚ'ér"
+        ],
+        [
+         "yóu yǒng",
+         "shǒubiǎo",
+         "zhōngyú",
+         "gōngsī"
+        ],
+        [
+         "shíjiān",
+         "shēntǐ",
+         "kǎoshì",
+         "guójiā"
+        ],
+        [
+         "bàozhǐ",
+         "hǎochī",
+         "xièxie",
+         "kèqi"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Đọc to (chú ý vận mẫu viết giản lược)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "xiūxi",
+         "shuì jiào",
+         "lúnchuán",
+         "niúnǎi"
+        ],
+        [
+         "píjiǔ",
+         "ángguì",
+         "liúyán",
+         "kāi huì"
+        ],
+        [
+         "tǎolùn",
+         "zúqiú",
+         "Lúndūn",
+         "shīrùn"
+        ],
+        [
+         "cánkuì",
+         "shuǐguǒ",
+         "táozuì",
+         "shùnlì"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "classroom",
+     "page": 24,
+     "titleZh": "课堂用语",
+     "titleVi": "Mẫu câu thường dùng trong lớp",
+     "items": [
+      {
+       "zh": "打开书。",
+       "pinyin": "Dǎkāi shū.",
+       "vi": "Hãy mở sách ra."
+      },
+      {
+       "zh": "请大声读。",
+       "pinyin": "Qǐng dà shēng dú.",
+       "vi": "Hãy đọc to lên."
+      },
+      {
+       "zh": "再读一遍。",
+       "pinyin": "Zài dú yí biàn.",
+       "vi": "Hãy đọc lại lần nữa."
+      },
+      {
+       "zh": "一起读。",
+       "pinyin": "Yìqǐ dú.",
+       "vi": "Hãy cùng đọc nào."
+      },
+      {
+       "zh": "有问题吗？",
+       "pinyin": "Yǒu wèntí ma?",
+       "vi": "Có thắc mắc gì không?"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 24,
+     "titleZh": "汉字的笔画（2）：𠃍、𠃊、亅",
+     "titleVi": "Các nét của chữ Hán (2)",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nét",
+        "Tên nét",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "𠃍",
+         "横折 héngzhé — ngang gập",
+         "口 kǒu (miệng), 日 rì (mặt trời)"
+        ],
+        [
+         "𠃊",
+         "竖折 shùzhé — sổ gập",
+         "山 shān (núi), 出 chū (ra)"
+        ],
+        [
+         "亅",
+         "竖钩 shùgōu — sổ móc",
+         "丁 dīng (người), 小 xiǎo (nhỏ)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 24,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "口",
+       "pinyin": "kǒu",
+       "vi": "Nghĩa gốc của 口 là miệng. Chữ này có hình dạng giống cái miệng mở to ra."
+      },
+      {
+       "zh": "见",
+       "pinyin": "jiàn",
+       "vi": "Phần phía trên của chữ 见 là 目 (con mắt), phần phía dưới là 人 (người). Chữ này có nghĩa là mở to mắt nhìn."
+      },
+      {
+       "zh": "山",
+       "pinyin": "shān",
+       "vi": "山 có nghĩa là núi. Chữ này có hình dạng giống đỉnh núi nhấp nhô."
+      },
+      {
+       "zh": "小",
+       "pinyin": "xiǎo",
+       "vi": "小 có hình dạng giống những hạt cát nhỏ. Ngày nay nó mang nghĩa là nhỏ, trái nghĩa với 大 (lớn)."
+      },
+      {
+       "zh": "不",
+       "pinyin": "bù",
+       "vi": "不 lúc đầu chỉ một loại công cụ, ngày nay nó trở thành từ có chức năng ngữ pháp là phó từ, mang nghĩa phủ định không."
+      }
+     ],
+     "tables": []
+    }
+   ]
+  },
+  {
+   "lesson": 3,
+   "titleZh": "你叫什么名字？",
+   "titlePinyin": "Nǐ jiào shénme míngzi?",
+   "titleVi": "Cô tên gì?",
+   "bookPage": 26,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在学校",
+     "sceneVi": "Ở trường",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你叫什么名字？",
+       "pinyin": "Nǐ jiào shénme míngzi?",
+       "vi": "Cô tên gì?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我叫李月。",
+       "pinyin": "Wǒ jiào Lǐ Yuè.",
+       "vi": "Tôi tên là Lý Nguyệt."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "叫",
+       "pinyin": "jiào",
+       "pos": "đgt.",
+       "vi": "tên (là)",
+       "supplementary": false
+      },
+      {
+       "hanzi": "什么",
+       "pinyin": "shénme",
+       "pos": "đt.",
+       "vi": "gì, cái gì",
+       "supplementary": false
+      },
+      {
+       "hanzi": "名字",
+       "pinyin": "míngzi",
+       "pos": "dt.",
+       "vi": "tên",
+       "supplementary": false
+      },
+      {
+       "hanzi": "我",
+       "pinyin": "wǒ",
+       "pos": "đt.",
+       "vi": "tôi, ta, mình...",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "李月",
+       "pinyin": "Lǐ Yuè",
+       "vi": "Lý Nguyệt (tên người)"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sceneZh": "在教室",
+     "sceneVi": "Trong lớp học",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你是老师吗？",
+       "pinyin": "Nǐ shì lǎoshī ma?",
+       "vi": "Cô là cô giáo phải không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我不是老师，我是学生。",
+       "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuésheng.",
+       "vi": "Không phải, tôi là học sinh."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "是",
+       "pinyin": "shì",
+       "pos": "đgt.",
+       "vi": "là",
+       "supplementary": false
+      },
+      {
+       "hanzi": "老师",
+       "pinyin": "lǎoshī",
+       "pos": "dt.",
+       "vi": "thầy/cô giáo",
+       "supplementary": false
+      },
+      {
+       "hanzi": "吗",
+       "pinyin": "ma",
+       "pos": "trợ.",
+       "vi": "được dùng ở cuối câu hỏi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "学生",
+       "pinyin": "xuésheng",
+       "pos": "dt.",
+       "vi": "học sinh",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在学校",
+     "sceneVi": "Ở trường",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你是中国人吗？",
+       "pinyin": "Nǐ shì Zhōngguó rén ma?",
+       "vi": "Bạn là người Trung Quốc phải không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我不是中国人，我是美国人。",
+       "pinyin": "Wǒ bú shì Zhōngguó rén, wǒ shì Měiguó rén.",
+       "vi": "Không phải, mình là người Mỹ."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "人",
+       "pinyin": "rén",
+       "pos": "dt.",
+       "vi": "người",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "中国",
+       "pinyin": "Zhōngguó",
+       "vi": "Trung Quốc"
+      },
+      {
+       "hanzi": "美国",
+       "pinyin": "Měiguó",
+       "vi": "nước Mỹ"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "疑问代词“什么”",
+     "titleVi": "Đại từ nghi vấn 什么",
+     "bodyVi": "Đại từ nghi vấn 什么 được dùng trong câu nghi vấn, có thể đứng một mình làm tân ngữ hoặc kết hợp với thành phần theo sau làm tân ngữ (thành phần theo sau phải có tính chất như danh từ).",
+     "examples": [
+      {
+       "zh": "你叫什么名字？"
+      },
+      {
+       "zh": "这是什么？"
+      },
+      {
+       "zh": "这是什么书？"
+      }
+     ],
+     "tables": [],
+     "glossary": [
+      {
+       "hanzi": "这",
+       "pinyin": "zhè",
+       "vi": "đây"
+      },
+      {
+       "hanzi": "这",
+       "pinyin": "zhè",
+       "vi": "đây"
+      },
+      {
+       "hanzi": "书",
+       "pinyin": "shū",
+       "vi": "sách"
+      }
+     ]
+    },
+    {
+     "titleZh": "“是”字句",
+     "titleVi": "Câu có từ 是",
+     "bodyVi": "Câu có từ 是 là câu phán đoán, được dùng để chỉ người hay sự vật ngang bằng với/thuộc về cái gì. Để có dạng phủ định, ta thêm phó từ phủ định 不 vào trước 是.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "(不)是",
+        "Danh từ/Cụm danh từ"
+       ],
+       "rows": [
+        [
+         "李月",
+         "是",
+         "老师。"
+        ],
+        [
+         "我",
+         "是",
+         "美国人。"
+        ],
+        [
+         "我",
+         "不是",
+         "老师。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "用“吗”的疑问句",
+     "titleVi": "Câu hỏi có từ 吗",
+     "bodyVi": "吗 là trợ từ nghi vấn, được thêm vào cuối câu trần thuật để tạo câu hỏi.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "Động từ",
+        "Danh từ/Cụm danh từ",
+        "吗？"
+       ],
+       "rows": [
+        [
+         "你",
+         "是",
+         "美国人",
+         "吗？"
+        ],
+        [
+         "你",
+         "是",
+         "中国人",
+         "吗？"
+        ],
+        [
+         "你",
+         "是",
+         "老师",
+         "吗？"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "你叫什么名字？",
+     "pinyin": "Nǐ jiào shénme míngzi?"
+    },
+    {
+     "zh": "你是中国人吗？",
+     "pinyin": "Nǐ shì Zhōngguó rén ma?"
+    },
+    {
+     "zh": "你是美国人吗？",
+     "pinyin": "Nǐ shì Měiguó rén ma?"
+    },
+    {
+     "zh": "你是老师吗？",
+     "pinyin": "Nǐ shì lǎoshī ma?"
+    },
+    {
+     "zh": "你是学生吗？",
+     "pinyin": "Nǐ shì xuésheng ma?"
+    }
+   ],
+   "questionsKind": "personal",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 29,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh",
+     "bodyVi": "Sách không in đáp án — hãy tự điền dựa vào hình trong sách và bài khóa.",
+     "items": [
+      {
+       "zh": "他叫乔丹（Michael Jordan），他是___人。",
+       "pinyin": "Tā jiào Qiáodān, tā shì ___ rén.",
+       "vi": null
+      },
+      {
+       "zh": "他叫姚明，他是___人。",
+       "pinyin": "Tā jiào Yáo Míng, tā shì ___ rén.",
+       "vi": null
+      },
+      {
+       "zh": "我不是___，我是学生，我是___人。",
+       "pinyin": "Wǒ bú shì ___, wǒ shì xuésheng, wǒ shì ___ rén.",
+       "vi": null
+      },
+      {
+       "zh": "我是___，我不是学生，我是___人。",
+       "pinyin": "Wǒ shì ___, wǒ bú shì xuésheng, wǒ shì ___ rén.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 29,
+     "titleZh": "发音辨析：声母j、q、x和z、c、s",
+     "titleVi": "Sự khác biệt trong cách phát âm: thanh mẫu j, q, x và z, c, s",
+     "bodyVi": "j, q và x là âm mặt lưỡi. Khi phát âm j và q, mặt lưỡi phải tiếp xúc với ngạc (vòm miệng) cứng nhưng với j thì không có luồng hơi mạnh thoát ra còn với q thì có luồng hơi mạnh thoát ra. Khi phát âm x, mặt lưỡi nằm gần nhưng không tiếp xúc với ngạc cứng, nghĩa là giữa mặt lưỡi và ngạc cứng có khe hở.\nz, c và s là âm đầu lưỡi. Khi phát âm z và c, phần đầu lưỡi tiếp xúc với mặt trong của răng cửa hàm trên rồi lập tức mở ra tạo thành khe hở, nhưng với z thì không có luồng hơi mạnh thoát ra còn với c thì có luồng hơi rõ ràng thoát ra. Khi phát âm s, phần đầu lưỡi hoàn toàn không tiếp xúc với mặt trong của răng cửa hàm trên, giữa chúng có khe hở để luồng hơi thoát ra.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nghe và đọc theo (j, q, x)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "xiūxi",
+         "jījí",
+         "jīqì",
+         "xiǎoqū"
+        ],
+        [
+         "xīngqī",
+         "xiāngjiāo",
+         "xìngqù",
+         "jìxù"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Nghe và đọc theo (z, c, s)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "xǐ zǎo",
+         "dǎsǎo",
+         "sān cì",
+         "zìjǐ"
+        ],
+        [
+         "zuótiān",
+         "zǎoshang",
+         "cāochǎng",
+         "Hànzì"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 30,
+     "titleZh": "发音辨析：韵母i、u、ü",
+     "titleVi": "Sự khác biệt trong cách phát âm: vận mẫu i, u, ü",
+     "bodyVi": "Khi phát âm i và ü, môi có hình dạng khác nhau dù hai vận mẫu này có vị trí phát âm giống nhau. i được phát âm với môi dẹt (không tròn), còn với ü thì bạn phải làm tròn môi. Khi luyện phát âm, bạn có thể phát âm i trước và giữ nguyên vị trí phát âm, sau đó làm tròn môi để phát âm ü.\nu và ü đều là âm tròn môi, nhưng khi phát âm ü, lưỡi được đặt ở phía trước, đầu lưỡi áp chặt vào mặt trong của răng dưới; còn khi phát âm u, lưỡi được đặt ở phía sau, đầu lưỡi không tiếp xúc với mặt trong của răng dưới (để phát âm đúng, bạn phải cố thụt lưỡi về phía sau).",
+     "items": [],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 31,
+     "titleZh": "“不”的变调",
+     "titleVi": "Sự biến đổi thanh điệu của 不",
+     "bodyVi": "不 không thay đổi thanh điệu khi đứng trước âm tiết mang thanh 1, 2 hay 3. Khi đứng trước âm tiết mang thanh 4, 不 chuyển sang mang thanh 2.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Trước thanh 1, 2, 3 (giữ thanh 4)",
+        "Nghĩa"
+       ],
+       "rows": [
+        [
+         "bù chī",
+         "không ăn"
+        ],
+        [
+         "bù xíng",
+         "không được"
+        ],
+        [
+         "bù hǎo",
+         "không tốt"
+        ],
+        [
+         "bù hē",
+         "không uống"
+        ],
+        [
+         "bù néng",
+         "không thể"
+        ],
+        [
+         "bù xiǎng",
+         "không muốn"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Trước thanh 4 (đọc thanh 2)",
+        "Nghĩa"
+       ],
+       "rows": [
+        [
+         "bú huì",
+         "không thể"
+        ],
+        [
+         "bú shì",
+         "không phải"
+        ],
+        [
+         "bú kàn",
+         "không xem"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 31,
+     "titleZh": "拼音规则（2）：单韵母ü和ü开头的韵母跟j、q、x相拼的规则",
+     "titleVi": "Các quy tắc ghép âm (2): vận mẫu đơn ü và các vận mẫu bắt đầu bằng ü với j, q, x",
+     "bodyVi": "Khi ü và vận mẫu bắt đầu bằng ü được ghép với thanh mẫu j, q, x thì hai dấu chấm phía trên của ü được lược bỏ (ju, qu, xu); khi được ghép với thanh mẫu l, n thì hai dấu chấm đó được giữ nguyên (lü, nü).",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "ü",
+        "üe",
+        "üan",
+        "ün"
+       ],
+       "rows": [
+        [
+         "ju",
+         "jue",
+         "juan",
+         "jun"
+        ],
+        [
+         "qu",
+         "que",
+         "quan",
+         "qun"
+        ],
+        [
+         "xu",
+         "xue",
+         "xuan",
+         "xun"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 32,
+     "titleZh": "汉字的笔画（3）：㇆、㇃",
+     "titleVi": "Các nét của chữ Hán (3)",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nét",
+        "Tên nét",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "㇆",
+         "横折钩 héngzhégōu — ngang gập móc",
+         "门 mén (cửa), 月 yuè (mặt trăng)"
+        ],
+        [
+         "㇃",
+         "卧钩 wògōu — nằm móc",
+         "心 xīn (trái tim), 您 nín ((lịch sự) ông, bà)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 32,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "月",
+       "pinyin": "yuè",
+       "vi": "月 chỉ mặt trăng."
+      },
+      {
+       "zh": "心",
+       "pinyin": "xīn",
+       "vi": "心 chỉ trái tim."
+      },
+      {
+       "zh": "中",
+       "pinyin": "zhōng",
+       "vi": "中 có nghĩa gốc là lá cờ tung bay, ngày nay được dùng để chỉ vị trí, có nghĩa là ở giữa."
+      },
+      {
+       "zh": "人",
+       "pinyin": "rén",
+       "vi": "人 chỉ người đang đứng thẳng."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 33,
+     "titleZh": "汉字的笔顺（1）：先横后竖，先撇后捺",
+     "titleVi": "Thứ tự nét viết trong chữ Hán (1): ngang trước sổ sau, phẩy trước mác sau",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Thứ tự nét viết",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "先横后竖 — ngang trước sổ sau",
+         "十 shí (mười), 工 gōng (công việc)"
+        ],
+        [
+         "先撇后捺 — phẩy trước mác sau",
+         "八 bā (tám), 人 rén (người)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 33,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp: tự giới thiệu về bản thân",
+     "items": [
+      {
+       "zh": "A：我叫李月，我是中国人，我是老师。",
+       "pinyin": "Wǒ jiào Lǐ Yuè, wǒ shì Zhōngguó rén, wǒ shì lǎoshī.",
+       "vi": null
+      },
+      {
+       "zh": "B：我叫大卫（David），我是美国人，我是学生。",
+       "pinyin": "Wǒ jiào Dàwèi, wǒ shì Měiguó rén, wǒ shì xuésheng.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 33,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi tên và quốc tịch của nhau bằng tiếng Trung Quốc, sau đó cử một đại diện trình bày các thông tin này.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Họ tên",
+        "Quốc tịch"
+       ],
+       "rows": [
+        [
+         "李月 Lǐ Yuè",
+         "中国 Zhōngguó"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 4,
+   "titleZh": "她是我的汉语老师。",
+   "titlePinyin": "Tā shì wǒ de Hànyǔ lǎoshī.",
+   "titleVi": "Cô ấy là cô giáo dạy tôi tiếng Trung Quốc.",
+   "bookPage": 34,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在教室",
+     "sceneVi": "Trong lớp học",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "她是谁？",
+       "pinyin": "Tā shì shéi?",
+       "vi": "Cô ấy là ai vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "她是我的汉语老师，她叫李月。",
+       "pinyin": "Tā shì wǒ de Hànyǔ lǎoshī, tā jiào Lǐ Yuè.",
+       "vi": "Đó là cô giáo dạy tôi tiếng Trung Quốc, cô tên là Lý Nguyệt."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "她",
+       "pinyin": "tā",
+       "pos": "đt.",
+       "vi": "cô ấy, bà ấy...",
+       "supplementary": false
+      },
+      {
+       "hanzi": "谁",
+       "pinyin": "shéi",
+       "pos": "đt.",
+       "vi": "ai",
+       "supplementary": false
+      },
+      {
+       "hanzi": "的",
+       "pinyin": "de",
+       "pos": "trợ.",
+       "vi": "được dùng sau định ngữ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "汉语",
+       "pinyin": "Hànyǔ",
+       "pos": "dt.",
+       "vi": "tiếng Trung Quốc",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在图书馆",
+     "sceneVi": "Ở thư viện",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你是哪国人？",
+       "pinyin": "Nǐ shì nǎ guó rén?",
+       "vi": "Anh là người nước nào vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我是美国人。你呢？",
+       "pinyin": "Wǒ shì Měiguó rén. Nǐ ne?",
+       "vi": "Tôi là người Mỹ, còn cô?"
+      },
+      {
+       "speaker": "A",
+       "zh": "我是中国人。",
+       "pinyin": "Wǒ shì Zhōngguó rén.",
+       "vi": "Tôi là người Trung Quốc."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "哪",
+       "pinyin": "nǎ",
+       "pos": "đt.",
+       "vi": "nào",
+       "supplementary": false
+      },
+      {
+       "hanzi": "国",
+       "pinyin": "guó",
+       "pos": "dt.",
+       "vi": "quốc gia, đất nước",
+       "supplementary": false
+      },
+      {
+       "hanzi": "呢",
+       "pinyin": "ne",
+       "pos": "trợ.",
+       "vi": "được dùng ở cuối câu hỏi",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "看照片",
+     "sceneVi": "Xem ảnh",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "他是谁？",
+       "pinyin": "Tā shì shéi?",
+       "vi": "Anh ấy là ai thế?"
+      },
+      {
+       "speaker": "B",
+       "zh": "他是我同学。",
+       "pinyin": "Tā shì wǒ tóngxué.",
+       "vi": "Đó là bạn cùng lớp của tôi."
+      },
+      {
+       "speaker": "A",
+       "zh": "她呢？她是你同学吗？",
+       "pinyin": "Tā ne? Tā shì nǐ tóngxué ma?",
+       "vi": "Còn cô ấy? Cô ấy cũng là bạn cùng lớp của cô à?"
+      },
+      {
+       "speaker": "B",
+       "zh": "她不是我同学，她是我朋友。",
+       "pinyin": "Tā bú shì wǒ tóngxué, tā shì wǒ péngyou.",
+       "vi": "Không phải, cô ấy là bạn tôi."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "他",
+       "pinyin": "tā",
+       "pos": "đt.",
+       "vi": "anh ấy, ông ấy...",
+       "supplementary": false
+      },
+      {
+       "hanzi": "同学",
+       "pinyin": "tóngxué",
+       "pos": "dt.",
+       "vi": "bạn cùng lớp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "朋友",
+       "pinyin": "péngyou",
+       "pos": "dt.",
+       "vi": "bạn",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "疑问代词“谁”、“哪”",
+     "titleVi": "Đại từ nghi vấn 谁 và 哪",
+     "bodyVi": "Đại từ nghi vấn 谁 được dùng trong câu hỏi để yêu cầu cho biết thông tin về người nào đó. Đại từ nghi vấn 哪 được dùng trong câu hỏi theo cấu trúc: 哪 + lượng từ/danh từ + danh từ.",
+     "examples": [
+      {
+       "zh": "哪本书？"
+      },
+      {
+       "zh": "哪个人？"
+      },
+      {
+       "zh": "你是哪国人？"
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "Động từ",
+        "Tân ngữ"
+       ],
+       "rows": [
+        [
+         "谁",
+         "是",
+         "李月？"
+        ],
+        [
+         "她",
+         "是",
+         "谁？"
+        ],
+        [
+         "他",
+         "是",
+         "谁？"
+        ]
+       ]
+      }
+     ],
+     "glossary": [
+      {
+       "hanzi": "本",
+       "pinyin": "běn",
+       "vi": "lượng từ dùng cho sách"
+      },
+      {
+       "hanzi": "书",
+       "pinyin": "shū",
+       "vi": "sách"
+      },
+      {
+       "hanzi": "个",
+       "pinyin": "gè",
+       "vi": "lượng từ chung"
+      }
+     ]
+    },
+    {
+     "titleZh": "结构助词“的”",
+     "titleVi": "Trợ từ kết cấu 的",
+     "bodyVi": "Cấu trúc “danh từ/đại từ + 的 + danh từ” được dùng để chỉ quan hệ sở hữu. Khi danh từ đứng sau 的 là danh từ chỉ người hay chỉ cách xưng hô với người thân thì 的 có thể được lược bỏ.",
+     "examples": [
+      {
+       "zh": "李月是我的老师。"
+      },
+      {
+       "zh": "这是我的书。"
+      },
+      {
+       "zh": "她不是我同学，她是我朋友。"
+      }
+     ],
+     "tables": [],
+     "glossary": [
+      {
+       "hanzi": "这",
+       "pinyin": "zhè",
+       "vi": "đây"
+      },
+      {
+       "hanzi": "书",
+       "pinyin": "shū",
+       "vi": "sách"
+      }
+     ]
+    },
+    {
+     "titleZh": "疑问助词“呢”(1)",
+     "titleVi": "Trợ từ nghi vấn 呢 (1)",
+     "bodyVi": "Trợ từ nghi vấn 呢 được dùng sau danh từ hay đại từ để đặt câu hỏi nhằm yêu cầu cho biết thông tin về một đối tượng – thông tin này đã được đề cập trong câu trước đó. Mẫu câu thường gặp là: “A……。B 呢？” (A… B thì sao?).",
+     "examples": [
+      {
+       "zh": "我不是老师，我是学生。你呢？"
+      },
+      {
+       "zh": "她叫李月。他呢？"
+      },
+      {
+       "zh": "我是美国人。你呢？"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "你是哪国人？",
+     "pinyin": "Nǐ shì nǎ guó rén?"
+    },
+    {
+     "zh": "你叫什么名字？",
+     "pinyin": "Nǐ jiào shénme míngzi?"
+    },
+    {
+     "zh": "你的汉语老师是哪国人？",
+     "pinyin": "Nǐ de Hànyǔ lǎoshī shì nǎ guó rén?"
+    },
+    {
+     "zh": "你的汉语老师叫什么名字？",
+     "pinyin": "Nǐ de Hànyǔ lǎoshī jiào shénme míngzi?"
+    },
+    {
+     "zh": "你的中国朋友是谁？",
+     "pinyin": "Nǐ de Zhōngguó péngyou shì shéi?"
+    }
+   ],
+   "questionsKind": "personal",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 37,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh",
+     "bodyVi": "Sách không in đáp án — hãy tự điền dựa vào hình trong sách và bài khóa.",
+     "items": [
+      {
+       "zh": "他是乔布斯（Steve Jobs），他是___人。",
+       "pinyin": "Tā shì Qiáobùsī, tā shì ___ rén.",
+       "vi": null
+      },
+      {
+       "zh": "她是李娜（Li Na），她是___人。",
+       "pinyin": "Tā shì Lǐ Nà, tā shì ___ rén.",
+       "vi": null
+      },
+      {
+       "zh": "她叫玛丽（Mary），她不是我___，她是我___。",
+       "pinyin": "Tā jiào Mǎlì, tā bú shì wǒ ___, tā shì wǒ ___.",
+       "vi": null
+      },
+      {
+       "zh": "他叫大卫（David），他是我们的___。",
+       "pinyin": "Tā jiào Dàwèi, tā shì wǒmen de ___.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 37,
+     "titleZh": "发音辨析：声母zh、ch、sh、r",
+     "titleVi": "Sự khác biệt trong cách phát âm: thanh mẫu zh, ch, sh, r",
+     "bodyVi": "zh, ch, sh, r là các âm uốn lưỡi, được phát âm với sự phối hợp giữa đầu lưỡi (được uốn cong) và phần trước của ngạc cứng. Khi phát âm zh và ch, đầu lưỡi tiếp xúc với ngạc cứng trước rồi mở ra khe hở, nhưng với zh thì không có luồng hơi mạnh thoát ra còn với ch thì luồng hơi được đẩy ra rất mạnh. Khi phát âm sh, đầu lưỡi không tiếp xúc với ngạc cứng, giữa chúng có khe hở. Khác với sh, khi phát âm r, dây thanh sẽ rung lên.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nghe và đọc theo (zh, ch, sh, r)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "zhīshi",
+         "chúshī",
+         "shēngrì",
+         "shàng chē"
+        ],
+        [
+         "rènshi",
+         "chángshí",
+         "shìshí",
+         "chāorén"
+        ],
+        [
+         "ránshāo",
+         "rènao",
+         "chū chāi",
+         "Chángchéng"
+        ],
+        [
+         "shǒushù",
+         "shāngchǎng",
+         "chāoshì",
+         "chōng zhí"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 38,
+     "titleZh": "发音辨析：前鼻音韵母n和后鼻音韵母ng",
+     "titleVi": "Sự khác biệt trong cách phát âm: vận mẫu âm mũi trước n và vận mẫu âm mũi sau ng",
+     "bodyVi": "Khi phát âm n [n], đầu lưỡi áp vào lợi trên; khi phát âm ng [ŋ], phần sau của lưỡi cong vồng lên, lưỡi được uốn cong và thụt về sau, áp chặt vào ngạc mềm. Khi phát âm n [n], răng trên và răng dưới đối nhau, miệng mở hẹp; khi phát âm ng [ŋ], miệng mở rộng hơn.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Âm mũi trước",
+        "Âm mũi sau"
+       ],
+       "rows": [
+        [
+         "an",
+         "ang"
+        ],
+        [
+         "ian",
+         "iang"
+        ],
+        [
+         "uan",
+         "uang"
+        ],
+        [
+         "en",
+         "eng"
+        ],
+        [
+         "in",
+         "ing"
+        ],
+        [
+         "uen",
+         "ueng"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 39,
+     "titleZh": "“一”的变调",
+     "titleVi": "Sự biến đổi thanh điệu của 一 (yī)",
+     "bodyVi": "Khi đứng trước âm tiết mang thanh 1, 2 và 3, 一 chuyển thành thanh 4. Khi đứng trước âm tiết mang thanh 4, 一 chuyển thành thanh 2. Khi được dùng riêng, chỉ con số thì 一 không thay đổi thanh điệu.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Trước thanh 1, 2, 3 (đọc thanh 4)",
+        "Nghĩa"
+       ],
+       "rows": [
+        [
+         "yì zhāng",
+         "một tờ"
+        ],
+        [
+         "yì tiáo",
+         "một sợi"
+        ],
+        [
+         "yì zhǒng",
+         "một loại"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Trước thanh 4 (đọc thanh 2)",
+        "Nghĩa"
+       ],
+       "rows": [
+        [
+         "yídìng",
+         "chắc chắn"
+        ],
+        [
+         "yí kuài",
+         "một miếng"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Dùng riêng / chỉ số (giữ thanh 1)",
+        "Nghĩa"
+       ],
+       "rows": [
+        [
+         "dì yī",
+         "thứ nhất"
+        ],
+        [
+         "yī èr sān",
+         "một, hai, ba"
+        ],
+        [
+         "xīngqī yī",
+         "thứ hai"
+        ],
+        [
+         "shíyī",
+         "mười một"
+        ],
+        [
+         "bǎifēnzhī yī",
+         "một phần trăm"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 39,
+     "titleZh": "拼音规则（3）：y、w的用法",
+     "titleVi": "Các quy tắc ghép âm (3): cách dùng y và w",
+     "bodyVi": "Nếu âm bắt đầu bằng i, u hoặc ü (không có thanh mẫu) thì khi viết phiên âm, ta phải sử dụng y hoặc w.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "Vận mẫu",
+        "Cách viết"
+       ],
+       "rows": [
+        [
+         "Bắt đầu bằng i",
+         "i, in, ing",
+         "yi, yin, ying"
+        ],
+        [
+         "Bắt đầu bằng i",
+         "ia, ie, iao, ian, iang, iong",
+         "ya, ye, yao, yan, yang, yong"
+        ],
+        [
+         "Bắt đầu bằng i",
+         "iu",
+         "you"
+        ],
+        [
+         "Bắt đầu bằng u",
+         "u",
+         "wu"
+        ],
+        [
+         "Bắt đầu bằng u",
+         "ua, uo, uai, uan, uang, ueng",
+         "wa, wo, wai, wan, wang, weng"
+        ],
+        [
+         "Bắt đầu bằng u",
+         "ui, un",
+         "wei, wen"
+        ],
+        [
+         "Bắt đầu bằng ü",
+         "ü, üe, üan, ün",
+         "yu, yue, yuan, yun"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Nghe và đọc theo (y, w)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "yóu yǒng",
+         "yǒuyì",
+         "yīnyuè",
+         "yuányīn"
+        ],
+        [
+         "qīngwā",
+         "yǐngxīng",
+         "yīngxióng",
+         "wēixiǎn"
+        ],
+        [
+         "guó wài",
+         "yīntiān",
+         "yǔyán",
+         "wǎngwǎng"
+        ],
+        [
+         "wǎnyàn",
+         "yéye",
+         "yíngyǎng",
+         "wǒmen"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 40,
+     "titleZh": "汉字的笔画（4）：㇄、㇈",
+     "titleVi": "Các nét của chữ Hán (4)",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nét",
+        "Tên nét",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "㇄",
+         "竖弯钩 shùwāngōu — sổ cong móc",
+         "七 qī (bảy), 儿 ér (con trai)"
+        ],
+        [
+         "㇈",
+         "横折弯钩 héngzhéwāngōu — ngang gập cong móc",
+         "九 jiǔ (chín), 几 jǐ (mấy)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 40,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "七",
+       "pinyin": "qī",
+       "vi": "số 7"
+      },
+      {
+       "zh": "儿",
+       "pinyin": "ér",
+       "vi": "儿 có nghĩa gốc là trẻ con, hiện nay thường được dùng để chỉ con trai."
+      },
+      {
+       "zh": "几",
+       "pinyin": "jǐ",
+       "vi": "几 có nghĩa gốc là cái bàn nhỏ và thấp."
+      },
+      {
+       "zh": "九",
+       "pinyin": "jiǔ",
+       "vi": "số 9"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 41,
+     "titleZh": "汉字的笔顺（2）：从上到下，从左到右",
+     "titleVi": "Thứ tự nét viết trong chữ Hán (2): từ trên xuống dưới, từ trái sang phải",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Thứ tự nét viết",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "从上到下 — từ trên xuống dưới",
+         "二 èr (hai), 三 sān (ba)"
+        ],
+        [
+         "从左到右 — từ trái sang phải",
+         "几 jǐ (mấy), 八 bā (tám)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 41,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp: hỏi và trả lời dựa theo các hình",
+     "items": [
+      {
+       "zh": "A：他/她是谁？",
+       "pinyin": "Tā/Tā shì shéi?",
+       "vi": null
+      },
+      {
+       "zh": "B：他/她是……",
+       "pinyin": "Tā/Tā shì……",
+       "vi": null
+      },
+      {
+       "zh": "A：他/她是哪国人？",
+       "pinyin": "Tā/Tā shì nǎ guó rén?",
+       "vi": null
+      },
+      {
+       "zh": "B：他/她是……",
+       "pinyin": "Tā/Tā shì……",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 41,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người. Mỗi người chuẩn bị một tấm ảnh của mình chụp chung với bạn bè/các bạn cùng lớp và giới thiệu với các thành viên trong nhóm về những người bạn có trong hình.",
+     "items": [
+      {
+       "zh": "他/她是我同学/朋友，他/她叫……，他/她是……",
+       "pinyin": "Tā/Tā shì wǒ tóngxué/péngyou, tā/tā jiào……, tā/tā shì……",
+       "vi": null
+      }
+     ],
+     "tables": []
+    }
+   ]
+  },
+  {
+   "lesson": 5,
+   "titleZh": "她女儿今年二十岁。",
+   "titlePinyin": "Tā nǚ'ér jīnnián èrshí suì.",
+   "titleVi": "Con gái của cô ấy năm nay 20 tuổi.",
+   "bookPage": 42,
+   "missing": "Bản scan thiếu tr. 44–45 (phần Chú thích của bài 5).",
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在学校",
+     "sceneVi": "Ở trường",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你家有几口人？",
+       "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "vi": "Nhà anh có mấy người vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我家有三口人。",
+       "pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+       "vi": "Nhà tôi có ba người."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "家",
+       "pinyin": "jiā",
+       "pos": "dt.",
+       "vi": "nhà",
+       "supplementary": false
+      },
+      {
+       "hanzi": "有",
+       "pinyin": "yǒu",
+       "pos": "đgt.",
+       "vi": "có",
+       "supplementary": false
+      },
+      {
+       "hanzi": "口",
+       "pinyin": "kǒu",
+       "pos": "lượng.",
+       "vi": "lượng từ, dùng cho người",
+       "supplementary": true
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在办公室",
+     "sceneVi": "Trong văn phòng",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你女儿几岁了？",
+       "pinyin": "Nǐ nǚ'ér jǐ suì le?",
+       "vi": "Con gái của cô mấy tuổi rồi?"
+      },
+      {
+       "speaker": "B",
+       "zh": "她今年四岁了。",
+       "pinyin": "Tā jīnnián sì suì le.",
+       "vi": "Năm nay cháu được bốn tuổi rồi."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "女儿",
+       "pinyin": "nǚ'ér",
+       "pos": "dt.",
+       "vi": "con gái",
+       "supplementary": false
+      },
+      {
+       "hanzi": "几",
+       "pinyin": "jǐ",
+       "pos": "đt.",
+       "vi": "mấy",
+       "supplementary": false
+      },
+      {
+       "hanzi": "岁",
+       "pinyin": "suì",
+       "pos": "lượng.",
+       "vi": "tuổi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "了",
+       "pinyin": "le",
+       "pos": "trợ.",
+       "vi": "được dùng ở giữa hay cuối câu để chỉ sự thay đổi hoặc tình huống mới",
+       "supplementary": false
+      },
+      {
+       "hanzi": "今年",
+       "pinyin": "jīnnián",
+       "pos": "dt.",
+       "vi": "năm nay",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在办公室",
+     "sceneVi": "Trong văn phòng",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "李老师多大了？",
+       "pinyin": "Lǐ lǎoshī duō dà le?",
+       "vi": "Cô Lý bao nhiêu tuổi rồi?"
+      },
+      {
+       "speaker": "B",
+       "zh": "她今年50岁了。",
+       "pinyin": "Tā jīnnián wǔshí suì le.",
+       "vi": "Năm nay cô ấy 50 tuổi rồi."
+      },
+      {
+       "speaker": "A",
+       "zh": "她女儿呢？",
+       "pinyin": "Tā nǚ'ér ne?",
+       "vi": "Còn con gái cô ấy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "她女儿今年20岁。",
+       "pinyin": "Tā nǚ'ér jīnnián èrshí suì.",
+       "vi": "Con gái cô ấy năm nay 20 tuổi."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "多",
+       "pinyin": "duō",
+       "pos": "phó.",
+       "vi": "chỉ mức độ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "大",
+       "pinyin": "dà",
+       "pos": "tt.",
+       "vi": "lớn",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [],
+   "readingList": [],
+   "questions": [],
+   "sections": [
+    {
+     "kind": "phonetics",
+     "page": 46,
+     "titleZh": "儿化的发音",
+     "titleVi": "Cách phát âm âm cuốn lưỡi",
+     "bodyVi": "Trong tiếng Trung Quốc, 儿 (ér) có thể kết hợp với âm tiết đứng trước tạo thành âm tiết có “âm cuốn lưỡi”. Về cách viết chữ, ta viết như sau: chữ + 儿. Khi viết cách ghép âm, ta thêm r vào sau phần ghép âm của chữ đó.",
+     "items": [
+      {
+       "zh": "小孩儿",
+       "pinyin": "xiǎoháir",
+       "vi": null
+      },
+      {
+       "zh": "小鸟儿",
+       "pinyin": "xiǎo niǎor",
+       "vi": null
+      },
+      {
+       "zh": "饭馆儿",
+       "pinyin": "fànguǎnr",
+       "vi": null
+      },
+      {
+       "zh": "香水儿",
+       "pinyin": "xiāngshuǐr",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 46,
+     "titleZh": "发音辨析：以i、u、ü开头的韵母",
+     "titleVi": "Sự khác biệt trong cách phát âm: vận mẫu bắt đầu bằng i, u, ü",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Không có i",
+        "Có i"
+       ],
+       "rows": [
+        [
+         "a",
+         "ia"
+        ],
+        [
+         "e",
+         "ie"
+        ],
+        [
+         "ao",
+         "iao"
+        ],
+        [
+         "ou",
+         "iou (iu)"
+        ],
+        [
+         "an",
+         "ian"
+        ],
+        [
+         "ang",
+         "iang"
+        ],
+        [
+         "ong",
+         "iong"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Không có u",
+        "Có u"
+       ],
+       "rows": [
+        [
+         "a",
+         "ua"
+        ],
+        [
+         "ai",
+         "uai"
+        ],
+        [
+         "ei",
+         "uei (ui)"
+        ],
+        [
+         "an",
+         "uan"
+        ],
+        [
+         "en",
+         "uen (un)"
+        ],
+        [
+         "ang",
+         "uang"
+        ],
+        [
+         "eng",
+         "ueng"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Không có ü",
+        "Có ü"
+       ],
+       "rows": [
+        [
+         "e",
+         "üe"
+        ],
+        [
+         "an",
+         "üan"
+        ],
+        [
+         "en",
+         "ün"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 47,
+     "titleZh": "声母送气音和不送气音发音的区别",
+     "titleVi": "Sự khác biệt giữa thanh mẫu bật hơi và thanh mẫu không bật hơi",
+     "bodyVi": "Thanh mẫu bật hơi và thanh mẫu không bật hơi phát âm khác nhau: b–p, d–t, g–k, j–q, z–c và zh–ch. Trong các nhóm thanh mẫu này, âm đứng trước là âm không bật hơi, âm đứng sau là âm bật hơi.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Không bật hơi — bật hơi",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "b — p",
+         "d — t",
+         "g — k",
+         ""
+        ],
+        [
+         "j — q",
+         "z — c",
+         "zh — ch",
+         ""
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Nghe và đọc theo",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "bàng — pàng",
+         "dù — tù",
+         "gǒu — kǒu"
+        ],
+        [
+         "jī — qī",
+         "zì — cì",
+         "zhuō — chē"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 47,
+     "titleZh": "拼音规则（4）：隔音符号",
+     "titleVi": "Các quy tắc ghép âm (4): dấu cách âm",
+     "bodyVi": "Khi âm tiết bắt đầu bằng a, o hay e theo sau âm tiết khác, ta phải dùng dấu cách âm (’) để tách các âm tiết nhằm tránh lẫn lộn về ranh giới giữa các âm tiết, ví dụ pí’ǎo (皮袄, áo khoác da).",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Không có dấu cách âm",
+        "Có dấu cách âm"
+       ],
+       "rows": [
+        [
+         "piāo (nổi)",
+         "pí’ǎo (áo khoác da)"
+        ],
+        [
+         "xiān (trước)",
+         "Xī’ān (thành phố Tây An)"
+        ],
+        [
+         "jiē (nhận)",
+         "jì’è (đói)"
+        ],
+        [
+         "jiāng (sẽ)",
+         "jī’áng (sôi sục, hào hùng)"
+        ],
+        [
+         "fānàn (mở cuộc tiến công)",
+         "fān’àn (lật lại bản án)"
+        ],
+        [
+         "fǎngǎn (phản cảm)",
+         "fāng’àn (phương án)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 48,
+     "titleZh": "汉字的笔画（5）：㇇、㇛",
+     "titleVi": "Các nét của chữ Hán (5)",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nét",
+        "Tên nét",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "㇇",
+         "横撇 héngpiě — ngang phẩy",
+         "水 shuǐ (nước), 又 yòu (lại)"
+        ],
+        [
+         "㇛",
+         "撇点 piědiǎn — phẩy chấm",
+         "女 nǚ (phụ nữ), 好 hǎo (tốt)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 48,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "水",
+       "pinyin": "shuǐ",
+       "vi": "水 có hình dạng giống khe suối, biểu thị dòng nước chảy."
+      },
+      {
+       "zh": "女",
+       "pinyin": "nǚ",
+       "vi": "女 có hình dạng giống một người phụ nữ đang quỳ trên mặt đất, mang nghĩa là phụ nữ."
+      },
+      {
+       "zh": "了",
+       "pinyin": "le",
+       "vi": "了 có hình dạng như chữ viết ngược của chữ chỉ bào thai còn nằm trong bụng mẹ (đầu hướng xuống); chữ 了 biểu thị đầu trẻ sơ sinh hướng lên, ngầm chỉ đứa trẻ đã chào đời. Ngày nay, chữ này trở thành hư từ."
+      },
+      {
+       "zh": "大",
+       "pinyin": "dà",
+       "vi": "大 có nghĩa gốc là một người đội trời đạp đất trong tư thế dang hai tay và hai chân ra, hiện nay 大 có nghĩa là to lớn, trái nghĩa với 小 (nhỏ)."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 49,
+     "titleZh": "汉字的笔顺（3）：先外后内，先中间后两边",
+     "titleVi": "Thứ tự nét viết trong chữ Hán (3): ngoài trước trong sau, ở giữa trước hai bên sau",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Thứ tự nét viết",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "先外后内 — ngoài trước trong sau",
+         "四 sì (bốn), 国 guó (quốc gia)"
+        ],
+        [
+         "先中间后两边 — ở giữa trước hai bên sau",
+         "小 xiǎo (nhỏ), 水 shuǐ (nước)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 50,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp: đặt câu hỏi và dùng thông tin về bản thân để trả lời",
+     "bodyVi": "Từ vựng bổ sung: ông nội, bà nội, cha, mẹ, anh, chị, em trai, em gái.",
+     "items": [
+      {
+       "zh": "爷爷",
+       "pinyin": "yéye",
+       "vi": "ông nội"
+      },
+      {
+       "zh": "奶奶",
+       "pinyin": "nǎinai",
+       "vi": "bà nội"
+      },
+      {
+       "zh": "爸爸",
+       "pinyin": "bàba",
+       "vi": "cha"
+      },
+      {
+       "zh": "妈妈",
+       "pinyin": "māma",
+       "vi": "mẹ"
+      },
+      {
+       "zh": "哥哥",
+       "pinyin": "gēge",
+       "vi": "anh"
+      },
+      {
+       "zh": "姐姐",
+       "pinyin": "jiějie",
+       "vi": "chị"
+      },
+      {
+       "zh": "弟弟",
+       "pinyin": "dìdi",
+       "vi": "em trai"
+      },
+      {
+       "zh": "妹妹",
+       "pinyin": "mèimei",
+       "vi": "em gái"
+      },
+      {
+       "zh": "A：你家有几口人？",
+       "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "vi": null
+      },
+      {
+       "zh": "B：我家有……",
+       "pinyin": "Wǒ jiā yǒu……",
+       "vi": null
+      },
+      {
+       "zh": "A：你/你爸爸/你妈妈……今年多大了？",
+       "pinyin": "Nǐ/Nǐ bàba/Nǐ māma……jīnnián duō dà le?",
+       "vi": null
+      },
+      {
+       "zh": "B：我/我爸爸/我妈妈……今年……",
+       "pinyin": "Wǒ/Wǒ bàba/Wǒ māma……jīnnián……",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 50,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người. Mỗi người chuẩn bị một tấm ảnh chụp cả gia đình mình và giới thiệu với nhóm về các thành viên trong gia đình.",
+     "items": [
+      {
+       "zh": "我家有……人。",
+       "pinyin": "Wǒ jiā yǒu……rén.",
+       "vi": null
+      },
+      {
+       "zh": "这是我……，这是我……，这是我……",
+       "pinyin": "Zhè shì wǒ……, zhè shì wǒ……, zhè shì wǒ……",
+       "vi": null
+      },
+      {
+       "zh": "……叫……，他/她是……，他/她今年……了。",
+       "pinyin": "……jiào……, tā/tā shì……, tā/tā jīnnián……le.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 51,
+     "titleZh": "中国人对年龄的询问方法",
+     "titleVi": "Cách hỏi tuổi của người Trung Quốc",
+     "bodyVi": "Trong văn hóa truyền thống của người Trung Quốc, tuổi tác không được xem là vấn đề riêng tư của cá nhân và thường được đề cập đến trong giao tiếp. Khi hỏi tuổi, tùy theo đối tượng mà người ta sử dụng những cách diễn đạt khác nhau. Đối với trẻ em dưới 10 tuổi, người ta thường dùng cấu trúc: 你今年几岁了？ Đối với người trẻ tuổi hay người xấp xỉ tuổi mình, người ta thường sử dụng cách diễn đạt: 你今年多大了？ Đối với người lớn tuổi, để thể hiện sự kính trọng, người ta dùng câu sau: 您今年多大年纪了？",
+     "bodyZh": "在中国传统文化中，年龄并不被认为是一种个人隐私，在社交中是人们常常涉及的问题。但询问不同的人的年龄，表达方式也不尽相同。对于10岁以下的孩子，一般用“你今年几岁了？”来提问；对青年人或者和自己年纪相仿的人，一般可以问“你今年多大了？”；出于对长者的尊敬，询问年长的人的年龄则一定要用“您今年多大年纪了？”",
+     "items": [],
+     "tables": []
+    }
+   ]
+  },
+  {
+   "lesson": 6,
+   "titleZh": "我会说汉语。",
+   "titlePinyin": "Wǒ huì shuō Hànyǔ.",
+   "titleVi": "Tôi biết nói tiếng Trung Quốc.",
+   "bookPage": 52,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在学校",
+     "sceneVi": "Ở trường",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你会说汉语吗？",
+       "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+       "vi": "Em có biết nói tiếng Trung Quốc không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我会说汉语。",
+       "pinyin": "Wǒ huì shuō Hànyǔ.",
+       "vi": "Em có biết."
+      },
+      {
+       "speaker": "A",
+       "zh": "你妈妈会说汉语吗？",
+       "pinyin": "Nǐ māma huì shuō Hànyǔ ma?",
+       "vi": "Mẹ em biết nói tiếng Trung Quốc không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "她不会说。",
+       "pinyin": "Tā bú huì shuō.",
+       "vi": "Mẹ em thì không."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "会",
+       "pinyin": "huì",
+       "pos": "đtnn.",
+       "vi": "biết",
+       "supplementary": false
+      },
+      {
+       "hanzi": "说",
+       "pinyin": "shuō",
+       "pos": "đgt.",
+       "vi": "nói",
+       "supplementary": false
+      },
+      {
+       "hanzi": "妈妈",
+       "pinyin": "māma",
+       "pos": "dt.",
+       "vi": "mẹ",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在厨房",
+     "sceneVi": "Trong nhà bếp",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "中国菜好吃吗？",
+       "pinyin": "Zhōngguó cài hǎochī ma?",
+       "vi": "Món ăn Trung Quốc có ngon không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "中国菜很好吃。",
+       "pinyin": "Zhōngguó cài hěn hǎochī.",
+       "vi": "Rất ngon."
+      },
+      {
+       "speaker": "A",
+       "zh": "你会做中国菜吗？",
+       "pinyin": "Nǐ huì zuò Zhōngguó cài ma?",
+       "vi": "Anh có biết nấu món Trung Quốc không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我不会做。",
+       "pinyin": "Wǒ bú huì zuò.",
+       "vi": "Tôi không biết."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "菜",
+       "pinyin": "cài",
+       "pos": "dt.",
+       "vi": "món ăn, thức ăn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "很",
+       "pinyin": "hěn",
+       "pos": "phó.",
+       "vi": "rất",
+       "supplementary": false
+      },
+      {
+       "hanzi": "好吃",
+       "pinyin": "hǎochī",
+       "pos": "tt.",
+       "vi": "ngon",
+       "supplementary": true
+      },
+      {
+       "hanzi": "做",
+       "pinyin": "zuò",
+       "pos": "đgt.",
+       "vi": "làm, nấu",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在图书馆",
+     "sceneVi": "Ở thư viện",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你会写汉字吗？",
+       "pinyin": "Nǐ huì xiě Hànzì ma?",
+       "vi": "Anh có biết viết chữ Hán không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我会写。",
+       "pinyin": "Wǒ huì xiě.",
+       "vi": "Tôi có biết."
+      },
+      {
+       "speaker": "A",
+       "zh": "这个字怎么写？",
+       "pinyin": "Zhège zì zěnme xiě?",
+       "vi": "Vậy chữ này anh viết thế nào?"
+      },
+      {
+       "speaker": "B",
+       "zh": "对不起，这个字我会读，不会写。",
+       "pinyin": "Duìbuqǐ, zhège zì wǒ huì dú, bú huì xiě.",
+       "vi": "Xin lỗi, chữ này tôi biết đọc chứ không biết viết."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "写",
+       "pinyin": "xiě",
+       "pos": "đgt.",
+       "vi": "viết",
+       "supplementary": false
+      },
+      {
+       "hanzi": "汉字",
+       "pinyin": "Hànzì",
+       "pos": "dt.",
+       "vi": "chữ Hán",
+       "supplementary": false
+      },
+      {
+       "hanzi": "字",
+       "pinyin": "zì",
+       "pos": "dt.",
+       "vi": "chữ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "怎么",
+       "pinyin": "zěnme",
+       "pos": "đt.",
+       "vi": "(chỉ tính chất, tình trạng, cách thức...) như thế nào",
+       "supplementary": false
+      },
+      {
+       "hanzi": "读",
+       "pinyin": "dú",
+       "pos": "đgt.",
+       "vi": "đọc",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "能愿动词“会”(1)",
+     "titleVi": "Động từ năng nguyện 会 (1)",
+     "bodyVi": "Động từ năng nguyện 会 được dùng trước động từ khác để diễn tả việc có được khả năng nào đó thông qua việc học. Dạng phủ định của nó là 不会.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "(不)会",
+        "Động từ"
+       ],
+       "rows": [
+        [
+         "我",
+         "会",
+         "写汉字。"
+        ],
+        [
+         "我",
+         "不会",
+         "做中国菜。"
+        ],
+        [
+         "你妈妈",
+         "会",
+         "说汉语吗？"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "形容词谓语句",
+     "titleVi": "Câu có vị ngữ là tính từ",
+     "bodyVi": "Tính từ được dùng để miêu tả tính chất, trạng thái của người hay sự vật, thường đi cùng phó từ chỉ mức độ 很 và được sử dụng trong câu theo cấu trúc: chủ ngữ + phó từ chỉ mức độ + tính từ. Dạng phủ định của câu này là: chủ ngữ + 不 + tính từ.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "Phó từ chỉ mức độ/不",
+        "Tính từ"
+       ],
+       "rows": [
+        [
+         "我",
+         "很",
+         "好。"
+        ],
+        [
+         "我妈妈的汉语",
+         "不",
+         "好。"
+        ],
+        [
+         "中国菜",
+         "很",
+         "好吃。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "疑问代词“怎么”(1)",
+     "titleVi": "Đại từ nghi vấn 怎么 (1)",
+     "bodyVi": "Đại từ nghi vấn 怎么 được dùng trước động từ để hỏi về cách thức thực hiện hành động.",
+     "examples": [
+      {
+       "zh": "这个汉字怎么读？"
+      },
+      {
+       "zh": "你的汉语名字怎么写？"
+      },
+      {
+       "zh": "这个字怎么写？"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "你会说汉语吗？",
+     "pinyin": "Nǐ huì shuō Hànyǔ ma?"
+    },
+    {
+     "zh": "你会写汉字吗？",
+     "pinyin": "Nǐ huì xiě Hànzì ma?"
+    },
+    {
+     "zh": "你会做中国菜吗？",
+     "pinyin": "Nǐ huì zuò Zhōngguó cài ma?"
+    },
+    {
+     "zh": "你有汉语名字吗？",
+     "pinyin": "Nǐ yǒu Hànyǔ míngzi ma?"
+    },
+    {
+     "zh": "你会写你的汉语名字吗？",
+     "pinyin": "Nǐ huì xiě nǐ de Hànyǔ míngzi ma?"
+    }
+   ],
+   "questionsKind": "personal",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 55,
+     "titleZh": "看图，用本课新学的词语填空",
+     "titleVi": "Nhìn tranh, dùng từ mới của bài để điền vào chỗ trống",
+     "items": [
+      {
+       "zh": "我们都会___。",
+       "pinyin": "Wǒmen dōu huì ___.",
+       "vi": null
+      },
+      {
+       "zh": "中国菜很___。",
+       "pinyin": "Zhōngguó cài hěn ___.",
+       "vi": null
+      },
+      {
+       "zh": "他会做___。",
+       "pinyin": "Tā huì zuò ___.",
+       "vi": null
+      },
+      {
+       "zh": "这个汉字我会___，不会___。",
+       "pinyin": "Zhège Hànzì wǒ huì ___, bú huì ___.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 56,
+     "titleZh": "双音节词语的声调搭配（1）：一声和各声调的搭配",
+     "titleVi": "Sự kết hợp thanh điệu của từ có hai âm tiết (1): thanh 1 kết hợp với các thanh",
+     "bodyVi": "Chú ý: Cách phát âm thanh 3 trong tổ hợp âm tiết khác với cách phát âm thanh 3 khi chỉ có một âm tiết (214). Trong tổ hợp âm tiết, thanh này được xuống giọng gần giống với 211, nửa phần sau của âm tiết không được lên giọng nữa.",
+     "items": [
+      {
+       "zh": "咖啡",
+       "pinyin": "kāfēi",
+       "vi": null
+      },
+      {
+       "zh": "公园",
+       "pinyin": "gōngyuán",
+       "vi": null
+      },
+      {
+       "zh": "机场",
+       "pinyin": "jīchǎng",
+       "vi": null
+      },
+      {
+       "zh": "车站",
+       "pinyin": "chēzhàn",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "1 + 1",
+        "1 + 2",
+        "1 + 3",
+        "1 + 4"
+       ],
+       "rows": [
+        [
+         "jīntiān",
+         "jīnnián",
+         "jīngcǎi",
+         "chēpiào"
+        ],
+        [
+         "gōngsī",
+         "gāngcái",
+         "cāochǎng",
+         "jīdàn"
+        ],
+        [
+         "guā fēng",
+         "huānyíng",
+         "jīnglǐ",
+         "jīhuì"
+        ],
+        [
+         "guānxīn",
+         "guānyú",
+         "kāishǐ",
+         "gāoxìng"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 56,
+     "titleZh": "汉字的笔画（6）",
+     "titleVi": "Nét chữ Hán (6)",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nét",
+        "Tên nét",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "㇜",
+         "撇折 piězhé — phẩy gập",
+         "么 me (hậu tố), 东 dōng (hướng đông)"
+        ],
+        [
+         "㇂",
+         "斜钩 xiégōu — nghiêng móc",
+         "我 wǒ (tôi, ta), 钱 qián (tiền)"
+        ],
+        [
+         "㇀",
+         "提 tí — hất",
+         "我 wǒ (tôi, ta), 打 dǎ (đánh)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 57,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "东",
+       "pinyin": "dōng",
+       "vi": "东 (hướng đông) là hướng mặt trời mọc, trái nghĩa với 西 (hướng tây)."
+      },
+      {
+       "zh": "我",
+       "pinyin": "wǒ",
+       "vi": "我 có hình dạng giống một loại vũ khí có nhiều răng sắc bén, sau này trở thành đại từ."
+      },
+      {
+       "zh": "西",
+       "pinyin": "xī",
+       "vi": "西 có hình dạng giống tổ chim, nay được dùng để chỉ phương hướng (hướng tây), trái nghĩa với 东 (hướng đông)."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 57,
+     "titleZh": "汉字结构（1）：独体结构与合体结构",
+     "titleVi": "Kết cấu của chữ Hán (1): kết cấu đơn lẻ và kết cấu tổ hợp",
+     "bodyVi": "Về cơ bản, chữ Hán có hai loại kết cấu: nếu được tạo thành bởi một bộ phận duy nhất thì đó là chữ Hán có kết cấu đơn lẻ, ví dụ 人; nếu được tạo thành bởi hai bộ phận hoặc nhiều hơn thì đó là chữ Hán có kết cấu tổ hợp, ví dụ 你.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Kết cấu",
+        "Chữ"
+       ],
+       "rows": [
+        [
+         "独体结构 (đơn lẻ)",
+         "人 rén (con người), 我 wǒ (tôi, ta), 中 zhōng (chính giữa)"
+        ],
+        [
+         "合体结构 (tổ hợp)",
+         "你 nǐ ((số ít) anh, chị...), 做 zuò (làm)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 58,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "items": [
+      {
+       "zh": "A：你会说汉语吗？",
+       "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+       "vi": null
+      },
+      {
+       "zh": "B：我……",
+       "pinyin": "Wǒ……",
+       "vi": null
+      },
+      {
+       "zh": "A：你会写汉字吗？",
+       "pinyin": "Nǐ huì xiě Hànzì ma?",
+       "vi": null
+      },
+      {
+       "zh": "B：我……",
+       "pinyin": "Wǒ……",
+       "vi": null
+      },
+      {
+       "zh": "A：你的汉语名字叫什么？",
+       "pinyin": "Nǐ de Hànyǔ míngzi jiào shénme?",
+       "vi": null
+      },
+      {
+       "zh": "B：我的……",
+       "pinyin": "Wǒ de……",
+       "vi": null
+      },
+      {
+       "zh": "A：你会写你的汉语名字吗？",
+       "pinyin": "Nǐ huì xiě nǐ de Hànyǔ míngzi ma?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 58,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi về những kỹ năng ngôn ngữ của nhau và ghi lại, sau đó cử một đại diện trình bày những nội dung đã ghi chép.",
+     "items": [
+      {
+       "zh": "英语",
+       "pinyin": "Yīngyǔ",
+       "vi": "tiếng Anh"
+      },
+      {
+       "zh": "法语",
+       "pinyin": "Fǎyǔ",
+       "vi": "tiếng Pháp"
+      },
+      {
+       "zh": "日语",
+       "pinyin": "Rìyǔ",
+       "vi": "tiếng Nhật"
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "姓名",
+        "英语",
+        "法语",
+        "汉语",
+        "日语"
+       ],
+       "rows": [
+        [
+         "大卫 Dàwèi",
+         "✓",
+         "✓",
+         "×",
+         "×"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 7,
+   "titleZh": "今天几号？",
+   "titlePinyin": "Jīntiān jǐ hào?",
+   "titleVi": "Hôm nay là ngày mấy?",
+   "bookPage": 60,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在银行",
+     "sceneVi": "Ở ngân hàng",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "请问，今天几号？",
+       "pinyin": "Qǐngwèn, jīntiān jǐ hào?",
+       "vi": "Xin hỏi hôm nay là ngày mấy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "今天9月1号。",
+       "pinyin": "Jīntiān jiǔ yuè yī hào.",
+       "vi": "Ngày 1 tháng 9."
+      },
+      {
+       "speaker": "A",
+       "zh": "今天星期几？",
+       "pinyin": "Jīntiān xīngqī jǐ?",
+       "vi": "Hôm nay là thứ mấy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "星期三。",
+       "pinyin": "Xīngqī sān.",
+       "vi": "Thứ tư."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "请",
+       "pinyin": "qǐng",
+       "pos": "đgt.",
+       "vi": "(lịch sự) mời, xin",
+       "supplementary": false
+      },
+      {
+       "hanzi": "问",
+       "pinyin": "wèn",
+       "pos": "đgt.",
+       "vi": "hỏi",
+       "supplementary": true
+      },
+      {
+       "hanzi": "今天",
+       "pinyin": "jīntiān",
+       "pos": "dt.",
+       "vi": "hôm nay",
+       "supplementary": false
+      },
+      {
+       "hanzi": "号",
+       "pinyin": "hào",
+       "pos": "dt.",
+       "vi": "ngày",
+       "supplementary": false
+      },
+      {
+       "hanzi": "月",
+       "pinyin": "yuè",
+       "pos": "dt.",
+       "vi": "tháng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "星期",
+       "pinyin": "xīngqī",
+       "pos": "dt.",
+       "vi": "tuần, thứ",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "看日历",
+     "sceneVi": "Xem lịch",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "昨天是几月几号？",
+       "pinyin": "Zuótiān shì jǐ yuè jǐ hào?",
+       "vi": "Hôm qua là ngày mấy tháng mấy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "昨天是8月31号，星期二。",
+       "pinyin": "Zuótiān shì bā yuè sānshíyī hào, xīngqī èr.",
+       "vi": "Hôm qua là thứ ba, ngày 31 tháng 8."
+      },
+      {
+       "speaker": "A",
+       "zh": "明天呢？",
+       "pinyin": "Míngtiān ne?",
+       "vi": "Còn ngày mai?"
+      },
+      {
+       "speaker": "B",
+       "zh": "明天是9月2号，星期四。",
+       "pinyin": "Míngtiān shì jiǔ yuè èr hào, xīngqī sì.",
+       "vi": "Ngày mai là thứ năm, ngày 2 tháng 9."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "昨天",
+       "pinyin": "zuótiān",
+       "pos": "dt.",
+       "vi": "hôm qua",
+       "supplementary": false
+      },
+      {
+       "hanzi": "明天",
+       "pinyin": "míngtiān",
+       "pos": "dt.",
+       "vi": "ngày mai",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在咖啡馆儿",
+     "sceneVi": "Ở quán cà phê",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "明天星期六，你去学校吗？",
+       "pinyin": "Míngtiān xīngqī liù, nǐ qù xuéxiào ma?",
+       "vi": "Ngày mai là thứ bảy, bạn có đến trường không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我去学校。",
+       "pinyin": "Wǒ qù xuéxiào.",
+       "vi": "Có, tôi đến trường."
+      },
+      {
+       "speaker": "A",
+       "zh": "你去学校做什么？",
+       "pinyin": "Nǐ qù xuéxiào zuò shénme?",
+       "vi": "Bạn đến trường để làm gì?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我去学校看书。",
+       "pinyin": "Wǒ qù xuéxiào kàn shū.",
+       "vi": "Để đọc sách."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "去",
+       "pinyin": "qù",
+       "pos": "đgt.",
+       "vi": "đi, đi đến",
+       "supplementary": false
+      },
+      {
+       "hanzi": "学校",
+       "pinyin": "xuéxiào",
+       "pos": "dt.",
+       "vi": "trường",
+       "supplementary": false
+      },
+      {
+       "hanzi": "看",
+       "pinyin": "kàn",
+       "pos": "đgt.",
+       "vi": "nhìn, xem",
+       "supplementary": false
+      },
+      {
+       "hanzi": "书",
+       "pinyin": "shū",
+       "pos": "dt.",
+       "vi": "sách",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "日期的表达(1)：月、日/号、星期",
+     "titleVi": "Cách diễn tả ngày tháng (1): tháng, ngày, thứ",
+     "bodyVi": "Trong tiếng Trung Quốc, người ta nói về ngày tháng theo trình tự từ đơn vị lớn đến đơn vị nhỏ: trước tiên là 月 (tháng), sau đó đến 日/号 (ngày), cuối cùng là 星期 (thứ). Trong văn nói, người ta thường dùng 号 thay cho 日.",
+     "examples": [
+      {
+       "zh": "9月1号，星期三。"
+      },
+      {
+       "zh": "9月2号，星期四。"
+      },
+      {
+       "zh": "8月31号，星期二。"
+      }
+     ],
+     "tables": [],
+     "glossary": [
+      {
+       "hanzi": "日",
+       "pinyin": "rì",
+       "vi": "ngày"
+      }
+     ]
+    },
+    {
+     "titleZh": "名词谓语句",
+     "titleVi": "Câu có vị ngữ là danh từ",
+     "bodyVi": "Đây là kiểu câu có vị ngữ là thành phần mang đặc điểm của danh từ, thường được dùng để nói về tuổi tác, thời gian, ngày tháng...",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "Vị ngữ"
+       ],
+       "rows": [
+        [
+         "我的汉语老师",
+         "33岁。"
+        ],
+        [
+         "明天",
+         "星期三。"
+        ],
+        [
+         "今天",
+         "9月1号。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "连动句(1)：去+地方+做什么",
+     "titleVi": "Câu liên động từ (1): 去 + nơi chốn + làm gì",
+     "bodyVi": "Trong câu liên động từ, vị ngữ có từ hai động từ trở lên, trong đó động từ đứng sau có thể diễn tả mục đích của động từ đứng trước. Đôi lúc ta có thể lược bỏ tân ngữ chỉ nơi chốn theo sau động từ thứ nhất.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "去",
+        "(nơi chốn)",
+        "làm gì"
+       ],
+       "rows": [
+        [
+         "我",
+         "去",
+         "(中国)",
+         "学习汉语。"
+        ],
+        [
+         "我们",
+         "去",
+         "(中国饭馆儿)",
+         "吃中国菜。"
+        ],
+        [
+         "我",
+         "去",
+         "(学校)",
+         "看书。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    }
+   ],
+   "readingList": [
+    {
+     "zh": "一月",
+     "pinyin": "yī yuè",
+     "vi": "tháng một"
+    },
+    {
+     "zh": "二月",
+     "pinyin": "èr yuè",
+     "vi": "tháng hai"
+    },
+    {
+     "zh": "三月",
+     "pinyin": "sān yuè",
+     "vi": "tháng ba"
+    },
+    {
+     "zh": "四月",
+     "pinyin": "sì yuè",
+     "vi": "tháng tư"
+    },
+    {
+     "zh": "五月",
+     "pinyin": "wǔ yuè",
+     "vi": "tháng năm"
+    },
+    {
+     "zh": "六月",
+     "pinyin": "liù yuè",
+     "vi": "tháng sáu"
+    },
+    {
+     "zh": "七月",
+     "pinyin": "qī yuè",
+     "vi": "tháng bảy"
+    },
+    {
+     "zh": "八月",
+     "pinyin": "bā yuè",
+     "vi": "tháng tám"
+    },
+    {
+     "zh": "九月",
+     "pinyin": "jiǔ yuè",
+     "vi": "tháng chín"
+    },
+    {
+     "zh": "十月",
+     "pinyin": "shí yuè",
+     "vi": "tháng mười"
+    },
+    {
+     "zh": "十一月",
+     "pinyin": "shíyī yuè",
+     "vi": "tháng mười một"
+    },
+    {
+     "zh": "十二月",
+     "pinyin": "shí'èr yuè",
+     "vi": "tháng mười hai"
+    },
+    {
+     "zh": "星期一",
+     "pinyin": "xīngqī yī",
+     "vi": "thứ hai"
+    },
+    {
+     "zh": "星期二",
+     "pinyin": "xīngqī èr",
+     "vi": "thứ ba"
+    },
+    {
+     "zh": "星期三",
+     "pinyin": "xīngqī sān",
+     "vi": "thứ tư"
+    },
+    {
+     "zh": "星期四",
+     "pinyin": "xīngqī sì",
+     "vi": "thứ năm"
+    },
+    {
+     "zh": "星期五",
+     "pinyin": "xīngqī wǔ",
+     "vi": "thứ sáu"
+    },
+    {
+     "zh": "星期六",
+     "pinyin": "xīngqī liù",
+     "vi": "thứ bảy"
+    },
+    {
+     "zh": "星期日",
+     "pinyin": "xīngqīrì",
+     "vi": "chủ nhật"
+    },
+    {
+     "zh": "星期天",
+     "pinyin": "xīngqītiān",
+     "vi": "chủ nhật"
+    }
+   ],
+   "questions": [
+    {
+     "zh": "今天几月几号星期几？",
+     "pinyin": "Jīntiān jǐ yuè jǐ hào xīngqī jǐ?"
+    },
+    {
+     "zh": "明天几月几号星期几？",
+     "pinyin": "Míngtiān jǐ yuè jǐ hào xīngqī jǐ?"
+    },
+    {
+     "zh": "昨天几月几号星期几？",
+     "pinyin": "Zuótiān jǐ yuè jǐ hào xīngqī jǐ?"
+    },
+    {
+     "zh": "明天你去哪儿做什么？",
+     "pinyin": "Míngtiān nǐ qù nǎr zuò shénme?"
+    },
+    {
+     "zh": "星期日你去哪儿做什么？",
+     "pinyin": "Xīngqīrì nǐ qù nǎr zuò shénme?",
+     "correction": "Sách in “qǔ”; sửa thành “qù” (去) theo CC-CEDICT và chính bài khóa."
+    }
+   ],
+   "questionsKind": "personal",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 64,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "今天是___月___号，星期___。",
+       "pinyin": "Jīntiān shì ___ yuè ___ hào, xīngqī ___.",
+       "vi": null
+      },
+      {
+       "zh": "今天___月___号。",
+       "pinyin": "Jīntiān ___ yuè ___ hào.",
+       "vi": null
+      },
+      {
+       "zh": "22号是___，",
+       "pinyin": "Èrshíèr hào shì ___,",
+       "vi": null
+      },
+      {
+       "zh": "23号是___。",
+       "pinyin": "Èrshísān hào shì ___.",
+       "vi": null
+      },
+      {
+       "zh": "明天我去___看___。",
+       "pinyin": "Míngtiān wǒ qù ___ kàn ___.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 64,
+     "titleZh": "双音节词语的声调搭配（2）：二声和各声调的搭配",
+     "titleVi": "Sự kết hợp thanh điệu của từ có hai âm tiết (2): thanh 2 + thanh 1/2/3/4",
+     "items": [
+      {
+       "zh": "时间",
+       "pinyin": "shíjiān",
+       "vi": null
+      },
+      {
+       "zh": "银行",
+       "pinyin": "yínháng",
+       "vi": null
+      },
+      {
+       "zh": "词典",
+       "pinyin": "cídiǎn",
+       "vi": null
+      },
+      {
+       "zh": "蓝色",
+       "pinyin": "lánsè",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "2 + 1",
+        "2 + 2",
+        "2 + 3",
+        "2 + 4"
+       ],
+       "rows": [
+        [
+         "guójiā",
+         "lóufáng",
+         "píngguǒ",
+         "huánjìng"
+        ],
+        [
+         "zuótiān",
+         "lánqiú",
+         "píjiǔ",
+         "hánjià"
+        ],
+        [
+         "míngtiān",
+         "míngnián",
+         "niúnǎi",
+         "niú ròu"
+        ],
+        [
+         "niánqīng",
+         "Chángchéng",
+         "yóu yǒng",
+         "yóuxì"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 65,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "四",
+       "pinyin": "sì",
+       "vi": "số 4"
+      },
+      {
+       "zh": "五",
+       "pinyin": "wǔ",
+       "vi": "số 5"
+      },
+      {
+       "zh": "书",
+       "pinyin": "shū",
+       "vi": "书 ban đầu chỉ hành động chấm bút lông vào trong nghiên mực để viết, ngày nay có nghĩa là viết chữ, sách..."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 65,
+     "titleZh": "汉字结构（2）：左右结构与左中右结构",
+     "titleVi": "Kết cấu của chữ Hán (2): kết cấu trái-phải và kết cấu trái-giữa-phải",
+     "bodyVi": "Kết cấu tổ hợp trong chữ Hán bao gồm kết cấu trái-phải và kết cấu trái-giữa-phải.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Kết cấu",
+        "Chữ Hán"
+       ],
+       "rows": [
+        [
+         "左右结构 — kết cấu trái-phải",
+         "你 nǐ ((số ít) anh, chị, bạn...), 好 hǎo (khỏe, tốt)"
+        ],
+        [
+         "左中右结构 — kết cấu trái-giữa-phải",
+         "谢 xiè (cảm ơn), 树 shù (cây)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 66,
+     "titleZh": "汉字偏旁“氵”和“讠”",
+     "titleVi": "Các bộ của chữ Hán: 氵 và 讠",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "氵",
+         "三点水 — Bộ 氵 thường liên quan đến nước.",
+         "汉 hàn (Hán), 没 méi (không có)"
+        ],
+        [
+         "讠",
+         "言字旁 — Bộ 讠 thường liên quan đến ngôn ngữ và lời nói.",
+         "语 yǔ (lời nói), 谁 shéi (ai)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 66,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp, luyện tập đặt câu hỏi và sử dụng thông tin về bản thân cũng như thời gian hiện tại để trả lời.",
+     "items": [
+      {
+       "zh": "A：今天是几月几号？",
+       "pinyin": "Jīntiān shì jǐ yuè jǐ hào?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：今天星期几？",
+       "pinyin": "Jīntiān xīngqī jǐ?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：明天是几月几号？",
+       "pinyin": "Míngtiān shì jǐ yuè jǐ hào?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：明天星期几？",
+       "pinyin": "Míngtiān xīngqī jǐ?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：明天你做什么？",
+       "pinyin": "Míngtiān nǐ zuò shénme?",
+       "vi": null
+      },
+      {
+       "zh": "B：明天我去……",
+       "pinyin": "Míngtiān wǒ qù……",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 67,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi ngày sinh của nhau và ghi lại, sau đó cử một đại diện trình bày những thông tin đã ghi chép.",
+     "items": [
+      {
+       "zh": "生日",
+       "pinyin": "shēngrì",
+       "vi": "ngày sinh/sinh nhật"
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "Họ tên",
+        "Ngày sinh"
+       ],
+       "rows": [
+        [
+         "李月 Lǐ Yuè",
+         "8月31号 bā yuè sānshíyī hào"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 8,
+   "titleZh": "我想喝茶。",
+   "titlePinyin": "Wǒ xiǎng hē chá.",
+   "titleVi": "Tôi muốn uống trà.",
+   "bookPage": 68,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在饭馆儿",
+     "sceneVi": "Ở quán ăn",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你想喝什么？",
+       "pinyin": "Nǐ xiǎng hē shénme?",
+       "vi": "Cô muốn uống gì?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我想喝茶。",
+       "pinyin": "Wǒ xiǎng hē chá.",
+       "vi": "Tôi muốn uống trà."
+      },
+      {
+       "speaker": "A",
+       "zh": "你想吃什么？",
+       "pinyin": "Nǐ xiǎng chī shénme?",
+       "vi": "Cô muốn dùng món gì?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我想吃米饭。",
+       "pinyin": "Wǒ xiǎng chī mǐfàn.",
+       "vi": "Tôi muốn ăn cơm."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "想",
+       "pinyin": "xiǎng",
+       "pos": "đtnn.",
+       "vi": "muốn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "喝",
+       "pinyin": "hē",
+       "pos": "đgt.",
+       "vi": "uống",
+       "supplementary": false
+      },
+      {
+       "hanzi": "茶",
+       "pinyin": "chá",
+       "pos": "dt.",
+       "vi": "trà",
+       "supplementary": false
+      },
+      {
+       "hanzi": "吃",
+       "pinyin": "chī",
+       "pos": "đgt.",
+       "vi": "ăn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "米饭",
+       "pinyin": "mǐfàn",
+       "pos": "dt.",
+       "vi": "cơm",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在客厅",
+     "sceneVi": "Trong phòng khách",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "下午你想做什么？",
+       "pinyin": "Xiàwǔ nǐ xiǎng zuò shénme?",
+       "vi": "Buổi chiều bạn muốn làm gì?"
+      },
+      {
+       "speaker": "B",
+       "zh": "下午我想去商店。",
+       "pinyin": "Xiàwǔ wǒ xiǎng qù shāngdiàn.",
+       "vi": "Mình muốn đến cửa hàng."
+      },
+      {
+       "speaker": "A",
+       "zh": "你想买什么？",
+       "pinyin": "Nǐ xiǎng mǎi shénme?",
+       "vi": "Bạn muốn mua gì vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我想买一个杯子。",
+       "pinyin": "Wǒ xiǎng mǎi yí ge bēizi.",
+       "vi": "Mình muốn mua một cái ly."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "下午",
+       "pinyin": "xiàwǔ",
+       "pos": "dt.",
+       "vi": "buổi chiều",
+       "supplementary": false
+      },
+      {
+       "hanzi": "商店",
+       "pinyin": "shāngdiàn",
+       "pos": "dt.",
+       "vi": "cửa hàng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "买",
+       "pinyin": "mǎi",
+       "pos": "đgt.",
+       "vi": "mua",
+       "supplementary": false
+      },
+      {
+       "hanzi": "个",
+       "pinyin": "gè",
+       "pos": "lượng.",
+       "vi": "cái",
+       "supplementary": false
+      },
+      {
+       "hanzi": "杯子",
+       "pinyin": "bēizi",
+       "pos": "dt.",
+       "vi": "ly, tách",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在商店",
+     "sceneVi": "Ở cửa hàng",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你好！这个杯子多少钱？",
+       "pinyin": "Nǐ hǎo! Zhège bēizi duōshao qián?",
+       "vi": "Chào cô! Cái ly này bao nhiêu tiền?"
+      },
+      {
+       "speaker": "B",
+       "zh": "28块。",
+       "pinyin": "Èrshíbā kuài.",
+       "vi": "28 đồng."
+      },
+      {
+       "speaker": "A",
+       "zh": "那个杯子多少钱？",
+       "pinyin": "Nàge bēizi duōshao qián?",
+       "vi": "Còn cái ly đó?"
+      },
+      {
+       "speaker": "B",
+       "zh": "那个杯子18块钱。",
+       "pinyin": "Nàge bēizi shíbā kuài qián.",
+       "vi": "Ly đó 18 đồng."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "这",
+       "pinyin": "zhè",
+       "pos": "đt.",
+       "vi": "đây, này",
+       "supplementary": false
+      },
+      {
+       "hanzi": "多少",
+       "pinyin": "duōshao",
+       "pos": "đt.",
+       "vi": "bao nhiêu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "钱",
+       "pinyin": "qián",
+       "pos": "dt.",
+       "vi": "tiền",
+       "supplementary": false
+      },
+      {
+       "hanzi": "块",
+       "pinyin": "kuài",
+       "pos": "lượng.",
+       "vi": "đồng (đơn vị tiền tệ)",
+       "supplementary": false
+      },
+      {
+       "hanzi": "那",
+       "pinyin": "nà",
+       "pos": "đt.",
+       "vi": "kia, đó",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "能愿动词“想”",
+     "titleVi": "Động từ năng nguyện 想",
+     "bodyVi": "Động từ năng nguyện 想 thường được dùng trước động từ để diễn tả mong muốn hay dự định.",
+     "examples": [
+      {
+       "zh": "我想学汉语。"
+      },
+      {
+       "zh": "明天我想去学校看书。"
+      },
+      {
+       "zh": "我想买一个杯子。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "疑问代词“多少”",
+     "titleVi": "Đại từ nghi vấn 多少",
+     "bodyVi": "Đại từ nghi vấn 多少 được dùng để hỏi số lượng trên 10, lượng từ đứng sau 多少 có thể được lược bỏ. 多少 cũng được sử dụng để hỏi giá cả với cấu trúc thường gặp là: ……多少钱?",
+     "examples": [
+      {
+       "zh": "你们学校有多少（个）学生？"
+      },
+      {
+       "zh": "你有多少（个）汉语老师？"
+      },
+      {
+       "zh": "这个杯子多少钱？"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "量词“个”、“口”",
+     "titleVi": "Lượng từ 个 và 口",
+     "bodyVi": "个 là lượng từ thường gặp nhất trong tiếng Trung Quốc, thường được dùng trước những danh từ không có lượng từ riêng. 口 cũng là lượng từ, thường được dùng để nói về số lượng người (xem bài 5).",
+     "examples": [
+      {
+       "zh": "三个老师"
+      },
+      {
+       "zh": "五个学生"
+      },
+      {
+       "zh": "一个杯子"
+      },
+      {
+       "zh": "李老师家有六口人。"
+      },
+      {
+       "zh": "你家有几口人？"
+      },
+      {
+       "zh": "我家有三口人。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "钱数的表达",
+     "titleVi": "Cách diễn đạt số tiền",
+     "bodyVi": "Đơn vị cơ bản của nhân dân tệ (tiền Trung Quốc) là 元. Trong văn nói, 元 thường được thay bằng 块.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Số tiền",
+        "Nghĩa"
+       ],
+       "rows": [
+        [
+         "一元（块）",
+         "một đồng"
+        ],
+        [
+         "五元（块）",
+         "năm đồng"
+        ],
+        [
+         "十元（块）",
+         "mười đồng"
+        ],
+        [
+         "五十元（块）",
+         "năm mươi đồng"
+        ],
+        [
+         "一百元（块）",
+         "một trăm đồng"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "你想吃什么？",
+     "pinyin": "Nǐ xiǎng chī shénme?"
+    },
+    {
+     "zh": "你想喝什么？",
+     "pinyin": "Nǐ xiǎng hē shénme?"
+    },
+    {
+     "zh": "明天下午你想做什么？",
+     "pinyin": "Míngtiān xiàwǔ nǐ xiǎng zuò shénme?"
+    },
+    {
+     "zh": "你去哪个商店买杯子？",
+     "pinyin": "Nǐ qù nǎge shāngdiàn mǎi bēizi?"
+    },
+    {
+     "zh": "一个杯子多少钱？",
+     "pinyin": "Yí ge bēizi duōshao qián?"
+    }
+   ],
+   "questionsKind": "personal",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 72,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "明天___我想去___买___。",
+       "pinyin": "Míngtiān ___ wǒ xiǎng qù ___ mǎi ___.",
+       "vi": null
+      },
+      {
+       "zh": "今天我想吃___。",
+       "pinyin": "Jīntiān wǒ xiǎng chī ___.",
+       "vi": null
+      },
+      {
+       "zh": "下午我想去___看___。",
+       "pinyin": "Xiàwǔ wǒ xiǎng qù ___ kàn ___.",
+       "vi": null
+      },
+      {
+       "zh": "你好，请问这个杯子___？",
+       "pinyin": "Nǐ hǎo, qǐngwèn zhège bēizi ___?",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 72,
+     "titleZh": "双音节词语的声调搭配（3）：三声和各声调的搭配",
+     "titleVi": "Sự kết hợp thanh điệu của từ có hai âm tiết (3): thanh 3 + thanh 1/2/3/4",
+     "items": [
+      {
+       "zh": "手机",
+       "pinyin": "shǒujī",
+       "vi": null
+      },
+      {
+       "zh": "手镯",
+       "pinyin": "shǒuzhuó",
+       "vi": null
+      },
+      {
+       "zh": "手表",
+       "pinyin": "shǒubiǎo",
+       "vi": null
+      },
+      {
+       "zh": "手套",
+       "pinyin": "shǒutào",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "3 + 1",
+        "3 + 2",
+        "3 + 3",
+        "3 + 4"
+       ],
+       "rows": [
+        [
+         "lǎoshī",
+         "lǎorén",
+         "yǔsǎn",
+         "yǒu yòng"
+        ],
+        [
+         "měi tiān",
+         "měi nián",
+         "měihǎo",
+         "měilì"
+        ],
+        [
+         "hǎibiān",
+         "hǎimián",
+         "xǐ zǎo",
+         "gǎnxiè"
+        ],
+        [
+         "yǐjīng",
+         "yǐqián",
+         "biǎoyǎn",
+         "biǎoxiàn"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 73,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "少",
+       "pinyin": "shǎo",
+       "vi": "少 diễn tả số lượng không nhiều hay quy mô nhỏ, trái nghĩa với 多 (nhiều)."
+      },
+      {
+       "zh": "个",
+       "pinyin": "gè",
+       "vi": "个 ban đầu chỉ một cá nhân với nghĩa là đơn vị độc lập nhỏ nhất, ngày nay nó trở thành lượng từ."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 73,
+     "titleZh": "汉字结构（3）：上下结构与上中下结构",
+     "titleVi": "Kết cấu của chữ Hán (3): kết cấu trên-dưới và kết cấu trên-giữa-dưới",
+     "bodyVi": "Kết cấu tổ hợp trong chữ Hán còn bao gồm kết cấu trên-dưới và kết cấu trên-giữa-dưới.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Kết cấu",
+        "Chữ Hán"
+       ],
+       "rows": [
+        [
+         "上下结构 — kết cấu trên-dưới",
+         "是 shì (là), 爸 bà (cha, bố)"
+        ],
+        [
+         "上中下结构 — kết cấu trên-giữa-dưới",
+         "茶 chá (trà), 高 gāo (cao)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 74,
+     "titleZh": "汉字偏旁“钅”和“口”",
+     "titleVi": "Các bộ của chữ Hán: 钅 và 口",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "钅",
+         "金字旁 — Bộ 钅 thường liên quan đến kim loại.",
+         "钟 zhōng (đồng hồ), 钱 qián (tiền)"
+        ],
+        [
+         "口",
+         "口字旁 — Bộ 口 thường liên quan đến miệng.",
+         "吃 chī (ăn), 喝 hē (uống)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 74,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp, luyện tập đặt câu hỏi và trả lời.",
+     "items": [
+      {
+       "zh": "A：今天下午你想做什么？",
+       "pinyin": "Jīntiān xiàwǔ nǐ xiǎng zuò shénme?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：明天你想做什么？",
+       "pinyin": "Míngtiān nǐ xiǎng zuò shénme?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你们班有多少个学生？",
+       "pinyin": "Nǐmen bān yǒu duōshao ge xuésheng?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你们学校有多少个老师？",
+       "pinyin": "Nǐmen xuéxiào yǒu duōshao ge lǎoshī?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 75,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi nhau và ghi lại kế hoạch tuần này, sau đó cử một đại diện trình bày kết quả trao đổi của nhóm.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "姓名 Họ tên",
+        "星期一",
+        "星期二",
+        "星期三",
+        "星期四",
+        "星期五",
+        "星期六",
+        "星期日"
+       ],
+       "rows": [
+        [
+         "谢朋 Xiè Péng",
+         "去学校 qù xuéxiào",
+         "",
+         "",
+         "",
+         "",
+         "去商店 qù shāngdiàn",
+         ""
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 9,
+   "titleZh": "你儿子在哪儿工作？",
+   "titlePinyin": "Nǐ érzi zài nǎr gōngzuò?",
+   "titleVi": "Con trai anh làm việc ở đâu?",
+   "bookPage": 76,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在家",
+     "sceneVi": "Ở nhà",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "小猫在哪儿？",
+       "pinyin": "Xiǎo māo zài nǎr?",
+       "vi": "Con mèo đâu rồi?"
+      },
+      {
+       "speaker": "B",
+       "zh": "小猫在那儿。",
+       "pinyin": "Xiǎo māo zài nàr.",
+       "vi": "Nó ở đó kìa."
+      },
+      {
+       "speaker": "A",
+       "zh": "小狗在哪儿？",
+       "pinyin": "Xiǎo gǒu zài nǎr?",
+       "vi": "Còn con chó đâu?"
+      },
+      {
+       "speaker": "B",
+       "zh": "小狗在椅子下面。",
+       "pinyin": "Xiǎo gǒu zài yǐzi xiàmiàn.",
+       "vi": "Ở dưới ghế dựa."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "小",
+       "pinyin": "xiǎo",
+       "pos": "tt.",
+       "vi": "nhỏ, bé",
+       "supplementary": false
+      },
+      {
+       "hanzi": "猫",
+       "pinyin": "māo",
+       "pos": "dt.",
+       "vi": "mèo",
+       "supplementary": false
+      },
+      {
+       "hanzi": "在",
+       "pinyin": "zài",
+       "pos": "đgt.",
+       "vi": "ở",
+       "supplementary": false
+      },
+      {
+       "hanzi": "那儿",
+       "pinyin": "nàr",
+       "pos": "đt.",
+       "vi": "chỗ đó",
+       "supplementary": false
+      },
+      {
+       "hanzi": "狗",
+       "pinyin": "gǒu",
+       "pos": "dt.",
+       "vi": "chó",
+       "supplementary": false
+      },
+      {
+       "hanzi": "椅子",
+       "pinyin": "yǐzi",
+       "pos": "dt.",
+       "vi": "ghế dựa",
+       "supplementary": false
+      },
+      {
+       "hanzi": "下面",
+       "pinyin": "xiàmiàn",
+       "pos": "dt.",
+       "vi": "bên dưới, phía dưới",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在车站",
+     "sceneVi": "Ở bến xe",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你在哪儿工作？",
+       "pinyin": "Nǐ zài nǎr gōngzuò?",
+       "vi": "Anh làm việc ở đâu?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我在学校工作。",
+       "pinyin": "Wǒ zài xuéxiào gōngzuò.",
+       "vi": "Tôi làm việc ở trường học."
+      },
+      {
+       "speaker": "A",
+       "zh": "你儿子在哪儿工作？",
+       "pinyin": "Nǐ érzi zài nǎr gōngzuò?",
+       "vi": "Vậy còn con trai anh?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我儿子在医院工作，他是医生。",
+       "pinyin": "Wǒ érzi zài yīyuàn gōngzuò, tā shì yīshēng.",
+       "vi": "Con trai tôi làm việc ở bệnh viện, nó là bác sĩ."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "在",
+       "pinyin": "zài",
+       "pos": "giới.",
+       "vi": "ở, vào",
+       "supplementary": false
+      },
+      {
+       "hanzi": "哪儿",
+       "pinyin": "nǎr",
+       "pos": "đt.",
+       "vi": "đâu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "工作",
+       "pinyin": "gōngzuò",
+       "pos": "đgt./dt.",
+       "vi": "làm việc; công việc",
+       "supplementary": false
+      },
+      {
+       "hanzi": "儿子",
+       "pinyin": "érzi",
+       "pos": "dt.",
+       "vi": "con trai",
+       "supplementary": false
+      },
+      {
+       "hanzi": "医院",
+       "pinyin": "yīyuàn",
+       "pos": "dt.",
+       "vi": "bệnh viện",
+       "supplementary": false
+      },
+      {
+       "hanzi": "医生",
+       "pinyin": "yīshēng",
+       "pos": "dt.",
+       "vi": "bác sĩ",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "打电话",
+     "sceneVi": "Gọi điện thoại",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你爸爸在家吗？",
+       "pinyin": "Nǐ bàba zài jiā ma?",
+       "vi": "Cha cô có ở nhà không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "不在家。",
+       "pinyin": "Bú zài jiā.",
+       "vi": "Không có."
+      },
+      {
+       "speaker": "A",
+       "zh": "他在哪儿呢？",
+       "pinyin": "Tā zài nǎr ne?",
+       "vi": "Ông ấy đâu rồi?"
+      },
+      {
+       "speaker": "B",
+       "zh": "他在医院。",
+       "pinyin": "Tā zài yīyuàn.",
+       "vi": "Ông ấy ở bệnh viện."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "爸爸",
+       "pinyin": "bàba",
+       "pos": "dt.",
+       "vi": "cha, bố",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "动词“在”",
+     "titleVi": "Động từ 在",
+     "bodyVi": "在 là động từ. 在 và từ ngữ chỉ vị trí kết hợp làm vị ngữ trong câu, diễn tả nơi chốn, vị trí của người và sự vật.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "在",
+        "Từ chỉ vị trí/phương hướng"
+       ],
+       "rows": [
+        [
+         "我朋友",
+         "在",
+         "学校。"
+        ],
+        [
+         "我妈妈",
+         "在",
+         "家。"
+        ],
+        [
+         "小狗",
+         "在",
+         "椅子下面。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "疑问代词“哪儿”",
+     "titleVi": "Đại từ nghi vấn 哪儿",
+     "bodyVi": "Trong câu hỏi, đại từ nghi vấn 哪儿 được dùng để hỏi vị trí của người và sự vật.",
+     "examples": [
+      {
+       "zh": "我的杯子在哪儿？"
+      },
+      {
+       "zh": "你的中国朋友在哪儿？"
+      },
+      {
+       "zh": "小猫在哪儿？"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "介词“在”",
+     "titleVi": "Giới từ 在",
+     "bodyVi": "在 còn là giới từ. Khi 在 làm giới từ, sau nó sẽ có từ ngữ chỉ vị trí, phương hướng, được dùng để giới thiệu địa điểm, nơi chốn xảy ra hành động.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "在",
+        "Từ chỉ vị trí/phương hướng",
+        "Động từ"
+       ],
+       "rows": [
+        [
+         "我",
+         "在",
+         "朋友家",
+         "喝茶。"
+        ],
+        [
+         "他们",
+         "在",
+         "学校",
+         "看书。"
+        ],
+        [
+         "我儿子",
+         "在",
+         "医院",
+         "工作。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "疑问助词“呢”(2)",
+     "titleVi": "Trợ từ nghi vấn 呢 (2)",
+     "bodyVi": "Trợ từ nghi vấn 呢 được dùng ở cuối câu để hỏi về vị trí của người, sự vật.",
+     "examples": [
+      {
+       "zh": "我的小猫呢？"
+      },
+      {
+       "zh": "我的杯子呢？"
+      },
+      {
+       "zh": "他在哪儿呢？"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "小狗在哪儿？",
+     "pinyin": "Xiǎo gǒu zài nǎr?"
+    },
+    {
+     "zh": "他在哪儿工作？",
+     "pinyin": "Tā zài nǎr gōngzuò?"
+    },
+    {
+     "zh": "他儿子在哪儿工作？",
+     "pinyin": "Tā érzi zài nǎr gōngzuò?"
+    },
+    {
+     "zh": "她爸爸在家吗？",
+     "pinyin": "Tā bàba zài jiā ma?"
+    },
+    {
+     "zh": "她爸爸在哪儿呢？",
+     "pinyin": "Tā bàba zài nǎr ne?"
+    }
+   ],
+   "questionsKind": "comprehension",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 79,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "___在___。",
+       "pinyin": "___ zài ___.",
+       "vi": null
+      },
+      {
+       "zh": "___在___。",
+       "pinyin": "___ zài ___.",
+       "vi": null
+      },
+      {
+       "zh": "我妈妈是___，她在___。",
+       "pinyin": "Wǒ māma shì ___, tā zài ___.",
+       "vi": null
+      },
+      {
+       "zh": "我女儿是___，她不___。",
+       "pinyin": "Wǒ nǚ'ér shì ___, tā bù ___.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 80,
+     "titleZh": "双音节词语的声调搭配（4）：四声和各声调的搭配",
+     "titleVi": "Sự kết hợp thanh điệu của từ có hai âm tiết (4): thanh 4 + thanh 1/2/3/4",
+     "items": [
+      {
+       "zh": "面包",
+       "pinyin": "miànbāo",
+       "vi": null
+      },
+      {
+       "zh": "面条",
+       "pinyin": "miàntiáo",
+       "vi": null
+      },
+      {
+       "zh": "电脑",
+       "pinyin": "diànnǎo",
+       "vi": null
+      },
+      {
+       "zh": "电话",
+       "pinyin": "diànhuà",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "4 + 1",
+        "4 + 2",
+        "4 + 3",
+        "4 + 4"
+       ],
+       "rows": [
+        [
+         "xiàtiān",
+         "qùnián",
+         "tiào wǔ",
+         "shuì jiào"
+        ],
+        [
+         "diàndēng",
+         "diànchí",
+         "diànyǐng",
+         "diànshì"
+        ],
+        [
+         "chàng gē",
+         "fùxí",
+         "Hànyǔ",
+         "Hànzì"
+        ],
+        [
+         "jiànkāng",
+         "dìtú",
+         "dìtiě",
+         "jiàn miàn"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 80,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "在",
+       "pinyin": "zài",
+       "vi": "在 có hình dạng giống cây cỏ đâm chồi trên mặt đất, nay mang nghĩa sống/sống sót, tồn tại."
+      },
+      {
+       "zh": "子",
+       "pinyin": "zǐ",
+       "vi": "子 có nghĩa gốc là trẻ sơ sinh, nay mang nhiều nghĩa khác, ví dụ 儿子 (con trai), 电子 (điện tử)."
+      },
+      {
+       "zh": "工",
+       "pinyin": "gōng",
+       "vi": "工 có hình dạng giống thước cuộn của thợ thủ công, nay mang nhiều nghĩa khác, ví dụ 工人 (công nhân), 工作 (làm việc; công việc)."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 81,
+     "titleZh": "汉字结构（4）：半包围结构",
+     "titleVi": "Kết cấu của chữ Hán (4): kết cấu bao quanh một nửa",
+     "bodyVi": "Kết cấu tổ hợp trong chữ Hán còn bao gồm kết cấu bao quanh một nửa và kết cấu bao quanh hoàn toàn (xem bài 10). Trong bài này, kết cấu bao quanh một nửa lại được chia thành kết cấu bao quanh hai mặt và kết cấu bao quanh ba mặt.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Kết cấu",
+        "Chữ Hán"
+       ],
+       "rows": [
+        [
+         "半包围结构 — kết cấu bao quanh một nửa",
+         "店 diàn (cửa hàng), 习 xí (học), 这 zhè (này, đây), 同 tóng (giống nhau), 凶 xiōng (hung ác), 医 yī (bác sĩ)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 82,
+     "titleZh": "汉字偏旁“辶”和“门”",
+     "titleVi": "Các bộ của chữ Hán: 辶 và 门",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "辶",
+         "走之旁 — Bộ 辶 liên quan đến việc đi bộ.",
+         "这 zhè (này, đây), 送 sòng (tiễn đưa)"
+        ],
+        [
+         "门",
+         "门字框 — Bộ 门 thường liên quan đến phòng ốc, cửa ra vào.",
+         "问 wèn (hỏi), 间 jiān (phòng, buồng)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 82,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp, luyện tập đặt câu hỏi và trả lời.",
+     "items": [
+      {
+       "zh": "A：……在哪儿？",
+       "pinyin": "……zài nǎr?",
+       "vi": null
+      },
+      {
+       "zh": "B：……在……",
+       "pinyin": "……zài……",
+       "vi": null
+      },
+      {
+       "zh": "A：……在哪儿工作？",
+       "pinyin": "……zài nǎr gōngzuò?",
+       "vi": null
+      },
+      {
+       "zh": "B：……在……工作，他/她是……",
+       "pinyin": "……zài……gōngzuò, tā / tā shì……",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 83,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, trao đổi tình hình công việc của bạn bè, bạn cùng lớp, ghi chép lại và cử một đại diện trình bày kết quả trao đổi của nhóm.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "朋友/同学 Bạn/Bạn cùng lớp",
+        "工作 Công việc"
+       ],
+       "rows": [
+        [
+         "李朋 Lǐ Péng",
+         "是医生，在医院工作。Shì yīshēng, zài yīyuàn gōngzuò."
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 10,
+   "titleZh": "我能坐这儿吗？",
+   "titlePinyin": "Wǒ néng zuò zhèr ma?",
+   "titleVi": "Tôi có thể ngồi ở đây được không?",
+   "bookPage": 84,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在办公室",
+     "sceneVi": "Trong văn phòng",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "桌子上有什么？",
+       "pinyin": "Zhuōzi shang yǒu shénme?",
+       "vi": "Trên bàn có gì vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "桌子上有一个电脑和一本书。",
+       "pinyin": "Zhuōzi shang yǒu yí ge diànnǎo hé yì běn shū.",
+       "vi": "Có một chiếc máy vi tính và một quyển sách."
+      },
+      {
+       "speaker": "A",
+       "zh": "杯子在哪儿？",
+       "pinyin": "Bēizi zài nǎr?",
+       "vi": "Vậy cái ly đâu?"
+      },
+      {
+       "speaker": "B",
+       "zh": "杯子在桌子里。",
+       "pinyin": "Bēizi zài zhuōzi li.",
+       "vi": "Ở trong bàn."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "桌子",
+       "pinyin": "zhuōzi",
+       "pos": "dt.",
+       "vi": "bàn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "上",
+       "pinyin": "shang",
+       "pos": "dt.",
+       "vi": "trên, phía trên",
+       "supplementary": false
+      },
+      {
+       "hanzi": "电脑",
+       "pinyin": "diànnǎo",
+       "pos": "dt.",
+       "vi": "máy vi tính",
+       "supplementary": false
+      },
+      {
+       "hanzi": "和",
+       "pinyin": "hé",
+       "pos": "liên.",
+       "vi": "và",
+       "supplementary": false
+      },
+      {
+       "hanzi": "本",
+       "pinyin": "běn",
+       "pos": "lượng.",
+       "vi": "quyển, cuốn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "里",
+       "pinyin": "li",
+       "pos": "dt.",
+       "vi": "trong, bên trong",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在健身房",
+     "sceneVi": "Ở phòng tập thể dục",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "前面那个人叫什么名字？",
+       "pinyin": "Qiánmiàn nàge rén jiào shénme míngzi?",
+       "vi": "Người ở phía trước tên gì vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "她叫王方，在医院工作。",
+       "pinyin": "Tā jiào Wáng Fāng, zài yīyuàn gōngzuò.",
+       "vi": "Cô ấy tên là Vương Phương, làm việc ở bệnh viện."
+      },
+      {
+       "speaker": "A",
+       "zh": "后面那个人呢？他叫什么名字？",
+       "pinyin": "Hòumiàn nàge rén ne? Tā jiào shénme míngzi?",
+       "vi": "Còn người ở phía sau? Anh ấy tên gì?"
+      },
+      {
+       "speaker": "B",
+       "zh": "他叫谢朋，在商店工作。",
+       "pinyin": "Tā jiào Xiè Péng, zài shāngdiàn gōngzuò.",
+       "vi": "Anh ấy tên Tạ Bằng, làm việc ở cửa hàng."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "前面",
+       "pinyin": "qiánmiàn",
+       "pos": "dt.",
+       "vi": "phía trước",
+       "supplementary": false
+      },
+      {
+       "hanzi": "后面",
+       "pinyin": "hòumiàn",
+       "pos": "dt.",
+       "vi": "phía sau",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "王方",
+       "pinyin": "Wáng Fāng",
+       "vi": "Vương Phương (tên người)"
+      },
+      {
+       "hanzi": "谢朋",
+       "pinyin": "Xiè Péng",
+       "vi": "Tạ Bằng (tên người)"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sceneZh": "在图书馆",
+     "sceneVi": "Ở thư viện",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "这儿有人吗？",
+       "pinyin": "Zhèr yǒu rén ma?",
+       "vi": "Chỗ này có ai ngồi chưa?"
+      },
+      {
+       "speaker": "B",
+       "zh": "没有。",
+       "pinyin": "Méiyǒu.",
+       "vi": "Chưa."
+      },
+      {
+       "speaker": "A",
+       "zh": "我能坐这儿吗？",
+       "pinyin": "Wǒ néng zuò zhèr ma?",
+       "vi": "Tôi có thể ngồi ở đây được không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "请坐。",
+       "pinyin": "Qǐng zuò.",
+       "vi": "Được, xin mời."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "这儿",
+       "pinyin": "zhèr",
+       "pos": "đt.",
+       "vi": "chỗ này, ở đây",
+       "supplementary": false
+      },
+      {
+       "hanzi": "没有",
+       "pinyin": "méiyǒu",
+       "pos": "phó.",
+       "vi": "không có",
+       "supplementary": false
+      },
+      {
+       "hanzi": "能",
+       "pinyin": "néng",
+       "pos": "đtnn.",
+       "vi": "có thể",
+       "supplementary": false
+      },
+      {
+       "hanzi": "坐",
+       "pinyin": "zuò",
+       "pos": "đgt.",
+       "vi": "ngồi",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "“有”字句：表示存在",
+     "titleVi": "Câu có từ 有: diễn tả sự tồn tại",
+     "bodyVi": "Động từ 有 có thể được dùng trong câu diễn tả sự tồn tại, để cho biết một người/vật đang ở vị trí hoặc địa điểm nào đó. Để chuyển câu có từ 有 sang dạng phủ định, ta dùng 没有; khi đó, phía trước tân ngữ không có định ngữ chỉ số lượng.",
+     "examples": [
+      {
+       "zh": "椅子下面没有小狗。"
+      },
+      {
+       "zh": "学校里没有商店。"
+      },
+      {
+       "zh": "桌子上没有电脑和书。"
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "Từ chỉ vị trí",
+        "有",
+        "Người/Vật đang tồn tại"
+       ],
+       "rows": [
+        [
+         "椅子下面",
+         "有",
+         "一只小狗。"
+        ],
+        [
+         "学校里",
+         "有",
+         "一个商店。"
+        ],
+        [
+         "桌子上",
+         "有",
+         "一个电脑和一本书。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "连词“和”",
+     "titleVi": "Liên từ 和",
+     "bodyVi": "Liên từ 和 được dùng để nối hai (hoặc nhiều hơn) thành phần ngang nhau nhằm thể hiện quan hệ ngang cấp.",
+     "examples": [
+      {
+       "zh": "我有一个中国朋友和一个美国朋友。"
+      },
+      {
+       "zh": "我家有三口人，爸爸、妈妈和我。"
+      },
+      {
+       "zh": "桌子上有一个电脑和一本书。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "能愿动词“能”",
+     "titleVi": "Động từ năng nguyện 能",
+     "bodyVi": "Động từ năng nguyện 能 thường đứng trước động từ khác, kết hợp với động từ đó tạo thành vị ngữ nhằm diễn tả năng lực hay khả năng làm việc gì. 能 cũng thường được sử dụng trong câu hỏi có cấu trúc 能……吗? để diễn tả lời thỉnh cầu hay mong muốn được phép làm việc gì đó.",
+     "examples": [
+      {
+       "zh": "明天下午我能去商店。"
+      },
+      {
+       "zh": "你能在这儿写你的名字吗？"
+      },
+      {
+       "zh": "我能坐这儿吗？"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "用“请”的祈使句",
+     "titleVi": "Câu cầu khiến với 请",
+     "bodyVi": "Động từ 请 kết hợp với thành phần động từ đi sau nó tạo thành câu cầu khiến, diễn tả đề nghị, mong muốn và mang ngữ khí mềm mỏng, lịch sự.",
+     "examples": [
+      {
+       "zh": "请写您的名字。"
+      },
+      {
+       "zh": "请喝茶。"
+      },
+      {
+       "zh": "请坐。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "电脑在哪儿？",
+     "pinyin": "Diànnǎo zài nǎr?"
+    },
+    {
+     "zh": "书在哪儿？",
+     "pinyin": "Shū zài nǎr?"
+    },
+    {
+     "zh": "桌子里面有什么？",
+     "pinyin": "Zhuōzi lǐmiàn yǒu shénme?"
+    },
+    {
+     "zh": "哪个人是王方？",
+     "pinyin": "Nǎge rén shì Wáng Fāng?"
+    },
+    {
+     "zh": "哪个人是谢朋？",
+     "pinyin": "Nǎge rén shì Xiè Péng?"
+    }
+   ],
+   "questionsKind": "comprehension",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 87,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "___有___。",
+       "pinyin": "___ yǒu ___.",
+       "vi": null
+      },
+      {
+       "zh": "___有___和___。",
+       "pinyin": "___ yǒu ___ hé ___.",
+       "vi": null
+      },
+      {
+       "zh": "我能___吗？",
+       "pinyin": "Wǒ néng ___ ma?",
+       "vi": null
+      },
+      {
+       "zh": "他在___工作。",
+       "pinyin": "Tā zài ___ gōngzuò.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 88,
+     "titleZh": "选择适当的量词填空",
+     "titleVi": "Điền lượng từ thích hợp vào chỗ trống",
+     "bodyVi": "Lượng từ để chọn: 个 gè, 口 kǒu, 本 běn, 块 kuài.",
+     "items": [
+      {
+       "zh": "我家有三___人。",
+       "pinyin": "Wǒ jiā yǒu sān ___ rén.",
+       "vi": null
+      },
+      {
+       "zh": "我买一___杯子。",
+       "pinyin": "Wǒ mǎi yī ___ bēizi.",
+       "vi": null
+      },
+      {
+       "zh": "我有五___汉语书。",
+       "pinyin": "Wǒ yǒu wǔ ___ Hànyǔ shū.",
+       "vi": null
+      },
+      {
+       "zh": "椅子八十___钱。",
+       "pinyin": "Yǐzi bāshí ___ qián.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 88,
+     "titleZh": "轻声音节的读法",
+     "titleVi": "Cách đọc âm tiết mang thanh nhẹ",
+     "bodyVi": "Âm mang thanh nhẹ sẽ thay đổi theo độ cao của âm đứng trước nó. Khi đứng sau âm mang thanh 1, thanh 2 hoặc thanh 4, âm mang thanh nhẹ thường được hạ thấp cao độ; ngược lại, nếu đứng sau âm mang thanh 3 thì âm mang thanh nhẹ sẽ lên cao hơn một chút.",
+     "items": [
+      {
+       "zh": "桌子",
+       "pinyin": "zhuōzi",
+       "vi": "thanh 1 + thanh nhẹ"
+      },
+      {
+       "zh": "盘子",
+       "pinyin": "pánzi",
+       "vi": "thanh 2 + thanh nhẹ"
+      },
+      {
+       "zh": "椅子",
+       "pinyin": "yǐzi",
+       "vi": "thanh 3 + thanh nhẹ"
+      },
+      {
+       "zh": "裤子",
+       "pinyin": "kùzi",
+       "vi": "thanh 4 + thanh nhẹ"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 89,
+     "titleZh": "叠音词的读法",
+     "titleVi": "Cách đọc từ láy",
+     "bodyVi": "Âm thứ hai trong từ láy thường được chuyển thành âm mang thanh nhẹ.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Nghe và đọc theo (chú ý thanh nhẹ)",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "bàba",
+         "māma",
+         "yéye",
+         "nǎinai"
+        ],
+        [
+         "gēge",
+         "jiějie",
+         "dìdi",
+         "mèimei"
+        ],
+        [
+         "gūgu",
+         "shūshu",
+         "tàitai",
+         "xīngxing"
+        ],
+        [
+         "xièxie",
+         "kànkan",
+         "shuōshuo",
+         "chángchang"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "phonetics",
+     "page": 89,
+     "titleZh": "带后缀词的读法：“-们，-子，-头”",
+     "titleVi": "Cách đọc các từ có hậu tố -们, -子 hay -头",
+     "bodyVi": "Các hậu tố -们, -子 hay -头 thường được đọc bằng thanh nhẹ.",
+     "items": [
+      {
+       "zh": "你们",
+       "pinyin": "nǐmen",
+       "vi": null
+      },
+      {
+       "zh": "我们",
+       "pinyin": "wǒmen",
+       "vi": null
+      },
+      {
+       "zh": "他们",
+       "pinyin": "tāmen",
+       "vi": null
+      },
+      {
+       "zh": "人们",
+       "pinyin": "rénmen",
+       "vi": null
+      },
+      {
+       "zh": "桌子",
+       "pinyin": "zhuōzi",
+       "vi": null
+      },
+      {
+       "zh": "椅子",
+       "pinyin": "yǐzi",
+       "vi": null
+      },
+      {
+       "zh": "杯子",
+       "pinyin": "bēizi",
+       "vi": null
+      },
+      {
+       "zh": "被子",
+       "pinyin": "bèizi",
+       "vi": null
+      },
+      {
+       "zh": "舌头",
+       "pinyin": "shétou",
+       "vi": null
+      },
+      {
+       "zh": "枕头",
+       "pinyin": "zhěntou",
+       "vi": null
+      },
+      {
+       "zh": "石头",
+       "pinyin": "shítou",
+       "vi": null
+      },
+      {
+       "zh": "木头",
+       "pinyin": "mùtou",
+       "vi": null
+      },
+      {
+       "zh": "前头",
+       "pinyin": "qiántou",
+       "vi": null
+      },
+      {
+       "zh": "后头",
+       "pinyin": "hòutou",
+       "vi": null
+      },
+      {
+       "zh": "里头",
+       "pinyin": "lǐtou",
+       "vi": null
+      },
+      {
+       "zh": "外头",
+       "pinyin": "wàitou",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 90,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "上",
+       "pinyin": "shàng",
+       "vi": "Trong chữ 上, nét ngang dài bên dưới chỉ ranh giới, nét ngang ngắn chỉ vị trí phía trên. Do đó 上 có nghĩa là chỗ cao, phía trên."
+      },
+      {
+       "zh": "下",
+       "pinyin": "xià",
+       "vi": "下 là từ trái nghĩa của 上, có nghĩa là chỗ thấp, phía dưới."
+      },
+      {
+       "zh": "本",
+       "pinyin": "běn",
+       "vi": "Chữ 本: bên dưới chữ 木 (cây) thêm một chấm tròn (•), có nghĩa gốc là gốc cây, về sau thêm nghĩa mở rộng – chỉ cội nguồn, căn nguyên."
+      },
+      {
+       "zh": "末",
+       "pinyin": "mò",
+       "vi": "末 có nghĩa gốc là phần ngọn cây, ngày nay mang nghĩa là không cơ bản, thứ yếu."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 90,
+     "titleZh": "汉字结构（5）：全包围结构",
+     "titleVi": "Kết cấu của chữ Hán (5): kết cấu bao quanh hoàn toàn",
+     "bodyVi": "Kết cấu bao quanh hoàn toàn thuộc dạng kết cấu tổ hợp. Đây là kết cấu bao quanh bốn mặt.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Kết cấu",
+        "Chữ Hán"
+       ],
+       "rows": [
+        [
+         "全包围结构 — kết cấu bao quanh hoàn toàn",
+         "四 sì (bốn), 国 guó (quốc gia, đất nước)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 91,
+     "titleZh": "汉字偏旁“囗”和“礻”",
+     "titleVi": "Các bộ của chữ Hán: 囗 và 礻",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "囗",
+         "国字框 — Bộ 囗 thường có nghĩa là vây hãm, bao vây.",
+         "国 guó (quốc gia, đất nước), 困 kùn (bao vây, vây hãm)"
+        ],
+        [
+         "礻",
+         "示字旁 — Bộ 礻 là biến thể của 示, thường liên quan đến thần linh, việc thờ cúng, họa phúc...",
+         "视 shì (nhìn), 祝 zhù (chúc)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 91,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp, luyện tập đặt câu hỏi và trả lời.",
+     "items": [
+      {
+       "zh": "A：你的桌子上面有什么？",
+       "pinyin": "Nǐ de zhuōzi shàngmiàn yǒu shénme?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你的椅子下面有什么？",
+       "pinyin": "Nǐ de yǐzi xiàmiàn yǒu shénme?",
+       "vi": null
+      },
+      {
+       "zh": "B：……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 92,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, giới thiệu cho nhau biết các thành viên ngồi ở đâu, ghi chép lại và cử một đại diện trình bày kết quả trao đổi của nhóm.",
+     "items": [
+      {
+       "zh": "后面",
+       "pinyin": "hòumiàn",
+       "vi": "phía sau"
+      },
+      {
+       "zh": "左边",
+       "pinyin": "zuǒbian",
+       "vi": "bên trái"
+      },
+      {
+       "zh": "右边",
+       "pinyin": "yòubian",
+       "vi": "bên phải"
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "姓名 Họ tên",
+        "位置 Vị trí"
+       ],
+       "rows": [
+        [
+         "大卫 Dàwèi",
+         "大卫在我左边。/我左边是大卫。Dàwèi zài wǒ zuǒbian./Wǒ zuǒbian shì Dàwèi."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "culture",
+     "page": 93,
+     "titleZh": "中国人姓名的特点",
+     "titleVi": "Họ tên của người Trung Quốc",
+     "bodyVi": "Họ tên của người Trung Quốc thường được viết theo trình tự: họ đứng trước, tên đứng sau; ví dụ: 李月, 谢朋, 王方. Trong các ví dụ này, 李, 谢 và 王 là họ; 月, 朋 và 方 là tên.\nNgười Trung Quốc có trên 5.000 họ, ngày nay ta thường gặp khoảng trên 200 họ, trong đó 张, 王, 李 và 赵 là các họ thường gặp nhất. Họ chỉ có một chữ được gọi là họ đơn (đa số người Trung Quốc có họ đơn), họ gồm hai chữ hoặc nhiều hơn được gọi là họ kép, ví dụ: 欧阳, 上官, 诸葛...\nKhi xưng hô với người nào đó, ta có thể thêm họ trước nghề nghiệp của người đó, chẳng hạn một cô giáo có họ tên là 李月 thì ta có thể gọi cô ấy là 李老师 (cô Lý), một nữ bác sĩ có họ tên là 王方 thì ta có thể gọi cô ấy là 王医生 (bác sĩ Vương).",
+     "bodyZh": "中国人的名字一般是姓氏在前、名字在后，比如“李月”、“谢朋”、“王方”，其中“李”、“谢”、“王”是姓，“月”、“朋”、“方”是名字。\n中国人的姓有5000多个，现在常见的大概有200多个，“张”、“王”、“李”、“赵”是中国人最常见的姓。这样一个字的姓叫作单姓，大多数中国人的姓是单姓。除此以外也有两个字或者两个字以上的姓，叫作复姓，比如“欧阳”、“上官”、“诸葛”等等。\n在称呼时，可以用一个人的姓加上这个人的工作或者职业。比如，李月姓李，是老师，我们可以称呼她“李老师”；王方姓王，是医生，我们可以称呼她“王医生”。",
+     "items": [],
+     "tables": []
+    }
+   ]
+  },
+  {
+   "lesson": 11,
+   "titleZh": "现在几点？",
+   "titlePinyin": "Xiànzài jǐ diǎn?",
+   "titleVi": "Bây giờ là mấy giờ?",
+   "bookPage": 94,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在图书馆",
+     "sceneVi": "Ở thư viện",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "现在几点？",
+       "pinyin": "Xiànzài jǐ diǎn?",
+       "vi": "Bây giờ là mấy giờ rồi?"
+      },
+      {
+       "speaker": "B",
+       "zh": "现在十点十分。",
+       "pinyin": "Xiànzài shí diǎn shí fēn.",
+       "vi": "10 giờ 10 phút."
+      },
+      {
+       "speaker": "A",
+       "zh": "中午几点吃饭？",
+       "pinyin": "Zhōngwǔ jǐ diǎn chī fàn?",
+       "vi": "Mấy giờ thì ăn cơm trưa vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "十二点吃饭。",
+       "pinyin": "Shí'èr diǎn chī fàn.",
+       "vi": "12 giờ."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "现在",
+       "pinyin": "xiànzài",
+       "pos": "dt.",
+       "vi": "bây giờ, hiện tại",
+       "supplementary": false
+      },
+      {
+       "hanzi": "点",
+       "pinyin": "diǎn",
+       "pos": "lượng.",
+       "vi": "giờ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "分",
+       "pinyin": "fēn",
+       "pos": "lượng.",
+       "vi": "phút",
+       "supplementary": false
+      },
+      {
+       "hanzi": "中午",
+       "pinyin": "zhōngwǔ",
+       "pos": "dt.",
+       "vi": "buổi trưa",
+       "supplementary": false
+      },
+      {
+       "hanzi": "吃饭",
+       "pinyin": "chī fàn",
+       "pos": "đgt.",
+       "vi": "ăn cơm",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在家",
+     "sceneVi": "Ở nhà",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "爸爸什么时候回家？",
+       "pinyin": "Bàba shénme shíhou huí jiā?",
+       "vi": "Chừng nào cha mới về đến nhà?"
+      },
+      {
+       "speaker": "B",
+       "zh": "下午五点。",
+       "pinyin": "Xiàwǔ wǔ diǎn.",
+       "vi": "5 giờ chiều."
+      },
+      {
+       "speaker": "A",
+       "zh": "我们什么时候去看电影？",
+       "pinyin": "Wǒmen shénme shíhou qù kàn diànyǐng?",
+       "vi": "Khi nào chúng ta đi xem phim?"
+      },
+      {
+       "speaker": "B",
+       "zh": "六点三十分。",
+       "pinyin": "Liù diǎn sānshí fēn.",
+       "vi": "6 giờ rưỡi."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "时候",
+       "pinyin": "shíhou",
+       "pos": "dt.",
+       "vi": "lúc, khi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "回",
+       "pinyin": "huí",
+       "pos": "đgt.",
+       "vi": "về, trở về",
+       "supplementary": false
+      },
+      {
+       "hanzi": "我们",
+       "pinyin": "wǒmen",
+       "pos": "đt.",
+       "vi": "chúng ta",
+       "supplementary": false
+      },
+      {
+       "hanzi": "电影",
+       "pinyin": "diànyǐng",
+       "pos": "dt.",
+       "vi": "phim",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在家",
+     "sceneVi": "Ở nhà",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "我星期一去北京。",
+       "pinyin": "Wǒ xīngqī yī qù Běijīng.",
+       "vi": "Thứ hai anh sẽ đi Bắc Kinh."
+      },
+      {
+       "speaker": "B",
+       "zh": "你想在北京住几天？",
+       "pinyin": "Nǐ xiǎng zài Běijīng zhù jǐ tiān?",
+       "vi": "Anh định ở Bắc Kinh mấy ngày?"
+      },
+      {
+       "speaker": "A",
+       "zh": "住三天。",
+       "pinyin": "Zhù sān tiān.",
+       "vi": "Ba ngày."
+      },
+      {
+       "speaker": "B",
+       "zh": "星期五前能回家吗？",
+       "pinyin": "Xīngqī wǔ qián néng huí jiā ma?",
+       "vi": "Anh có thể về nhà trước thứ sáu được không?"
+      },
+      {
+       "speaker": "A",
+       "zh": "能。",
+       "pinyin": "Néng.",
+       "vi": "Chắc là được."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "住",
+       "pinyin": "zhù",
+       "pos": "đgt.",
+       "vi": "ở",
+       "supplementary": false
+      },
+      {
+       "hanzi": "前",
+       "pinyin": "qián",
+       "pos": "dt.",
+       "vi": "trước",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "北京",
+       "pinyin": "Běijīng",
+       "vi": "Bắc Kinh (thủ đô của Trung Quốc)"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "时间的表达",
+     "titleVi": "Cách diễn tả thời gian",
+     "bodyVi": "Để diễn tả thời gian, ta dùng 点 và 分 theo trình tự từ đơn vị lớn đến đơn vị nhỏ. Để nói giờ chẵn, ta dùng 点. Chú ý: khi nói 2 giờ, chúng ta dùng 两点 (liǎng diǎn) chứ không dùng 二点 (èr diǎn). Khi thời gian cần diễn tả không phải giờ chẵn thì ta dùng thêm 分 theo cấu trúc: ……点……分. Để phân biệt thời gian buổi sáng và thời gian buổi chiều, người ta thường dùng cấu trúc: 上午……点(……分) và 下午……点(……分).",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Giờ",
+        "Cách nói"
+       ],
+       "rows": [
+        [
+         "9:00",
+         "九点"
+        ],
+        [
+         "11:00",
+         "十一点"
+        ],
+        [
+         "2:00",
+         "两点"
+        ],
+        [
+         "5:30",
+         "五点三十分"
+        ],
+        [
+         "11:10",
+         "十一点十分"
+        ],
+        [
+         "2:05",
+         "两点零五分"
+        ],
+        [
+         "8:00 sáng",
+         "上午八点"
+        ],
+        [
+         "3:10 chiều",
+         "下午三点十分"
+        ],
+        [
+         "5:25 chiều",
+         "下午五点二十五分"
+        ]
+       ]
+      }
+     ],
+     "glossary": [
+      {
+       "hanzi": "两点",
+       "pinyin": "liǎng diǎn",
+       "vi": "2 giờ"
+      },
+      {
+       "hanzi": "零",
+       "pinyin": "líng",
+       "vi": "lẻ"
+      }
+     ]
+    },
+    {
+     "titleZh": "时间词做状语",
+     "titleVi": "Từ chỉ thời gian làm trạng ngữ",
+     "bodyVi": "Khi được dùng làm trạng ngữ trong câu, từ chỉ thời gian thường đứng sau chủ ngữ, đôi lúc nó cũng có thể đứng trước chủ ngữ.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "Từ chỉ thời gian (trạng ngữ)",
+        "Vị ngữ"
+       ],
+       "rows": [
+        [
+         "妈妈",
+         "六点",
+         "做饭。"
+        ],
+        [
+         "李老师",
+         "上午八点",
+         "去学校。"
+        ],
+        [
+         "我",
+         "星期一",
+         "去北京。"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Từ chỉ thời gian (trạng ngữ)",
+        "Chủ ngữ",
+        "Vị ngữ"
+       ],
+       "rows": [
+        [
+         "七点",
+         "我",
+         "吃饭。"
+        ],
+        [
+         "中午十二点",
+         "我们",
+         "回家。"
+        ],
+        [
+         "下午五点",
+         "他们",
+         "去看电影。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "名词“前”",
+     "titleVi": "Danh từ 前",
+     "bodyVi": "Danh từ 前 có thể được dùng để chỉ khoảng thời gian trước hiện tại hay trước thời điểm được đề cập đến trong câu.",
+     "examples": [
+      {
+       "zh": "三天前"
+      },
+      {
+       "zh": "一个星期前"
+      },
+      {
+       "zh": "四点前"
+      },
+      {
+       "zh": "星期五前"
+      },
+      {
+       "zh": "你什么时候去学校？——八点前。"
+      },
+      {
+       "zh": "你什么时候回北京？——星期六前。"
+      },
+      {
+       "zh": "（你）星期五前能回家吗？——能。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "现在几点？",
+     "pinyin": "Xiànzài jǐ diǎn?"
+    },
+    {
+     "zh": "他们几点吃饭？",
+     "pinyin": "Tāmen jǐ diǎn chī fàn?"
+    },
+    {
+     "zh": "爸爸什么时候回家？",
+     "pinyin": "Bàba shénme shíhou huí jiā?"
+    },
+    {
+     "zh": "他们什么时候去看电影？",
+     "pinyin": "Tāmen shénme shíhou qù kàn diànyǐng?"
+    },
+    {
+     "zh": "他去哪儿？什么时候能回家？",
+     "pinyin": "Tā qù nǎr? Shénme shíhou néng huí jiā?"
+    }
+   ],
+   "questionsKind": "comprehension",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 98,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "她___在学校___。",
+       "pinyin": "Tā ___ zài xuéxiào ___.",
+       "vi": null
+      },
+      {
+       "zh": "王方中午___去商店___。",
+       "pinyin": "Wáng Fāng zhōngwǔ ___ qù shāngdiàn ___.",
+       "vi": null
+      },
+      {
+       "zh": "他们很忙，星期六___也工作。",
+       "pinyin": "Tāmen hěn máng, xīngqī liù ___ yě gōngzuò.",
+       "vi": "忙 (máng): bận"
+      },
+      {
+       "zh": "她上午不喝茶，下午___前喝茶。",
+       "pinyin": "Tā shàngwǔ bù hē chá, xiàwǔ ___ qián hē chá.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 98,
+     "titleZh": "轻声的功能",
+     "titleVi": "Chức năng của thanh nhẹ",
+     "bodyVi": "Thanh nhẹ không chỉ là hiện tượng biến đổi âm mà còn có chức năng phân biệt nghĩa của từ. Chẳng hạn, 东西 chỉ hướng đông và hướng tây khi được đọc là “dōngxī” nhưng lại mang nghĩa là đồ vật khi được đọc là “dōngxi”.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Chữ",
+        "Đọc thanh nhẹ",
+        "Không đọc thanh nhẹ"
+       ],
+       "rows": [
+        [
+         "老子",
+         "lǎozi — (từ lóng) bố, cha (dt.)",
+         "Lǎozǐ — Lão Tử (danh từ riêng, tên một nhà tư tưởng của Trung Quốc thời cổ đại)"
+        ],
+        [
+         "买卖",
+         "mǎimai — việc buôn bán (dt.)",
+         "mǎimài — mua và bán (đgt.)"
+        ],
+        [
+         "大意",
+         "dàyi — lơ là (tt.)",
+         "dàyì — đại ý (dt.)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 99,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "午",
+       "pinyin": "wǔ",
+       "vi": "午 (ngọ) chỉ khoảng thời gian từ 11 giờ đến 13 giờ."
+      },
+      {
+       "zh": "电",
+       "pinyin": "diàn",
+       "vi": "电 (điện) ban đầu chỉ tia chớp ngoằn ngoèo xuất hiện trên bầu trời khi có mưa. Điện là hiện tượng vật lý và cũng là một loại năng lượng."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 99,
+     "titleZh": "汉字偏旁“阝”和“亻”",
+     "titleVi": "Các bộ của chữ Hán: 阝 và 亻",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "阝",
+         "耳刀旁 — Bộ 阝 thường liên quan đến địa hình hay vị trí.",
+         "院 yuàn (sân), 阳 yáng (mặt trời)"
+        ],
+        [
+         "亻",
+         "单人旁 — Bộ 亻 thường liên quan đến con người.",
+         "你 nǐ ((số ít) anh, chị, bạn), 他 tā (anh ấy, ông ấy...)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 100,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp, sử dụng cấu trúc 现在……点……分 để nói về thời gian trên các đồng hồ.",
+     "items": [
+      {
+       "zh": "A：现在几点？",
+       "pinyin": "Xiànzài jǐ diǎn?",
+       "vi": null
+      },
+      {
+       "zh": "B：现在八点十八分。",
+       "pinyin": "Xiànzài bā diǎn shíbā fēn.",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "Đồng hồ",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "03:30",
+         "11:23",
+         "10:43",
+         "04:15",
+         "05:58"
+        ],
+        [
+         "01:27",
+         "12:27",
+         "02:34",
+         "07:45",
+         "10:05"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 100,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi và ghi lại thói quen làm việc, nghỉ ngơi trong ngày của nhau, sau đó cử một đại diện trình bày kết quả trao đổi của nhóm.",
+     "items": [
+      {
+       "zh": "A：你几点吃早饭？",
+       "pinyin": "Nǐ jǐ diǎn chī zǎofàn?",
+       "vi": null
+      },
+      {
+       "zh": "B：我七点吃早饭。",
+       "pinyin": "Wǒ qī diǎn chī zǎofàn.",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "",
+        "小王 Xiǎo Wáng"
+       ],
+       "rows": [
+        [
+         "吃早饭 chī zǎofàn",
+         "7:00"
+        ],
+        [
+         "来学校 lái xuéxiào",
+         "8:20"
+        ],
+        [
+         "看书 kàn shū",
+         "15:00"
+        ],
+        [
+         "回家 huí jiā",
+         "18:00前 (qián)"
+        ],
+        [
+         "看电视 kàn diànshì",
+         "晚上 (wǎnshang) 20:00"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 12,
+   "titleZh": "明天天气怎么样？",
+   "titlePinyin": "Míngtiān tiānqì zěnmeyàng?",
+   "titleVi": "Ngày mai thời tiết thế nào?",
+   "bookPage": 102,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在路上",
+     "sceneVi": "Trên đường",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "昨天北京的天气怎么样？",
+       "pinyin": "Zuótiān Běijīng de tiānqì zěnmeyàng?",
+       "vi": "Hôm qua thời tiết ở Bắc Kinh thế nào?"
+      },
+      {
+       "speaker": "B",
+       "zh": "太热了。",
+       "pinyin": "Tài rè le.",
+       "vi": "Nóng lắm."
+      },
+      {
+       "speaker": "A",
+       "zh": "明天呢？明天天气怎么样？",
+       "pinyin": "Míngtiān ne? Míngtiān tiānqì zěnmeyàng?",
+       "vi": "Còn ngày mai thì sao? Thời tiết thế nào?"
+      },
+      {
+       "speaker": "B",
+       "zh": "明天天气很好，不冷不热。",
+       "pinyin": "Míngtiān tiānqì hěn hǎo, bù lěng bú rè.",
+       "vi": "Ngày mai thời tiết rất đẹp, không lạnh cũng không nóng."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "天气",
+       "pinyin": "tiānqì",
+       "pos": "dt.",
+       "vi": "thời tiết",
+       "supplementary": false
+      },
+      {
+       "hanzi": "怎么样",
+       "pinyin": "zěnmeyàng",
+       "pos": "đt.",
+       "vi": "(chỉ tính chất, tình trạng, cách thức...) như thế nào",
+       "supplementary": false
+      },
+      {
+       "hanzi": "太",
+       "pinyin": "tài",
+       "pos": "phó.",
+       "vi": "quá, lắm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "太……了",
+       "pinyin": "tài……le",
+       "pos": null,
+       "vi": "quá, lắm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "热",
+       "pinyin": "rè",
+       "pos": "tt.",
+       "vi": "nóng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "冷",
+       "pinyin": "lěng",
+       "pos": "tt.",
+       "vi": "lạnh",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在健身房",
+     "sceneVi": "Ở phòng tập thể dục",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "今天会下雨吗？",
+       "pinyin": "Jīntiān huì xià yǔ ma?",
+       "vi": "Hôm nay có mưa không nhỉ?"
+      },
+      {
+       "speaker": "B",
+       "zh": "今天不会下雨。",
+       "pinyin": "Jīntiān bú huì xià yǔ.",
+       "vi": "Hôm nay không mưa đâu."
+      },
+      {
+       "speaker": "A",
+       "zh": "王小姐今天会来吗？",
+       "pinyin": "Wáng xiǎojiě jīntiān huì lái ma?",
+       "vi": "Hôm nay cô Vương có đến không nhỉ?"
+      },
+      {
+       "speaker": "B",
+       "zh": "不会来，天气太冷了。",
+       "pinyin": "Bú huì lái, tiānqì tài lěng le.",
+       "vi": "Cô ấy không đến đâu, trời lạnh quá mà."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "下雨",
+       "pinyin": "xià yǔ",
+       "pos": null,
+       "vi": "có mưa, đổ mưa",
+       "supplementary": false
+      },
+      {
+       "hanzi": "下",
+       "pinyin": "xià",
+       "pos": "đgt.",
+       "vi": "(mưa, tuyết...) rơi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "雨",
+       "pinyin": "yǔ",
+       "pos": "dt.",
+       "vi": "mưa",
+       "supplementary": false
+      },
+      {
+       "hanzi": "小姐",
+       "pinyin": "xiǎojiě",
+       "pos": "dt.",
+       "vi": "cô",
+       "supplementary": false
+      },
+      {
+       "hanzi": "来",
+       "pinyin": "lái",
+       "pos": "đgt.",
+       "vi": "đến, tới",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在病房",
+     "sceneVi": "Trong phòng bệnh",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你身体怎么样？",
+       "pinyin": "Nǐ shēntǐ zěnmeyàng?",
+       "vi": "Sức khỏe của anh thế nào?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我身体不太好。天气太热了，不爱吃饭。",
+       "pinyin": "Wǒ shēntǐ bú tài hǎo. Tiānqì tài rè le, bú ài chī fàn.",
+       "vi": "Tôi không được khỏe lắm. Trời nóng quá, tôi chẳng muốn ăn cơm."
+      },
+      {
+       "speaker": "A",
+       "zh": "你多吃些水果，多喝水。",
+       "pinyin": "Nǐ duō chī xiē shuǐguǒ, duō hē shuǐ.",
+       "vi": "Anh hãy ăn thêm một ít trái cây và uống thêm nước nhé."
+      },
+      {
+       "speaker": "B",
+       "zh": "谢谢你，医生。",
+       "pinyin": "Xièxie nǐ, yīshēng.",
+       "vi": "Cảm ơn bác sĩ."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "身体",
+       "pinyin": "shēntǐ",
+       "pos": "dt.",
+       "vi": "sức khỏe, cơ thể",
+       "supplementary": true
+      },
+      {
+       "hanzi": "爱",
+       "pinyin": "ài",
+       "pos": "đgt.",
+       "vi": "yêu, thích",
+       "supplementary": false
+      },
+      {
+       "hanzi": "些",
+       "pinyin": "xiē",
+       "pos": "lượng.",
+       "vi": "một ít, một vài",
+       "supplementary": false
+      },
+      {
+       "hanzi": "水果",
+       "pinyin": "shuǐguǒ",
+       "pos": "dt.",
+       "vi": "trái cây",
+       "supplementary": false
+      },
+      {
+       "hanzi": "水",
+       "pinyin": "shuǐ",
+       "pos": "dt.",
+       "vi": "nước",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "疑问代词“怎么样”",
+     "titleVi": "Đại từ nghi vấn 怎么样",
+     "bodyVi": "怎么样 được dùng để hỏi tình hình/tình trạng.",
+     "examples": [
+      {
+       "zh": "你的汉语怎么样？"
+      },
+      {
+       "zh": "你妈妈身体怎么样？"
+      },
+      {
+       "zh": "明天天气怎么样？"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "主谓谓语句",
+     "titleVi": "Câu có vị ngữ là kết cấu chủ-vị",
+     "bodyVi": "Trong loại câu này, vị ngữ là một cụm từ có kết cấu chủ-vị. Cấu trúc của câu là: Chủ ngữ của cả câu + Vị ngữ của cả câu (Chủ ngữ + Vị ngữ). Chú ý: Chủ ngữ trong kết cấu chủ-vị (vị ngữ của cả câu) thường là một bộ phận thuộc chủ ngữ của cả câu hoặc có liên quan đến nó.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "Chủ ngữ (trong vị ngữ)",
+        "Vị ngữ (trong vị ngữ)"
+       ],
+       "rows": [
+        [
+         "我",
+         "身体",
+         "不太好。"
+        ],
+        [
+         "明天",
+         "天气",
+         "很好。"
+        ],
+        [
+         "你",
+         "身体",
+         "怎么样？"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "程度副词“太”",
+     "titleVi": "Phó từ chỉ mức độ 太",
+     "bodyVi": "Phó từ 太 diễn tả mức độ cao hơn mức thông thường. Khi câu có từ 太 ở thể khẳng định, người ta thường dùng 了 ở cuối câu; khi câu ở thể phủ định, người ta không dùng 了.",
+     "examples": [
+      {
+       "zh": "太热了。"
+      },
+      {
+       "zh": "天气太冷了。"
+      },
+      {
+       "zh": "我身体不太好。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "能愿动词“会”(2)",
+     "titleVi": "Động từ năng nguyện 会 (2)",
+     "bodyVi": "会 được dùng để diễn tả một tình huống có khả năng xảy ra.",
+     "examples": [
+      {
+       "zh": "爸爸八点前会回家吗？——会。"
+      },
+      {
+       "zh": "明天她会来吗？——她会来。"
+      },
+      {
+       "zh": "今天会下雨吗？——今天不会下雨。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "昨天北京的天气怎么样？",
+     "pinyin": "Zuótiān Běijīng de tiānqì zěnmeyàng?"
+    },
+    {
+     "zh": "明天天气怎么样？",
+     "pinyin": "Míngtiān tiānqì zěnmeyàng?"
+    },
+    {
+     "zh": "今天会下雨吗？",
+     "pinyin": "Jīntiān huì xià yǔ ma?"
+    },
+    {
+     "zh": "王小姐会来吗？",
+     "pinyin": "Wáng xiǎojiě huì lái ma?"
+    },
+    {
+     "zh": "他的身体怎么样？",
+     "pinyin": "Tā de shēntǐ zěnmeyàng?"
+    }
+   ],
+   "questionsKind": "comprehension",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 105,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "妈妈___不太好。",
+       "pinyin": "Māma ___ bú tài hǎo.",
+       "vi": null
+      },
+      {
+       "zh": "明天天气很好，不会___。",
+       "pinyin": "Míngtiān tiānqì hěn hǎo, bú huì ___.",
+       "vi": null
+      },
+      {
+       "zh": "王小姐爱吃___，不爱吃饭。",
+       "pinyin": "Wáng Xiǎojiě ài chī ___, bú ài chī fàn.",
+       "vi": null
+      },
+      {
+       "zh": "今天天气___，你多喝水。",
+       "pinyin": "Jīntiān tiānqì ___, nǐ duō hē shuǐ.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 106,
+     "titleZh": "三音节词语的声调搭配（1）：一声音节开头",
+     "titleVi": "Sự kết hợp thanh điệu của từ có ba âm tiết (1): từ bắt đầu bằng âm tiết mang thanh 1",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "1+1+1 / 1+2+1 / 1+3+1 / 1+4+1",
+        "1+1+2 / 1+2+2 / 1+3+2 / 1+4+2",
+        "1+1+3 / 1+2+3 / 1+3+3 / 1+4+3",
+        "1+1+4 / 1+2+4 / 1+3+4 / 1+4+4"
+       ],
+       "rows": [
+        [
+         "xīngqī yī — thứ hai",
+         "bīngjīlíng — kem",
+         "xīngqī wǔ — thứ sáu",
+         "xīngqī liù — thứ bảy"
+        ],
+        [
+         "qīngjiégōng — nhân viên vệ sinh",
+         "zhuōmícáng — trò chơi trốn tìm",
+         "chī píngguǒ — ăn táo",
+         "Jiānádà — Canada"
+        ],
+        [
+         "gāojiǎobēi — ly có chân",
+         "duī xuěrén — đắp người tuyết",
+         "huā yǔsǎn — dù che mưa nhiều màu",
+         "chī mǐfàn — ăn cơm"
+        ],
+        [
+         "hāmìguā — dưa vàng Hami",
+         "jīqìrén — người máy",
+         "bōlànggǔ — trống lắc",
+         "yīwùshì — phòng y tế"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 106,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "天",
+       "pinyin": "tiān",
+       "vi": "天 có nghĩa gốc là đỉnh đầu, sau này chỉ bầu trời, trái nghĩa với 地 (mặt đất)."
+      },
+      {
+       "zh": "气",
+       "pinyin": "qì",
+       "vi": "Chữ 气 (khí) có hình dạng hơi giống chữ 三. Khí là một dạng vật chất không có hình dạng, thể tích nhất định, phân tán tự do."
+      },
+      {
+       "zh": "雨",
+       "pinyin": "yǔ",
+       "vi": "Chữ 雨 (mưa) có hình dạng giống những giọt nước từ trên trời rơi xuống. Mưa là một hiện tượng tự nhiên."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 107,
+     "titleZh": "汉字偏旁“女”和“饣”",
+     "titleVi": "Các bộ của chữ Hán: 女 và 饣",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "女",
+         "女字旁 — Bộ 女 thường liên quan đến phụ nữ.",
+         "姐 jiě (chị), 妈 mā (mẹ)"
+        ],
+        [
+         "饣",
+         "食字旁 — Bộ 饣 thường liên quan đến thức ăn.",
+         "饭 fàn (cơm), 饮 yǐn (uống)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 108,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp, sử dụng cấu trúc 太……了 để đưa ra nhận định về những vấn đề được gợi ý.",
+     "items": [
+      {
+       "zh": "A：她的汉语怎么样？",
+       "pinyin": "Tā de Hànyǔ zěnmeyàng?",
+       "vi": null
+      },
+      {
+       "zh": "B：不太好/太好了。",
+       "pinyin": "Bú tài hǎo / Tài hǎo le.",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "Gợi ý",
+        "Nhận định"
+       ],
+       "rows": [
+        [
+         "北京的天气 Běijīng de tiānqì",
+         "冷 lěng / 热 rè"
+        ],
+        [
+         "中国菜 Zhōngguó cài",
+         "好吃 hǎochī"
+        ],
+        [
+         "那个电影 nàge diànyǐng",
+         "好看 hǎokàn"
+        ],
+        [
+         "王老师写的汉字 Wáng lǎoshī xiě de Hànzì",
+         "好 hǎo"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 108,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi nhau về tình hình thời tiết những ngày gần đây ở một số thành phố và ghi lại, sau đó cử một đại diện trình bày những thông tin đã ghi chép.",
+     "items": [
+      {
+       "zh": "A：昨天北京天气好吗？",
+       "pinyin": "Zuótiān Běijīng tiānqì hǎo ma?",
+       "vi": null
+      },
+      {
+       "zh": "B：昨天很好。不冷不热。",
+       "pinyin": "Zuótiān hěn hǎo. Bù lěng bú rè.",
+       "vi": null
+      },
+      {
+       "zh": "A：明天会下雨吗？",
+       "pinyin": "Míngtiān huì xià yǔ ma?",
+       "vi": null
+      },
+      {
+       "zh": "B：明天不会下雨。",
+       "pinyin": "Míngtiān bú huì xià yǔ.",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "地名 Thành phố",
+        "昨天天气 Thời tiết hôm qua",
+        "今天天气 Thời tiết hôm nay",
+        "明天天气 Thời tiết ngày mai"
+       ],
+       "rows": [
+        [
+         "北京 Běijīng",
+         "很好 hěn hǎo",
+         "不太好 bú tài hǎo",
+         "不好，很冷 bù hǎo, hěn lěng"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 13,
+   "titleZh": "他在学做中国菜呢。",
+   "titlePinyin": "Tā zài xué zuò Zhōngguó cài ne.",
+   "titleVi": "Anh ấy đang học nấu món ăn Trung Quốc.",
+   "bookPage": 110,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "打电话",
+     "sceneVi": "Gọi điện thoại",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "喂，你在做什么呢？",
+       "pinyin": "Wèi, nǐ zài zuò shénme ne?",
+       "vi": "A lô, anh đang làm gì vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我在看书呢。",
+       "pinyin": "Wǒ zài kàn shū ne.",
+       "vi": "Tôi đang đọc sách."
+      },
+      {
+       "speaker": "A",
+       "zh": "大卫也在看书吗？",
+       "pinyin": "Dàwèi yě zài kàn shū ma?",
+       "vi": "David cũng đang đọc sách à?"
+      },
+      {
+       "speaker": "B",
+       "zh": "他没看书，他在学做中国菜呢。",
+       "pinyin": "Tā méi kàn shū, tā zài xué zuò Zhōngguó cài ne.",
+       "vi": "Không phải, anh ấy đang học nấu món ăn Trung Quốc."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "喂",
+       "pinyin": "wèi",
+       "pos": "ct.",
+       "vi": "a lô, này",
+       "supplementary": false
+      },
+      {
+       "hanzi": "也",
+       "pinyin": "yě",
+       "pos": "phó.",
+       "vi": "cũng",
+       "supplementary": true
+      },
+      {
+       "hanzi": "学习",
+       "pinyin": "xuéxí",
+       "pos": "đgt.",
+       "vi": "học",
+       "supplementary": false
+      },
+      {
+       "hanzi": "学",
+       "pinyin": "xué",
+       "pos": "đgt.",
+       "vi": "học",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "大卫",
+       "pinyin": "Dàwèi",
+       "vi": "David"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sceneZh": "在咖啡馆儿",
+     "sceneVi": "Ở quán cà phê",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "昨天上午你在做什么呢？",
+       "pinyin": "Zuótiān shàngwǔ nǐ zài zuò shénme ne?",
+       "vi": "Chị làm gì vào sáng hôm qua vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我在睡觉呢。你呢？",
+       "pinyin": "Wǒ zài shuì jiào ne. Nǐ ne?",
+       "vi": "Tôi ngủ. Còn cô thì sao?"
+      },
+      {
+       "speaker": "A",
+       "zh": "我在家看电视呢。你喜欢看电视吗？",
+       "pinyin": "Wǒ zài jiā kàn diànshì ne. Nǐ xǐhuan kàn diànshì ma?",
+       "vi": "Tôi xem tivi ở nhà. Chị có thích xem tivi không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我不喜欢看电视，我喜欢看电影。",
+       "pinyin": "Wǒ bù xǐhuan kàn diànshì, wǒ xǐhuan kàn diànyǐng.",
+       "vi": "Không, tôi thích xem phim."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "上午",
+       "pinyin": "shàngwǔ",
+       "pos": "dt.",
+       "vi": "buổi sáng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "睡觉",
+       "pinyin": "shuì jiào",
+       "pos": "đgt.",
+       "vi": "ngủ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "电视",
+       "pinyin": "diànshì",
+       "pos": "dt.",
+       "vi": "tivi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "喜欢",
+       "pinyin": "xǐhuan",
+       "pos": "đgt.",
+       "vi": "thích",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在学校办公室",
+     "sceneVi": "Trong văn phòng của trường",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "82304155，这是李老师的电话吗？",
+       "pinyin": "Bā èr sān líng sì yāo wǔ wǔ, zhè shì Lǐ lǎoshī de diànhuà ma?",
+       "vi": "82304155, đây là số điện thoại của cô Lý phải không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "不是。她的电话是82304156。",
+       "pinyin": "Bú shì. Tā de diànhuà shì bā èr sān líng sì yāo wǔ liù.",
+       "vi": "Không phải. Số của cô ấy là 82304156."
+      },
+      {
+       "speaker": "A",
+       "zh": "好，我现在给她打电话。",
+       "pinyin": "Hǎo, wǒ xiànzài gěi tā dǎ diànhuà.",
+       "vi": "Bây giờ tôi gọi điện cho cô ấy đây."
+      },
+      {
+       "speaker": "B",
+       "zh": "她在工作呢，你下午打吧。",
+       "pinyin": "Tā zài gōngzuò ne, nǐ xiàwǔ dǎ ba.",
+       "vi": "Cô ấy đang làm việc, buổi chiều anh hãy gọi."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "给",
+       "pinyin": "gěi",
+       "pos": "giới.",
+       "vi": "cho",
+       "supplementary": true
+      },
+      {
+       "hanzi": "打电话",
+       "pinyin": "dǎ diànhuà",
+       "pos": null,
+       "vi": "gọi điện thoại",
+       "supplementary": false
+      },
+      {
+       "hanzi": "吧",
+       "pinyin": "ba",
+       "pos": "trợ.",
+       "vi": "trợ từ ngữ khí dùng ở cuối câu để diễn tả sự thương lượng, lời đề nghị, thỉnh cầu hay mệnh lệnh",
+       "supplementary": true
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "叹词“喂”",
+     "titleVi": "Từ cảm thán 喂",
+     "bodyVi": "Đây là từ thường được dùng để mở đầu khi gọi điện thoại hay trả lời điện thoại.",
+     "examples": [
+      {
+       "zh": "A：喂，李老师在家吗？ B：她不在家，去学校了。"
+      },
+      {
+       "zh": "A：喂，你是张小姐吗？ B：对，您是？"
+      },
+      {
+       "zh": "A：喂，你在做什么呢？ B：我在看书呢。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "“在……呢”表示动作正在进行",
+     "titleVi": "在……呢 diễn tả hành động đang diễn ra",
+     "bodyVi": "Kết cấu phó từ 在 + động từ + trợ từ ngữ khí 呢 diễn tả hành động đang diễn ra. Dạng phủ định: 没 (在) + động từ (không dùng 呢).",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "在",
+        "Động từ + Tân ngữ",
+        "(呢)"
+       ],
+       "rows": [
+        [
+         "我",
+         "在",
+         "睡觉",
+         "呢。"
+        ],
+        [
+         "你",
+         "在",
+         "做什么",
+         "呢？"
+        ],
+        [
+         "小王",
+         "在",
+         "学习汉语。",
+         ""
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Chủ ngữ",
+        "没（在）",
+        "Động từ / Cụm động từ"
+       ],
+       "rows": [
+        [
+         "我",
+         "没在",
+         "看电视。"
+        ],
+        [
+         "他们",
+         "没在",
+         "工作。"
+        ],
+        [
+         "他",
+         "没",
+         "看书。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "电话号码的表达",
+     "titleVi": "Cách đọc số điện thoại",
+     "bodyVi": "Cách đọc số điện thoại khác cách đọc các số thông thường. Khi đọc số điện thoại, ta phải đọc từng chữ số. Số 1 trong số điện thoại được đọc là “yāo”.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Số",
+        "Cách đọc"
+       ],
+       "rows": [
+        [
+         "8069478",
+         "bā líng liù jiǔ sì qī bā"
+        ],
+        [
+         "13851897623",
+         "yāo sān bā wǔ yāo bā jiǔ qī liù èr sān"
+        ],
+        [
+         "82304156",
+         "bā èr sān líng sì yāo wǔ liù"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "语气助词“吧”",
+     "titleVi": "Trợ từ ngữ khí 吧",
+     "bodyVi": "Trợ từ ngữ khí 吧 được dùng ở cuối câu cầu khiến để diễn tả lời đề nghị hay mệnh lệnh và làm cho câu nhẹ nhàng hơn.",
+     "examples": [
+      {
+       "zh": "A：这儿没有人，请坐吧。 B：谢谢。"
+      },
+      {
+       "zh": "A：今天我们在家吃饭吧。 B：好。"
+      },
+      {
+       "zh": "A：我现在给她打电话。 B：她在工作呢，你下午打吧。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "大卫在做什么呢？",
+     "pinyin": "Dàwèi zài zuò shénme ne?"
+    },
+    {
+     "zh": "昨天上午他在看书吗？",
+     "pinyin": "Zuótiān shàngwǔ tā zài kàn shū ma?"
+    },
+    {
+     "zh": "他们都喜欢看电视吗？",
+     "pinyin": "Tāmen dōu xǐhuan kàn diànshì ma?"
+    },
+    {
+     "zh": "李老师的电话号码是多少？",
+     "pinyin": "Lǐ lǎoshī de diànhuà hàomǎ shì duōshao?"
+    },
+    {
+     "zh": "李老师在做什么呢？",
+     "pinyin": "Lǐ lǎoshī zài zuò shénme ne?"
+    }
+   ],
+   "questionsKind": "comprehension",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 113,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "安妮（Anne）在___呢。",
+       "pinyin": "Ānni zài ___ ne.",
+       "vi": null
+      },
+      {
+       "zh": "妈妈在___。",
+       "pinyin": "Māma zài ___.",
+       "vi": null
+      },
+      {
+       "zh": "他没看书，在___。",
+       "pinyin": "Tā méi kàn shū, zài ___.",
+       "vi": null
+      },
+      {
+       "zh": "她没工作，___呢。",
+       "pinyin": "Tā méi gōngzuò, ___ ne.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 114,
+     "titleZh": "三音节词语的声调搭配（2）：二声音节开头",
+     "titleVi": "Sự kết hợp thanh điệu của từ có ba âm tiết (2): từ bắt đầu bằng âm tiết mang thanh 2",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "2+1+1 / 2+2+1 / 2+3+1 / 2+4+1",
+        "2+1+2 / 2+2+2 / 2+3+2 / 2+4+2",
+        "2+1+3 / 2+2+3 / 2+3+3 / 2+4+3",
+        "2+1+4 / 2+2+4 / 2+3+4 / 2+4+4"
+       ],
+       "rows": [
+        [
+         "yánjiūshēng — nghiên cứu sinh",
+         "tán gāngqín — chơi dương cầm",
+         "túshūguǎn — thư viện",
+         "wéishēngsù — vitamin"
+        ],
+        [
+         "yínhángjiā — chủ ngân hàng",
+         "Hánguó rén — người Hàn Quốc",
+         "Hánguó yǔ — tiếng Hàn Quốc",
+         "rénmínbì — nhân dân tệ"
+        ],
+        [
+         "yóuyǒngyī — đồ bơi",
+         "yóuyǒngchí — hồ bơi",
+         "yóuyǒngguǎn — bể bơi",
+         "niúzǎikù — quần jean"
+        ],
+        [
+         "móshùshī — nhà ảo thuật",
+         "fúwùyuán — nhân viên phục vụ",
+         "bówùguǎn — bảo tàng",
+         "míngxìnpiàn — bưu thiếp"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 114,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "日",
+       "pinyin": "rì",
+       "vi": "Chữ “nhật” 日 là hình vẽ mặt trời. Nghĩa gốc của nó là mặt trời."
+      },
+      {
+       "zh": "目",
+       "pinyin": "mù",
+       "vi": "Chữ “mục” 目 là hình vẽ con mắt. Nghĩa gốc của nó là mắt."
+      },
+      {
+       "zh": "习",
+       "pinyin": "xí",
+       "vi": "Chữ “tập” 习 có nghĩa gốc là hành động ôn luyện nhiều lần sau khi học (学) để đạt tới trình độ thành thạo. Ngày nay, nghĩa của chữ 习 và chữ 学 không có sự khác biệt."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 115,
+     "titleZh": "汉字偏旁“日”和“目”",
+     "titleVi": "Các bộ của chữ Hán: 日 và 目",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "日",
+         "日字旁 — Bộ 日 thường liên quan đến thời gian.",
+         "明 míng (sau, tới), 时 shí (thời gian)"
+        ],
+        [
+         "目",
+         "目字旁 — Bộ 目 thường liên quan đến đôi mắt.",
+         "眼 yǎn (mắt), 睡 shuì (ngủ)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 115,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp, nói về các hoạt động của mình trong ngày hôm qua bằng cách sử dụng cấu trúc 昨天……点，我在……（呢）.",
+     "items": [
+      {
+       "zh": "A：昨天下午五点，你在做什么呢？",
+       "pinyin": "Zuótiān xiàwǔ wǔ diǎn, nǐ zài zuò shénme ne?",
+       "vi": null
+      },
+      {
+       "zh": "B：昨天下午五点，我在学习呢。",
+       "pinyin": "Zuótiān xiàwǔ wǔ diǎn, wǒ zài xuéxí ne.",
+       "vi": null
+      },
+      {
+       "zh": "吃饭",
+       "pinyin": "chī fàn",
+       "vi": null
+      },
+      {
+       "zh": "买东西",
+       "pinyin": "mǎi dōngxi",
+       "vi": null
+      },
+      {
+       "zh": "看电视",
+       "pinyin": "kàn diànshì",
+       "vi": null
+      },
+      {
+       "zh": "打电话",
+       "pinyin": "dǎ diànhuà",
+       "vi": null
+      },
+      {
+       "zh": "睡觉",
+       "pinyin": "shuì jiào",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 115,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi số điện thoại của nhau và ghi lại, sau đó cử một đại diện trình bày những thông tin đã ghi chép.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "姓名 Họ tên",
+        "电话 Số điện thoại"
+       ],
+       "rows": [
+        [
+         "小王 Xiǎo Wáng",
+         "139-0135-1290"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 14,
+   "titleZh": "她买了不少衣服。",
+   "titlePinyin": "Tā mǎile bù shǎo yīfu.",
+   "titleVi": "Cô ấy đã mua nhiều quần áo.",
+   "bookPage": 116,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在宿舍",
+     "sceneVi": "Ở ký túc xá",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "昨天上午你去哪儿了？",
+       "pinyin": "Zuótiān shàngwǔ nǐ qù nǎr le?",
+       "vi": "Sáng hôm qua bạn đi đâu vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我去商店买东西了。",
+       "pinyin": "Wǒ qù shāngdiàn mǎi dōngxi le.",
+       "vi": "Mình đến cửa hàng để mua đồ."
+      },
+      {
+       "speaker": "A",
+       "zh": "你买什么了？",
+       "pinyin": "Nǐ mǎi shénme le?",
+       "vi": "Bạn mua gì vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我买了一点儿苹果。",
+       "pinyin": "Wǒ mǎile yìdiǎnr píngguǒ.",
+       "vi": "Mình mua một ít táo."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "东西",
+       "pinyin": "dōngxi",
+       "pos": "dt.",
+       "vi": "đồ, đồ đạc",
+       "supplementary": false
+      },
+      {
+       "hanzi": "一点儿",
+       "pinyin": "yìdiǎnr",
+       "pos": "sl.",
+       "vi": "một ít, một chút",
+       "supplementary": false
+      },
+      {
+       "hanzi": "苹果",
+       "pinyin": "píngguǒ",
+       "pos": "dt.",
+       "vi": "táo",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在公司",
+     "sceneVi": "Trong công ty",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你看见张先生了吗？",
+       "pinyin": "Nǐ kànjiàn Zhāng xiānsheng le ma?",
+       "vi": "Anh có thấy ông Trương không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "看见了，他去学开车了。",
+       "pinyin": "Kànjiàn le, tā qù xué kāi chē le.",
+       "vi": "Có, ông ấy đi học lái xe rồi."
+      },
+      {
+       "speaker": "A",
+       "zh": "他什么时候能回来？",
+       "pinyin": "Tā shénme shíhou néng huílai?",
+       "vi": "Khi nào ông ấy quay lại?"
+      },
+      {
+       "speaker": "B",
+       "zh": "40分钟后回来。",
+       "pinyin": "Sìshí fēnzhōng hòu huílai.",
+       "vi": "40 phút nữa."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "看见",
+       "pinyin": "kànjiàn",
+       "pos": "đgt.",
+       "vi": "nhìn thấy",
+       "supplementary": false
+      },
+      {
+       "hanzi": "先生",
+       "pinyin": "xiānsheng",
+       "pos": "dt.",
+       "vi": "ông, ngài",
+       "supplementary": false
+      },
+      {
+       "hanzi": "开",
+       "pinyin": "kāi",
+       "pos": "đgt.",
+       "vi": "lái",
+       "supplementary": false
+      },
+      {
+       "hanzi": "车",
+       "pinyin": "chē",
+       "pos": "dt.",
+       "vi": "xe",
+       "supplementary": false
+      },
+      {
+       "hanzi": "回来",
+       "pinyin": "huílai",
+       "pos": "đgt.",
+       "vi": "quay về, trở lại",
+       "supplementary": false
+      },
+      {
+       "hanzi": "分钟",
+       "pinyin": "fēnzhōng",
+       "pos": "dt.",
+       "vi": "phút",
+       "supplementary": false
+      },
+      {
+       "hanzi": "后",
+       "pinyin": "hòu",
+       "pos": "dt.",
+       "vi": "sau",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "张",
+       "pinyin": "Zhāng",
+       "vi": "Trương (họ của người Trung Quốc)"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sceneZh": "在商店门口",
+     "sceneVi": "Trước cửa hàng",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "王方的衣服太漂亮了！",
+       "pinyin": "Wáng Fāng de yīfu tài piàoliang le!",
+       "vi": "Quần áo của Vương Phương đẹp quá!"
+      },
+      {
+       "speaker": "B",
+       "zh": "是啊，她买了不少衣服。",
+       "pinyin": "Shì a, tā mǎile bù shǎo yīfu.",
+       "vi": "Đúng vậy. Cô ấy mua nhiều quần áo lắm."
+      },
+      {
+       "speaker": "A",
+       "zh": "你买什么了？",
+       "pinyin": "Nǐ mǎi shénme le?",
+       "vi": "Còn bạn mua những gì?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我没买，这些都是王方的东西。",
+       "pinyin": "Wǒ méi mǎi, zhèxiē dōu shì Wáng Fāng de dōngxi.",
+       "vi": "Mình không mua gì cả, những thứ này đều là đồ của Vương Phương."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "衣服",
+       "pinyin": "yīfu",
+       "pos": "dt.",
+       "vi": "quần áo",
+       "supplementary": false
+      },
+      {
+       "hanzi": "漂亮",
+       "pinyin": "piàoliang",
+       "pos": "tt.",
+       "vi": "đẹp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "啊",
+       "pinyin": "a",
+       "pos": "trợ.",
+       "vi": "trợ từ ngữ khí (được dùng ở cuối câu để khẳng định hay biện hộ cho điều gì)",
+       "supplementary": true
+      },
+      {
+       "hanzi": "少",
+       "pinyin": "shǎo",
+       "pos": "tt.",
+       "vi": "ít",
+       "supplementary": false
+      },
+      {
+       "hanzi": "不少",
+       "pinyin": "bù shǎo",
+       "pos": "tt.",
+       "vi": "nhiều",
+       "supplementary": false
+      },
+      {
+       "hanzi": "这些",
+       "pinyin": "zhèxiē",
+       "pos": "đt.",
+       "vi": "những thứ này, những điều này",
+       "supplementary": false
+      },
+      {
+       "hanzi": "都",
+       "pinyin": "dōu",
+       "pos": "phó.",
+       "vi": "đều",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "“了”表发生或完成",
+     "titleVi": "了 diễn tả sự việc đã xảy ra hay hoàn thành",
+     "bodyVi": "了 được dùng ở cuối câu. 了 cũng có thể đứng giữa động từ và tân ngữ; khi đó trước tân ngữ thường phải có định ngữ (như từ chỉ số lượng, tính từ, đại từ). Hình thức phủ định của 了 trong hai cách dùng trên là: 没 + động từ + (tân ngữ), 了 được lược bỏ.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "Vị ngữ",
+        "了"
+       ],
+       "rows": [
+        [
+         "我",
+         "去商店",
+         "了。"
+        ],
+        [
+         "他",
+         "去学开车",
+         "了。"
+        ],
+        [
+         "你",
+         "买什么",
+         "了？"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Chủ ngữ",
+        "Động từ",
+        "了",
+        "Số lượng/Tính từ/Đại từ",
+        "Tân ngữ"
+       ],
+       "rows": [
+        [
+         "她",
+         "买",
+         "了",
+         "一点儿",
+         "苹果。"
+        ],
+        [
+         "我",
+         "买",
+         "了",
+         "不少",
+         "衣服。"
+        ],
+        [
+         "你",
+         "看见",
+         "了",
+         "几个",
+         "人？"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Chủ ngữ",
+        "没",
+        "Vị ngữ"
+       ],
+       "rows": [
+        [
+         "她",
+         "没",
+         "去商店。"
+        ],
+        [
+         "我",
+         "没",
+         "买。"
+        ],
+        [
+         "我",
+         "没",
+         "看见张先生。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "名词“后”",
+     "titleVi": "Danh từ 后",
+     "bodyVi": "Danh từ 后 được dùng để chỉ thời gian sau thời điểm hiện tại hoặc sau thời điểm được đề cập đến.",
+     "examples": [
+      {
+       "zh": "五点后　40分钟后　星期三后"
+      },
+      {
+       "zh": "A：你几点去工作？ B：八点后。"
+      },
+      {
+       "zh": "A：你什么时候回家？ B：五点后。"
+      },
+      {
+       "zh": "A：他什么时候能回来？ B：40分钟后回来。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    },
+    {
+     "titleZh": "语气助词“啊”",
+     "titleVi": "Trợ từ ngữ khí 啊",
+     "bodyVi": "Trợ từ ngữ khí 啊 được dùng ở cuối câu trần thuật để giúp câu có thêm sắc thái biểu cảm. Tùy vào âm cuối của chữ đứng trước mà 啊 được phát âm theo những cách khác nhau; đôi lúc 啊 còn có những cách viết khác nhau.",
+     "examples": [
+      {
+       "zh": "A：你是王小姐吗？ B：是啊。"
+      },
+      {
+       "zh": "A：你想去吃中国菜吗？ B：好啊。"
+      },
+      {
+       "zh": "A：王方的衣服太漂亮了！ B：是啊，她买了不少衣服。"
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "Âm cuối của chữ đứng trước 啊",
+        "Cách phát âm 啊"
+       ],
+       "rows": [
+        [
+         "a e i o ü",
+         "a → ia"
+        ],
+        [
+         "u ao ou",
+         "a → ua"
+        ],
+        [
+         "-n",
+         "a → na"
+        ],
+        [
+         "-ng",
+         "a → nga"
+        ],
+        [
+         "-i (zi, ci, si)",
+         "a → za"
+        ],
+        [
+         "-i (zhi, chi, shi, ri)",
+         "a → ra"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "副词“都”",
+     "titleVi": "Phó từ 都",
+     "bodyVi": "都 mang ý bao gồm toàn bộ. Các đối tượng được bao gồm phải đặt trước 都.",
+     "examples": [
+      {
+       "zh": "我们都是中国人。"
+      },
+      {
+       "zh": "他们都喜欢喝茶。"
+      },
+      {
+       "zh": "这些都是王方的东西。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "昨天上午她去哪儿了？",
+     "pinyin": "Zuótiān shàngwǔ tā qù nǎr le?"
+    },
+    {
+     "zh": "她买什么了？",
+     "pinyin": "Tā mǎi shénme le?"
+    },
+    {
+     "zh": "张先生什么时候能回来？",
+     "pinyin": "Zhāng xiānsheng shénme shíhou néng huílai?"
+    },
+    {
+     "zh": "王方买什么了？",
+     "pinyin": "Wáng Fāng mǎi shénme le?"
+    },
+    {
+     "zh": "王方的朋友买什么了？",
+     "pinyin": "Wáng Fāng de péngyou mǎi shénme le?"
+    }
+   ],
+   "questionsKind": "comprehension",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 120,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "妈妈去商店买了___。",
+       "pinyin": "Māma qù shāngdiàn mǎile ___.",
+       "vi": null
+      },
+      {
+       "zh": "她下午去学___了。",
+       "pinyin": "Tā xiàwǔ qù xué ___ le.",
+       "vi": null
+      },
+      {
+       "zh": "桌子上___是张先生的东西。",
+       "pinyin": "Zhuōzi shang ___ shì Zhāng xiānsheng de dōngxi.",
+       "vi": null
+      },
+      {
+       "zh": "丽丽买了___衣服。",
+       "pinyin": "Lìli mǎile ___ yīfu.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 121,
+     "titleZh": "三音节词语的声调搭配（3）：三声音节开头",
+     "titleVi": "Sự kết hợp thanh điệu của từ có ba âm tiết (3): từ bắt đầu bằng âm tiết mang thanh 3",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "3+1+1 / 3+2+1 / 3+3+1 / 3+4+1",
+        "3+1+2 / 3+2+2 / 3+3+2 / 3+4+2",
+        "3+1+3 / 3+2+3 / 3+3+3 / 3+4+3",
+        "3+1+4 / 3+2+4 / 3+3+4 / 3+4+4"
+       ],
+       "rows": [
+        [
+         "xǐyījī — máy giặt",
+         "pǔtōng rén — người thường",
+         "zǒngjīnglǐ — tổng giám đốc",
+         "huǒchē piào — vé tàu hỏa"
+        ],
+        [
+         "shǐxuéjiā — nhà sử học",
+         "jǐngchájú — đồn cảnh sát",
+         "měinánzǐ — người đàn ông đẹp trai",
+         "měiróngyuàn — thẩm mỹ viện"
+        ],
+        [
+         "biǎoyǎnjiā — người biểu diễn",
+         "xiǎo yǎnyuán — diễn viên nhí",
+         "Mǐlǎoshǔ — chuột Mickey",
+         "yǎnchànghuì — buổi hòa nhạc"
+        ],
+        [
+         "dǎzìjī — máy đánh chữ",
+         "pǎobù xié — giày chạy bộ",
+         "měishùguǎn — phòng triển lãm nghệ thuật",
+         "dǎ diànhuà — gọi điện thoại"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 121,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "开",
+       "pinyin": "kāi",
+       "vi": "开 có hình dạng giống hai tay đang kéo chốt cửa, nghĩa gốc của nó là rút chốt cửa ra và mở cánh cửa đang đóng. Ngày nay, 开 có rất nhiều nghĩa, ví dụ: 开车 (lái xe), 开花 (ra hoa)."
+      },
+      {
+       "zh": "车",
+       "pinyin": "chē",
+       "vi": "车 có hình dạng giống một loại dụng cụ được gắn bánh xe ở hai bên. Nghĩa gốc của nó là một loại vũ khí có bánh xe, có thể di chuyển nhờ sức kéo của bò, ngựa. Ngày nay, 车 chỉ phương tiện giao thông vận tải trên đất liền, ví dụ: 出租车 (taxi), 火车 (tàu hỏa)."
+      },
+      {
+       "zh": "回",
+       "pinyin": "huí",
+       "vi": "回 có hình dạng giống dòng nước uốn quanh, có nghĩa gốc là xoay tròn, sau mang nghĩa là về, trở về."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 122,
+     "titleZh": "汉字偏旁“月”和“扌”",
+     "titleVi": "Các bộ của chữ Hán: 月 và 扌",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "月",
+         "肉月旁 — Bộ 月 thường liên quan đến thân thể, thịt.",
+         "服 fú (quần áo), 胖 pàng (béo)"
+        ],
+        [
+         "扌",
+         "提手旁 — Bộ 扌 thường chỉ hành động có liên quan đến tay.",
+         "打 dǎ (đánh), 找 zhǎo (tìm)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 122,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp và hỏi nhau về những thứ đã mua.",
+     "items": [
+      {
+       "zh": "A：你去商店买什么了？",
+       "pinyin": "Nǐ qù shāngdiàn mǎi shénme le?",
+       "vi": null
+      },
+      {
+       "zh": "B：我买了……",
+       "pinyin": "Wǒ mǎile……",
+       "vi": null
+      },
+      {
+       "zh": "苹果",
+       "pinyin": "píngguǒ",
+       "vi": null
+      },
+      {
+       "zh": "衣服",
+       "pinyin": "yīfu",
+       "vi": null
+      },
+      {
+       "zh": "杯子",
+       "pinyin": "bēizi",
+       "vi": null
+      },
+      {
+       "zh": "桌子",
+       "pinyin": "zhuōzi",
+       "vi": null
+      },
+      {
+       "zh": "书",
+       "pinyin": "shū",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 123,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi và ghi lại các hoạt động trong một ngày của các thành viên, sau đó cử một đại diện trình bày kết quả trao đổi của nhóm.",
+     "items": [
+      {
+       "zh": "A：星期一上午你做什么了？",
+       "pinyin": "Xīngqī yī shàngwǔ nǐ zuò shénme le?",
+       "vi": null
+      },
+      {
+       "zh": "B：我去电影院了。",
+       "pinyin": "Wǒ qù diànyǐngyuàn le.",
+       "vi": null
+      },
+      {
+       "zh": "A：你看什么了？",
+       "pinyin": "Nǐ kàn shénme le?",
+       "vi": null
+      },
+      {
+       "zh": "B：我看了一个中国电影。",
+       "pinyin": "Wǒ kàn le yí ge Zhōngguó diànyǐng.",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "人名 Tên",
+        "时间 Thời gian",
+        "地方 Địa điểm",
+        "做什么 Hoạt động"
+       ],
+       "rows": [
+        [
+         "小王 Xiǎo Wáng",
+         "星期一上午 xīngqī yī shàngwǔ",
+         "电影院 diànyǐngyuàn",
+         "看了一个电影 kànle yí ge diànyǐng"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 15,
+   "titleZh": "我是坐飞机来的。",
+   "titlePinyin": "Wǒ shì zuò fēijī lái de.",
+   "titleVi": "Tôi đáp máy bay đến đây.",
+   "bookPage": 124,
+   "texts": [
+    {
+     "n": 1,
+     "sceneZh": "在餐桌旁",
+     "sceneVi": "Ở bàn ăn",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你和李小姐是什么时候认识的？",
+       "pinyin": "Nǐ hé Lǐ xiǎojiě shì shénme shíhou rènshi de?",
+       "vi": "Cô và cô Lý quen nhau khi nào vậy?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我们是2011年9月认识的。",
+       "pinyin": "Wǒmen shì èr líng yī yī nián jiǔ yuè rènshi de.",
+       "vi": "Chúng tôi quen nhau vào tháng 9 năm 2011."
+      },
+      {
+       "speaker": "A",
+       "zh": "你们在哪儿认识的？",
+       "pinyin": "Nǐmen zài nǎr rènshi de?",
+       "vi": "Thế các cô quen nhau ở đâu?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我们是在学校认识的，她是我大学同学。",
+       "pinyin": "Wǒmen shì zài xuéxiào rènshi de, tā shì wǒ dàxué tóngxué.",
+       "vi": "Ở trường. Cô ấy học chung lớp với tôi ở đại học."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "认识",
+       "pinyin": "rènshi",
+       "pos": "đgt.",
+       "vi": "quen, biết",
+       "supplementary": false
+      },
+      {
+       "hanzi": "年",
+       "pinyin": "nián",
+       "pos": "dt.",
+       "vi": "năm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "大学",
+       "pinyin": "dàxué",
+       "pos": "dt.",
+       "vi": "đại học",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "sceneZh": "在饭店门口",
+     "sceneVi": "Trước khách sạn",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "你们是怎么来饭店的？",
+       "pinyin": "Nǐmen shì zěnme lái fàndiàn de?",
+       "vi": "Anh chị đến khách sạn bằng cách nào?"
+      },
+      {
+       "speaker": "B",
+       "zh": "我们是坐出租车来的。",
+       "pinyin": "Wǒmen shì zuò chūzūchē lái de.",
+       "vi": "Chúng tôi đi taxi đến."
+      },
+      {
+       "speaker": "A",
+       "zh": "李先生呢？",
+       "pinyin": "Lǐ xiānsheng ne?",
+       "vi": "Còn ông Lý thì sao?"
+      },
+      {
+       "speaker": "B",
+       "zh": "他是和朋友一起开车来的。",
+       "pinyin": "Tā shì hé péngyou yìqǐ kāi chē lái de.",
+       "vi": "Ông ấy và bạn cùng lái xe đến đây."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "饭店",
+       "pinyin": "fàndiàn",
+       "pos": "dt.",
+       "vi": "khách sạn, nhà hàng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "出租车",
+       "pinyin": "chūzūchē",
+       "pos": "dt.",
+       "vi": "taxi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "一起",
+       "pinyin": "yìqǐ",
+       "pos": "phó.",
+       "vi": "cùng",
+       "supplementary": true
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "sceneZh": "在公司",
+     "sceneVi": "Trong công ty",
+     "lines": [
+      {
+       "speaker": "A",
+       "zh": "很高兴认识您！李小姐。",
+       "pinyin": "Hěn gāoxìng rènshi nín! Lǐ xiǎojiě.",
+       "vi": "Cô Lý, rất vui được biết cô."
+      },
+      {
+       "speaker": "B",
+       "zh": "认识你我也很高兴！",
+       "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng!",
+       "vi": "Tôi cũng rất vui được biết anh!"
+      },
+      {
+       "speaker": "A",
+       "zh": "听张先生说，您是坐飞机来北京的？",
+       "pinyin": "Tīng Zhāng xiānsheng shuō, nín shì zuò fēijī lái Běijīng de?",
+       "vi": "Nghe ông Trương nói cô đáp máy bay đến Bắc Kinh, phải vậy không?"
+      },
+      {
+       "speaker": "B",
+       "zh": "是的。",
+       "pinyin": "Shì de.",
+       "vi": "Đúng vậy."
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "高兴",
+       "pinyin": "gāoxìng",
+       "pos": "tt.",
+       "vi": "vui, phấn khởi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "听",
+       "pinyin": "tīng",
+       "pos": "đgt.",
+       "vi": "nghe",
+       "supplementary": false
+      },
+      {
+       "hanzi": "飞机",
+       "pinyin": "fēijī",
+       "pos": "dt.",
+       "vi": "máy bay",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "“是……的”句：强调时间、地点、方式",
+     "titleVi": "Câu có cấu trúc 是……的: nhấn mạnh thời gian, địa điểm, cách thức",
+     "bodyVi": "Nếu biết sự việc nào đó đã xảy ra, ta có thể dùng cấu trúc 是……的 để nhấn mạnh thời gian, địa điểm và cách thức sự việc ấy xảy ra. 是 có thể được lược bỏ trong câu khẳng định và câu hỏi nhưng không được lược bỏ trong câu phủ định.",
+     "examples": [],
+     "tables": [
+      {
+       "head": [
+        "Chủ ngữ",
+        "是",
+        "Thời gian/Địa điểm/Cách thức",
+        "Động từ",
+        "的"
+       ],
+       "rows": [
+        [
+         "我",
+         "是",
+         "昨天",
+         "来",
+         "的。"
+        ],
+        [
+         "这",
+         "是",
+         "在北京",
+         "买",
+         "的。"
+        ],
+        [
+         "你们",
+         "是",
+         "怎么",
+         "来饭店",
+         "的？"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "Chủ ngữ",
+        "不",
+        "是",
+        "Thời gian/Địa điểm/Cách thức",
+        "Động từ",
+        "的"
+       ],
+       "rows": [
+        [
+         "我",
+         "不",
+         "是",
+         "昨天",
+         "来",
+         "的。"
+        ],
+        [
+         "这",
+         "不",
+         "是",
+         "在北京",
+         "买",
+         "的。"
+        ],
+        [
+         "我们",
+         "不",
+         "是",
+         "坐出租车",
+         "来",
+         "的。"
+        ]
+       ]
+      }
+     ],
+     "glossary": []
+    },
+    {
+     "titleZh": "日期的表达（2）：年、月、日/号、星期",
+     "titleVi": "Cách diễn tả ngày tháng (2): năm, tháng, ngày, thứ",
+     "bodyVi": "Trong tiếng Trung Quốc, ngày tháng được đọc và viết theo trình tự từ đơn vị lớn đến đơn vị nhỏ. Khi đọc năm, ta phải đọc từng chữ số và thêm 年 phía sau. Khi đọc tháng và ngày, ta đọc cả con số rồi thêm 月 và 日/号 phía sau. Cách đọc các thứ trong tuần là thêm số vào sau 星期. Ví dụ: 2008年8月8号，星期五 được đọc là “èr líng líng bā nián bā yuè bā hào, xīngqī wǔ”.",
+     "examples": [
+      {
+       "zh": "明天是2014年5月11号。"
+      },
+      {
+       "zh": "A：今天几号？星期几？ B：今天9月10号，星期三。"
+      },
+      {
+       "zh": "我们是2011年9月认识的。"
+      }
+     ],
+     "tables": [],
+     "glossary": []
+    }
+   ],
+   "readingList": [],
+   "questions": [
+    {
+     "zh": "她们是什么时候认识的？",
+     "pinyin": "Tāmen shì shénme shíhou rènshi de?"
+    },
+    {
+     "zh": "她们是在哪儿认识的？",
+     "pinyin": "Tāmen shì zài nǎr rènshi de?"
+    },
+    {
+     "zh": "他们是怎么去饭店的？",
+     "pinyin": "Tāmen shì zěnme qù fàndiàn de?"
+    },
+    {
+     "zh": "李先生是坐出租车去饭店的吗？",
+     "pinyin": "Lǐ xiānsheng shì zuò chūzūchē qù fàndiàn de ma?"
+    },
+    {
+     "zh": "李小姐是怎么来北京的？",
+     "pinyin": "Lǐ xiǎojiě shì zěnme lái Běijīng de?"
+    }
+   ],
+   "questionsKind": "comprehension",
+   "sections": [
+    {
+     "kind": "exercise",
+     "page": 127,
+     "titleZh": "用本课新学的语言点和词语描述图片",
+     "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+     "items": [
+      {
+       "zh": "我们是在巴黎（Paris）___的。",
+       "pinyin": "Wǒmen shì zài Bālí ___ de.",
+       "vi": null
+      },
+      {
+       "zh": "我没看见李老师，她是什么时候___？",
+       "pinyin": "Wǒ méi kànjiàn Lǐ lǎoshī, tā shì shénme shíhou ___?",
+       "vi": null
+      },
+      {
+       "zh": "这些衣服不___今天___的，是昨天买的。",
+       "pinyin": "Zhèxiē yīfu bù ___ jīntiān ___ de, shì zuótiān mǎi de.",
+       "vi": null
+      },
+      {
+       "zh": "我们是一起___来的，我不喜欢坐出租车。",
+       "pinyin": "Wǒmen shì yìqǐ ___ lái de, wǒ bù xǐhuan zuò chūzūchē.",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "phonetics",
+     "page": 128,
+     "titleZh": "三音节词语的声调搭配（4）：四声音节开头",
+     "titleVi": "Sự kết hợp thanh điệu của từ có ba âm tiết (4): từ bắt đầu bằng âm tiết mang thanh 4",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "4+1+1 / 4+2+1 / 4+3+1 / 4+4+1",
+        "4+1+2 / 4+2+2 / 4+3+2 / 4+4+2",
+        "4+1+3 / 4+2+3 / 4+3+3 / 4+4+3",
+        "4+1+4 / 4+2+4 / 4+3+4 / 4+4+4"
+       ],
+       "rows": [
+        [
+         "diànbīngxiāng — tủ lạnh",
+         "Màidāngláo — McDonald’s",
+         "jiànshēnguǎn — phòng tập thể dục",
+         "bàngōngshì — văn phòng"
+        ],
+        [
+         "chàng guógē — hát quốc ca",
+         "kàn zúqiú — xem bóng đá",
+         "kuàngquánshuǐ — nước suối",
+         "shuànyángròu — thịt cừu nhúng lẩu"
+        ],
+        [
+         "mìmǎxiāng — két (có mật mã)",
+         "qìguǎnyán — viêm khí quản",
+         "dàshǐguǎn — đại sứ quán",
+         "mièhuǒqì — bình chữa cháy"
+        ],
+        [
+         "zhàoxiàngjī — máy ảnh",
+         "zànzhùrén — nhà tài trợ",
+         "diànhuàkǎ — thẻ điện thoại",
+         "Àoyùnhuì — Thế vận hội Olympic"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "hanzi",
+     "page": 128,
+     "titleZh": "认识独体字",
+     "titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+     "items": [
+      {
+       "zh": "年",
+       "pinyin": "nián",
+       "vi": "年 có nghĩa gốc là chở thóc lúa đã thu hoạch về nhà, nay chỉ đơn vị thời gian."
+      },
+      {
+       "zh": "出",
+       "pinyin": "chū",
+       "vi": "Chữ 出 là hình vẽ bàn chân rời đi, nay có nghĩa là ra, đi ra."
+      },
+      {
+       "zh": "飞",
+       "pinyin": "fēi",
+       "vi": "Chữ 飞 là hình vẽ đôi cánh chim tung bay trên bầu trời, nghĩa gốc là hoạt động bay lượn của loài chim, côn trùng, nay có nghĩa chung là bay trên trời, nhanh chóng."
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "hanzi",
+     "page": 129,
+     "titleZh": "汉字偏旁“艹”和“宀”",
+     "titleVi": "Các bộ của chữ Hán: 艹 và 宀",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "Bộ",
+        "Chú thích",
+        "Chữ ví dụ"
+       ],
+       "rows": [
+        [
+         "艹",
+         "草字头 — Bộ 艹 thường liên quan đến cỏ cây, thực vật.",
+         "茶 chá (trà), 菜 cài (rau cải)"
+        ],
+        [
+         "宀",
+         "宝盖头 — Bộ 宀 thường liên quan đến nhà cửa.",
+         "安 ān (ổn định), 家 jiā (nhà)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 129,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Ghép thành từng cặp và hỏi nhau về thời gian, địa điểm mua món đồ nào đó.",
+     "items": [
+      {
+       "zh": "A：这个是在哪儿买的？",
+       "pinyin": "Zhège shì zài nǎr mǎi de?",
+       "vi": null
+      },
+      {
+       "zh": "B：在商店买的。",
+       "pinyin": "Zài shāngdiàn mǎi de.",
+       "vi": null
+      },
+      {
+       "zh": "A：什么时候买的？",
+       "pinyin": "Shénme shíhou mǎi de?",
+       "vi": null
+      },
+      {
+       "zh": "B：昨天买的。",
+       "pinyin": "Zuótiān mǎi de.",
+       "vi": null
+      },
+      {
+       "zh": "汉语书",
+       "pinyin": "Hànyǔ shū",
+       "vi": null
+      },
+      {
+       "zh": "衣服",
+       "pinyin": "yīfu",
+       "vi": null
+      },
+      {
+       "zh": "杯子",
+       "pinyin": "bēizi",
+       "vi": null
+      },
+      {
+       "zh": "电脑",
+       "pinyin": "diànnǎo",
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "application",
+     "page": 130,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi nhau xem từng thành viên biết làm gì, ghi lại rồi cử một thành viên trình bày những thông tin đã ghi chép.",
+     "items": [
+      {
+       "zh": "A：你会说汉语吗？",
+       "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+       "vi": null
+      },
+      {
+       "zh": "B：会。",
+       "pinyin": "Huì.",
+       "vi": null
+      },
+      {
+       "zh": "A：你是什么时候开始学汉语的？",
+       "pinyin": "Nǐ shì shénme shíhou kāishǐ xué Hànyǔ de?",
+       "vi": "开始 (kāishǐ): bắt đầu"
+      },
+      {
+       "zh": "B：我是……的。",
+       "pinyin": "Wǒ shì……de.",
+       "vi": null
+      },
+      {
+       "zh": "A：你是在哪儿学的？",
+       "pinyin": "Nǐ shì zài nǎr xué de?",
+       "vi": null
+      },
+      {
+       "zh": "B：我是……的。",
+       "pinyin": "Wǒ shì……de.",
+       "vi": null
+      }
+     ],
+     "tables": [
+      {
+       "head": [
+        "姓名 Họ tên",
+        "会做什么 Những việc biết làm",
+        "时间 Thời gian",
+        "地方 Nơi chốn"
+       ],
+       "rows": [
+        [
+         "小王 Xiǎo Wáng",
+         "做中国菜 zuò Zhōngguó cài",
+         "今年 jīnnián",
+         "北京 Běijīng"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "culture",
+     "page": 131,
+     "titleZh": "中国人经常使用的通信工具",
+     "titleVi": "Các phương tiện liên lạc thường dùng của người Trung Quốc",
+     "bodyVi": "Phương tiện liên lạc thường dùng ở Trung Quốc có hai loại là điện thoại bàn và điện thoại di động. Số điện thoại bàn thường có 7-8 chữ số, ví dụ: 2027816, 82304156. Đối với số điện thoại di động, không có sự khác biệt theo vùng mà luôn gồm 11 chữ số, ví dụ 13576983311. Do số điện thoại di động có khá nhiều chữ số nên khi đọc, người ta thường ngắt theo nhịp 3-4-4, ví dụ 139-0107-8866, trong đó 1 được đọc là “yāo”.",
+     "bodyZh": "在中国，常用的通信工具有电话机和手机两种。电话机号码一般为7–8位，比如2027816、82304156，不同地区的电话机号码位数不同。手机号码的位数没有地区的差别，都是11位，比如13576983311。由于手机号码位数较多，读时一般切分为“3-4-4”的停顿模式，比如139-0107-8866。其中号码中的“1”要读成“yāo”。",
+     "items": [],
+     "tables": []
+    }
+   ]
+  }
+ ]
+}

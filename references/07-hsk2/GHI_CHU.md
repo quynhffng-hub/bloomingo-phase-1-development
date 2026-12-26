@@ -1,0 +1,27 @@
+# Giáo trình chuẩn HSK 2 — ghi chú trích xuất (2026-12-09)
+
+- `Giao_trinh_chuan_HSK2.pdf` (145 trang, bản scan). Trang PDF = trang sách. Bài N bắt đầu ở tr. 15 + 8(N−1); bài khóa ở 2 trang tiếp theo, chú thích và câu hỏi ở các trang sau đó.
+- `bai_khoa/NN.json`: bản chép tay 15 bài. Mỗi bài có 4 bài khóa kèm bản dịch tiếng Việt của sách, từ mới (`*` là từ bổ sung), tên riêng, chú thích ngữ pháp (lời giải thích, bảng, ví dụ) và 5 câu hỏi. Đây là nguồn cho `data/hsk2_textbook.json`; bản dựng nằm ở scratchpad `build_hsk2.py`, `bookPage` là trang bài khóa đầu tiên.
+- `doi_chieu_pinyin_bai_khoa.json`: kết quả căn Pinyin từng chữ với CC-CEDICT. 508 mục, 507 khớp. Mục còn lại là bài 7 好好 hǎohāo (cách đọc khẩu ngữ sách in; CEDICT ghi hǎohǎo), giữ như sách. Các khác biệt thanh nhẹ, biến điệu 不/一 đều chấp nhận.
+- Lỗi in đã sửa: bài 12, câu hỏi 5 in “d'di”, sửa thành “dìdi” (弟弟) và có ghi chú trong dữ liệu.
+- `mo_rong/NN.json`: ngữ âm, chữ Hán, vận dụng của 15 bài (bài 4 mỗi đơn vị `s2-u1`…`u15`).
+  - Ngữ âm: trọng âm từ (bài 1–3), trọng âm câu và nhấn mạnh logic (bài 4–6), ngữ điệu (bài 7–15). Ghi chú «↗ lên giọng / ↘ xuống giọng / nhấn X» lấy từ mũi tên và dấu chấm in trong sách.
+  - Chữ Hán: nét viết ghi bằng tên nét, không dùng ký tự nét (font hiển thị sai). Bộ biến thể ⻗ ⺮ ⻊ ⺩ ghi bằng chữ gốc 雨 竹 足 王 vì font hiển thị ô trống.
+  - Vận dụng: hoạt động cặp và nhóm, kèm câu mẫu; sách không có đáp án.
+  - `doi_chieu_pinyin_mo_rong.json`: 422 mục, 334 khớp CC-CEDICT, 0 sai. 86 mục không căn được là do bảng có tiếng Việt dính sau Pinyin, đã soát bằng mắt. 2 mục dạng «看看／看一看» soát bằng mắt.
+- `khoi_dong/NN.json`: khởi động (热身), bài tập tranh (练习3), văn hóa (bài 5, 10, 15). `crop` là vùng ảnh trên trang sách, xuất ra `public/textbook/hsk2/gtc-lNN-i.jpg`. Sửa lỗi in: bài 4 bài tập tranh câu 1 «xǎng» → «xiǎng».
+- `sach_bai_tap/NN.json`: Sách bài tập, phần đọc 1–4 (câu 16–35) và chữ Hán 1–2 (chữ Hán 3 ở bài 1–6). Ảnh: `public/textbook/hsk2/sbt-lNN-*.jpg`. Sửa lỗi in: bài 9 câu 26 «Tān» → «Tā»; bài 11 câu 32 «gēgē» → «gēge». Sách không in đáp án → app để tự luyện.
+- `doi_chieu_pinyin_khoi_dong_sbt.json`: 776 mục, 772 khớp CC-CEDICT, 0 sai; 3 mục hai cách đọc (为, 乐, 长) và 1 câu có «35°» soát bằng mắt.
+- `phu_luc.json` (bản sao của `data/hsk2_appendix.json`): phụ lục tr.135–143 — cách viết tắt từ loại, từ mới (147, có trang), danh từ riêng (2), từ vựng bổ sung 超纲词 (15, có cấp độ sách ghi), từ mới liên quan từ đã học 旧字新词 (10), các từ bổ sung 补充 (21), bảng chữ Hán (14), bảng bộ (30).
+  - 174 từ khớp chữ và số bài với từ mới trong `bai_khoa/`. Phụ lục in khác bài học ở: 告诉 gàosù (bài 8 in gàosu); nghĩa của 可以, 颜色, 羊肉, 再, 准备; từ loại «tđt.» của 可能, 要. Giữ như phụ lục in.
+  - Lỗi in: 以后 «yǐhōu» → «yǐhòu».
+  - 补充: sách không in Pinyin và nghĩa. Pinyin lấy từ CC-CEDICT; 鸡蛋面, 面馆儿, 哪边, 听歌 không có trong CC-CEDICT nên để trống. Không ghi nghĩa.
+  - Bộ biến thể (⺩ ⻊ ⺮ ⻗) ghi bằng chữ gốc.
+- Chưa chép:
+  - Phần nghe và ngữ âm của Sách bài tập, đề thi thử HSK 2 cuối sách (cần âm thanh, không có đáp án).
+- `Vocab_HSK2.pdf` → `tu_vung_hsk2_hsk30.json`:
+  - Danh sách 772 từ HSK 3.0 cấp 2 (từ, Pinyin, từ loại, nghĩa). Đã chuẩn hóa dấu thanh (ă→ǎ…).
+  - Các mục `clipped` (87, 107, 139, 273, 549) bị PDF cắt mất nghĩa thứ hai.
+  - Đối chiếu HSK 3.1 (`tu_vung_hsk2_doi_chieu_hsk31.json`): 667 trùng Pinyin. 3 khác hợp lệ: 假 jià, 实在 shízai, 一般 yībān. 102 từ không có trong HSK 3.1 nhưng khớp CC-CEDICT.
+  - Danh sách này chưa dùng trong app, chỉ để tham khảo.
+- Bản quyền: chủ dự án quyết định dùng vì app dùng cá nhân, phi thương mại. Nếu phát hành công khai hoặc thương mại cần xin phép NXB.

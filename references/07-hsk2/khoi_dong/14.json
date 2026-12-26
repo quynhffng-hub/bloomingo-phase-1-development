@@ -1,0 +1,8 @@
+{"lesson": 14, "sections": [
+ {"kind": "warmup", "page": 119, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [272, 395, 980, 885],
+  "items": [["电影院", "diànyǐngyuàn", null], ["等", "děng", null], ["晴", "qíng", null], ["一百", "yìbǎi", null], ["打电话", "dǎ diànhuà", null], ["玩儿", "wánr", null]], "tables": []},
+ {"kind": "warmup", "page": 119, "titleZh": "看下面的图片，用汉语说出它们的名字", "titleVi": "Xem các hình dưới đây và cho biết tên của các vật trong hình bằng tiếng Trung Quốc", "crop": [275, 1060, 945, 1400],
+  "items": [], "tables": []},
+ {"kind": "exercise", "page": 124, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [[124, 225, 1150, 965, 1340], [125, 265, 210, 985, 420]],
+  "items": [["你以前___这种水果吗？", "Nǐ yǐqián ___ zhè zhǒng shuǐguǒ ma?", null], ["我去年___你姐姐一次。", "Wǒ qùnián ___ nǐ jiějie yí cì.", null], ["虽然天气很冷，但是他___。", "Suīrán tiānqì hěn lěng, dànshì tā ___.", null], ["虽然英语很难，但是她___。", "Suīrán Yīngyǔ hěn nán, dànshì tā ___.", null]], "tables": []}
+]}

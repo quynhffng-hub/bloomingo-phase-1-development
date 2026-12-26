@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "title": "Bloomingo — Nội dung chờ xử lý",
+    "updatedAt": "2026-12-02",
+    "rule": "Mục có flag không được dùng trong bài học. Khi xử lý xong, cập nhật dữ liệu, đổi status thành \"resolved\" và ghi nguồn.",
+    "verificationSources": {
+      "UNIHAN 17.0": "Unicode Unihan 17.0.0 (Unihan_Readings.txt, 2025-07-24: kMandarin, kDefinition) — đối chiếu chéo với gói cjk-unihan 0.0.3 (kRSKangXi, kSimplifiedVariant)"
+    }
+  },
+  "flags": [
+    {
+      "id": "P-s-guide",
+      "file": "pinyin_initials_finals.json",
+      "item": "initials.s.guideVi",
+      "type": "contradiction",
+      "noteVi": "Hướng dẫn của s ghi \"→ [xi]\" trong khi cột cách đọc ghi \"[xư]\"; một câu chép lặp từ dòng x.",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "(a) Thống nhất cách đọc s là [xư] theo cột \"Phát âm cụ thể\" của chính dòng s (người dùng đã duyệt ✅ trong DUYET_CONTENT_FLAGS). (b) Câu \"Nếu lưỡi đã đụng vào mặt trong…\" là bản chép lặp của dòng x nên đã bỏ. Phần hướng dẫn khẩu hình riêng cho s cần nguồn → tách thành cờ P-s-guide-text.",
+      "resolutionSources": [
+        "REF-P tr.3–4 (cột cách đọc dòng s)",
+        "references/DUYET_CONTENT_FLAGS_2026-12-01.md mục 1"
+      ]
+    },
+    {
+      "id": "P-j-group",
+      "file": "pinyin_initials_finals.json",
+      "item": "initials.j.groupVi",
+      "type": "contradiction",
+      "noteVi": "Tên nhóm \"đầu lưỡi giữa (âm vòm)\" trùng cách gọi với nhóm d, t, n, l; dữ liệu dự án ban đầu ghi \"mặt lưỡi trước\". Bài học chỉ dùng số nhóm (Nhóm 6) cho đến khi xử lý. Chốt 02/12: cách xử lý cố định — bài học và Pinyin Studio chỉ hiển thị \"Nhóm 6\"; tên nhóm chờ tài liệu ngữ âm có nguồn (không tự chọn giữa tên của nguồn và tên trong dữ liệu dự án ban đầu).",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "P-q-group",
+      "file": "pinyin_initials_finals.json",
+      "item": "initials.q.groupVi",
+      "type": "contradiction",
+      "noteVi": "Tên nhóm \"đầu lưỡi giữa (âm vòm)\" trùng cách gọi với nhóm d, t, n, l; dữ liệu dự án ban đầu ghi \"mặt lưỡi trước\". Bài học chỉ dùng số nhóm (Nhóm 6) cho đến khi xử lý. Chốt 02/12: cách xử lý cố định — bài học và Pinyin Studio chỉ hiển thị \"Nhóm 6\"; tên nhóm chờ tài liệu ngữ âm có nguồn (không tự chọn giữa tên của nguồn và tên trong dữ liệu dự án ban đầu).",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "P-x-group",
+      "file": "pinyin_initials_finals.json",
+      "item": "initials.x.groupVi",
+      "type": "contradiction",
+      "noteVi": "Tên nhóm \"đầu lưỡi giữa (âm vòm)\" trùng cách gọi với nhóm d, t, n, l; dữ liệu dự án ban đầu ghi \"mặt lưỡi trước\". Bài học chỉ dùng số nhóm (Nhóm 6) cho đến khi xử lý. Chốt 02/12: cách xử lý cố định — bài học và Pinyin Studio chỉ hiển thị \"Nhóm 6\"; tên nhóm chờ tài liệu ngữ âm có nguồn (không tự chọn giữa tên của nguồn và tên trong dữ liệu dự án ban đầu).",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "T-2-hanzi",
+      "file": "pinyin_initials_finals.json",
+      "item": "tones.2.example.hanzi",
+      "type": "missing-data",
+      "noteVi": "Tài liệu nguồn chỉ ghi Pinyin và nghĩa, chưa ghi chữ Hán của ví dụ.",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "Chữ Hán của ví dụ má \"gai, vừng\" là 麻: Unihan kMandarin má, kDefinition \"hemp, jute, flax; sesame\"; khớp cả Pinyin lẫn nghĩa. Bộ 妈/麻/马/骂 đã được người dùng chấp thuận (Q7).",
+      "resolutionSources": [
+        "UNIHAN 17.0",
+        "Người dùng (Q7)"
+      ]
+    },
+    {
+      "id": "T-4-hanzi",
+      "file": "pinyin_initials_finals.json",
+      "item": "tones.4.example.hanzi",
+      "type": "missing-data",
+      "noteVi": "Tài liệu nguồn chỉ ghi Pinyin và nghĩa, chưa ghi chữ Hán của ví dụ.",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "Chữ Hán của ví dụ mà \"mắng\" là 骂: Unihan kMandarin mà, kDefinition \"accuse, blame, curse, scold\". Người dùng đã chấp thuận 骂 (Q7).",
+      "resolutionSources": [
+        "UNIHAN 17.0",
+        "Người dùng (Q7)"
+      ]
+    },
+    {
+      "id": "T-neutral-hanzi",
+      "file": "pinyin_initials_finals.json",
+      "item": "tones.neutral.example.hanzi",
+      "type": "missing-data",
+      "noteVi": "Tài liệu nguồn chỉ ghi Pinyin và nghĩa, chưa ghi chữ Hán của ví dụ.",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "Chữ Hán của ví dụ ma \"trợ từ nghi vấn\" là 吗: Unihan kMandarin ma, kDefinition \"final interrogative particle\".",
+      "resolutionSources": [
+        "UNIHAN 17.0"
+      ]
+    },
+    {
+      "id": "T-yige",
+      "file": "pinyin_initials_finals.json + numbers_zh_vi.json",
+      "item": "一个",
+      "type": "contradiction",
+      "noteVi": "Tài liệu Thanh điệu ghi 一个 /yígè/, ảnh tài liệu Số đếm ghi 一个人 \"yī ge rén\". Chưa dùng trong bài học. Bổ sung 02/12: Unihan ghi 个 = gè (âm gốc). Hai tài liệu khác nhau ở quy ước ghi thanh (biến điệu / thanh nhẹ), không phải sai chữ; cần người dùng chọn quy ước cho 一个.",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "一个 ghi theo quy ước Q1 (đọc thực tế + thanh gốc): pinyinSpoken \"yígè\", pinyinCitation \"yī gè\". (a) 一 trước thanh 4 → yí theo quy tắc của REF-T tr.2 (đã duyệt ✅). (b) 个 thanh gốc là gè theo REF-T và Unihan kMandarin; trong lời nói 个 thường đọc nhẹ (ge) như REF-N ghi — đây là biến thể khẩu ngữ, không phải lỗi. Đã thêm 一个 vào ví dụ quy tắc \"一 trước thanh 4\".",
+      "resolutionSources": [
+        "REF-T p.2",
+        "UNIHAN 17.0",
+        "Quy ước Q1 (người dùng duyệt)"
+      ]
+    },
+    {
+      "id": "H-竖弯-missing",
+      "file": "hanzi_foundations.json",
+      "item": "compoundStrokes.竖弯",
+      "type": "missing-data",
+      "noteVi": "Nguồn chỉ ghi chữ 西, chưa có Pinyin và nghĩa. Bổ sung 02/12: Pinyin đã điền theo Unihan (西 xī; 了 le; 冗 rǒng); còn thiếu nghĩa tiếng Việt từ nguồn.",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "H-横钩-missing",
+      "file": "hanzi_foundations.json",
+      "item": "compoundStrokes.横钩",
+      "type": "missing-data",
+      "noteVi": "Nguồn chỉ ghi chữ 了、冗, chưa có Pinyin và nghĩa. Bổ sung 02/12: Pinyin đã điền theo Unihan (西 xī; 了 le; 冗 rǒng); còn thiếu nghĩa tiếng Việt từ nguồn.",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "H-rad-shou",
+      "file": "hanzi_foundations.json",
+      "item": "radicalsLevel1.手.meaningVi",
+      "type": "contradiction",
+      "noteVi": "Đã sửa theo chỉ đạo của người dùng (01/12/2026): bỏ nghĩa \"Trái tim\" chép từ thẻ bộ Tâm; nghĩa gốc \"bàn tay\", thường gặp trong các chữ liên quan tới bàn tay và hoạt động bằng tay; ví dụ dạng 扌: 打、找、把、推、拉; 拿 và 手机 chỉ là ví dụ của dạng 手. Chờ người dùng duyệt nên bộ này vẫn chưa hiện trong bài học.",
+      "status": "resolved",
+      "updatedAt": "2026-12-01",
+      "resolvedAt": "2026-12-01",
+      "resolution": "Người dùng duyệt nội dung đã thống nhất: nghĩa gốc \"bàn tay\", thường gặp trong các chữ liên quan tới bàn tay và hoạt động bằng tay; ví dụ dạng 扌: 打 dǎ, 找 zhǎo, 把 bǎ, 推 tuī, 拉 lā; 拿 ná, 手机 shǒujī là ví dụ của dạng 手.",
+      "resolutionSources": [
+        "REF-H p.10 (thẻ 16: mô tả \"hoạt động bằng tay\", ví dụ 打, 拿, 手机)",
+        "Người dùng duyệt (01/12/2026)"
+      ]
+    },
+    {
+      "id": "H-rad-cao",
+      "file": "hanzi_foundations.json",
+      "item": "radicalsLevel1.艹.pinyin",
+      "type": "suspected-error",
+      "noteVi": "Thẻ bộ Thảo ghi Pinyin \"zǎo\"; chưa có nguồn khác để đối chiếu. Pinyin để trống. Bổ sung 02/12: Unihan ghi kMandarin \"cao\" (không dấu thanh) nên xác nhận phụ âm đầu là c (thẻ ghi \"zǎo\" sai), nhưng chưa xác minh được thanh điệu. Pinyin tiếp tục để trống.",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "H-rule-feng",
+      "file": "hanzi_foundations.json",
+      "item": "supplementaryRules (风)",
+      "type": "suspected-error",
+      "noteVi": "Ảnh quy tắc xếp 风 vào nhóm \"Hở trên/trái\"; nhãn này cần đối chiếu với hình dạng khung của chữ.",
+      "status": "open"
+    },
+    {
+      "id": "H-card-niu",
+      "file": "references/04-hanzi (ảnh thẻ bộ thủ)",
+      "item": "thẻ 20 Ngưu · 牛",
+      "type": "contradiction",
+      "noteVi": "Pinyin \"níu\" đặt dấu trên i, trong khi các tài liệu khác viết vần iu với dấu trên u (liù, jiǔ).",
+      "status": "resolved",
+      "resolvedAt": "2026-12-01",
+      "resolution": "Người dùng duyệt (01/12/2026): Pinyin của 牛 là niú — đặt dấu thanh trên u trong vần iu, thống nhất với 六 liù, 九 jiǔ.",
+      "resolutionSources": [
+        "REF-N p.1 (六 liù, 九 jiǔ)",
+        "REF-H p.3 (九 /jiǔ/)",
+        "Người dùng duyệt 01/12/2026"
+      ],
+      "dataChange": "Không có thay đổi trong data/*.json (thẻ 20 Ngưu chưa có trong dữ liệu bài học); tài liệu .docx giữ nguyên."
+    },
+    {
+      "id": "H-card-lu",
+      "file": "references/04-hanzi (ảnh thẻ bộ thủ)",
+      "item": "thẻ 28 Xích · 律",
+      "type": "suspected-error",
+      "noteVi": "Pinyin ghi \"wàng\" — nghi nhầm, cần đối chiếu nguồn.",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "Pinyin của 律 là lǜ (Unihan kMandarin, cả hai bản), không phải \"wàng\". Thẻ 28 không được đưa vào dữ liệu bài học; nếu dùng phải ghi lǜ.",
+      "resolutionSources": [
+        "UNIHAN 17.0"
+      ]
+    },
+    {
+      "id": "H-card-zhou",
+      "file": "references/04-hanzi (ảnh thẻ bộ thủ)",
+      "item": "thẻ 41 Cân · 帚",
+      "type": "suspected-error",
+      "noteVi": "Pinyin ghi \"hǒu\" — nghi thiếu phụ âm đầu, cần đối chiếu nguồn.",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "Pinyin của 帚 là zhǒu (Unihan kMandarin, cả hai bản); thẻ ghi \"hǒu\" thiếu phụ âm đầu. Thẻ 41 không được đưa vào dữ liệu bài học; nếu dùng phải ghi zhǒu.",
+      "resolutionSources": [
+        "UNIHAN 17.0"
+      ]
+    },
+    {
+      "id": "H-card-tianye",
+      "file": "references/04-hanzi (ảnh thẻ bộ thủ)",
+      "item": "thẻ 10 Điền · 田野",
+      "type": "suspected-error",
+      "noteVi": "Pinyin \"tián jìng\" và nghĩa \"điền kinh\" — nghi nhầm với từ khác, cần đối chiếu nguồn. Bổ sung 02/12: Unihan cho 野 = yě, nên Pinyin \"tián jìng\" không khớp với 田野; Pinyin và nghĩa của thẻ lại khớp với từ 田径 (tiánjìng, \"điền kinh\"). Chưa xác định thẻ sai chữ hay sai Pinyin/nghĩa — cần tài liệu gốc.",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "H-card-yanyu",
+      "file": "references/04-hanzi (ảnh thẻ bộ thủ)",
+      "item": "thẻ 4 Ngôn · 言语",
+      "type": "suspected-error",
+      "noteVi": "Nghĩa ghi \"Ngôn ngữ\" — cần đối chiếu nguồn. Bổ sung 02/12: Unihan chỉ cho nghĩa từng chữ (言 \"words, speech\"; 语 \"language, words\"); không đủ xác minh nghĩa của từ 言语.",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "H-card-trad",
+      "file": "references/04-hanzi (ảnh thẻ bộ thủ)",
+      "item": "thẻ 20 Ngưu · 犖",
+      "type": "contradiction",
+      "noteVi": "Chữ phồn thể, trong khi dự án dùng chữ giản thể (docs/08).",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "犖 là chữ phồn thể; dạng giản thể là 荦 (Unihan kSimplifiedVariant U+8366). Theo docs/08 dự án dùng giản thể nên 犖 tiếp tục không dùng; không tự thay bằng 荦 vì nguồn không có ví dụ cho dạng này.",
+      "resolutionSources": [
+        "UNIHAN 17.0",
+        "docs/08_CONTENT_GUIDELINES.md"
+      ]
+    },
+    {
+      "id": "H-card-numbering",
+      "file": "references/04-hanzi (ảnh thẻ bộ thủ)",
+      "item": "thẻ bộ thủ",
+      "type": "missing-data",
+      "noteVi": "Thiếu thẻ số 21 và 52.",
+      "status": "open"
+    },
+    {
+      "id": "H-card-wang-guo",
+      "file": "references/04-hanzi (ảnh thẻ bộ thủ)",
+      "item": "thẻ 59 Vương · 国",
+      "type": "contradiction",
+      "noteVi": "国 vừa là ví dụ của bộ Vương (thẻ 59) vừa của bộ Ngọc (thẻ 31).",
+      "status": "resolved",
+      "updatedAt": "2026-12-02",
+      "resolvedAt": "2026-12-02",
+      "resolution": "Theo Unihan kRSKangXi 31.5, 国 thuộc bộ 囗 (Kangxi 31), không thuộc bộ 王 hay 玉; trên thẻ 59/31, 国 chỉ là chữ có chứa thành phần 王/玉. Không dùng 国 làm ví dụ của bộ 王 hay 玉 (phù hợp quy ước Q6: không gọi thành phần là bộ thủ).",
+      "resolutionSources": [
+        "UNIHAN 17.0 (kRSKangXi, gói cjk-unihan)"
+      ]
+    },
+    {
+      "id": "P-s-guide-text",
+      "file": "pinyin_initials_finals.json",
+      "item": "initials.s.guideVi",
+      "type": "missing-data",
+      "noteVi": "Thiếu hướng dẫn khẩu hình riêng cho thanh mẫu s (nguồn chỉ có câu chép từ dòng x). Hướng dẫn tạm ẩn; cách đọc [xư] vẫn hiển thị.",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    }
+  ]
+}

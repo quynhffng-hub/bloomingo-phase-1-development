@@ -1,0 +1,1549 @@
+{
+  "meta": {
+    "title": "Bloomingo — Pinyin: thanh mẫu, vận mẫu, quy tắc viết, thanh điệu, biến điệu",
+    "version": 2,
+    "review": {
+      "status": "source-reference",
+      "reviewedAt": "2026-12-01",
+      "policy": "Nguồn chính là tài liệu trong references/ (người dùng xác nhận tổng hợp chủ yếu từ PREP và CGE). Chỉ sửa lỗi đánh máy và định dạng; mục thiếu dữ liệu hoặc mâu thuẫn rõ ràng được gắn flags và không dùng trong bài học."
+    },
+    "sources": {
+      "REF-P": "references/01-pinyin/bảng thanh mẫu, vận mẫu.docx",
+      "REF-T": "references/02-tones/Thanh điệu.docx",
+      "REF-N": "references/03-numbers/numbers.docx",
+      "REF-H": "references/04-hanzi/nét cơ bản và bộ thủ.docx",
+      "PROJ": "data/*.json ban đầu (bộ tài liệu dự án, 29/11/2026)",
+      "UNIHAN 17.0": "Unicode Unihan 17.0.0 (Unihan_Readings.txt, 2025-07-24: kMandarin, kDefinition) — đối chiếu chéo với gói cjk-unihan 0.0.3 (kRSKangXi, kSimplifiedVariant)"
+    },
+    "pinyinConvention": "Pinyin viết liền theo từ, giữa các từ có khoảng trắng.",
+    "finalsCountNote": "36 vận mẫu theo cách phân loại của tài liệu; một số tài liệu khác đếm 38–39 tùy cách phân loại.",
+    "origin": "Tài liệu tổng hợp của dự án — theo người dùng, chủ yếu từ PREP và CGE.",
+    "citations": {
+      "REF-N": [
+        "https://tiengtrungcamxu.com/cach-hoc-va-phat-am-so-dem-tieng-trung-chuan-nhat.html",
+        "https://study4.com/posts/1348/cach-doc-so-dem-tieng-trung-tu-co-ban-den-nang-cao-sieu-don-gian/"
+      ],
+      "REF-H": [
+        "PREP (ảnh 8 nét cơ bản, 7 quy tắc bút thuận, quy tắc bổ sung — có watermark PREP)",
+        "https://cge.edu.vn/chu-han/cau-tao-chu-han.html",
+        "https://prepedu.com/vi/blog/cau-tao-chu-han",
+        "https://gioitiengtrung.vn/cau-tao-cua-chu-han"
+      ],
+      "REF-P": [],
+      "REF-T": []
+    },
+    "vietnameseApproximationNote": "Cột \"Gần giống tiếng Việt\" và \"Phát âm cụ thể\" là cách đọc gần đúng của tài liệu nguồn; cần nghe audio chuẩn khi có."
+  },
+  "initials": [
+    {
+      "id": "initial_b",
+      "symbol": "b",
+      "group": "labial",
+      "groupVi": "Nhóm âm hai môi và răng môi",
+      "aspirated": false,
+      "aspirationPair": "p",
+      "example": {
+        "hanzi": "八",
+        "pinyin": "bā",
+        "meaningVi": "tám",
+        "level": "beginner",
+        "sources": [
+          "REF-N p.1"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 1,
+      "approxVi": "Âm \"p\"",
+      "readingVi": "Đọc là [pua] (kết hợp với vận \"ua\")",
+      "guideVi": "Hai môi mím lại chạm vào nhau, sau đó mở ra thật nhanh và kết hợp với phần vần \"ua\" → [pua].",
+      "flags": []
+    },
+    {
+      "id": "initial_p",
+      "symbol": "p",
+      "group": "labial",
+      "groupVi": "Nhóm âm hai môi và răng môi",
+      "aspirated": true,
+      "aspirationPair": "b",
+      "example": {
+        "hanzi": "苹果",
+        "pinyin": "píngguǒ",
+        "meaningVi": "quả táo",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 1,
+      "approxVi": "Âm \"p\" (có bật hơi)",
+      "readingVi": "Đọc là [pua] (kèm bật hơi)",
+      "guideVi": "Âm \"p\" phát âm giống với \"b\" nhưng kèm theo bật hơi. Mím chặt môi trước, sau đó lấy hơi từ dưới bụng đưa lên cổ họng và đẩy mạnh ra bên ngoài → kết hợp với phần vần \"ua\" → [pua]. Nếu cảm thấy luồng hơi đi ra mạnh là bạn đang đọc đúng.",
+      "flags": []
+    },
+    {
+      "id": "initial_m",
+      "symbol": "m",
+      "group": "labial",
+      "groupVi": "Nhóm âm hai môi và răng môi",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "妈",
+        "pinyin": "mā",
+        "meaningVi": "mẹ",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.2",
+          "REF-T p.1"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 1,
+      "approxVi": "Âm \"m\"",
+      "readingVi": "Đọc là [mua] (kết hợp với vận \"ua\")",
+      "guideVi": "Mím môi sâu hơn so với khi phát âm âm \"m\" trong tiếng Việt và bật ra từ khẩu hình môi đang mím sâu (nhưng không bật hơi).",
+      "flags": []
+    },
+    {
+      "id": "initial_f",
+      "symbol": "f",
+      "group": "labial",
+      "groupVi": "Nhóm âm hai môi và răng môi",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "发",
+        "pinyin": "fā",
+        "meaningVi": "phát, gửi",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.13"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 1,
+      "approxVi": "Âm \"ph\"",
+      "readingVi": "Đọc là [phua] (kết hợp với vận \"ua\")",
+      "guideVi": "Lấy răng trên đè chặt vào môi dưới, sau đó đẩy hơi ra ngoài. Khi luồng hơi đi ra tạo ma sát tại chỗ tiếp xúc giữa răng trên và môi dưới là đã phát âm chuẩn.",
+      "flags": []
+    },
+    {
+      "id": "initial_d",
+      "symbol": "d",
+      "group": "apical",
+      "groupVi": "Nhóm âm đầu lưỡi",
+      "aspirated": false,
+      "aspirationPair": "t",
+      "example": {
+        "hanzi": "道",
+        "pinyin": "dào",
+        "meaningVi": "đường",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.10"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 2,
+      "approxVi": "Âm \"t\"",
+      "readingVi": "Đọc là [tưa] (kết hợp với vần \"ưa\")",
+      "guideVi": "Đây là nhóm phụ âm đầu lưỡi kết hợp với lợi. Đầu lưỡi chạm vào lợi của hàm trên. Đây là âm không bật hơi. Khi phát âm, khẩu hình miệng sẽ nhòe sang hai bên.",
+      "flags": []
+    },
+    {
+      "id": "initial_t",
+      "symbol": "t",
+      "group": "apical",
+      "groupVi": "Nhóm âm đầu lưỡi",
+      "aspirated": true,
+      "aspirationPair": "d",
+      "example": {
+        "hanzi": "他",
+        "pinyin": "tā",
+        "meaningVi": "anh ấy",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 2,
+      "approxVi": "Âm \"th\"",
+      "readingVi": "Đọc là [thưa] (kèm bật hơi)",
+      "guideVi": "Đây là âm bật hơi mạnh. Lấy hơi từ dưới bụng đưa lên cổ họng và đẩy mạnh ra bên ngoài. Đầu lưỡi tì sát chân răng (hàm trên), sau đó đẩy mạnh hơi ra.",
+      "flags": []
+    },
+    {
+      "id": "initial_n",
+      "symbol": "n",
+      "group": "apical",
+      "groupVi": "Nhóm âm đầu lưỡi",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "你",
+        "pinyin": "nǐ",
+        "meaningVi": "bạn",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.9",
+          "PROJ"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 2,
+      "approxVi": "Âm \"n\"",
+      "readingVi": "Đọc là [nưa] (kết hợp với vần \"ưa\")",
+      "guideVi": "Khẩu hình miệng sẽ nhòe sang hai bên, phát âm như chữ \"n\" trong tiếng Việt → [nưa].",
+      "flags": []
+    },
+    {
+      "id": "initial_l",
+      "symbol": "l",
+      "group": "apical",
+      "groupVi": "Nhóm âm đầu lưỡi",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "六",
+        "pinyin": "liù",
+        "meaningVi": "sáu",
+        "level": "beginner",
+        "sources": [
+          "REF-N p.1",
+          "PROJ"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 2,
+      "approxVi": "Âm \"l\"",
+      "readingVi": "Đọc là [lưa] (kết hợp với vần \"ưa\")",
+      "guideVi": "Đầu lưỡi của bạn sẽ chạm vào lợi hàm trên. Sau đó, lưỡi có xu hướng di chuyển từ trên xuống dưới.",
+      "flags": []
+    },
+    {
+      "id": "initial_g",
+      "symbol": "g",
+      "group": "velar",
+      "groupVi": "Nhóm âm cuống lưỡi",
+      "aspirated": false,
+      "aspirationPair": "k",
+      "example": {
+        "hanzi": "高兴",
+        "pinyin": "gāoxìng",
+        "meaningVi": "vui vẻ",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 3,
+      "approxVi": "Âm \"c\"",
+      "readingVi": "Đọc là [cưa] (kết hợp với vần \"ưa\")",
+      "guideVi": "Âm này không bật hơi, nên khi đọc bạn cần thật sự phát âm nhẹ nhàng → [cưa].",
+      "flags": []
+    },
+    {
+      "id": "initial_k",
+      "symbol": "k",
+      "group": "velar",
+      "groupVi": "Nhóm âm cuống lưỡi",
+      "aspirated": true,
+      "aspirationPair": "g",
+      "example": {
+        "hanzi": "口",
+        "pinyin": "kǒu",
+        "meaningVi": "miệng",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.2",
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 3,
+      "approxVi": "Âm \"kh\"",
+      "readingVi": "Đọc là [khưa] (kết hợp với vần \"ưa\") (kèm bật hơi)",
+      "guideVi": "Lấy hơi từ dưới bụng đưa lên trên cổ họng, giữ hơi ở cuống họng một lúc. Sau đó, tạo ra ma sát và đẩy âm ra ngoài. Hãy cảm nhận trạng thái: luồng hơi mang âm \"kh\" đã có từ cổ họng, trước khi nó được phát âm ra ngoài kèm bật hơi. \"kh\" → [khưa + bật hơi].",
+      "flags": []
+    },
+    {
+      "id": "initial_h",
+      "symbol": "h",
+      "group": "velar",
+      "groupVi": "Nhóm âm cuống lưỡi",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "好",
+        "pinyin": "hǎo",
+        "meaningVi": "tốt",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.2",
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 3,
+      "approxVi": "Âm \"kh\"",
+      "readingVi": "Đọc là [khưa] (không bật hơi)",
+      "guideVi": "Khi đọc âm này, bạn đọc từ từ và nhẹ nhàng. Đây là một âm không bật hơi. Bạn không nên bật hơi mạnh hay đọc mạnh vì như thế sẽ có thể nhầm sang cách phát âm của ký hiệu chữ \"k\".",
+      "flags": []
+    },
+    {
+      "id": "initial_z",
+      "symbol": "z",
+      "group": "dental",
+      "groupVi": "Nhóm âm đầu lưỡi trước",
+      "aspirated": false,
+      "aspirationPair": "c",
+      "example": {
+        "hanzi": "字典",
+        "pinyin": "zìdiǎn",
+        "meaningVi": "từ điển",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 4,
+      "approxVi": "Âm \"ch\" của miền Bắc, dứt khoát",
+      "readingVi": "Đọc là [chư]",
+      "guideVi": "Giữ khẩu hình cưỡng gượng (khẩu hình miệng bẹt sang hai bên), đặt đầu lưỡi chạm vào mặt trong của hàm răng trên và dùng khẩu hình đó để phát âm chữ [chư] miền Bắc. Âm thanh phát ra nó sẽ lai giữa [chư] và [zư] của tiếng Việt nhiều hơn, không phải hoàn toàn là [chư].",
+      "flags": []
+    },
+    {
+      "id": "initial_c",
+      "symbol": "c",
+      "group": "dental",
+      "groupVi": "Nhóm âm đầu lưỡi trước",
+      "aspirated": true,
+      "aspirationPair": "z",
+      "example": {
+        "hanzi": "词",
+        "pinyin": "cí",
+        "meaningVi": "từ",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 4,
+      "approxVi": "Âm \"ch\" của miền Bắc, dứt khoát",
+      "readingVi": "Đọc là [chư] (kèm bật hơi)",
+      "guideVi": "Giữ khẩu hình cưỡng gượng, đặt đầu lưỡi chạm vào mặt trong của hàm răng trên và dùng khẩu hình đó để phát âm chữ [chư] miền Bắc và bật hơi mạnh. Khi đọc đúng thì lưỡi có xu hướng đẩy răng ra bên ngoài.",
+      "flags": []
+    },
+    {
+      "id": "initial_s",
+      "symbol": "s",
+      "group": "dental",
+      "groupVi": "Nhóm âm đầu lưỡi trước",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "三",
+        "pinyin": "sān",
+        "meaningVi": "ba",
+        "level": "beginner",
+        "sources": [
+          "REF-N p.1",
+          "PROJ"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 4,
+      "approxVi": "Âm \"x\"",
+      "readingVi": "Đọc là [xư] (không bật hơi)",
+      "guideVi": null,
+      "flags": [
+        {
+          "type": "missing-data",
+          "flagId": "P-s-guide-text",
+          "noteVi": "Mâu thuẫn [xi]/[xư] đã chốt theo cột cách đọc: [xư]. Câu hướng dẫn chép lặp từ dòng x đã bỏ. Còn thiếu hướng dẫn khẩu hình riêng cho s từ nguồn — phần Hướng dẫn tạm ẩn."
+        }
+      ]
+    },
+    {
+      "id": "initial_zh",
+      "symbol": "zh",
+      "group": "retroflex",
+      "groupVi": "Nhóm âm đầu lưỡi sau",
+      "aspirated": false,
+      "aspirationPair": "ch",
+      "example": {
+        "hanzi": "中国",
+        "pinyin": "Zhōngguó",
+        "meaningVi": "Trung Quốc",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 5,
+      "approxVi": "Âm \"tr\"",
+      "readingVi": "Đọc là [trư]",
+      "guideVi": "Không cuốn lưỡi quá nhiều giống như chữ \"tr\" của tiếng Việt. Lưỡi chỉ cần nâng lên chạm với vòm họng để chặn hơi. Sau khi hơi lên đầy thì hạ lưỡi xuống để hơi thoát ra. Lưu ý là chỉ cần nâng lưỡi lên chạm với vòm họng là được, không cuốn lưỡi vào sâu bên trong. Khi đọc môi sẽ hơi tròn và chìa ra bên ngoài một chút.",
+      "flags": []
+    },
+    {
+      "id": "initial_ch",
+      "symbol": "ch",
+      "group": "retroflex",
+      "groupVi": "Nhóm âm đầu lưỡi sau",
+      "aspirated": true,
+      "aspirationPair": "zh",
+      "example": {
+        "hanzi": "吃",
+        "pinyin": "chī",
+        "meaningVi": "ăn",
+        "level": "beginner",
+        "sources": [
+          "REF-P p.5",
+          "REF-H p.9"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 5,
+      "approxVi": "Âm \"tr\"",
+      "readingVi": "Đọc là [trư] (kèm bật hơi)",
+      "guideVi": "Cách phát âm tương tự zh, nhưng chúng ta phải bật hơi mạnh. Đầu tiên nâng lưỡi lên chạm với vòm họng và không cuốn lưỡi. Sau đó, khi hơi lên đầy thì hơi mạnh ra. Lưu ý là cũng không cuốn lưỡi vào sâu bên trong.",
+      "flags": []
+    },
+    {
+      "id": "initial_sh",
+      "symbol": "sh",
+      "group": "retroflex",
+      "groupVi": "Nhóm âm đầu lưỡi sau",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "书",
+        "pinyin": "shū",
+        "meaningVi": "sách",
+        "level": "beginner",
+        "sources": [
+          "REF-N p.5"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 5,
+      "approxVi": "Âm \"s\"",
+      "readingVi": "Đọc là [sư]",
+      "guideVi": "Phát âm giống âm \"s\" nặng của tiếng Việt, cong lưỡi sẵn không cuốn lưỡi quá nhiều, chỉ cần nâng lưỡi lên gần với vòm họng. Lấy hơi sâu và đẩy mạnh ra ngoài.",
+      "flags": []
+    },
+    {
+      "id": "initial_r",
+      "symbol": "r",
+      "group": "retroflex",
+      "groupVi": "Nhóm âm đầu lưỡi sau",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "人",
+        "pinyin": "rén",
+        "meaningVi": "người",
+        "level": "beginner",
+        "sources": [
+          "REF-H p.9",
+          "PROJ"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 5,
+      "approxVi": "Âm \"r\"",
+      "readingVi": "Đọc tương tự [rư]",
+      "guideVi": "Khác với âm \"r\" trong tiếng Việt có thể làm rung cổ họng, âm này trong tiếng Trung sẽ không rung, mà chỉ thực hiện động tác cong lưỡi thôi.",
+      "flags": []
+    },
+    {
+      "id": "initial_j",
+      "symbol": "j",
+      "group": "palatal",
+      "groupVi": "Nhóm âm đầu lưỡi giữa (âm vòm)",
+      "aspirated": false,
+      "aspirationPair": "q",
+      "example": {
+        "hanzi": "九",
+        "pinyin": "jiǔ",
+        "meaningVi": "chín",
+        "level": "beginner",
+        "sources": [
+          "REF-N p.1"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 6,
+      "approxVi": "Âm \"ch\"",
+      "readingVi": "Đọc là [chi] (kết hợp với vần \"i\")",
+      "guideVi": "Khẩu hình miệng sẽ nhòe sang hai bên (giống như đang cười) và giữ lưỡi phẳng, không bật hơi, nên khi đọc bạn phải khống chế luồng hơi không để hơi đi ra bên ngoài.",
+      "flags": [
+        {
+          "type": "contradiction",
+          "flagId": "P-j-group",
+          "noteVi": "Tên nhóm \"đầu lưỡi giữa (âm vòm)\" trùng cách gọi với nhóm d, t, n, l; dữ liệu dự án ban đầu ghi \"mặt lưỡi trước\". Bài học chỉ dùng số nhóm (Nhóm 6) cho đến khi xử lý."
+        }
+      ]
+    },
+    {
+      "id": "initial_q",
+      "symbol": "q",
+      "group": "palatal",
+      "groupVi": "Nhóm âm đầu lưỡi giữa (âm vòm)",
+      "aspirated": true,
+      "aspirationPair": "j",
+      "example": {
+        "hanzi": "七",
+        "pinyin": "qī",
+        "meaningVi": "bảy",
+        "level": "beginner",
+        "sources": [
+          "REF-N p.1"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 6,
+      "approxVi": "Âm \"ch\"",
+      "readingVi": "Đọc là [chi] (kèm bật hơi)",
+      "guideVi": "Phát âm giống \"j\" kèm theo bật hơi mạnh, lưỡi thẳng. Khẩu hình miệng sẽ nhòe sang hai bên, lấy đà hơi sau đó đẩy mạnh ra bên ngoài. Nếu bạn cảm nhận được luồng hơi đi ra rất mạnh thì là đã đọc đúng.",
+      "flags": [
+        {
+          "type": "contradiction",
+          "flagId": "P-q-group",
+          "noteVi": "Tên nhóm \"đầu lưỡi giữa (âm vòm)\" trùng cách gọi với nhóm d, t, n, l; dữ liệu dự án ban đầu ghi \"mặt lưỡi trước\". Bài học chỉ dùng số nhóm (Nhóm 6) cho đến khi xử lý."
+        }
+      ]
+    },
+    {
+      "id": "initial_x",
+      "symbol": "x",
+      "group": "palatal",
+      "groupVi": "Nhóm âm đầu lưỡi giữa (âm vòm)",
+      "aspirated": null,
+      "aspirationPair": null,
+      "example": {
+        "hanzi": "需",
+        "pinyin": "xū",
+        "meaningVi": "cần",
+        "level": "beginner",
+        "sources": [
+          "REF-P p.1"
+        ]
+      },
+      "sources": [
+        "REF-P p.1–5"
+      ],
+      "groupNumber": 6,
+      "approxVi": "Âm \"x\"",
+      "readingVi": "Đọc là [xi] (không bật hơi)",
+      "guideVi": "Đọc âm này nhẹ nhàng, thẳng lưỡi và từ từ và giống với tiếng Việt → [xi]. Nếu lưỡi đã đụng vào mặt trong của hàm răng dưới thì đã phát âm đúng.",
+      "flags": [
+        {
+          "type": "contradiction",
+          "flagId": "P-x-group",
+          "noteVi": "Tên nhóm \"đầu lưỡi giữa (âm vòm)\" trùng cách gọi với nhóm d, t, n, l; dữ liệu dự án ban đầu ghi \"mặt lưỡi trước\". Bài học chỉ dùng số nhóm (Nhóm 6) cho đến khi xử lý."
+        }
+      ]
+    }
+  ],
+  "finals": [
+    {
+      "id": "final_a",
+      "symbol": "a",
+      "group": "simple",
+      "groupVi": "Vận mẫu đơn",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_o",
+      "symbol": "o",
+      "group": "simple",
+      "groupVi": "Vận mẫu đơn",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_e",
+      "symbol": "e",
+      "group": "simple",
+      "groupVi": "Vận mẫu đơn",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_i",
+      "symbol": "i",
+      "group": "simple",
+      "groupVi": "Vận mẫu đơn",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_u",
+      "symbol": "u",
+      "group": "simple",
+      "groupVi": "Vận mẫu đơn",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ü",
+      "symbol": "ü",
+      "group": "simple",
+      "groupVi": "Vận mẫu đơn",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ai",
+      "symbol": "ai",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ei",
+      "symbol": "ei",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ao",
+      "symbol": "ao",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ou",
+      "symbol": "ou",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ia",
+      "symbol": "ia",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ie",
+      "symbol": "ie",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ua",
+      "symbol": "ua",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_uo",
+      "symbol": "uo",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_üe",
+      "symbol": "üe",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_iao",
+      "symbol": "iao",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_iou",
+      "symbol": "iou",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ],
+      "afterInitialSpelling": "iu"
+    },
+    {
+      "id": "final_uai",
+      "symbol": "uai",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_uei",
+      "symbol": "uei",
+      "group": "compound",
+      "groupVi": "Vận mẫu kép",
+      "sources": [
+        "REF-P p.1"
+      ],
+      "afterInitialSpelling": "ui"
+    },
+    {
+      "id": "final_an",
+      "symbol": "an",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_en",
+      "symbol": "en",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_in",
+      "symbol": "in",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ün",
+      "symbol": "ün",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ian",
+      "symbol": "ian",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_uan",
+      "symbol": "uan",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_üan",
+      "symbol": "üan",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_uen",
+      "symbol": "uen",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ],
+      "afterInitialSpelling": "un"
+    },
+    {
+      "id": "final_ang",
+      "symbol": "ang",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_eng",
+      "symbol": "eng",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ing",
+      "symbol": "ing",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ong",
+      "symbol": "ong",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_iong",
+      "symbol": "iong",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_iang",
+      "symbol": "iang",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_uang",
+      "symbol": "uang",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_ueng",
+      "symbol": "ueng",
+      "group": "nasal",
+      "groupVi": "Vận mẫu mũi (kết thúc bằng -n / -ng)",
+      "sources": [
+        "REF-P p.1"
+      ]
+    },
+    {
+      "id": "final_er",
+      "symbol": "er",
+      "group": "retroflex",
+      "groupVi": "Vận mẫu uốn lưỡi",
+      "sources": [
+        "REF-P p.1"
+      ]
+    }
+  ],
+  "spellingRules": [
+    {
+      "id": "rule_i_to_y",
+      "ruleVi": "Vận mẫu bắt đầu bằng i khi đứng đầu âm tiết (không có thanh mẫu) được viết với y; riêng i viết thành yi.",
+      "spellings": [
+        "yi",
+        "ya",
+        "ye",
+        "you",
+        "yan",
+        "yin",
+        "yang",
+        "ying",
+        "yong"
+      ],
+      "examples": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "meaningVi": "một",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1",
+            "REF-N p.1"
+          ]
+        },
+        {
+          "hanzi": "鸭",
+          "pinyin": "yā",
+          "meaningVi": "vịt",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        },
+        {
+          "hanzi": "叶",
+          "pinyin": "yè",
+          "meaningVi": "lá",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        },
+        {
+          "hanzi": "优",
+          "pinyin": "yōu",
+          "meaningVi": "ưu tú",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-P p.1",
+        "REF-P p.5"
+      ]
+    },
+    {
+      "id": "rule_u_to_w",
+      "ruleVi": "Vận mẫu bắt đầu bằng u khi đứng đầu âm tiết được viết với w; riêng u viết thành wu.",
+      "spellings": [
+        "wu",
+        "wa",
+        "wo",
+        "wai",
+        "wei",
+        "wan",
+        "wen",
+        "wang",
+        "weng"
+      ],
+      "examples": [
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "meaningVi": "năm",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1",
+            "REF-N p.1"
+          ]
+        },
+        {
+          "hanzi": "瓦",
+          "pinyin": "wǎ",
+          "meaningVi": "ngói",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaningVi": "tôi",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1",
+            "REF-H p.1"
+          ]
+        },
+        {
+          "hanzi": "为",
+          "pinyin": "wèi",
+          "meaningVi": "vì",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-P p.1",
+        "REF-P p.5"
+      ]
+    },
+    {
+      "id": "rule_u_umlaut",
+      "ruleVi": "ü sau j, q, x viết thành u (bỏ hai chấm); sau n, l giữ nguyên hai chấm; khi đứng đầu âm tiết viết thành yu.",
+      "spellings": [
+        "ju",
+        "qu",
+        "xu",
+        "lü",
+        "nü",
+        "yu",
+        "yue",
+        "yuan"
+      ],
+      "examples": [
+        {
+          "hanzi": "聚",
+          "pinyin": "jù",
+          "meaningVi": "tụ họp",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaningVi": "đi",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        },
+        {
+          "hanzi": "需",
+          "pinyin": "xū",
+          "meaningVi": "cần",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        },
+        {
+          "hanzi": "绿",
+          "pinyin": "lǜ",
+          "meaningVi": "xanh lá cây",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1"
+          ]
+        },
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "meaningVi": "nữ",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.1",
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "越",
+          "pinyin": "yuè",
+          "meaningVi": "vượt qua",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.11"
+          ]
+        },
+        {
+          "hanzi": "园",
+          "pinyin": "yuán",
+          "meaningVi": "vườn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-P p.1",
+        "REF-P p.5"
+      ]
+    },
+    {
+      "id": "rule_abbreviation",
+      "ruleVi": "Khi có thanh mẫu đứng trước, iou viết thành -iu, uei viết thành -ui, uen viết thành -un.",
+      "examples": [
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "meaningVi": "sáu",
+          "level": "beginner",
+          "sources": [
+            "REF-N p.1"
+          ]
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "meaningVi": "chín",
+          "level": "beginner",
+          "sources": [
+            "REF-N p.1"
+          ]
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "meaningVi": "đúng",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.13"
+          ]
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "meaningVi": "đắt, quý",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.12"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-P p.1 (\"uen (un)\")",
+        "REF-N p.1",
+        "REF-H p.12–13"
+      ]
+    },
+    {
+      "id": "rule_special_i",
+      "ruleVi": "Sau z, c, s, zh, ch, sh, r, chữ i không đọc như i trong yi, ji (xem Quy tắc 3 của tài liệu Pinyin).",
+      "examples": [
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "meaningVi": "bốn",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.5",
+            "REF-N p.1"
+          ]
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaningVi": "ăn",
+          "level": "beginner",
+          "sources": [
+            "REF-P p.5",
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-P p.5"
+      ]
+    }
+  ],
+  "tones": [
+    {
+      "tone": 1,
+      "mark": "ā",
+      "contour": "55",
+      "nameVi": "Thanh 1 (âm bình)",
+      "descriptionVi": "Giọng cao và bằng.",
+      "example": {
+        "hanzi": "妈",
+        "pinyin": "mā",
+        "meaningVi": "mẹ",
+        "level": "beginner",
+        "sources": [
+          "REF-T p.1",
+          "REF-H p.2"
+        ]
+      },
+      "sources": [
+        "REF-T p.1"
+      ],
+      "flags": []
+    },
+    {
+      "tone": 2,
+      "mark": "á",
+      "contour": "35",
+      "nameVi": "Thanh 2 (âm thăng)",
+      "descriptionVi": "Giọng từ trung bình vút lên cao.",
+      "example": {
+        "hanzi": "麻",
+        "pinyin": "má",
+        "meaningVi": "gai, vừng",
+        "level": "beginner",
+        "sources": [
+          "REF-T p.1",
+          "UNIHAN 17.0 (chữ Hán)"
+        ]
+      },
+      "sources": [
+        "REF-T p.1"
+      ],
+      "flags": []
+    },
+    {
+      "tone": 3,
+      "mark": "ǎ",
+      "contour": "214",
+      "nameVi": "Thanh 3 (âm khúc)",
+      "descriptionVi": "Giọng từ thấp xuống rất thấp rồi lên cao vừa.",
+      "example": {
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "meaningVi": "ngựa",
+        "level": "beginner",
+        "sources": [
+          "REF-T p.1",
+          "REF-H p.3",
+          "REF-H p.13"
+        ]
+      },
+      "sources": [
+        "REF-T p.1"
+      ],
+      "flags": []
+    },
+    {
+      "tone": 4,
+      "mark": "à",
+      "contour": "51",
+      "nameVi": "Thanh 4 (âm giáng)",
+      "descriptionVi": "Giọng từ cao đổ dốc xuống thấp.",
+      "example": {
+        "hanzi": "骂",
+        "pinyin": "mà",
+        "meaningVi": "mắng",
+        "level": "beginner",
+        "sources": [
+          "REF-T p.1",
+          "UNIHAN 17.0 (chữ Hán)"
+        ]
+      },
+      "sources": [
+        "REF-T p.1"
+      ],
+      "flags": []
+    },
+    {
+      "tone": "neutral",
+      "mark": "a",
+      "contour": null,
+      "nameVi": "Thanh nhẹ",
+      "descriptionVi": "Đọc ngắn, nhẹ, không có dấu.",
+      "example": {
+        "hanzi": "吗",
+        "pinyin": "ma",
+        "meaningVi": "trợ từ nghi vấn",
+        "level": "beginner",
+        "sources": [
+          "REF-T p.1",
+          "UNIHAN 17.0 (chữ Hán)"
+        ]
+      },
+      "sources": [
+        "REF-T p.1"
+      ],
+      "flags": []
+    }
+  ],
+  "toneSandhi": {
+    "conventionVi": "pinyinSpoken = cách đọc thực tế (đã biến điệu), pinyinCitation = thanh gốc. Thanh gốc của 一 là yī, của 不 là bù. meaningVi để trống khi tài liệu nguồn chưa có nghĩa tiếng Việt của ví dụ.",
+    "rules": [
+      {
+        "id": "sandhi_33",
+        "ruleVi": "Hai âm tiết thanh 3 đứng cạnh nhau: âm tiết thứ nhất đọc thành thanh 2.",
+        "examples": [
+          {
+            "hanzi": "我很",
+            "pinyinCitation": "wǒ hěn",
+            "pinyinSpoken": "wó hěn",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          }
+        ],
+        "sources": [
+          "REF-T p.2"
+        ]
+      },
+      {
+        "id": "sandhi_333",
+        "ruleVi": "Ba âm tiết thanh 3 đứng cạnh nhau: tùy cách ngắt nhịp theo nghĩa, thường đọc 2 + 2 + 3 hoặc 3 + 2 + 3.",
+        "examples": [
+          {
+            "hanzi": "我很好",
+            "pinyinCitation": "wǒ hěn hǎo",
+            "pinyinSpoken": [
+              "wǒ hén hǎo",
+              "wó hén hǎo"
+            ],
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          }
+        ],
+        "sources": [
+          "REF-T p.2"
+        ]
+      },
+      {
+        "id": "sandhi_bu",
+        "ruleVi": "不 mang thanh gốc bù (thanh 4); khi đứng trước âm tiết thanh 4 thì đọc thành bú.",
+        "examples": [
+          {
+            "hanzi": "不要",
+            "pinyinCitation": "bù yào",
+            "pinyinSpoken": "búyào",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "不变",
+            "pinyinCitation": "bù biàn",
+            "pinyinSpoken": "búbiàn",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "不爱",
+            "pinyinCitation": "bù ài",
+            "pinyinSpoken": "bú'ài",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "不去",
+            "pinyinCitation": "bù qù",
+            "pinyinSpoken": "búqù",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          }
+        ],
+        "sources": [
+          "REF-T p.2"
+        ]
+      },
+      {
+        "id": "sandhi_yi_before_4",
+        "ruleVi": "一 đứng trước âm tiết thanh 4 thì đọc thành yí.",
+        "examples": [
+          {
+            "hanzi": "一样",
+            "pinyinCitation": "yī yàng",
+            "pinyinSpoken": "yíyàng",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "一遍",
+            "pinyinCitation": "yī biàn",
+            "pinyinSpoken": "yíbiàn",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "一定",
+            "pinyinCitation": "yī dìng",
+            "pinyinSpoken": "yídìng",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "一万",
+            "pinyinCitation": "yī wàn",
+            "pinyinSpoken": "yíwàn",
+            "meaningVi": null,
+            "sources": [
+              "REF-N p.2"
+            ]
+          },
+          {
+            "hanzi": "一个",
+            "pinyinCitation": "yī gè",
+            "pinyinSpoken": "yígè",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2",
+              "UNIHAN 17.0 (个 gè)"
+            ]
+          }
+        ],
+        "sources": [
+          "REF-T p.2",
+          "REF-N p.2"
+        ]
+      },
+      {
+        "id": "sandhi_yi_before_123",
+        "ruleVi": "一 đứng trước âm tiết thanh 1, 2, 3 thì đọc thành yì.",
+        "examples": [
+          {
+            "hanzi": "一天",
+            "pinyinCitation": "yī tiān",
+            "pinyinSpoken": "yìtiān",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "一年",
+            "pinyinCitation": "yī nián",
+            "pinyinSpoken": "yìnián",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "一瓶",
+            "pinyinCitation": "yī píng",
+            "pinyinSpoken": "yìpíng",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "一秒",
+            "pinyinCitation": "yī miǎo",
+            "pinyinSpoken": "yìmiǎo",
+            "meaningVi": null,
+            "sources": [
+              "REF-T p.2"
+            ]
+          },
+          {
+            "hanzi": "一百",
+            "pinyinCitation": "yī bǎi",
+            "pinyinSpoken": "yìbǎi",
+            "meaningVi": null,
+            "sources": [
+              "REF-N p.2"
+            ]
+          }
+        ],
+        "sources": [
+          "REF-T p.2",
+          "REF-N p.2"
+        ]
+      },
+      {
+        "id": "sandhi_yi_unchanged",
+        "ruleVi": "一 giữ nguyên yī khi đọc từng chữ số, khi đứng cuối số và khi là số thứ tự.",
+        "examples": [
+          {
+            "hanzi": "三点一四",
+            "pinyinCitation": "sān diǎn yī sì",
+            "pinyinSpoken": "sān diǎn yī sì",
+            "meaningVi": null,
+            "sources": [
+              "REF-N p.8"
+            ]
+          },
+          {
+            "hanzi": "二分之一",
+            "pinyinCitation": "èr fēn zhī yī",
+            "pinyinSpoken": "èr fēn zhī yī",
+            "meaningVi": null,
+            "sources": [
+              "REF-N p.8"
+            ]
+          },
+          {
+            "hanzi": "第一",
+            "pinyinCitation": "dìyī",
+            "pinyinSpoken": "dìyī",
+            "meaningVi": null,
+            "sources": [
+              "REF-N p.9"
+            ]
+          }
+        ],
+        "sources": [
+          "REF-N p.8",
+          "REF-N p.9"
+        ]
+      }
+    ]
+  }
+}

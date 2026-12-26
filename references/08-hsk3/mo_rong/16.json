@@ -1,0 +1,456 @@
+{
+"lesson": 16,
+"sections": [
+{
+"kind": "warmup",
+"page": 151,
+"titleZh": "给下面的词语选择对应的图片",
+"titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới",
+"crop": [
+151,
+218,
+295,
+775,
+560
+],
+"items": [
+[
+"皮鞋",
+"píxié",
+null,
+"Câu 1"
+],
+[
+"城市",
+"chéngshì",
+null,
+"Câu 2"
+],
+[
+"帽子",
+"màozi",
+null,
+"Câu 3"
+],
+[
+"鼻子",
+"bízi",
+null,
+"Câu 4"
+],
+[
+"刷牙",
+"shuā yá",
+null,
+"Câu 5"
+],
+[
+"头发",
+"tóufa",
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "warmup",
+"page": 151,
+"titleZh": "说说下列情况下，你想做什么或不想做什么",
+"titleVi": "Cho biết những việc bạn muốn làm hoặc không muốn làm trong các tình huống sau",
+"items": [
+[
+"累的时候",
+"lèi de shíhou",
+null,
+"Ví dụ"
+],
+[
+"不想说话",
+"bù xiǎng shuō huà",
+null,
+"Ví dụ — câu trả lời"
+],
+[
+"高兴的时候",
+"gāoxìng de shíhou",
+null
+],
+[
+"忙的时候",
+"máng de shíhou",
+null
+],
+[
+"冷的时候",
+"lěng de shíhou",
+null
+],
+[
+"牙疼的时候",
+"yá téng de shíhou",
+null
+],
+[
+"热的时候",
+"rè de shíhou",
+null
+]
+]
+},
+{
+"kind": "exercise",
+"page": 155,
+"titleZh": "朗读下列短语和句子",
+"titleVi": "Đọc to các cụm từ và các câu sau",
+"items": [
+[
+"城市：一个城市/大城市/旅游城市/我想去其他城市看一看。"
+],
+[
+"皮鞋：一双皮鞋/新皮鞋/买皮鞋/你送的小皮鞋和小帽子真漂亮！"
+],
+[
+"长：长大了/长得胖胖的/长得很可爱/她长得像谁？"
+],
+[
+"检查：检查作业/检查一下/好好儿检查/你去医院检查一下吧。"
+],
+[
+"关系：师生关系/朋友关系/他和学生的关系很好/人和人的关系冷冷的。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 155,
+"titleZh": "选择恰当的词语填空",
+"titleVi": "Điền từ ngữ thích hợp vào chỗ trống",
+"bodyZh": "1–5：关系　可爱　鼻子　城市　如果\n6–10：米　检查　公斤　认为　刷牙",
+"items": [
+[
+"____我的丈夫能少一些会议，他就会多跟我和孩子在一起了。",
+null,
+null,
+"Câu 1"
+],
+[
+"你觉得哪个____最好玩儿？",
+null,
+null,
+"Câu 2"
+],
+[
+"我和同屋的____不太好，怎么办？",
+null,
+null,
+"Câu 3"
+],
+[
+"我女朋友____高高的、头发长长的，非常好看。",
+null,
+null,
+"Câu 4"
+],
+[
+"那个小狗真____，我们把它带回家吧。",
+null,
+null,
+"Câu 5"
+],
+[
+"A：今天下午你去哪儿了？",
+null,
+null,
+"Câu 6"
+],
+[
+"B：我的车总是有问题，我去____了一下。"
+],
+[
+"A：你想买点儿什么？",
+null,
+null,
+"Câu 7"
+],
+[
+"B：给我来一____苹果。"
+],
+[
+"A：你有多高？",
+null,
+null,
+"Câu 8"
+],
+[
+"B：1____75。"
+],
+[
+"A：你怎么刚吃饭？",
+null,
+null,
+"Câu 9"
+],
+[
+"B：今天起晚了，____以后就来上课了。"
+],
+[
+"A：咱们去南方玩儿玩儿吧。",
+null,
+null,
+"Câu 10"
+],
+[
+"B：我____，还是北方更好玩儿一些。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 156,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới (hình 1–3)",
+"crop": [
+156,
+205,
+625,
+775,
+1062
+],
+"items": [
+[
+"A：这条裙子____，真好看。",
+null,
+null,
+"Hình 1"
+],
+[
+"B：是啊。但是太贵了，____，我就买。"
+],
+[
+"A：生日的时候，我送给你吧。"
+],
+[
+"B：真的吗？太好了。"
+],
+[
+"A：你怎么还不学习？",
+null,
+null,
+"Hình 2"
+],
+[
+"B：我现在累得____。"
+],
+[
+"A：如果你考试考得好，我就____。"
+],
+[
+"B：太好了，我现在就学习。"
+],
+[
+"A：____，就帮我做饭吧。",
+null,
+null,
+"Hình 3"
+],
+[
+"B：今天我忙得____，让我休息一下吧。"
+],
+[
+"A：行，我自己去做饭。"
+],
+[
+"B：好。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 157,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới (hình 4)",
+"crop": [
+157,
+195,
+105,
+768,
+262
+],
+"items": [
+[
+"A：你看，那个女孩个子____，头发____，眼睛____，真漂亮。",
+null,
+null,
+"Hình 4"
+],
+[
+"B：你如果喜欢她的话，____。"
+],
+[
+"A：我现在已经有女朋友了。"
+],
+[
+"B：我还没有女朋友呢，那我去吧。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 157,
+"titleZh": "根据课文回答问题",
+"titleVi": "Trả lời câu hỏi theo nội dung bài học",
+"items": [
+[
+"周明年轻的时候为什么没去旅行？",
+null,
+null,
+"Câu 1"
+],
+[
+"现在周明为什么不能去旅行？",
+null,
+null,
+"Câu 2"
+],
+[
+"同事的女儿长得怎么样？",
+null,
+null,
+"Câu 3"
+],
+[
+"小刚为什么牙疼？",
+null,
+null,
+"Câu 4"
+],
+[
+"为什么现在人和人之间的关系冷冷的？",
+null,
+null,
+"Câu 5"
+],
+[
+"我们怎么做才能让关系变得更好？",
+null,
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "hanzi",
+"page": 157,
+"titleZh": "旧字新词",
+"titleVi": "Cách thành lập từ mới",
+"bodyZh": "读读下面的词语，想想组成的新词是什么意思。",
+"bodyVi": "Đọc các từ ngữ sau và đoán nghĩa của những từ mới được tạo ra.",
+"tables": [
+{
+"head": [
+"Từ đã học",
+"Từ đã học",
+"Từ mới"
+],
+"rows": [
+[
+"词典",
+"汉语",
+"词语"
+],
+[
+"运动",
+"皮鞋",
+"运动鞋"
+],
+[
+"身体",
+"检查",
+"体检"
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 157,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp",
+"bodyZh": "两人一组，互相调查对方的情况，完成调查表。",
+"bodyVi": "Hai người ghép thành cặp, một người đặt câu hỏi để tìm hiểu xem người kia sẽ hành động thế nào trong một số tình huống rồi hoàn thành bảng sau.",
+"tables": [
+{
+"head": [
+"",
+"问",
+"答"
+],
+"rows": [
+[
+"1",
+"如果有很多钱，你会做什么？",
+"如果有钱，我就买一辆车。"
+],
+[
+"2",
+"如果有时间，你做什么？",
+""
+],
+[
+"3",
+"如果能去一个地方旅行，你去哪儿？",
+""
+],
+[
+"4",
+"如果你是超人，你会做什么？",
+""
+],
+[
+"5",
+"如果你是爸爸/妈妈，你不让孩子做什么？",
+""
+],
+[
+"6",
+"如果你没钱了，你怎么办？",
+""
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 158,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyZh": "3~4人一组，一个人用“AA的”描述班里的一个人，其他人猜这个人是谁，猜对了的人接着描述。",
+"bodyVi": "Lập nhóm từ 3 đến 4 người, một người dùng cấu trúc “tính từ + tính từ + 的” để miêu tả một bạn trong lớp và các thành viên còn lại đoán xem bạn này là ai. Người đoán đúng lại tiếp tục miêu tả bạn khác.",
+"items": [
+[
+"他个子高高的，眼睛大大的……",
+null,
+null,
+"Ví dụ"
+]
+]
+},
+{
+"kind": "proverb",
+"page": 158,
+"titleZh": "钱不是万能的",
+"titleVi": "Tiền không phải là vạn năng",
+"items": [
+[
+"钱不是万能的",
+"Qián bú shì wànnéng de",
+null
+]
+],
+"bodyZh": "“钱不是万能的”，这句话的意思是钱虽然很重要，但是钱不能解决所有的问题。这句话告诉我们对待金钱要有正确的认识，虽然生活中处处需要钱，但是有钱也不一定能办成所有的事情。",
+"bodyVi": "钱不是万能的 có nghĩa là mặc dù tiền rất quan trọng nhưng nó không thể giải quyết được mọi vấn đề. Câu tục ngữ này là lời nhắc nhở rằng chúng ta phải có nhận thức đúng đắn đối với tiền bạc. Trong cuộc sống, dù lúc nào ta cũng cần tiền nhưng có tiền không có nghĩa là ta sẽ làm được mọi việc."
+}
+]
+}

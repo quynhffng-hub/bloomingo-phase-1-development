@@ -1,0 +1,8 @@
+{"lesson": 11, "sections": [
+ {"kind": "warmup", "page": 95, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [282, 400, 985, 890],
+  "items": [["跳舞", "tiào wǔ", null], ["说话", "shuō huà", null], ["女", "nǚ", null], ["孩子", "háizi", null], ["唱歌", "chàng gē", null], ["男", "nán", null]], "tables": []},
+ {"kind": "warmup", "page": 95, "titleZh": "试着说说下面这些词语的反义词", "titleVi": "Cho biết từ trái nghĩa của các từ sau",
+  "items": [["贵——（　）", "guì", null], ["对——（　）", "duì", null], ["左——（　）", "zuǒ", null], ["来——（　）", "lái", null], ["前——（　）", "qián", null], ["里——（　）", "lǐ", null]], "tables": []},
+ {"kind": "exercise", "page": 100, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [225, 288, 965, 785],
+  "items": [["绿苹果比红苹果___。", "Lǜ píngguǒ bǐ hóng píngguǒ ___.", null], ["姐姐比我___。", "Jiějie bǐ wǒ ___.", null], ["昨天35°，今天没有___。", "Zuótiān sānshíwǔ dù, jīntiān méiyǒu ___.", null], ["哥哥学习很好，我没有___。", "Gēge xuéxí hěn hǎo, wǒ méiyǒu ___.", null]], "tables": []}
+]}

@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "title": "Từ vựng Chặng 0 đã đối chiếu (U1, U10)",
+    "updatedAt": "2026-12-02",
+    "review": {
+      "status": "verified-against-dictionaries",
+      "policy": "Chỉ đưa vào mục có Pinyin khớp ít nhất hai nguồn (HSK 3.1, CC-CEDICT, Unihan) và nghĩa tiếng Việt tương ứng với nghĩa từ điển hoặc tên gọi đã dùng trong tài liệu nguồn. Không tự soạn câu."
+    },
+    "sources": {
+      "HSK 3.1": "Đề cương từ vựng HSK 3.1 (gói npm hsk3.1-syllabus 0.1.0, MIT)",
+      "CC-CEDICT": "Từ điển CC-CEDICT (gói npm cc-cedict 1.1.1; dữ liệu CC BY-SA 4.0, mdbg.net)",
+      "UNIHAN 17.0": "Unicode Unihan 17.0.0",
+      "PROJ": "data/hsk1_sample.json (bộ mẫu ban đầu của dự án, nay đã đối chiếu)"
+    },
+    "note": "Bài s0-u1 mới có phần từ khóa; phần giải thích khái niệm (âm thanh – Pinyin – chữ Hán) vẫn chờ tài liệu nguồn (references/NGUON_CON_THIEU_S0-U1_S0-U10.md). Bài s0-u10 mới có từ và câu chào hỏi cơ bản; hội thoại giới thiệu dài hơn vẫn chờ nguồn."
+  },
+  "items": [
+    {
+      "id": "vs-普通话",
+      "hanzi": "普通话",
+      "pinyin": "pǔtōnghuà",
+      "meaningVi": "tiếng Phổ thông",
+      "unitIds": [
+        "s0-u1"
+      ],
+      "hskLevel": 4,
+      "example": null,
+      "sources": [
+        "CC-CEDICT",
+        "HSK 3.1",
+        "PROJ"
+      ],
+      "verification": "Pinyin khớp CC-CEDICT (pu3 tong1 hua4) và HSK 3.1 cấp 4; nghĩa CC-CEDICT: \"Mandarin (common language); Putonghua (common speech of the Chinese language)\". Tên gọi dùng trong tên bài s0-u1 của giáo trình."
+    },
+    {
+      "id": "vs-汉语",
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "meaningVi": "tiếng Hán, tiếng Trung",
+      "unitIds": [
+        "s0-u1"
+      ],
+      "hskLevel": 1,
+      "example": null,
+      "sources": [
+        "CC-CEDICT",
+        "HSK 3.1"
+      ],
+      "verification": "Pinyin khớp CC-CEDICT (Han4 yu3) và HSK 3.1 cấp 1; nghĩa CC-CEDICT: \"Chinese language\"."
+    },
+    {
+      "id": "vs-汉字",
+      "hanzi": "汉字",
+      "pinyin": "hànzì",
+      "meaningVi": "chữ Hán",
+      "unitIds": [
+        "s0-u1"
+      ],
+      "hskLevel": 1,
+      "example": null,
+      "sources": [
+        "CC-CEDICT",
+        "HSK 3.1",
+        "REF-H"
+      ],
+      "verification": "Pinyin khớp CC-CEDICT (han4 zi4) và HSK 3.1 cấp 1; nghĩa CC-CEDICT: \"Chinese character(s)\". Tên gọi dùng trong REF-H (nét cơ bản và bộ thủ của chữ Hán)."
+    },
+    {
+      "id": "vs-拼音",
+      "hanzi": "拼音",
+      "pinyin": "pīnyīn",
+      "meaningVi": "Pinyin (phiên âm tiếng Trung bằng chữ Latinh)",
+      "unitIds": [
+        "s0-u1"
+      ],
+      "hskLevel": 5,
+      "example": null,
+      "sources": [
+        "CC-CEDICT",
+        "HSK 3.1",
+        "REF-P"
+      ],
+      "verification": "Pinyin khớp CC-CEDICT (pin1 yin1) và HSK 3.1 cấp 5; nghĩa CC-CEDICT: \"phonetic writing; pinyin (Chinese romanization)\". Tên gọi dùng trong REF-P."
+    },
+    {
+      "id": "vs-声母",
+      "hanzi": "声母",
+      "pinyin": "shēngmǔ",
+      "meaningVi": "thanh mẫu (phụ âm đầu của âm tiết)",
+      "unitIds": [
+        "s0-u1"
+      ],
+      "hskLevel": null,
+      "example": null,
+      "sources": [
+        "CC-CEDICT",
+        "REF-P",
+        "UNIHAN 17.0"
+      ],
+      "verification": "Pinyin khớp CC-CEDICT (sheng1 mu3); nghĩa CC-CEDICT: \"the initial consonant of a Chinese syllable; the phonetic component of a phono-semantic compound character (e.g. the component 青[qing1] in 清[qing1])\". Tên gọi dùng trong REF-P (\"bảng thanh mẫu, vận mẫu\"). Pinyin từng chữ khớp Unihan kMandarin (声 shēng, 母 mǔ, 韵 yùn)."
+    },
+    {
+      "id": "vs-韵母",
+      "hanzi": "韵母",
+      "pinyin": "yùnmǔ",
+      "meaningVi": "vận mẫu (phần vần của âm tiết)",
+      "unitIds": [
+        "s0-u1"
+      ],
+      "hskLevel": null,
+      "example": null,
+      "sources": [
+        "CC-CEDICT",
+        "REF-P",
+        "UNIHAN 17.0"
+      ],
+      "verification": "Pinyin khớp CC-CEDICT (yun4 mu3); nghĩa CC-CEDICT: \"the final of a Chinese syllable (the component of a syllable remaining after removal of the initial consonant, if any, and the tone, e.g. the final of \"niáng\" is \"iang\")\". Tên gọi dùng trong REF-P (\"bảng thanh mẫu, vận mẫu\"). Pinyin từng chữ khớp Unihan kMandarin (声 shēng, 母 mǔ, 韵 yùn)."
+    },
+    {
+      "id": "vs-声调",
+      "hanzi": "声调",
+      "pinyin": "shēngdiào",
+      "meaningVi": "thanh điệu",
+      "unitIds": [
+        "s0-u1"
+      ],
+      "hskLevel": 6,
+      "example": null,
+      "sources": [
+        "CC-CEDICT",
+        "HSK 3.1",
+        "REF-T"
+      ],
+      "verification": "Pinyin khớp CC-CEDICT (sheng1 diao4) và HSK 3.1 cấp 6; nghĩa CC-CEDICT: \"tone; note\". Tên gọi dùng trong REF-T (\"Thanh điệu\")."
+    },
+    {
+      "id": "vs-你好",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaningVi": "xin chào",
+      "unitIds": [
+        "s0-u10"
+      ],
+      "hskLevel": 1,
+      "example": {
+        "zh": "你好！",
+        "pinyin": "Nǐ hǎo!",
+        "vi": "Xin chào!"
+      },
+      "sources": [
+        "PROJ hsk1_sample v001",
+        "HSK 3.1",
+        "CC-CEDICT"
+      ],
+      "verification": "Mục v001 của data/hsk1_sample.json: Pinyin khớp HSK 3.1 cấp 1 và CC-CEDICT (ni3 hao3); nghĩa CC-CEDICT \"hello; hi\". Câu ví dụ: chữ cái và thanh điệu khớp CC-CEDICT (thanh nhẹ 吗 ma, 个 ge theo khẩu ngữ)."
+    },
+    {
+      "id": "vs-谢谢",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "meaningVi": "cảm ơn",
+      "unitIds": [
+        "s0-u10"
+      ],
+      "hskLevel": 1,
+      "example": {
+        "zh": "谢谢你。",
+        "pinyin": "Xièxie nǐ.",
+        "vi": "Cảm ơn bạn."
+      },
+      "sources": [
+        "PROJ hsk1_sample v002",
+        "HSK 3.1",
+        "CC-CEDICT"
+      ],
+      "verification": "Mục v002 của data/hsk1_sample.json: Pinyin khớp HSK 3.1 cấp 1 và CC-CEDICT (xie4 xie5); nghĩa CC-CEDICT \"to thank; thanks\". Câu ví dụ: chữ cái và thanh điệu khớp CC-CEDICT (thanh nhẹ 吗 ma, 个 ge theo khẩu ngữ)."
+    },
+    {
+      "id": "vs-再见",
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "meaningVi": "tạm biệt",
+      "unitIds": [
+        "s0-u10"
+      ],
+      "hskLevel": 1,
+      "example": {
+        "zh": "明天见，再见！",
+        "pinyin": "Míngtiān jiàn, zàijiàn!",
+        "vi": "Hẹn gặp ngày mai, tạm biệt!"
+      },
+      "sources": [
+        "PROJ hsk1_sample v003",
+        "HSK 3.1",
+        "CC-CEDICT"
+      ],
+      "verification": "Mục v003 của data/hsk1_sample.json: Pinyin khớp HSK 3.1 cấp 1 và CC-CEDICT (zai4 jian4); nghĩa CC-CEDICT \"goodbye; see you again later\". Câu ví dụ: chữ cái và thanh điệu khớp CC-CEDICT (thanh nhẹ 吗 ma, 个 ge theo khẩu ngữ)."
+    },
+    {
+      "id": "vs-我",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaningVi": "tôi, mình",
+      "unitIds": [
+        "s0-u10"
+      ],
+      "hskLevel": 1,
+      "example": {
+        "zh": "我是学生。",
+        "pinyin": "Wǒ shì xuésheng.",
+        "vi": "Tôi là học sinh/sinh viên."
+      },
+      "sources": [
+        "PROJ hsk1_sample v004",
+        "HSK 3.1",
+        "CC-CEDICT"
+      ],
+      "verification": "Mục v004 của data/hsk1_sample.json: Pinyin khớp HSK 3.1 cấp 1 và CC-CEDICT (wo3); nghĩa CC-CEDICT \"I; me; my\". Câu ví dụ: chữ cái và thanh điệu khớp CC-CEDICT (thanh nhẹ 吗 ma, 个 ge theo khẩu ngữ)."
+    },
+    {
+      "id": "vs-你",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "meaningVi": "bạn",
+      "unitIds": [
+        "s0-u10"
+      ],
+      "hskLevel": 1,
+      "example": {
+        "zh": "你好吗？",
+        "pinyin": "Nǐ hǎo ma?",
+        "vi": "Bạn khỏe không?"
+      },
+      "sources": [
+        "PROJ hsk1_sample v005",
+        "HSK 3.1",
+        "CC-CEDICT"
+      ],
+      "verification": "Mục v005 của data/hsk1_sample.json: Pinyin khớp HSK 3.1 cấp 1 và CC-CEDICT (ni3); nghĩa CC-CEDICT \"you (informal, as opposed to courteous 您[nin2])\". Câu ví dụ: chữ cái và thanh điệu khớp CC-CEDICT (thanh nhẹ 吗 ma, 个 ge theo khẩu ngữ)."
+    },
+    {
+      "id": "vs-是",
+      "hanzi": "是",
+      "pinyin": "shì",
+      "meaningVi": "là",
+      "unitIds": [
+        "s0-u10"
+      ],
+      "hskLevel": 1,
+      "example": {
+        "zh": "我是越南人。",
+        "pinyin": "Wǒ shì Yuènán rén.",
+        "vi": "Tôi là người Việt Nam."
+      },
+      "sources": [
+        "PROJ hsk1_sample v006",
+        "HSK 3.1",
+        "CC-CEDICT"
+      ],
+      "verification": "Mục v006 của data/hsk1_sample.json: Pinyin khớp HSK 3.1 cấp 1 và CC-CEDICT (shi4); nghĩa CC-CEDICT \"to be (followed by substantives only); correct; right; true\". Câu ví dụ: chữ cái và thanh điệu khớp CC-CEDICT (thanh nhẹ 吗 ma, 个 ge theo khẩu ngữ)."
+    },
+    {
+      "id": "vs-人",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaningVi": "người",
+      "unitIds": [
+        "s0-u10"
+      ],
+      "hskLevel": 1,
+      "example": {
+        "zh": "那个人是老师。",
+        "pinyin": "Nà ge rén shì lǎoshī.",
+        "vi": "Người kia là giáo viên."
+      },
+      "sources": [
+        "PROJ hsk1_sample v008",
+        "HSK 3.1",
+        "CC-CEDICT"
+      ],
+      "verification": "Mục v008 của data/hsk1_sample.json: Pinyin khớp HSK 3.1 cấp 1 và CC-CEDICT (ren2); nghĩa CC-CEDICT \"person; people\". Câu ví dụ: chữ cái và thanh điệu khớp CC-CEDICT (thanh nhẹ 吗 ma, 个 ge theo khẩu ngữ)."
+    },
+    {
+      "id": "vs-水",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaningVi": "nước",
+      "unitIds": [],
+      "hskLevel": 1,
+      "example": {
+        "zh": "我喝水。",
+        "pinyin": "Wǒ hē shuǐ.",
+        "vi": "Tôi uống nước."
+      },
+      "sources": [
+        "PROJ hsk1_sample v007",
+        "HSK 3.1",
+        "CC-CEDICT"
+      ],
+      "verification": "Mục v007 của data/hsk1_sample.json: Pinyin khớp HSK 3.1 cấp 1 và CC-CEDICT (shui3); nghĩa CC-CEDICT \"water\". Câu ví dụ: chữ cái và thanh điệu khớp CC-CEDICT (thanh nhẹ 吗 ma, 个 ge theo khẩu ngữ)."
+    }
+  ]
+}

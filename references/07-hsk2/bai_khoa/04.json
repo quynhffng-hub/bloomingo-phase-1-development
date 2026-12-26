@@ -1,0 +1,36 @@
+{"lesson":4,"titleZh":"这个工作是他帮我介绍的。","titlePinyin":"Zhège gōngzuò shì tā bāng wǒ jièshào de.","titleVi":"Ông ấy đã giới thiệu giúp tôi công việc này.","page":39,
+"texts":[
+{"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","lines":[
+{"s":"A","zh":"生日快乐！这是送给你的！","py":"Shēngrì kuàilè! Zhè shì sòng gěi nǐ de!","vi":"Chúc sinh nhật vui vẻ! Đây là món quà mình tặng bạn."},
+{"s":"B","zh":"是什么？是一本书吗？","py":"Shì shénme? Shì yì běn shū ma?","vi":"Quà gì vậy? Có phải một quyển sách không?"},
+{"s":"A","zh":"对，这本书是我写的。","py":"Duì, zhè běn shū shì wǒ xiě de.","vi":"Đúng vậy, quyển sách này là do mình viết đấy."},
+{"s":"B","zh":"太谢谢你了！","py":"Tài xièxie nǐ le!","vi":"Cám ơn bạn nhiều lắm!"}],
+"words":[["生日","shēngrì","dt.","sinh nhật"],["快乐","kuàilè","tt.","vui vẻ"],["给","gěi","giới.","(được dùng sau động từ) cho"]]},
+{"n":2,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"早上有你一个电话。","py":"Zǎoshang yǒu nǐ yí ge diànhuà.","vi":"Buổi sáng có người gọi điện cho anh đó."},
+{"s":"B","zh":"电话是谁打的？","py":"Diànhuà shì shéi dǎ de?","vi":"Ai gọi vậy?"},
+{"s":"A","zh":"不知道，是儿子接的。","py":"Bù zhīdào, shì érzi jiē de.","vi":"Em không biết nữa, con trai nghe điện thoại."},
+{"s":"B","zh":"好，晚上我问一下儿子。","py":"Hǎo, wǎnshang wǒ wèn yíxià érzi.","vi":"Được rồi, để tối anh sẽ hỏi con."}],
+"words":[["*接","jiē","đgt.","nhận, nghe/trả lời (điện thoại)"],["晚上","wǎnshang","dt.","buổi tối"],["问","wèn","đgt.","hỏi"]]},
+{"n":3,"sceneZh":"在运动场","sceneVi":"Ở sân vận động","lines":[
+{"s":"A","zh":"你喜欢踢足球吗？","py":"Nǐ xǐhuan tī zúqiú ma?","vi":"Anh có thích đá bóng không?"},
+{"s":"B","zh":"非常喜欢。","py":"Fēicháng xǐhuan.","vi":"Rất thích."},
+{"s":"A","zh":"你是什么时候开始踢足球的？","py":"Nǐ shì shénme shíhou kāishǐ tī zúqiú de?","vi":"Anh bắt đầu đá bóng từ khi nào vậy?"},
+{"s":"B","zh":"我十一岁的时候开始踢足球，已经踢了十年了。","py":"Wǒ shíyī suì de shíhou kāishǐ tī zúqiú, yǐjīng tī le shí nián le.","vi":"Từ lúc 11 tuổi. Tôi đá bóng được 10 năm rồi."}],
+"words":[["非常","fēicháng","phó.","rất, vô cùng"],["开始","kāishǐ","đgt.","bắt đầu"],["已经","yǐjīng","phó.","đã"]]},
+{"n":4,"sceneZh":"在公司","sceneVi":"Trong công ty","lines":[
+{"s":"A","zh":"你在这儿工作多长时间了？","py":"Nǐ zài zhèr gōngzuò duō cháng shíjiān le?","vi":"Anh làm việc ở đây được bao lâu rồi?"},
+{"s":"B","zh":"已经两年多了，我是2011年来的。","py":"Yǐjīng liǎng nián duō le, wǒ shì èr líng yī yī nián lái de.","vi":"Được hơn hai năm rồi. Tôi đến đây vào năm 2011."},
+{"s":"A","zh":"你认识谢先生吗？","py":"Nǐ rènshi Xiè xiānsheng ma?","vi":"Anh có quen ông Tạ không?"},
+{"s":"B","zh":"认识，我们是大学同学，这个工作是他帮我介绍的。","py":"Rènshi, wǒmen shì dàxué tóngxué, zhège gōngzuò shì tā bāng wǒ jièshào de.","vi":"Có quen, chúng tôi là bạn cùng lớp ở đại học. Ông ấy đã giới thiệu giúp tôi công việc này."}],
+"words":[["长","cháng","tt.","dài, lâu"],["两","liǎng","số.","hai"],["帮","bāng","đgt.","giúp, giúp đỡ"],["介绍","jièshào","đgt.","giới thiệu"]]}],
+"notes":[
+{"titleZh":"“是……的”句：强调施事","titleVi":"Cấu trúc 是……的: nhấn mạnh chủ thể thực hiện hành động","vi":"Khi biết rõ sự việc nào đó, ta có thể dùng cấu trúc 是……的 để nhấn mạnh chủ thể thực hiện hành động. Ở dạng phủ định, ta thêm 不 vào trước 是.",
+ "table":{"head":["Tân ngữ","Động từ 是","Ai","Hành động","的"],"rows":[["这本书","是","我","买","的。"],["晚饭","是","妈妈","做","的。"],["电话","是","谁","打","的？"]]},
+ "table2":{"head":["Tân ngữ","不","是","Ai","Hành động","的"],"rows":[["这个汉字","不","是","大卫","写","的。"],["苹果","不","是","王方","买","的。"],["电话","不","是","我","接","的。"]]}},
+{"titleZh":"表示时间：……的时候","titleVi":"Cấu trúc diễn tả thời gian: ……的时候","vi":"Để diễn tả thời gian, ta dùng cấu trúc sau: cụm từ chỉ số lượng + 的时候. Cấu trúc “động từ + 的时候” cũng được sử dụng để nói về thời gian.",
+ "examples":[{"zh":"今天早上八点的时候我没在家。"},{"zh":"我十八岁的时候一个人来到北京。"},{"zh":"我十一岁的时候开始踢足球。"},{"zh":"我睡觉的时候，我妈妈在做饭。"},{"zh":"麦克到学校的时候下雨了。"},{"zh":"王老师工作的时候，她丈夫开车去医院了。"}]},
+{"titleZh":"时间副词“已经”","titleVi":"Phó từ chỉ thời gian 已经","vi":"已经 diễn tả hành động đã hoàn thành hay đạt đến mức độ nào đó.",
+ "examples":[{"zh":"王老师已经回家了。"},{"zh":"我的身体已经好了。"},{"zh":"（足球我）已经踢了十年了。"}]}],
+"questionsKind":"comprehension",
+"questions":[["这本书是谁写的？","Zhè běn shū shì shéi xiě de?"],["早上的电话是谁接的？","Zǎoshang de diànhuà shì shéi jiē de?"],["他是什么时候开始踢足球的？","Tā shì shénme shíhou kāishǐ tī zúqiú de?"],["他在那儿工作多长时间了？","Tā zài nàr gōngzuò duō cháng shíjiān le?"],["工作是谁帮他介绍的？","Gōngzuò shì shéi bāng tā jièshào de?"]]}

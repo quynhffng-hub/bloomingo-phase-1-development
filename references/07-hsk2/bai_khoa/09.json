@@ -1,0 +1,36 @@
+{"lesson":9,"titleZh":"题太多，我没做完。","titlePinyin":"Tí tài duō, wǒ méi zuòwán.","titleVi":"Câu hỏi quá nhiều nên mình không làm hết.","page":79,
+"texts":[
+{"n":1,"sceneZh":"打电话","sceneVi":"Gọi điện thoại","lines":[
+{"s":"A","zh":"你好！请问张欢在吗？","py":"Nǐ hǎo! Qǐngwèn Zhāng Huān zài ma?","vi":"Chào chị! Xin hỏi Trương Hoan có ở đó không?"},
+{"s":"B","zh":"你打错了，我们这儿没有叫张欢的。","py":"Nǐ dǎcuò le, wǒmen zhèr méiyǒu jiào Zhāng Huān de.","vi":"Anh gọi nhầm số rồi, ở chỗ chúng tôi không có ai tên Trương Hoan cả."},
+{"s":"A","zh":"对不起。","py":"Duìbuqǐ.","vi":"Xin lỗi chị."}],
+"words":[["错","cuò","tt.","sai, nhầm"]]},
+{"n":2,"sceneZh":"在学校","sceneVi":"Ở trường","lines":[
+{"s":"A","zh":"您从几岁开始学习跳舞？","py":"Nín cóng jǐ suì kāishǐ xuéxí tiào wǔ?","vi":"Cô bắt đầu học múa từ lúc mấy tuổi vậy?"},
+{"s":"B","zh":"我第一次跳舞是在七岁的时候。","py":"Wǒ dì yī cì tiào wǔ shì zài qī suì de shíhou.","vi":"Lần đầu tiên tôi múa là vào năm lên bảy tuổi."},
+{"s":"A","zh":"我女儿今年也七岁了。我希望她能跟您学跳舞，可以吗？","py":"Wǒ nǚ'ér jīnnián yě qī suì le. Wǒ xīwàng tā néng gēn nín xué tiào wǔ, kěyǐ ma?","vi":"Con gái tôi năm nay cũng được bảy tuổi rồi. Tôi mong nó có thể học múa với cô, được không cô?"},
+{"s":"B","zh":"没问题，非常欢迎。","py":"Méi wèntí, fēicháng huānyíng.","vi":"Không có vấn đề gì, tôi rất hoan nghênh."}],
+"words":[["从","cóng","giới.","từ"],["跳舞","tiào wǔ","đgt.","múa, khiêu vũ"],["第一","dì yī","số.","thứ nhất, đầu tiên"],["希望","xīwàng","đgt.","mong, hy vọng"],["问题","wèntí","dt.","vấn đề, câu hỏi"],["*欢迎","huānyíng","đgt.","hoan nghênh"]]},
+{"n":3,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"你知道吗？大卫找到工作了。","py":"Nǐ zhīdào ma? Dàwèi zhǎodào gōngzuò le.","vi":"Chị biết không? David đã tìm được việc rồi."},
+{"s":"B","zh":"太好了！他从什么时候开始上班？","py":"Tài hǎo le! Tā cóng shénme shíhou kāishǐ shàng bān?","vi":"Tốt quá! Vậy khi nào thì nó bắt đầu đi làm?"},
+{"s":"A","zh":"从下个星期一开始。","py":"Cóng xià ge xīngqī yī kāishǐ.","vi":"Thứ hai tuần sau."},
+{"s":"B","zh":"这是他的第一个工作，希望他能喜欢。","py":"Zhè shì tā de dì yī ge gōngzuò, xīwàng tā néng xǐhuan.","vi":"Đây là công việc đầu tiên của nó, hy vọng nó sẽ thích."}],
+"words":[["上班","shàng bān","đgt.","đi làm"]]},
+{"n":4,"sceneZh":"在教室","sceneVi":"Trong lớp học","lines":[
+{"s":"A","zh":"昨天的考试怎么样？你都听懂了吗？","py":"Zuótiān de kǎoshì zěnmeyàng? Nǐ dōu tīngdǒng le ma?","vi":"Bài kiểm tra hôm qua thế nào rồi? Bạn có hiểu hết những gì đã nghe không?"},
+{"s":"B","zh":"听懂了。","py":"Tīngdǒng le.","vi":"Mình hiểu hết chứ."},
+{"s":"A","zh":"你都做完了没有？","py":"Nǐ dōu zuòwán le méiyǒu?","vi":"Vậy bạn có làm hết không?"},
+{"s":"B","zh":"题太多，我没做完。","py":"Tí tài duō, wǒ méi zuòwán.","vi":"Câu hỏi quá nhiều nên mình không làm hết."}],
+"words":[["懂","dǒng","đgt.","hiểu, biết"],["完","wán","đgt.","xong, hết"],["题","tí","dt.","câu hỏi"]]}],
+"notes":[
+{"titleZh":"结果补语","titleVi":"Bổ ngữ chỉ kết quả","vi":"Một số động từ hoặc tính từ có thể được dùng sau động từ để bổ sung thông tin, cho biết rõ kết quả của hành động. Chúng được gọi là bổ ngữ chỉ kết quả.\nĐể có thể phủ định, ta thêm 没（有） vào trước động từ, cuối câu không dùng 了.\nNgười ta thường thêm （了）没有 vào cuối câu để chuyển câu sang thể nghi vấn.",
+ "table":{"head":["Chủ ngữ","Động từ + Bổ ngữ chỉ kết quả","Tân ngữ"],"rows":[["我","看见","你的女朋友了。"],["我","听懂","今天的汉语课了。"],["我","做好","饭了。"],["大卫","找到","工作了。"]]},
+ "table2":{"head":["Chủ ngữ","没（有）+ Động từ + Bổ ngữ chỉ kết quả","Tân ngữ"],"rows":[["我","没有看见","你的女朋友。"],["我","没听懂","他说的话。"],["我","没做完","（考试题）。"]]},
+ "table3":{"head":["Chủ ngữ","Động từ + Bổ ngữ chỉ kết quả","Tân ngữ +（了）没有？"],"rows":[["你","看见","我的女朋友了没有？"],["你","听懂","他说的话没有？"],["你","（都）做完","（考试题）了没有？"]]}},
+{"titleZh":"介词“从”","titleVi":"Giới từ 从","vi":"Giới từ 从 cho biết khởi điểm của một khoảng thời gian, quãng đường, một quá trình hay trình tự, thường kết hợp với 到.",
+ "table":{"head":["从","A","到","B","……"],"rows":[["从","北京","到","上海","要坐几个小时的飞机？"],["从","老人","到","孩子","都喜欢吃苹果。"],["从","下个星期一","","","开始（上班）。"]]}},
+{"titleZh":"“第~”表示顺序","titleVi":"Cách diễn tả thứ tự: 第……","vi":"第 thường được dùng trước cụm từ chỉ số lượng để nói về thứ tự.",
+ "table":{"head":["第","Từ chỉ số đếm","Lượng từ","Danh từ"],"rows":[["第","一","本","书"],["第","二","个","工作"],["第","一","次","跳舞"]]}}],
+"questionsKind":"comprehension",
+"questions":[["老师从几岁开始学跳舞？","Lǎoshī cóng jǐ suì kāishǐ xué tiào wǔ?"],["老师想教她的女儿跳舞吗？","Lǎoshī xiǎng jiāo tā de nǚ'ér tiào wǔ ma?"],["大卫什么时候去工作？","Dàwèi shénme shíhou qù gōngzuò?"],["这次考试她都听懂了吗？","Zhè cì kǎoshì tā dōu tīngdǒng le ma?"],["她考试为什么没做完？","Tā kǎoshì wèi shénme méi zuòwán?"]]}

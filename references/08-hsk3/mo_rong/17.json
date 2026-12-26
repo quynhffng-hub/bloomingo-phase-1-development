@@ -1,0 +1,465 @@
+{
+"lesson": 17,
+"sections": [
+{
+"kind": "warmup",
+"page": 159,
+"titleZh": "给下面的词语选择对应的图片",
+"titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới",
+"crop": [
+159,
+225,
+305,
+775,
+582
+],
+"items": [
+[
+"邻居",
+"línjū",
+null,
+"Câu 1"
+],
+[
+"爱好",
+"àihào",
+null,
+"Câu 2"
+],
+[
+"选择",
+"xuǎnzé",
+null,
+"Câu 3"
+],
+[
+"饱",
+"bǎo",
+null,
+"Câu 4"
+],
+[
+"渴",
+"kě",
+null,
+"Câu 5"
+],
+[
+"冬天",
+"dōngtiān",
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "warmup",
+"page": 159,
+"titleZh": "给下面的动词加上合适的宾语",
+"titleVi": "Thêm tân ngữ phù hợp vào sau các động từ dưới đây",
+"bodyZh": "例如：学习 汉语",
+"items": [
+[
+"学习 汉语",
+null,
+null,
+"Ví dụ"
+],
+[
+"介绍 ____",
+null,
+null
+],
+[
+"打扫 ____",
+null,
+null
+],
+[
+"检查 ____",
+null,
+null
+],
+[
+"锻炼 ____",
+null,
+null
+],
+[
+"帮助 ____",
+null,
+null
+],
+[
+"复习 ____",
+null,
+null
+]
+]
+},
+{
+"kind": "exercise",
+"page": 163,
+"titleZh": "朗读下列短语和句子",
+"titleVi": "Đọc to các cụm từ và các câu sau",
+"items": [
+[
+"请假：请病假/请事假/请两天假/下个星期我可以请几天假吗？"
+],
+[
+"爱好：很多爱好/我的爱好/我的爱好是游泳/他有很多爱好。"
+],
+[
+"办法：好办法/没有办法/学汉语的办法/谁都有办法看好你的“病”。"
+],
+[
+"选择：选择题/选择时间/很难选择/应该选择“对”的时间锻炼。"
+],
+[
+"渴：很渴/不渴/口渴了/刚运动完口渴的时候，不要马上喝水。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 163,
+"titleZh": "选择恰当的词语填空",
+"titleVi": "Điền từ ngữ thích hợp vào chỗ trống",
+"bodyZh": "1–5：为了　请假　后来　爱好　冬天\n6–10：一共　饱　邻居　决定　办法",
+"items": [
+[
+"老师，我不舒服，我想跟您____。",
+null,
+null,
+"Câu 1"
+],
+[
+"____了解中国文化，我常常去旅行。",
+null,
+null,
+"Câu 2"
+],
+[
+"我以前在美国学习，____来中国留学。",
+null,
+null,
+"Câu 3"
+],
+[
+"我最喜欢的季节是____。",
+null,
+null,
+"Câu 4"
+],
+[
+"我的____跟你的不一样，我更喜欢游泳。",
+null,
+null,
+"Câu 5"
+],
+[
+"A：你认识那个人吗？",
+null,
+null,
+"Câu 6"
+],
+[
+"B：认识，他是我的新____。"
+],
+[
+"A：这次HSK你考得怎么样？",
+null,
+null,
+"Câu 7"
+],
+[
+"B：好极了，____考了280分。"
+],
+[
+"A：我的口语不太好，你帮我想想____吧。",
+null,
+null,
+"Câu 8"
+],
+[
+"B：你最好多跟中国人聊聊天儿。"
+],
+[
+"A：吃____了吗？",
+null,
+null,
+"Câu 9"
+],
+[
+"B：当然了，你看我们点了这么多菜。"
+],
+[
+"A：明年你打算回国吗？",
+null,
+null,
+"Câu 10"
+],
+[
+"B：我还没____呢。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 164,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+"crop": [
+164,
+200,
+195,
+770,
+765
+],
+"items": [
+[
+"A：老师，您可以帮我____口语吗？",
+null,
+null,
+"Hình 1"
+],
+[
+"B：当然可以。从什么时候开始？"
+],
+[
+"A：____都可以。"
+],
+[
+"B：那从这个星期开始吧。"
+],
+[
+"A：快考试了，你____吧？",
+null,
+null,
+"Hình 2"
+],
+[
+"B：老师，我应该复习什么啊？"
+],
+[
+"A：____。"
+],
+[
+"B：好吧，那我都复习吧。"
+],
+[
+"A：今天天气不错，我们出去____吧。",
+null,
+null,
+"Hình 3"
+],
+[
+"B：好，我去换衣服。"
+],
+[
+"A：我们去哪个公园呢？"
+],
+[
+"B：____。"
+],
+[
+"A：周末你打算做什么？",
+null,
+null,
+"Hình 4"
+],
+[
+"B：我打算在家里____。"
+],
+[
+"A：你每个周末都打扫房间吗？"
+],
+[
+"B：不一定。____就打扫一下。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 164,
+"titleZh": "根据课文回答问题",
+"titleVi": "Trả lời câu hỏi theo nội dung bài học",
+"items": [
+[
+"小丽为什么要请假？请几天假？",
+null,
+null,
+"Câu 1"
+],
+[
+"小丽的丈夫有什么爱好？",
+null,
+null,
+"Câu 2"
+],
+[
+"周太太为什么不舒服？",
+null,
+null,
+"Câu 3"
+],
+[
+"周太太有什么打算？",
+null,
+null,
+"Câu 4"
+],
+[
+"什么时间运动最好？",
+null,
+null,
+"Câu 5"
+],
+[
+"运动的时候要注意什么问题？",
+null,
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "hanzi",
+"page": 165,
+"titleZh": "汉字知识：形声字3",
+"titleVi": "Kiến thức về chữ Hán: Chữ hình thanh (3)",
+"bodyZh": "内外结构的形声字有两种。一种是“外形内声”，也就是形旁在外边，声旁在里边。另一种是“内形外声”，也就是形旁在里边，声旁在外边。",
+"bodyVi": "Chữ hình thanh có kết cấu trong-ngoài được chia làm hai loại. Loại thứ nhất có phần hình ở bên ngoài và phần thanh ở bên trong. Loại thứ hai có phần hình ở bên trong và phần thanh ở bên ngoài.",
+"tables": [
+{
+"head": [
+"汉字 Chữ Hán",
+"发音 Cách phát âm",
+"声旁 Phần thanh",
+"形旁 Phần hình"
+],
+"rows": [
+[
+"园",
+"yuán",
+"元（yuán）",
+"口"
+],
+[
+"病",
+"bìng",
+"丙（bǐng）",
+"疒"
+]
+]
+},
+{
+"head": [
+"汉字 Chữ Hán",
+"发音 Cách phát âm",
+"声旁 Phần thanh",
+"形旁 Phần hình"
+],
+"rows": [
+[
+"问",
+"wèn",
+"门（mén）",
+"口"
+],
+[
+"闻",
+"wén",
+"门（mén）",
+"耳"
+]
+]
+}
+]
+},
+{
+"kind": "hanzi",
+"page": 165,
+"titleZh": "旧字新词",
+"titleVi": "Cách thành lập từ mới",
+"bodyZh": "读读下面的词语，想想组成的新词是什么意思。",
+"bodyVi": "Đọc các từ ngữ sau và đoán nghĩa của những từ mới được tạo ra.",
+"tables": [
+{
+"head": [
+"Từ đã học",
+"Từ đã học",
+"Từ mới"
+],
+"rows": [
+[
+"结婚",
+"请假",
+"婚假"
+],
+[
+"怎么",
+"办法",
+"怎么办"
+],
+[
+"喜欢",
+"爱好",
+"喜爱"
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 165,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp",
+"bodyZh": "两人一组，一个人说说刚到一个新地方时的感受，另一个人说说熟悉了这个地方后的感受。用疑问代词的非疑问用法。",
+"bodyVi": "Hai người ghép thành cặp, một người nói về cảm nhận khi đến nơi nào đó lần đầu tiên, người kia nói về cảm nhận khi đã biết rõ nơi này. Sử dụng đại từ nghi vấn theo cách linh hoạt.",
+"items": [
+[
+"A：我刚到这里，谁都不认识。",
+null,
+null,
+"Ví dụ"
+],
+[
+"B：我的朋友都在这里，我谁都认识。"
+]
+]
+},
+{
+"kind": "application",
+"page": 166,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyZh": "3~4人一组，想想已经学过的双音节动词，把能重叠的写下来，并用它们说句子。",
+"bodyVi": "Lập nhóm từ 3 đến 4 người, nhớ lại các động từ có hai âm tiết đã học, sau đó viết ra những động từ mà bạn có thể sử dụng hình thức lặp lại và đặt câu với những động từ đó.",
+"items": [
+[
+"打扫——打扫打扫——客人要来了，我要打扫打扫房间。",
+null,
+null,
+"Ví dụ"
+]
+]
+},
+{
+"kind": "proverb",
+"page": 166,
+"titleZh": "早睡早起身体好",
+"titleVi": "Ngủ sớm dậy sớm tốt cho sức khỏe",
+"items": [
+[
+"早睡早起身体好",
+"Zǎo shuì zǎo qǐ shēntǐ hǎo",
+null
+]
+],
+"bodyZh": "“早睡早起身体好”，这句话的意思是晚上早点儿睡觉，早上早点儿起床，这样对身体很有好处。这句话告诉我们养成良好的作息习惯有利于身体健康。",
+"bodyVi": "早睡早起身体好 có nghĩa là đi ngủ sớm một chút vào buổi tối và thức dậy sớm một chút vào buổi sáng sẽ rất có lợi cho sức khỏe. Câu tục ngữ này nhắc nhở chúng ta rằng nếu tạo được thói quen tốt trong giờ giấc làm việc cũng như nghỉ ngơi thì chúng ta sẽ có một cơ thể khỏe mạnh."
+}
+]
+}

@@ -1,0 +1,11776 @@
+[
+ {
+  "lesson": 1,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "旅游",
+  "py": "lǚyóu",
+  "status": "ok",
+  "path": [
+   "旅游:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "运动",
+  "py": "yùndòng",
+  "status": "ok",
+  "path": [
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "眼睛",
+  "py": "yǎnjing",
+  "status": "ok",
+  "path": [
+   "眼睛:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "足球",
+  "py": "zúqiú",
+  "status": "ok",
+  "path": [
+   "足球:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "椅子",
+  "py": "yǐzi",
+  "status": "ok",
+  "path": [
+   "椅子:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "猫",
+  "py": "māo",
+  "status": "ok",
+  "path": [
+   "猫:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "看下面的图片，说说来北京旅游最好的时间",
+  "zh": "三月",
+  "py": "sān yuè",
+  "status": "ok",
+  "path": [
+   "三月:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "看下面的图片，说说来北京旅游最好的时间",
+  "zh": "六月",
+  "py": "liù yuè",
+  "status": "ok",
+  "path": [
+   "六月:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "看下面的图片，说说来北京旅游最好的时间",
+  "zh": "九月",
+  "py": "jiǔ yuè",
+  "status": "ok",
+  "path": [
+   "九月:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "看下面的图片，说说来北京旅游最好的时间",
+  "zh": "十二月",
+  "py": "shí'èr yuè",
+  "status": "ok",
+  "path": [
+   "十二月:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我要去买个新杯子。",
+  "py": "Wǒ yào qù mǎi  ge xīn bēizi.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "要:ok",
+   "去:ok",
+   "买:ok",
+   "个:neutral",
+   "新:ok",
+   "杯子:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "你买衣服，去那个商店吧。",
+  "py": "Nǐ  mǎi yīfu, qù nàge shāngdiàn ba.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "买:ok",
+   "衣服:ok",
+   "去:ok",
+   "那个:ok",
+   "商店:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我的猫三岁了，",
+  "py": "Wǒ de māo sān suì  le,",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "猫:ok",
+   "三:ok",
+   "岁:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "你的猫多大了？",
+  "py": "nǐ de māo duō dà le?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "猫:ok",
+   "多大:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我不想学习，我想和朋友去。",
+  "py": "Wǒ bù xiǎng xuéxí, wǒ xiǎng hé péngyou qù .",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不想:ok",
+   "学习:ok",
+   "我:ok",
+   "想:ok",
+   "和:ok",
+   "朋友:ok",
+   "去:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "一月的北京天气最冷。",
+  "py": "Yī yuè de Běijīng tiānqì zuì lěng.",
+  "status": "ok",
+  "path": [
+   "一月:ok",
+   "的:ok",
+   "北京:ok",
+   "天气:ok",
+   "最:ok",
+   "冷:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "爸爸现在不能回来，他在工作呢。",
+  "py": "Bàba xiànzài bù néng huílai, tā zài gōngzuò ne.",
+  "status": "ok",
+  "path": [
+   "爸爸:ok",
+   "现在:ok",
+   "不能:ok",
+   "回来:ok",
+   "他:ok",
+   "在:ok",
+   "工作:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "星期六我们一起去踢足球吧。",
+  "py": "Xīngqīliù wǒmen yìqǐ qù tī zúqiú ba.",
+  "status": "ok",
+  "path": [
+   "星期六:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "去:ok",
+   "踢:ok",
+   "足球:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "你的小猫最漂亮。",
+  "py": "Nǐ de xiǎo māo zuì piàoliang.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "小猫:ok",
+   "最:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我最喜欢旅游。",
+  "py": "Wǒ zuì xǐhuan lǚyóu.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "最:ok",
+   "喜欢:ok",
+   "旅游:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "为什么",
+  "py": "wèi shénme",
+  "status": "ok",
+  "path": [
+   "为什么:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "要",
+  "py": "yào",
+  "status": "ok",
+  "path": [
+   "要:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "最",
+  "py": "zuì",
+  "status": "ok",
+  "path": [
+   "最:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "觉得",
+  "py": "juéde",
+  "status": "ok",
+  "path": [
+   "觉得:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "也",
+  "py": "yě",
+  "status": "ok",
+  "path": [
+   "也:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "王方（　）买一个新杯子。",
+  "py": "Wáng Fāng (　) mǎi yí ge xīn bēizi.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "方:ok",
+   "买:ok",
+   "一个:sandhi",
+   "新:ok",
+   "杯子:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "昨天你（　）没来我家吃饭？",
+  "py": "Zuótiān nǐ (　) méi lái wǒ jiā chī fàn?",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "你:ok",
+   "没:ok",
+   "来:ok",
+   "我:ok",
+   "家:ok",
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我（　）这个衣服太大了，你看看那个吧。",
+  "py": "Wǒ (　) zhège yīfu tài dà le, nǐ kànkan nàge ba.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "这个:ok",
+   "衣服:ok",
+   "太:ok",
+   "大:ok",
+   "了:ok",
+   "你:ok",
+   "看看:ok",
+   "那个:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我的小猫两岁多了，大卫的小猫（　）两岁多了。",
+  "py": "Wǒ de xiǎo māo liǎng suì duō le, Dàwèi de xiǎo māo (　) liǎng suì duō le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "小猫:ok",
+   "两:ok",
+   "岁:ok",
+   "多:ok",
+   "了:ok",
+   "大卫:ok",
+   "的:ok",
+   "小猫:ok",
+   "两:ok",
+   "岁:ok",
+   "多:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "王老师（　）喜欢吃苹果。",
+  "py": "Wáng lǎoshī (　) xǐhuan chī píngguǒ.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "喜欢:ok",
+   "吃:ok",
+   "苹果:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "她喜欢在家看电影，也喜欢睡觉，不喜欢出去。",
+  "py": "Tā xǐhuan zài jiā kàn diànyǐng, yě xǐhuan shuì jiào, bù xǐhuan chūqu.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "喜欢:ok",
+   "在家:ok",
+   "看:ok",
+   "电影:ok",
+   "也:ok",
+   "喜欢:ok",
+   "睡觉:ok",
+   "不:ok",
+   "喜欢:ok",
+   "出去:neutral"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "她最喜欢运动。",
+  "py": "Tā zuì xǐhuan yùndòng.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "最:ok",
+   "喜欢:ok",
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "王小姐的小猫在我家，我的小猫在我妈妈家。",
+  "py": "Wáng xiǎojiě de xiǎo māo zài wǒ jiā, wǒ de xiǎo māo zài wǒ māma jiā.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "小:ok",
+   "姐:ok",
+   "的:ok",
+   "小猫:ok",
+   "在:ok",
+   "我:ok",
+   "家:ok",
+   "我:ok",
+   "的:ok",
+   "小猫:ok",
+   "在:ok",
+   "我:ok",
+   "妈妈:ok",
+   "家:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我有一只小猫。",
+  "py": "Wǒ yǒu yì zhī xiǎo māo.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "有:ok",
+   "一:sandhi",
+   "只:ok",
+   "小猫:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我不想买桌子，我要买几个新椅子。",
+  "py": "Wǒ bù xiǎng mǎi zhuōzi, wǒ yào mǎi jǐ ge xīn yǐzi.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不想:ok",
+   "买:ok",
+   "桌子:ok",
+   "我:ok",
+   "要:ok",
+   "买:ok",
+   "几个:ok",
+   "新:ok",
+   "椅子:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我要去商店买桌子。",
+  "py": "Wǒ yào qù shāngdiàn mǎi zhuōzi.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "要:ok",
+   "去:ok",
+   "商店:ok",
+   "买:ok",
+   "桌子:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "听说你在学做中国菜呢，我们一起做吧。",
+  "py": "Tīngshuō nǐ zài xué zuò Zhōngguó cài ne, wǒmen yìqǐ zuò ba.",
+  "status": "ok",
+  "path": [
+   "听说:ok",
+   "你:ok",
+   "在:ok",
+   "学:ok",
+   "做:ok",
+   "中国菜:ok",
+   "呢:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "做:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他们要一起做中国菜。",
+  "py": "Tāmen yào yìqǐ zuò Zhōngguó cài.",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "要:ok",
+   "一起:sandhi",
+   "做:ok",
+   "中国菜:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "八月北京很热，九月天气好，你来吧。",
+  "py": "Bā yuè Běijīng hěn rè, jiǔ yuè tiānqì hǎo, nǐ lái ba.",
+  "status": "ok",
+  "path": [
+   "八月:ok",
+   "北京:ok",
+   "很:ok",
+   "热:ok",
+   "九月:ok",
+   "天气:ok",
+   "好:ok",
+   "你:ok",
+   "来:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "八月去北京旅游最好。",
+  "py": "Bā yuè qù Běijīng lǚyóu zuì hǎo.",
+  "status": "ok",
+  "path": [
+   "八月:ok",
+   "去:ok",
+   "北京:ok",
+   "旅游:ok",
+   "最好:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "桌子上有一本新书。那是你的书吗？",
+  "py": "Zhuōzi shang yǒu yì běn xīn shū. Nà shì nǐ de shū ma?",
+  "status": "ok",
+  "path": [
+   "桌子:ok",
+   "上:neutral",
+   "有:ok",
+   "一:sandhi",
+   "本:ok",
+   "新:ok",
+   "书:ok",
+   "那:ok",
+   "是:ok",
+   "你:ok",
+   "的:ok",
+   "书:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "王老师什么时候能到？",
+  "py": "Wáng lǎoshī shénme shíhou néng dào?",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "什么时候:ok",
+   "能:ok",
+   "到:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他们都去踢足球了，你去不去？",
+  "py": "Tāmen dōu qù tī zúqiú le, nǐ qù bu qù?",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "都:ok",
+   "去:ok",
+   "踢:ok",
+   "足球:ok",
+   "了:ok",
+   "你:ok",
+   "去:ok",
+   "不:neutral",
+   "去:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这个小猫很漂亮。它多大了？",
+  "py": "Zhège xiǎo māo hěn piàoliang. Tā duō dà le?",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "小猫:ok",
+   "很:ok",
+   "漂亮:ok",
+   "它:ok",
+   "多大:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你为什么不开车去学校？",
+  "py": "Nǐ wèi shénme bù kāi chē qù xuéxiào?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "为什么:ok",
+   "不:ok",
+   "开车:ok",
+   "去:ok",
+   "学校:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "不是我的，我没买书。",
+  "py": "Bú shì wǒ de, wǒ méi mǎi shū.",
+  "status": "ok",
+  "path": [
+   "不是:sandhi",
+   "我:ok",
+   "的:ok",
+   "我:ok",
+   "没:ok",
+   "买:ok",
+   "书:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "三岁多。",
+  "py": "Sān suì duō.",
+  "status": "ok",
+  "path": [
+   "三:ok",
+   "岁:ok",
+   "多:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他已经走了，十分钟后能到。",
+  "py": "Tā yǐjīng zǒu le, shí fēnzhōng hòu néng dào.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "已经:ok",
+   "走:ok",
+   "了:ok",
+   "十:ok",
+   "分钟:ok",
+   "后:ok",
+   "能:ok",
+   "到:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我没时间，明天吧。",
+  "py": "Wǒ méi shíjiān, míngtiān ba.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "没:ok",
+   "时间:ok",
+   "明天:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我不想开，我觉得坐出租车很好。",
+  "py": "Wǒ bù xiǎng kāi, wǒ juéde zuò chūzūchē hěn hǎo.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不:ok",
+   "想开:ok",
+   "我:ok",
+   "觉得:ok",
+   "坐:ok",
+   "出租车:ok",
+   "很:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "为",
+  "py": "wéi/wèi",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 1,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "也",
+  "py": "yě",
+  "status": "ok",
+  "path": [
+   "也:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "起床",
+  "py": "qǐ chuáng",
+  "status": "ok",
+  "path": [
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "跑步",
+  "py": "pǎo bù",
+  "status": "ok",
+  "path": [
+   "跑步:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "吃药",
+  "py": "chī yào",
+  "status": "ok",
+  "path": [
+   "吃药:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "生病",
+  "py": "shēng bìng",
+  "status": "ok",
+  "path": [
+   "生病:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "休息",
+  "py": "xiūxi",
+  "status": "ok",
+  "path": [
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "出院",
+  "py": "chū yuàn",
+  "status": "ok",
+  "path": [
+   "出院:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "看下面的图片，说说马丁（Mǎdīng）什么时间做什么事情",
+  "zh": "马丁早上，下午，晚上，",
+  "py": "Mǎdīng zǎoshang, xiàwǔ, wǎnshang,",
+  "status": "ok",
+  "path": [
+   "马丁:ok",
+   "早上:ok",
+   "下午:ok",
+   "晚上:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "看下面的图片，说说马丁（Mǎdīng）什么时间做什么事情",
+  "zh": "星期六和星期天",
+  "py": "xīngqīliù hé xīngqītiān",
+  "status": "ok",
+  "path": [
+   "星期六:ok",
+   "和:ok",
+   "星期天:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "小丽天都很忙，也很累。",
+  "py": "Xiǎolì  tiān dōu hěn máng, yě hěn lèi.",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "丽:ok",
+   "天:ok",
+   "都:ok",
+   "很:ok",
+   "忙:ok",
+   "也:ok",
+   "很:ok",
+   "累:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他每天早上出去，身体很好。",
+  "py": "Tā měi tiān zǎoshang chūqu , shēntǐ hěn hǎo.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "每天:ok",
+   "早上:ok",
+   "出去:neutral",
+   "身体:ok",
+   "很:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "王医生的儿子多？",
+  "py": "Wáng yīshēng de érzi duō ?",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "医生:ok",
+   "的:ok",
+   "儿子:ok",
+   "多:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我听说安妮了，我想去看看她。",
+  "py": "Wǒ tīngshuō Ānni  le, wǒ xiǎng qù kànkan tā.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "听说:ok",
+   "安妮:neutral",
+   "了:ok",
+   "我:ok",
+   "想:ok",
+   "去:ok",
+   "看看:ok",
+   "她:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "麦克先生最不喜欢住院。",
+  "py": "Màikè xiānsheng zuì bù xǐhuan zhù yuàn.",
+  "status": "ok",
+  "path": [
+   "麦克:ok",
+   "先生:ok",
+   "最:ok",
+   "不:ok",
+   "喜欢:ok",
+   "住院:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "爸爸每天工作很忙，星期六也不休息。",
+  "py": "Bàba měi tiān gōngzuò hěn máng, xīngqīliù yě bù xiūxi.",
+  "status": "ok",
+  "path": [
+   "爸爸:ok",
+   "每天:ok",
+   "工作:ok",
+   "很:ok",
+   "忙:ok",
+   "星期六:ok",
+   "也:ok",
+   "不:ok",
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我每天下午和同学一起去跑步。",
+  "py": "Wǒ měi tiān xiàwǔ hé tóngxué yìqǐ qù pǎo bù.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "下午:ok",
+   "和:ok",
+   "同学:ok",
+   "一起:sandhi",
+   "去:ok",
+   "跑步:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "这是一个星期的药，每天早上吃。",
+  "py": "Zhè shì yí ge xīngqī de yào, měi tiān zǎoshang chī.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "是:ok",
+   "一个:sandhi",
+   "星期:ok",
+   "的:ok",
+   "药:ok",
+   "每天:ok",
+   "早上:ok",
+   "吃:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "妈妈每天早上七点前起床。",
+  "py": "Māma měi tiān zǎoshang qī diǎn qián qǐ chuáng.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "每天:ok",
+   "早上:ok",
+   "七:ok",
+   "点:ok",
+   "前:ok",
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "出去",
+  "py": "chūqu",
+  "status": "ok",
+  "path": [
+   "出去:neutral"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "每",
+  "py": "měi",
+  "status": "ok",
+  "path": [
+   "每:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "忙",
+  "py": "máng",
+  "status": "ok",
+  "path": [
+   "忙:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "知道",
+  "py": "zhīdào",
+  "status": "ok",
+  "path": [
+   "知道:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "生病",
+  "py": "shēng bìng",
+  "status": "ok",
+  "path": [
+   "生病:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我们（　）个星期六都工作。",
+  "py": "Wǒmen (　) ge xīngqīliù dōu gōngzuò.",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "个:neutral",
+   "星期六:ok",
+   "都:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "对不起，我很（　），没时间去看电影。",
+  "py": "Duìbuqǐ, wǒ hěn (　), méi shíjiān qù kàn diànyǐng.",
+  "status": "ok",
+  "path": [
+   "对不起:ok",
+   "我:ok",
+   "很:ok",
+   "没:ok",
+   "时间:ok",
+   "去:ok",
+   "看:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "他不在家，下午四点（　）买东西了。",
+  "py": "Tā bú zài jiā, xiàwǔ sì diǎn (　) mǎi dōngxi le.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "不:sandhi",
+   "在家:ok",
+   "下午:ok",
+   "四:ok",
+   "点:ok",
+   "买东西:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我的小猫不想吃东西，我觉得它（　）了。",
+  "py": "Wǒ de xiǎo māo bù xiǎng chī dōngxi, wǒ juéde tā (　) le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "小猫:ok",
+   "不想:ok",
+   "吃:ok",
+   "东西:ok",
+   "我:ok",
+   "觉得:ok",
+   "它:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我也不（　）北京的天气，你问问小李，他是北京人。",
+  "py": "Wǒ yě bù (　) Běijīng de tiānqì, nǐ wènwen Xiǎo Lǐ, tā shì Běijīng rén.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "也:ok",
+   "不:ok",
+   "北京:ok",
+   "的:ok",
+   "天气:ok",
+   "你:ok",
+   "问:ok",
+   "问:neutral",
+   "小:ok",
+   "李:ok",
+   "他:ok",
+   "是:ok",
+   "北京人:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "医生说我要住两天院，明天能出院。",
+  "py": "Yīshēng shuō wǒ yào zhù liǎng tiān yuàn, míngtiān néng chū yuàn.",
+  "status": "ok",
+  "path": [
+   "医生:ok",
+   "说:ok",
+   "我:ok",
+   "要:ok",
+   "住:ok",
+   "两:ok",
+   "天:ok",
+   "院:ok",
+   "明天:ok",
+   "能:ok",
+   "出院:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我今天不能出院。",
+  "py": "Wǒ jīntiān bù néng chū yuàn.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "今天:ok",
+   "不能:ok",
+   "出院:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我的小猫生病了，你知道去哪个医院好吗？",
+  "py": "Wǒ de xiǎo māo shēng bìng le, nǐ zhīdào qù nǎge yīyuàn hǎo ma?",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "小猫:ok",
+   "生病:ok",
+   "了:ok",
+   "你:ok",
+   "知道:ok",
+   "去:ok",
+   "哪个:ok",
+   "医院:ok",
+   "好:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我的小猫现在好多了。",
+  "py": "Wǒ de xiǎo māo xiànzài hǎoduō le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "小猫:ok",
+   "现在:ok",
+   "好多:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "你星期天也去学校吗？太忙了！",
+  "py": "Nǐ xīngqītiān yě qù xuéxiào ma? Tài máng le!",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "星期天:ok",
+   "也:ok",
+   "去:ok",
+   "学校:ok",
+   "吗:ok",
+   "太:ok",
+   "忙:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他星期天不休息。",
+  "py": "Tā xīngqītiān bù xiūxi.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "星期天:ok",
+   "不:ok",
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这个药每天中午吃，晚饭后不要吃。",
+  "py": "Zhège yào měi tiān zhōngwǔ chī, wǎnfàn hòu búyào chī.",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "药:ok",
+   "每天:ok",
+   "中午:ok",
+   "吃:ok",
+   "晚饭:ok",
+   "后:ok",
+   "不要:sandhi",
+   "吃:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "每天晚饭后吃药。",
+  "py": "Měi tiān wǎnfàn hòu chī yào.",
+  "status": "ok",
+  "path": [
+   "每天:ok",
+   "晚饭:ok",
+   "后:ok",
+   "吃药:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我儿子不太高，他今年十四岁，一米五几。",
+  "py": "Wǒ érzi bú tài gāo, tā jīnnián shísì suì, yì mǐ wǔ jǐ.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "儿子:ok",
+   "不:sandhi",
+   "太:ok",
+   "高:ok",
+   "他:ok",
+   "今年:ok",
+   "十四:ok",
+   "岁:ok",
+   "一:sandhi",
+   "米:ok",
+   "五:ok",
+   "几:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他儿子今年十多岁。",
+  "py": "Tā érzi jīnnián shí duō suì.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "儿子:ok",
+   "今年:ok",
+   "十:ok",
+   "多:ok",
+   "岁:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他儿子今年八岁了。",
+  "py": "Tā érzi jīnnián bā suì le.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "儿子:ok",
+   "今年:ok",
+   "八:ok",
+   "岁:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "星期六也不休息，你工作累不累？",
+  "py": "Xīngqīliù yě bù xiūxi, nǐ gōngzuò lèi bu lèi?",
+  "status": "ok",
+  "path": [
+   "星期六:ok",
+   "也:ok",
+   "不:ok",
+   "休息:ok",
+   "你:ok",
+   "工作:ok",
+   "累:ok",
+   "不:neutral",
+   "累:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我不喜欢早上运动，我喜欢下午和朋友一起踢足球。",
+  "py": "Wǒ bù xǐhuan zǎoshang yùndòng, wǒ xǐhuan xiàwǔ hé péngyou yìqǐ tī zúqiú.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不:ok",
+   "喜欢:ok",
+   "早上:ok",
+   "运动:ok",
+   "我:ok",
+   "喜欢:ok",
+   "下午:ok",
+   "和:ok",
+   "朋友:ok",
+   "一起:sandhi",
+   "踢:ok",
+   "足球:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "医生说他不能出院。",
+  "py": "Yīshēng shuō tā bù néng chū yuàn.",
+  "status": "ok",
+  "path": [
+   "医生:ok",
+   "说:ok",
+   "他:ok",
+   "不能:ok",
+   "出院:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你每天什么时候睡觉？",
+  "py": "Nǐ měi tiān shénme shíhou shuì jiào?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "每天:ok",
+   "什么时候:ok",
+   "睡觉:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "什么？已经三天了，为什么？",
+  "py": "Shénme? Yǐjīng sān tiān le, wèi shénme?",
+  "status": "ok",
+  "path": [
+   "什么:ok",
+   "已经:ok",
+   "三:ok",
+   "天:ok",
+   "了:ok",
+   "为什么:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我也不喜欢，我早上没时间。",
+  "py": "Wǒ yě bù xǐhuan, wǒ zǎoshang méi shíjiān.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "也:ok",
+   "不:ok",
+   "喜欢:ok",
+   "我:ok",
+   "早上:ok",
+   "没:ok",
+   "时间:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "是啊，已经一米四了。",
+  "py": "Shì a, yǐjīng yì mǐ sì le.",
+  "status": "ok",
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "已经:ok",
+   "一:sandhi",
+   "米:ok",
+   "四:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "没关系，星期天我有不少时间休息。",
+  "py": "Méi guānxi, xīngqītiān wǒ yǒu bù shǎo shíjiān xiūxi.",
+  "status": "ok",
+  "path": [
+   "没关系:ok",
+   "星期天:ok",
+   "我:ok",
+   "有:ok",
+   "不少:ok",
+   "时间:ok",
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "九点多吧，很早。我早上起床也很早。",
+  "py": "Jiǔ diǎn duō ba, hěn zǎo. Wǒ zǎoshang qǐ chuáng yě hěn zǎo.",
+  "status": "ok",
+  "path": [
+   "九:ok",
+   "点:ok",
+   "多:ok",
+   "吧:ok",
+   "很:ok",
+   "早:ok",
+   "我:ok",
+   "早上:ok",
+   "起床:ok",
+   "也:ok",
+   "很:ok",
+   "早:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "生",
+  "py": "shēng",
+  "status": "ok",
+  "path": [
+   "生:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "高",
+  "py": "gāo",
+  "status": "ok",
+  "path": [
+   "高:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "手表",
+  "py": "shǒubiǎo",
+  "status": "ok",
+  "path": [
+   "手表:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "报纸",
+  "py": "bàozhǐ",
+  "status": "ok",
+  "path": [
+   "报纸:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "牛奶",
+  "py": "niúnǎi",
+  "status": "ok",
+  "path": [
+   "牛奶:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "房间",
+  "py": "fángjiān",
+  "status": "ok",
+  "path": [
+   "房间:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "丈夫",
+  "py": "zhàngfu",
+  "status": "ok",
+  "path": [
+   "丈夫:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "红色",
+  "py": "hóngsè",
+  "status": "ok",
+  "path": [
+   "红色:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "看下面的图片，说说地图中这些地方的位置",
+  "zh": "后边",
+  "py": "hòubian",
+  "status": "ok",
+  "path": [
+   "后边:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "看下面的图片，说说地图中这些地方的位置",
+  "zh": "左边",
+  "py": "zuǒbian",
+  "status": "ok",
+  "path": [
+   "左边:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "看下面的图片，说说地图中这些地方的位置",
+  "zh": "右边",
+  "py": "yòubian",
+  "status": "ok",
+  "path": [
+   "右边:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "看下面的图片，说说地图中这些地方的位置",
+  "zh": "中间",
+  "py": "zhōngjiān",
+  "status": "ok",
+  "path": [
+   "中间:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "看下面的图片，说说地图中这些地方的位置",
+  "zh": "旁边",
+  "py": "pángbiān",
+  "status": "ok",
+  "path": [
+   "旁边:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "看下面的图片，说说地图中这些地方的位置",
+  "zh": "前边",
+  "py": "qiánbian",
+  "status": "ok",
+  "path": [
+   "前边:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "外面下雨，他们都在里呢。",
+  "py": "Wàimian xià yǔ, tāmen dōu zài  li ne.",
+  "status": "ok",
+  "path": [
+   "外面:neutral",
+   "下雨:ok",
+   "他们:ok",
+   "都:ok",
+   "在:ok",
+   "里:neutral",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "李先生的手表很好，三多块钱。",
+  "py": "Lǐ xiānsheng de shǒubiǎo hěn hǎo, sān  duō kuài qián.",
+  "status": "ok",
+  "path": [
+   "李:ok",
+   "先生:ok",
+   "的:ok",
+   "手表:ok",
+   "很:ok",
+   "好:ok",
+   "三:ok",
+   "多:ok",
+   "块:ok",
+   "钱:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我觉得左边那个的漂亮。",
+  "py": "Wǒ juéde zuǒbian nàge  de piàoliang.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "觉得:ok",
+   "左边:ok",
+   "那个:ok",
+   "的:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "今天牛奶的来了，报纸的没来。",
+  "py": "Jīntiān  niúnǎi de lái le,  bàozhǐ de méi lái.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "牛奶:ok",
+   "的:ok",
+   "来:ok",
+   "了:ok",
+   "报纸:ok",
+   "的:ok",
+   "没:ok",
+   "来:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "这几块手表都不是我的。",
+  "py": "Zhè jǐ kuài shǒubiǎo dōu bú shì wǒ de.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "几:ok",
+   "块:ok",
+   "手表:ok",
+   "都:ok",
+   "不是:sandhi",
+   "我:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "你身体不好，多喝水，休息一下吧。",
+  "py": "Nǐ shēntǐ bù hǎo, duō hē shuǐ, xiūxi yíxià ba.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "身体:ok",
+   "不:ok",
+   "好多:ok",
+   "喝:ok",
+   "水:ok",
+   "休息:ok",
+   "一下:sandhi",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "这个房间不是我的，是丽丽和文文的。",
+  "py": "Zhège fángjiān bú shì wǒ de, shì Lìli hé Wénwen de.",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "房间:ok",
+   "不是:sandhi",
+   "我:ok",
+   "的:ok",
+   "是:ok",
+   "丽丽:neutral",
+   "和:ok",
+   "文:ok",
+   "文:neutral",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "他骑着车去送报纸。",
+  "py": "Tā qí zhe chē qù sòng bàozhǐ.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "骑:ok",
+   "着:ok",
+   "车:ok",
+   "去:ok",
+   "送:ok",
+   "报纸:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "前边的这个车是李老师的。",
+  "py": "Qiánbian de zhège chē shì Lǐ lǎoshī de.",
+  "status": "ok",
+  "path": [
+   "前边:ok",
+   "的:ok",
+   "这个:ok",
+   "车:ok",
+   "是:ok",
+   "李:ok",
+   "老师:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "送",
+  "py": "sòng",
+  "status": "ok",
+  "path": [
+   "送:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "真",
+  "py": "zhēn",
+  "status": "ok",
+  "path": [
+   "真:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "一下",
+  "py": "yíxià",
+  "status": "ok",
+  "path": [
+   "一下:sandhi"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "旁边",
+  "py": "pángbiān",
+  "status": "ok",
+  "path": [
+   "旁边:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "千",
+  "py": "qiān",
+  "status": "ok",
+  "path": [
+   "千:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "今天的天气（　）好，我们出去玩儿玩儿吧。",
+  "py": "Jīntiān de tiānqì (　) hǎo, wǒmen chūqu wánr wánr ba.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "天气:ok",
+   "好:ok",
+   "我们:ok",
+   "出去:neutral",
+   "玩儿:ok",
+   "玩儿:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我也不知道吃什么，我想（　）。",
+  "py": "Wǒ yě bù zhīdào chī shénme, wǒ xiǎng (　).",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "也:ok",
+   "不:ok",
+   "知道:ok",
+   "吃:ok",
+   "什么:ok",
+   "我:ok",
+   "想:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我丈夫在医院呢，我要去给他（　）饭。",
+  "py": "Wǒ zhàngfu zài yīyuàn ne, wǒ yào qù gěi tā (　) fàn.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "丈夫:ok",
+   "在:ok",
+   "医院:ok",
+   "呢:ok",
+   "我:ok",
+   "要:ok",
+   "去:ok",
+   "给:ok",
+   "他:ok",
+   "饭:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "这块手表一（　）多块钱，我有八百块，你有多少钱？",
+  "py": "Zhè kuài shǒubiǎo yì (　) duō kuài qián, wǒ yǒu bā bǎi kuài, nǐ yǒu duōshao qián?",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "块:ok",
+   "手表:ok",
+   "一:sandhi",
+   "多:ok",
+   "块:ok",
+   "钱:ok",
+   "我:ok",
+   "有:ok",
+   "八:ok",
+   "百:ok",
+   "块:ok",
+   "你:ok",
+   "有:ok",
+   "多少:ok",
+   "钱:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "妈妈在做饭呢，爸爸在桌子（　）看报纸呢。",
+  "py": "Māma zài zuò fàn ne, bàba zài zhuōzi (　) kàn bàozhǐ ne.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "在:ok",
+   "做饭:ok",
+   "呢:ok",
+   "爸爸:ok",
+   "在:ok",
+   "桌子:ok",
+   "看:ok",
+   "报纸:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这个房间是丽丽的，她喜欢粉色的房间。",
+  "py": "Zhège fángjiān shì Lìli de, tā xǐhuan fěnsè de fángjiān.",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "房间:ok",
+   "是:ok",
+   "丽丽:neutral",
+   "的:ok",
+   "她:ok",
+   "喜欢:ok",
+   "粉色:ok",
+   "的:ok",
+   "房间:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "丽丽的房间是粉色的。",
+  "py": "Lìli de fángjiān shì fěnsè de.",
+  "status": "ok",
+  "path": [
+   "丽丽:neutral",
+   "的:ok",
+   "房间:ok",
+   "是:ok",
+   "粉色:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "桌子上的报纸是昨天的，今天送报纸的没来。",
+  "py": "Zhuōzi shang de bàozhǐ shì zuótiān de, jīntiān sòng bàozhǐ de méi lái.",
+  "status": "ok",
+  "path": [
+   "桌子:ok",
+   "上:neutral",
+   "的:ok",
+   "报纸:ok",
+   "是:ok",
+   "昨天:ok",
+   "的:ok",
+   "今天:ok",
+   "送:ok",
+   "报纸:ok",
+   "的:ok",
+   "没:ok",
+   "来:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "桌子上的报纸不是今天的。",
+  "py": "Zhuōzi shang de bàozhǐ bú shì jīntiān de.",
+  "status": "ok",
+  "path": [
+   "桌子:ok",
+   "上:neutral",
+   "的:ok",
+   "报纸:ok",
+   "不是:sandhi",
+   "今天:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "你的药在房间里，这是爸爸的。",
+  "py": "Nǐ de yào zài fángjiān li, zhè shì bàba de.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "药:ok",
+   "在:ok",
+   "房间:ok",
+   "里:neutral",
+   "这:ok",
+   "是:ok",
+   "爸爸:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "房间里的药是爸爸的。",
+  "py": "Fángjiān li de yào shì bàba de.",
+  "status": "ok",
+  "path": [
+   "房间:ok",
+   "里:neutral",
+   "的:ok",
+   "药:ok",
+   "是:ok",
+   "爸爸:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这块手表是昨天买的，我很喜欢。",
+  "py": "Zhè kuài shǒubiǎo shì zuótiān mǎi de, wǒ hěn xǐhuan.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "块:ok",
+   "手表:ok",
+   "是:ok",
+   "昨天:ok",
+   "买:ok",
+   "的:ok",
+   "我:ok",
+   "很:ok",
+   "喜欢:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我昨天买了一块手表。",
+  "py": "Wǒ zuótiān mǎile yí kuài shǒubiǎo.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "昨天:ok",
+   "买:ok",
+   "了:ok",
+   "一块:sandhi",
+   "手表:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "小王，你喜欢哪个颜色的杯子？给你一个。",
+  "py": "Xiǎo Wáng, nǐ xǐhuan nǎge yánsè de bēizi? Gěi nǐ yí ge.",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok",
+   "你:ok",
+   "喜欢:ok",
+   "哪个:ok",
+   "颜色:ok",
+   "的:ok",
+   "杯子:ok",
+   "给:ok",
+   "你:ok",
+   "一个:sandhi"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他要给小王一个红色杯子。",
+  "py": "Tā yào gěi Xiǎo Wáng yí ge hóngsè bēizi.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "要:ok",
+   "给:ok",
+   "小:ok",
+   "王:ok",
+   "一个:sandhi",
+   "红色:ok",
+   "杯子:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我不认识前边的那两个人，他们是谁？",
+  "py": "Wǒ bú rènshi qiánbian de nà liǎng ge rén, tāmen shì shéi?",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不:sandhi",
+   "认识:ok",
+   "前边:ok",
+   "的:ok",
+   "那:ok",
+   "两:ok",
+   "个人:neutral",
+   "他们:ok",
+   "是:ok",
+   "谁:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "来了，你休息一下吧，看看报纸，喝喝茶。",
+  "py": "Lái le, nǐ xiūxi yíxià ba, kànkan bàozhǐ, hēhe chá.",
+  "status": "ok",
+  "path": [
+   "来:ok",
+   "了:ok",
+   "你:ok",
+   "休息:ok",
+   "一下:sandhi",
+   "吧:ok",
+   "看看:ok",
+   "报纸:ok",
+   "喝:ok",
+   "喝茶:neutral"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我想给爸爸买一块手表，你觉得这块怎么样？",
+  "py": "Wǒ xiǎng gěi bàba mǎi yí kuài shǒubiǎo, nǐ juéde zhè kuài zěnmeyàng?",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "想:ok",
+   "给:ok",
+   "爸爸:ok",
+   "买:ok",
+   "一块:sandhi",
+   "手表:ok",
+   "你:ok",
+   "觉得:ok",
+   "这:ok",
+   "块:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "今天我要给儿子、女儿做早饭，要给丈夫做午饭，还要给朋友们做晚饭。",
+  "py": "Jīntiān wǒ yào gěi érzi、nǚ'ér zuò zǎofàn, yào gěi zhàngfu zuò wǔfàn, hái yào gěi péngyoumen zuò wǎnfàn.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "我:ok",
+   "要:ok",
+   "给:ok",
+   "儿子:ok",
+   "女儿:ok",
+   "做:ok",
+   "早饭:ok",
+   "要:ok",
+   "给:ok",
+   "丈夫:ok",
+   "做:ok",
+   "午饭:ok",
+   "还:ok",
+   "要:ok",
+   "给:ok",
+   "朋友:ok",
+   "们:ok",
+   "做:ok",
+   "晚饭:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我的房间太小，住不下两个人。",
+  "py": "Wǒ de fángjiān tài xiǎo, zhù bu xià liǎng ge rén.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "房间:ok",
+   "太:ok",
+   "小:ok",
+   "住:ok",
+   "不下:neutral",
+   "两:ok",
+   "个人:neutral"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "做三次饭，真累啊！",
+  "py": "Zuò sān cì fàn, zhēn lèi a!",
+  "status": "ok",
+  "path": [
+   "做:ok",
+   "三次:ok",
+   "饭:ok",
+   "真:ok",
+   "累:ok",
+   "啊:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "左边的是王老师，旁边的是张老师。",
+  "py": "Zuǒbian de shì Wáng lǎoshī, pángbiān de shì Zhāng lǎoshī.",
+  "status": "ok",
+  "path": [
+   "左边:ok",
+   "的:ok",
+   "是:ok",
+   "王:ok",
+   "老师:ok",
+   "旁边:ok",
+   "的:ok",
+   "是:ok",
+   "张:ok",
+   "老师:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "没关系，我去大卫家，他家很大。",
+  "py": "Méi guānxi, wǒ qù Dàwèi jiā, tā jiā hěn dà.",
+  "status": "ok",
+  "path": [
+   "没关系:ok",
+   "我去:ok",
+   "大卫:ok",
+   "家:ok",
+   "他:ok",
+   "家:ok",
+   "很:ok",
+   "大:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "今天的报纸来了吗？",
+  "py": "Jīntiān de bàozhǐ lái le ma?",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "报纸:ok",
+   "来:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我觉得这块很漂亮。",
+  "py": "Wǒ juéde zhè kuài hěn piàoliang.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "觉得:ok",
+   "这:ok",
+   "块:ok",
+   "很:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "手",
+  "py": "shǒu",
+  "status": "ok",
+  "path": [
+   "手:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "丈",
+  "py": "zhàng",
+  "status": "ok",
+  "path": [
+   "丈:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "夫",
+  "py": "fū",
+  "status": "ok",
+  "path": [
+   "夫:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "生日",
+  "py": "shēngrì",
+  "status": "ok",
+  "path": [
+   "生日:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "晚上",
+  "py": "wǎnshang",
+  "status": "ok",
+  "path": [
+   "晚上:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "两个儿子",
+  "py": "liǎng ge érzi",
+  "status": "ok",
+  "path": [
+   "两:ok",
+   "个:neutral",
+   "儿子:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "电话",
+  "py": "diànhuà",
+  "status": "ok",
+  "path": [
+   "电话:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "看书",
+  "py": "kàn shū",
+  "status": "ok",
+  "path": [
+   "看书:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "工作",
+  "py": "gōngzuò",
+  "status": "ok",
+  "path": [
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "看下面的图片，给这些名词搭配合适的动词",
+  "zh": "妈妈",
+  "py": " māma",
+  "status": "ok",
+  "path": [
+   "妈妈:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "看下面的图片，给这些名词搭配合适的动词",
+  "zh": "医生",
+  "py": " yīshēng",
+  "status": "ok",
+  "path": [
+   "医生:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "看下面的图片，给这些名词搭配合适的动词",
+  "zh": "朋友",
+  "py": " péngyou",
+  "status": "ok",
+  "path": [
+   "朋友:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "看下面的图片，给这些名词搭配合适的动词",
+  "zh": "电话",
+  "py": " diànhuà",
+  "status": "ok",
+  "path": [
+   "电话:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我在做饭呢，是马丁的电话。",
+  "py": "Wǒ zài zuò fàn ne, shì Mǎdīng  de diànhuà.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "在:ok",
+   "做饭:ok",
+   "呢:ok",
+   "是:ok",
+   "马丁:ok",
+   "的:ok",
+   "电话:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "这个工作是王方帮我的，我想请她吃饭。",
+  "py": "Zhège gōngzuò shì Wáng Fāng bāng wǒ  de, wǒ xiǎng qǐng tā chī fàn.",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "工作:ok",
+   "是:ok",
+   "王:ok",
+   "方:ok",
+   "帮:ok",
+   "我:ok",
+   "的:ok",
+   "我:ok",
+   "想:ok",
+   "请:ok",
+   "她:ok",
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "这本书是我写的，我是二十岁的开始写书的。",
+  "py": "Zhè běn shū shì wǒ xiě de, wǒ shì èrshí suì de  kāishǐ xiě shū de.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "本:ok",
+   "书:ok",
+   "是:ok",
+   "我:ok",
+   "写:ok",
+   "的:ok",
+   "我:ok",
+   "是:ok",
+   "二十:ok",
+   "岁:ok",
+   "的:ok",
+   "开始:ok",
+   "写:ok",
+   "书:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我是六岁开始打篮球的，我喜欢打篮球。",
+  "py": "Wǒ shì liù suì kāishǐ dǎ lánqiú de, wǒ  xǐhuan dǎ lánqiú.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "是:ok",
+   "六:ok",
+   "岁:ok",
+   "开始:ok",
+   "打:ok",
+   "篮球:ok",
+   "的:ok",
+   "我:ok",
+   "喜欢:ok",
+   "打:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "汤姆先生介绍我们认识的。",
+  "py": "Tāngmǔ xiānsheng jièshào wǒmen rènshi de.",
+  "status": "ok",
+  "path": [
+   "汤姆:ok",
+   "先生:ok",
+   "介绍:ok",
+   "我们:ok",
+   "认识:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "爸爸已经回来了，他在看电视呢。",
+  "py": "Bàba yǐjīng huílai le, tā zài kàn diànshì ne.",
+  "status": "ok",
+  "path": [
+   "爸爸:ok",
+   "已经:ok",
+   "回来:ok",
+   "了:ok",
+   "他:ok",
+   "在:ok",
+   "看:ok",
+   "电视:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "昨天是我的生日，这是我丈夫送给我的。",
+  "py": "Zuótiān shì wǒ de shēngrì, zhè shì wǒ zhàngfu sòng gěi wǒ de.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "是:ok",
+   "我:ok",
+   "的:ok",
+   "生日:ok",
+   "这:ok",
+   "是:ok",
+   "我:ok",
+   "丈夫:ok",
+   "送给:ok",
+   "我:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "晚饭是李小姐帮我做的。",
+  "py": "Wǎnfàn shì Lǐ xiǎojiě bāng wǒ zuò de.",
+  "status": "ok",
+  "path": [
+   "晚饭:ok",
+   "是:ok",
+   "李:ok",
+   "小:ok",
+   "姐:ok",
+   "帮:ok",
+   "我:ok",
+   "做:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "张先生非常忙，晚上不能回家。",
+  "py": "Zhāng xiānsheng fēicháng máng, wǎnshang bù néng huí jiā.",
+  "status": "ok",
+  "path": [
+   "张:ok",
+   "先生:ok",
+   "非常:ok",
+   "忙:ok",
+   "晚上:ok",
+   "不能:ok",
+   "回家:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "介绍",
+  "py": "jièshào",
+  "status": "ok",
+  "path": [
+   "介绍:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "帮",
+  "py": "bāng",
+  "status": "ok",
+  "path": [
+   "帮:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "给",
+  "py": "gěi",
+  "status": "ok",
+  "path": [
+   "给:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "非常",
+  "py": "fēicháng",
+  "status": "ok",
+  "path": [
+   "非常:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "已经",
+  "py": "yǐjīng",
+  "status": "ok",
+  "path": [
+   "已经:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我身体不好，不能去学校，你（　）我给王老师打个电话吧。",
+  "py": "Wǒ shēntǐ bù hǎo, bù néng qù xuéxiào, nǐ (　) wǒ gěi Wáng lǎoshī dǎ ge diànhuà ba.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "身体:ok",
+   "不好:ok",
+   "不能:ok",
+   "去:ok",
+   "学校:ok",
+   "你我:ok",
+   "给:ok",
+   "王:ok",
+   "老师:ok",
+   "打:ok",
+   "个:neutral",
+   "电话:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "明天是丽丽的生日，你想送（　）她什么？",
+  "py": "Míngtiān shì Lìli de shēngrì, nǐ xiǎng sòng (　) tā shénme?",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "是:ok",
+   "丽丽:neutral",
+   "的:ok",
+   "生日:ok",
+   "你:ok",
+   "想:ok",
+   "送:ok",
+   "她:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "这本书（　）好，我们都看了，你也看看吧。",
+  "py": "Zhè běn shū (　) hǎo, wǒmen dōu kàn le, nǐ yě kànkan ba.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "本:ok",
+   "书:ok",
+   "好:ok",
+   "我们:ok",
+   "都:ok",
+   "看:ok",
+   "了:ok",
+   "你:ok",
+   "也:ok",
+   "看看:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "医生说你的病（　）好了，明天开始不吃这个药了。",
+  "py": "Yīshēng shuō nǐ de bìng (　) hǎo le, míngtiān kāishǐ bù chī zhège yào le.",
+  "status": "ok",
+  "path": [
+   "医生:ok",
+   "说:ok",
+   "你:ok",
+   "的:ok",
+   "病:ok",
+   "好:ok",
+   "了:ok",
+   "明天:ok",
+   "开始:ok",
+   "不:ok",
+   "吃:ok",
+   "这个:ok",
+   "药:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "你认识李先生吗？能不能给我（　）一下。",
+  "py": "Nǐ rènshi Lǐ xiānsheng ma? Néng bu néng gěi wǒ (　) yíxià.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "认识:ok",
+   "李:ok",
+   "先生:ok",
+   "吗:ok",
+   "能:ok",
+   "不能:neutral",
+   "给:ok",
+   "我:ok",
+   "一下:sandhi"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "妈妈做晚饭了，晚上我们回家吃饭吧。",
+  "py": "Māma zuò wǎnfàn le, wǎnshang wǒmen huíjiā chī fàn ba.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "做:ok",
+   "晚饭:ok",
+   "了:ok",
+   "晚上:ok",
+   "我们:ok",
+   "回家:ok",
+   "吃饭:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他们晚上不出去吃饭。",
+  "py": "Tāmen wǎnshang bù chūqu chī fàn.",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "晚上:ok",
+   "不:ok",
+   "出去:neutral",
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "下午我睡觉的时候有一个电话，我没接。",
+  "py": "Xiàwǔ wǒ shuì jiào de shíhou yǒu yí ge diànhuà, wǒ méi jiē.",
+  "status": "ok",
+  "path": [
+   "下午:ok",
+   "我:ok",
+   "睡觉:ok",
+   "的:ok",
+   "时候:ok",
+   "有:ok",
+   "一个:sandhi",
+   "电话:ok",
+   "我:ok",
+   "没:ok",
+   "接:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我不知道电话是谁打的。",
+  "py": "Wǒ bù zhīdào diànhuà shì shéi dǎ de.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不:ok",
+   "知道:ok",
+   "电话:ok",
+   "是:ok",
+   "谁:ok",
+   "打:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "明天是你的生日，明天晚上我不工作。",
+  "py": "Míngtiān shì nǐ de shēngrì, míngtiān wǎnshang wǒ bù gōngzuò.",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "是:ok",
+   "你:ok",
+   "的:ok",
+   "生日:ok",
+   "明天:ok",
+   "晚上:ok",
+   "我:ok",
+   "不:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他明天晚上没有时间。",
+  "py": "Tā míngtiān wǎnshang méiyǒu shíjiān.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "明天:ok",
+   "晚上:ok",
+   "没有:ok",
+   "时间:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "你问一下爸爸什么时候去踢足球。",
+  "py": "Nǐ wèn yíxià bàba shénme shíhou qù tī zúqiú.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "问:ok",
+   "一下:sandhi",
+   "爸爸:ok",
+   "什么时候:ok",
+   "去:ok",
+   "踢:ok",
+   "足球:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "爸爸要踢足球。",
+  "py": "Bàba yào tī zúqiú.",
+  "status": "ok",
+  "path": [
+   "爸爸:ok",
+   "要:ok",
+   "踢:ok",
+   "足球:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "山姆，我给你介绍一下，这是我的大学同学谢力。",
+  "py": "Shānmǔ, wǒ gěi nǐ jièshào yíxià, zhè shì wǒ de dàxué tóngxué Xiè Lì.",
+  "status": "ok",
+  "path": [
+   "山姆:ok",
+   "我:ok",
+   "给:ok",
+   "你:ok",
+   "介绍:ok",
+   "一下:sandhi",
+   "这:ok",
+   "是:ok",
+   "我:ok",
+   "的:ok",
+   "大学:ok",
+   "同学:ok",
+   "谢:ok",
+   "力:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我和谢力是大学的时候认识的。",
+  "py": "Wǒ hé Xiè Lì shì dàxué de shíhou rènshi de.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "和:ok",
+   "谢:ok",
+   "力:ok",
+   "是:ok",
+   "大学:ok",
+   "的:ok",
+   "时候:ok",
+   "认识:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这本书是你什么时候写的？",
+  "py": "Zhè běn shū shì nǐ shénme shíhou xiě de?",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "本:ok",
+   "书:ok",
+   "是:ok",
+   "你:ok",
+   "什么时候:ok",
+   "写:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "昨天晚上的电话是谁打的？",
+  "py": "Zuótiān wǎnshang de diànhuà shì shéi dǎ de?",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "晚上:ok",
+   "的:ok",
+   "电话:ok",
+   "是:ok",
+   "谁:ok",
+   "打:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你的汉字非常漂亮！",
+  "py": "Nǐ de Hànzì fēicháng piàoliang!",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "汉字:ok",
+   "非常:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "今天我非常高兴，你们多吃点儿。",
+  "py": "Jīntiān wǒ fēicháng gāoxìng, nǐmen duō chī diǎnr.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "我:ok",
+   "非常:ok",
+   "高兴:ok",
+   "你们:ok",
+   "多:ok",
+   "吃:ok",
+   "点儿:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这几天我不想吃饭，觉得很累。",
+  "py": "Zhè jǐ tiān wǒ bù xiǎng chī fàn, juéde hěn lèi.",
+  "status": "ok",
+  "path": [
+   "这几天:ok",
+   "我:ok",
+   "不想:ok",
+   "吃饭:ok",
+   "觉:ok",
+   "得很:ok",
+   "累:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "王方打的，她说今天不能去学校了。",
+  "py": "Wáng Fāng dǎ de, tā shuō jīntiān bù néng qù xuéxiào le.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "方:ok",
+   "打:ok",
+   "的:ok",
+   "她:ok",
+   "说:ok",
+   "今天:ok",
+   "不能:ok",
+   "去:ok",
+   "学校:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "谢谢！我是大学的时候开始学的。",
+  "py": "Xièxie! Wǒ shì dàxué de shíhou kāishǐ xué de.",
+  "status": "ok",
+  "path": [
+   "谢谢:ok",
+   "我:ok",
+   "是:ok",
+   "大学:ok",
+   "的:ok",
+   "时候:ok",
+   "开始:ok",
+   "学:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "是不是病了？你问一下医生吧。",
+  "py": "Shì bu shì bìng le? Nǐ wèn yíxià yīshēng ba.",
+  "status": "ok",
+  "path": [
+   "是:ok",
+   "不是:ok",
+   "病:ok",
+   "了:ok",
+   "你:ok",
+   "问:ok",
+   "一下:sandhi",
+   "医生:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "2011年吧，已经两年了。",
+  "py": "Èrlíngyīyī nián ba, yǐjīng liǎng nián le.",
+  "status": "ok",
+  "path": [
+   "2011:number",
+   "年:ok",
+   "吧:ok",
+   "已经:ok",
+   "两:ok",
+   "年:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我们也很高兴，生日快乐！",
+  "py": "Wǒmen yě hěn gāoxìng, shēngrì kuàilè!",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "也:ok",
+   "很:ok",
+   "高兴:ok",
+   "生日快乐:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "乐",
+  "py": "yuè/lè",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 4,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "长",
+  "py": "zhǎng/cháng",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 4,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "两",
+  "py": "liǎng",
+  "status": "ok",
+  "path": [
+   "两:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "鱼",
+  "py": "yú",
+  "status": "ok",
+  "path": [
+   "鱼:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "咖啡",
+  "py": "kāfēi",
+  "status": "ok",
+  "path": [
+   "咖啡:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "考试",
+  "py": "kǎo shì",
+  "status": "ok",
+  "path": [
+   "考试:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "衣服",
+  "py": "yīfu",
+  "status": "ok",
+  "path": [
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "打球",
+  "py": "dǎ qiú",
+  "status": "ok",
+  "path": [
+   "打球:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "休息",
+  "py": "xiūxi",
+  "status": "ok",
+  "path": [
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "看下面的图片，说说他们在什么地方做什么",
+  "zh": "在（饭馆）吃饭",
+  "py": "zài (fànguǎn) chī fàn",
+  "status": "ok",
+  "path": [
+   "在:ok",
+   "饭馆:ok",
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "看下面的图片，说说他们在什么地方做什么",
+  "zh": "在（咖啡馆）喝咖啡",
+  "py": "zài (kāfēiguǎn) hē kāfēi",
+  "status": "ok",
+  "path": [
+   "在:ok",
+   "咖啡馆:ok",
+   "喝:ok",
+   "咖啡:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "看下面的图片，说说他们在什么地方做什么",
+  "zh": "在（学校）考试",
+  "py": "zài (xuéxiào) kǎo shì",
+  "status": "ok",
+  "path": [
+   "在:ok",
+   "学校:ok",
+   "考试:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "看下面的图片，说说他们在什么地方做什么",
+  "zh": "在（商店）买衣服",
+  "py": "zài (shāngdiàn) mǎi yīfu",
+  "status": "ok",
+  "path": [
+   "在:ok",
+   "商店:ok",
+   "买:ok",
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "用本课所学的语言点和词语描述图片",
+  "zh": "这件衣服不错，就是有点儿小。",
+  "py": "Zhè jiàn yīfu  búcuò, jiùshì yǒudiǎnr xiǎo.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "件:ok",
+   "衣服:ok",
+   "不错:sandhi",
+   "就是:ok",
+   "有点儿:ok",
+   "小:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "用本课所学的语言点和词语描述图片",
+  "zh": "今天晚，我们明天再看吧。",
+  "py": "Jīntiān  wǎn, wǒmen míngtiān zài kàn ba.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "晚:ok",
+   "我们:ok",
+   "明天:ok",
+   "再:ok",
+   "看:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "用本课所学的语言点和词语描述图片",
+  "zh": "这个咖啡馆的咖啡，我每天都来喝一杯。",
+  "py": "Zhège kāfēiguǎn de kāfēi , wǒ měi tiān dōu lái hē yì bēi.",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "咖啡馆:ok",
+   "的:ok",
+   "咖啡:ok",
+   "我:ok",
+   "每天:ok",
+   "都:ok",
+   "来:ok",
+   "喝:ok",
+   "一:sandhi",
+   "杯:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "用本课所学的语言点和词语描述图片",
+  "zh": "你们不去外面吃，我现在准备晚饭。",
+  "py": "Nǐmen bú qù wàimiàn chī, wǒ xiànzài  zhǔnbèi wǎnfàn.",
+  "status": "ok",
+  "path": [
+   "你们:ok",
+   "不:sandhi",
+   "去:ok",
+   "外面:ok",
+   "吃:ok",
+   "我:ok",
+   "现在:ok",
+   "准备:ok",
+   "晚饭:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "今天是爸爸的生日，我们就去外面吃饭吧。",
+  "py": "Jīntiān shì bàba de shēngrì, wǒmen jiù qù wàimian chī fàn ba.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "是:ok",
+   "爸爸:ok",
+   "的:ok",
+   "生日:ok",
+   "我们:ok",
+   "就:ok",
+   "去:ok",
+   "外面:neutral",
+   "吃饭:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "妈妈做了你最爱吃的菜。",
+  "py": "Māma zuòle nǐ zuì ài chī de cài.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "做:ok",
+   "了:ok",
+   "你:ok",
+   "最:ok",
+   "爱:ok",
+   "吃的:ok",
+   "菜:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我有点儿累，休息一下。",
+  "py": "Wǒ yǒudiǎnr lèi, xiūxi yíxià.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "有点儿:ok",
+   "累:ok",
+   "休息:ok",
+   "一下:sandhi"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "他这几天要准备考试，我没给他打电话。",
+  "py": "Tā zhè jǐ tiān yào zhǔnbèi kǎoshì, wǒ méi gěi tā dǎ diànhuà.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "这几天:ok",
+   "要:ok",
+   "准备:ok",
+   "考试:ok",
+   "我:ok",
+   "没:ok",
+   "给:ok",
+   "他:ok",
+   "打电话:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我不喝了，我已经喝了三杯了。",
+  "py": "Wǒ bù hē le, wǒ yǐjīng hēle sān bēi le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不:ok",
+   "喝:ok",
+   "了:ok",
+   "我:ok",
+   "已经:ok",
+   "喝:ok",
+   "了:ok",
+   "三:ok",
+   "杯:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "就",
+  "py": "jiù",
+  "status": "ok",
+  "path": [
+   "就:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "吧",
+  "py": "ba",
+  "status": "ok",
+  "path": [
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "还",
+  "py": "hái",
+  "status": "ok",
+  "path": [
+   "还:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "对",
+  "py": "duì",
+  "status": "ok",
+  "path": [
+   "对:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "以后",
+  "py": "yǐhòu",
+  "status": "ok",
+  "path": [
+   "以后:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "王方，你去买一点儿水果（　）。",
+  "py": "Wáng Fāng, nǐ qù mǎi yìdiǎnr shuǐguǒ (　).",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "方:ok",
+   "你:ok",
+   "去:ok",
+   "买:ok",
+   "一点儿:sandhi",
+   "水果:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我下午四点考试，考试（　）给你打电话。",
+  "py": "Wǒ xiàwǔ sì diǎn kǎoshì, kǎoshì (　) gěi nǐ dǎ diànhuà.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "下午:ok",
+   "四:ok",
+   "点:ok",
+   "考试:ok",
+   "考试:ok",
+   "给:ok",
+   "你:ok",
+   "打电话:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我有两本，你喜欢（　）送给你一本。",
+  "py": "Wǒ yǒu liǎng běn, nǐ xǐhuan (　) sòng gěi nǐ yì běn.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "有:ok",
+   "两:ok",
+   "本:ok",
+   "你:ok",
+   "喜欢:ok",
+   "送给:ok",
+   "你:ok",
+   "一:sandhi",
+   "本:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我太忙了，没时间运动，我知道运动（　）身体很好。",
+  "py": "Wǒ tài máng le, méi shíjiān yùndòng, wǒ zhīdào yùndòng (　) shēntǐ hěn hǎo.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "太:ok",
+   "忙:ok",
+   "了:ok",
+   "没:ok",
+   "时间:ok",
+   "运动:ok",
+   "我:ok",
+   "知道:ok",
+   "运动:ok",
+   "身体:ok",
+   "很:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "今天的菜（　）可以，都是我丈夫做的。",
+  "py": "Jīntiān de cài (　) kěyǐ, dōu shì wǒ zhàngfu zuò de.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "菜:ok",
+   "可以:ok",
+   "都:ok",
+   "是:ok",
+   "我:ok",
+   "丈夫:ok",
+   "做:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "三百块钱还可以，你喜欢就买吧。",
+  "py": "Sānbǎi kuài qián hái kěyǐ, nǐ xǐhuan jiù mǎi ba.",
+  "status": "ok",
+  "path": [
+   "三:ok",
+   "百:ok",
+   "块:ok",
+   "钱:ok",
+   "还:ok",
+   "可以:ok",
+   "你:ok",
+   "喜欢:ok",
+   "就:ok",
+   "买:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "她不喜欢这件衣服。",
+  "py": "Tā bù xǐhuan zhè jiàn yīfu.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "不:ok",
+   "喜欢:ok",
+   "这:ok",
+   "件:ok",
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我们一起准备晚饭，你做鱼，我做菜。",
+  "py": "Wǒmen yìqǐ zhǔnbèi wǎnfàn, nǐ zuò yú, wǒ zuò cài.",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "一起:sandhi",
+   "准备:ok",
+   "晚饭:ok",
+   "你:ok",
+   "做:ok",
+   "鱼:ok",
+   "我:ok",
+   "做菜:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他们不去外面吃饭。",
+  "py": "Tāmen bú qù wàimian chī fàn.",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "不:sandhi",
+   "去:ok",
+   "外面:neutral",
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "昨天的考试读和写不太好。",
+  "py": "Zuótiān de kǎoshì dú hé xiě bú tài hǎo.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "的:ok",
+   "考:ok",
+   "试读:ok",
+   "和:ok",
+   "写:ok",
+   "不太好:sandhi"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他在想昨天的考试呢。",
+  "py": "Tā zài xiǎng zuótiān de kǎoshì ne.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "想:ok",
+   "昨天:ok",
+   "的:ok",
+   "考试:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我中午有点儿累，喝了两杯咖啡。",
+  "py": "Wǒ zhōngwǔ yǒudiǎnr lèi, hēle liǎng bēi kāfēi.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "中午:ok",
+   "有点儿:ok",
+   "累:ok",
+   "喝:ok",
+   "了:ok",
+   "两:ok",
+   "杯:ok",
+   "咖啡:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他累的时候喝咖啡。",
+  "py": "Tā lèi de shíhou hē kāfēi.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "累:ok",
+   "的:ok",
+   "时候:ok",
+   "喝:ok",
+   "咖啡:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "你少喝一点儿吧，喝多了对身体不好。",
+  "py": "Nǐ shǎo hē yìdiǎnr ba, hēduō le duì shēntǐ bù hǎo.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "少:ok",
+   "喝:ok",
+   "一点儿:sandhi",
+   "吧:ok",
+   "喝:ok",
+   "多:ok",
+   "了:ok",
+   "对:ok",
+   "身体:ok",
+   "不好:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他的身体不太好。",
+  "py": "Tā de shēntǐ bú tài hǎo.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "的:ok",
+   "身体:ok",
+   "不太好:sandhi"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我今天早上六点起床的，现在有点儿累。",
+  "py": "Wǒ jīntiān zǎoshang liù diǎn qǐ chuáng de, xiànzài yǒudiǎnr lèi.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "今天:ok",
+   "早上:ok",
+   "六:ok",
+   "点:ok",
+   "起床:ok",
+   "的:ok",
+   "现在:ok",
+   "有点儿:ok",
+   "累:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你会做什么菜？",
+  "py": "Nǐ huì zuò shénme cài?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "会:ok",
+   "做:ok",
+   "什么:ok",
+   "菜:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "明天我去公司，不去打球了。",
+  "py": "Míngtiān wǒ qù gōngsī, bú qù dǎ qiú le.",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "我去:ok",
+   "公司:ok",
+   "不:sandhi",
+   "去:ok",
+   "打球:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "昨天的考试你觉得怎么样？",
+  "py": "Zuótiān de kǎoshì nǐ juéde zěnmeyàng?",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "的:ok",
+   "考试:ok",
+   "你:ok",
+   "觉得:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你准备去北京旅游的东西了吗？",
+  "py": "Nǐ zhǔnbèi qù Běijīng lǚyóu de dōngxi le ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "准备:ok",
+   "去:ok",
+   "北京:ok",
+   "旅游:ok",
+   "的:ok",
+   "东西:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我会做鱼，你爱吃鱼吗？",
+  "py": "Wǒ huì zuò yú, nǐ ài chī yú ma?",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "会:ok",
+   "做:ok",
+   "鱼:ok",
+   "你:ok",
+   "爱:ok",
+   "吃:ok",
+   "鱼:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你休息一下吧。",
+  "py": "Nǐ xiūxi yíxià ba.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "休息:ok",
+   "一下:sandhi",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我觉得还不错。",
+  "py": "Wǒ juéde hái búcuò.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "觉得:ok",
+   "还:ok",
+   "不错:sandhi"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我们下个星期去，明天再准备吧。",
+  "py": "Wǒmen xià ge xīngqī qù, míngtiān zài zhǔnbèi ba.",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "下个:ok",
+   "星期:ok",
+   "去:ok",
+   "明天:ok",
+   "再:ok",
+   "准备:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "好吧，你明天回家以后给我打电话。",
+  "py": "Hǎo ba, nǐ míngtiān huíjiā yǐhòu gěi wǒ dǎ diànhuà.",
+  "status": "ok",
+  "path": [
+   "好:ok",
+   "吧:ok",
+   "你:ok",
+   "明天:ok",
+   "回家:ok",
+   "以后:ok",
+   "给:ok",
+   "我:ok",
+   "打电话:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "鱼",
+  "py": "yú",
+  "status": "ok",
+  "path": [
+   "鱼:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "衣",
+  "py": "yī",
+  "status": "ok",
+  "path": [
+   "衣:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "喝牛奶",
+  "py": "hē niúnǎi",
+  "status": "ok",
+  "path": [
+   "喝:ok",
+   "牛奶:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "起床",
+  "py": "qǐ chuáng",
+  "status": "ok",
+  "path": [
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "跑步",
+  "py": "pǎo bù",
+  "status": "ok",
+  "path": [
+   "跑步:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "看报纸",
+  "py": "kàn bàozhǐ",
+  "status": "ok",
+  "path": [
+   "看:ok",
+   "报纸:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "吃药",
+  "py": "chī yào",
+  "status": "ok",
+  "path": [
+   "吃药:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "打篮球",
+  "py": "dǎ lánqiú",
+  "status": "ok",
+  "path": [
+   "打:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "这儿的衣服。（件件）",
+  "py": "Zhèr de yīfu . (jiànjiàn)",
+  "status": "ok",
+  "path": [
+   "这儿:ok",
+   "的:ok",
+   "衣服:ok",
+   "件:ok",
+   "件:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "女孩儿们。（个个）",
+  "py": "Nǚháirmen . (gègè)",
+  "status": "ok",
+  "path": [
+   "女孩儿:ok",
+   "们:ok",
+   "个个:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "因为天气很冷，所以我。",
+  "py": "Yīnwèi tiānqì hěn lěng, suǒyǐ wǒ .",
+  "status": "ok",
+  "path": [
+   "因为:ok",
+   "天气:ok",
+   "很:ok",
+   "冷:ok",
+   "所以:ok",
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "因为，所以我们在家吃晚饭。",
+  "py": "Yīnwèi , suǒyǐ wǒmen zài jiā chī wǎnfàn.",
+  "status": "ok",
+  "path": [
+   "因为:ok",
+   "所以:ok",
+   "我们:ok",
+   "在家:ok",
+   "吃:ok",
+   "晚饭:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "你的新家很漂亮，我想去你家玩儿。",
+  "py": "Nǐ de xīn jiā hěn piàoliang, wǒ xiǎng qù nǐ jiā wánr.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "新:ok",
+   "家:ok",
+   "很:ok",
+   "漂亮:ok",
+   "我:ok",
+   "想:ok",
+   "去:ok",
+   "你:ok",
+   "家:ok",
+   "玩儿:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我和朋友们买的衣服件件都很贵。",
+  "py": "Wǒ hé péngyoumen mǎi de yīfu jiànjiàn dōu hěn guì.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "和:ok",
+   "朋友:ok",
+   "们:ok",
+   "买:ok",
+   "的:ok",
+   "衣服:ok",
+   "件:ok",
+   "件:ok",
+   "都:ok",
+   "很:ok",
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "这个星期天天吃羊肉，我想吃鱼了。",
+  "py": "Zhège xīngqī tiāntiān chī yángròu, wǒ xiǎng chī yú le.",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "星期:ok",
+   "天天:ok",
+   "吃:ok",
+   "羊肉:ok",
+   "我:ok",
+   "想:ok",
+   "吃:ok",
+   "鱼:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我每天运动，现在五十公斤了。",
+  "py": "Wǒ měi tiān yùndòng, xiànzài wǔshí gōngjīn le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "运动:ok",
+   "现在:ok",
+   "五十:ok",
+   "公斤:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "听说李朋和他女朋友去旅游了。",
+  "py": "Tīngshuō Lǐ Péng hé tā nǚpéngyou qù lǚyóu le.",
+  "status": "ok",
+  "path": [
+   "听说:ok",
+   "李:ok",
+   "朋:ok",
+   "和:ok",
+   "他:ok",
+   "女朋友:ok",
+   "去:ok",
+   "旅游:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "件件",
+  "py": "jiànjiàn",
+  "status": "ok",
+  "path": [
+   "件:ok",
+   "件:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "因为",
+  "py": "yīnwèi",
+  "status": "ok",
+  "path": [
+   "因为:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "打",
+  "py": "dǎ",
+  "status": "ok",
+  "path": [
+   "打:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "经常",
+  "py": "jīngcháng",
+  "status": "ok",
+  "path": [
+   "经常:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "公斤",
+  "py": "gōngjīn",
+  "status": "ok",
+  "path": [
+   "公斤:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "昨天下雨了，所以我们都没去（　）篮球。",
+  "py": "Zuótiān xià yǔ le, suǒyǐ wǒmen dōu méi qù (　) lánqiú.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "下雨:ok",
+   "了:ok",
+   "所以:ok",
+   "我们:ok",
+   "都:ok",
+   "没:ok",
+   "去:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "这家商店的衣服（　）都漂亮。",
+  "py": "Zhè jiā shāngdiàn de yīfu (　) dōu piàoliang.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "家:ok",
+   "商店:ok",
+   "的:ok",
+   "衣服:ok",
+   "都:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我（　）跟同学们一起学习汉语。",
+  "py": "Wǒ (　) gēn tóngxuémen yìqǐ xuéxí Hànyǔ.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "跟:ok",
+   "同学:ok",
+   "们:ok",
+   "一起:sandhi",
+   "学习:ok",
+   "汉语:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "（　）工作很忙，所以我没有时间运动。",
+  "py": "(　) gōngzuò hěn máng, suǒyǐ wǒ méiyǒu shíjiān yùndòng.",
+  "status": "ok",
+  "path": [
+   "工作:ok",
+   "很:ok",
+   "忙:ok",
+   "所以:ok",
+   "我:ok",
+   "没有:ok",
+   "时间:ok",
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "你知道一（　）苹果多少钱吗？",
+  "py": "Nǐ zhīdào yì (　) píngguǒ duōshao qián ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "知道:ok",
+   "一:sandhi",
+   "苹果:ok",
+   "多少:ok",
+   "钱:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我在门外看见小王的自行车了。",
+  "py": "Wǒ zài mén wài kànjiàn Xiǎo Wáng de zìxíngchē le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "在:ok",
+   "门外:ok",
+   "看见:ok",
+   "小:ok",
+   "王:ok",
+   "的:ok",
+   "自行车:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "小王来了，我看见他了。",
+  "py": "Xiǎo Wáng lái le, wǒ kànjiàn tā le.",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok",
+   "来:ok",
+   "了:ok",
+   "我:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "天天都吃羊肉，有鸡蛋面条吗？",
+  "py": "Tiāntiān dōu chī yángròu, yǒu jīdàn miàntiáo ma?",
+  "status": "ok",
+  "path": [
+   "天天:ok",
+   "都:ok",
+   "吃:ok",
+   "羊肉:ok",
+   "有:ok",
+   "鸡蛋:ok",
+   "面条:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我不想吃羊肉了。",
+  "py": "Wǒ bù xiǎng chī yángròu le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不想:ok",
+   "吃:ok",
+   "羊肉:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "因为昨天下雨，所以我们都没去打篮球。",
+  "py": "Yīnwèi zuótiān xià yǔ, suǒyǐ wǒmen dōu méi qù dǎ lánqiú.",
+  "status": "ok",
+  "path": [
+   "因为:ok",
+   "昨天:ok",
+   "下雨:ok",
+   "所以:ok",
+   "我们:ok",
+   "都:ok",
+   "没:ok",
+   "去:ok",
+   "打:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "昨天天气不好。",
+  "py": "Zuótiān tiānqì bù hǎo.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "天气:ok",
+   "不好:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "听说小王去北京看他姐姐了，所以没来学校。",
+  "py": "Tīngshuō Xiǎo Wáng qù Běijīng kàn tā jiějie le, suǒyǐ méi lái xuéxiào.",
+  "status": "ok",
+  "path": [
+   "听说:ok",
+   "小:ok",
+   "王:ok",
+   "去:ok",
+   "北京:ok",
+   "看:ok",
+   "他:ok",
+   "姐姐:ok",
+   "了:ok",
+   "所以:ok",
+   "没:ok",
+   "来:ok",
+   "学校:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "小王现在在北京呢。",
+  "py": "Xiǎo Wáng xiànzài zài Běijīng ne.",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok",
+   "现在:ok",
+   "在:ok",
+   "北京:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "爸爸在医院工作，他每天都很忙，所以很少有时间休息。",
+  "py": "Bàba zài yīyuàn gōngzuò, tā měi tiān dōu hěn máng, suǒyǐ hěn shǎo yǒu shíjiān xiūxi.",
+  "status": "ok",
+  "path": [
+   "爸爸:ok",
+   "在:ok",
+   "医院:ok",
+   "工作:ok",
+   "他:ok",
+   "每天:ok",
+   "都:ok",
+   "很:ok",
+   "忙:ok",
+   "所以:ok",
+   "很:ok",
+   "少有:ok",
+   "时间:ok",
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "爸爸是大夫，他在医院工作。",
+  "py": "Bàba shì dàifu, tā zài yīyuàn gōngzuò.",
+  "status": "ok",
+  "path": [
+   "爸爸:ok",
+   "是:ok",
+   "大夫:ok",
+   "他:ok",
+   "在:ok",
+   "医院:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "是啊，下雨了。",
+  "py": "Shì a, xià yǔ le.",
+  "status": "ok",
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "下雨:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他已经来了，你没看见吗？",
+  "py": "Tā yǐjīng lái le, nǐ méi kànjiàn ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "已经:ok",
+   "来:ok",
+   "了:ok",
+   "你:ok",
+   "没:ok",
+   "看见:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他今天身体不太好。",
+  "py": "Tā jīntiān shēntǐ bú tài hǎo.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "今天:ok",
+   "身体:ok",
+   "不太好:sandhi"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "天天吃米饭，我想来点儿面条。",
+  "py": "Tiāntiān chī mǐfàn, wǒ xiǎng lái diǎnr miàntiáo.",
+  "status": "ok",
+  "path": [
+   "天天:ok",
+   "吃:ok",
+   "米饭:ok",
+   "我:ok",
+   "想来:ok",
+   "点儿:ok",
+   "面条:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "昨天下雨了。",
+  "py": "Zuótiān xià yǔ le.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "下雨:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "小王今天怎么没来学校？",
+  "py": "Xiǎo Wáng jīntiān zěnme méi lái xuéxiào?",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok",
+   "今天:ok",
+   "怎么:ok",
+   "没:ok",
+   "来:ok",
+   "学校:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你们昨天怎么没去打篮球？",
+  "py": "Nǐmen zuótiān zěnme méi qù dǎ lánqiú?",
+  "status": "ok",
+  "path": [
+   "你们:ok",
+   "昨天:ok",
+   "怎么:ok",
+   "没:ok",
+   "去:ok",
+   "打:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "大卫什么时候来学校？",
+  "py": "Dàwèi shénme shíhou lái xuéxiào?",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "什么时候:ok",
+   "来:ok",
+   "学校:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你还想吃什么？",
+  "py": "Nǐ hái xiǎng chī shénme?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "还:ok",
+   "想:ok",
+   "吃:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "今天天气很冷。",
+  "py": "Jīntiān tiānqì hěn lěng.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "天气:ok",
+   "很:ok",
+   "冷:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "门",
+  "py": "mén",
+  "status": "ok",
+  "path": [
+   "门:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字 第三部分：看笔顺，写独体字",
+  "zh": "羊",
+  "py": "yáng",
+  "status": "ok",
+  "path": [
+   "羊:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "考试",
+  "py": "kǎo shì",
+  "status": "ok",
+  "path": [
+   "考试:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "商店",
+  "py": "shāngdiàn",
+  "status": "ok",
+  "path": [
+   "商店:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "机场",
+  "py": "jīchǎng",
+  "status": "ok",
+  "path": [
+   "机场:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "路",
+  "py": "lù",
+  "status": "ok",
+  "path": [
+   "路:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "教室",
+  "py": "jiàoshì",
+  "status": "ok",
+  "path": [
+   "教室:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "时间",
+  "py": "shíjiān",
+  "status": "ok",
+  "path": [
+   "时间:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "两点多了，她还。",
+  "py": "Liǎng diǎn duō le, tā hái .",
+  "status": "ok",
+  "path": [
+   "两:ok",
+   "点:ok",
+   "多:ok",
+   "了:ok",
+   "她:ok",
+   "还:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "下课了，同学们还在。",
+  "py": "Xià kè le, tóngxuémen hái zài .",
+  "status": "ok",
+  "path": [
+   "下课:ok",
+   "了:ok",
+   "同学:ok",
+   "们:ok",
+   "还:ok",
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "离还有一个多星期呢。",
+  "py": "Lí  hái yǒu yí ge duō xīngqī ne.",
+  "status": "ok",
+  "path": [
+   "离:ok",
+   "还有:ok",
+   "一个:sandhi",
+   "多:ok",
+   "星期:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我家学校不太远。",
+  "py": "Wǒ jiā  xuéxiào bú tài yuǎn.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "家:ok",
+   "学校:ok",
+   "不:sandhi",
+   "太:ok",
+   "远:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "今天的午饭太好吃了，我还想再来点儿呢。",
+  "py": "Jīntiān de wǔfàn tài hǎochī le, wǒ hái xiǎng zài lái diǎnr ne.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "午饭:ok",
+   "太:ok",
+   "好吃:ok",
+   "了:ok",
+   "我:ok",
+   "还:ok",
+   "想:ok",
+   "再:ok",
+   "来:ok",
+   "点儿:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "因为下雨，他不能踢足球了，所以有点儿不高兴。",
+  "py": "Yīnwèi xià yǔ, tā bù néng tī zúqiú le, suǒyǐ yǒudiǎnr bù gāoxìng.",
+  "status": "ok",
+  "path": [
+   "因为:ok",
+   "下雨:ok",
+   "他:ok",
+   "不能:ok",
+   "踢:ok",
+   "足球:ok",
+   "了:ok",
+   "所以:ok",
+   "有点儿:ok",
+   "不:ok",
+   "高兴:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我已经到了，你还有多长时间能到这儿？",
+  "py": "Wǒ yǐjīng dào le, nǐ hái yǒu duō cháng shíjiān néng dào zhèr?",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "已经:ok",
+   "到:ok",
+   "了:ok",
+   "你:ok",
+   "还有:ok",
+   "多:ok",
+   "长:ok",
+   "时间:ok",
+   "能:ok",
+   "到:ok",
+   "这儿:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我最喜欢的运动是跑步。",
+  "py": "Wǒ zuì xǐhuan de yùndòng shì pǎo bù.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "最:ok",
+   "喜欢:ok",
+   "的:ok",
+   "运动:ok",
+   "是:ok",
+   "跑步:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "公司离我家很远，我每天坐出租车去公司。",
+  "py": "Gōngsī lí wǒ jiā hěn yuǎn, wǒ měi tiān zuò chūzūchē qù gōngsī.",
+  "status": "ok",
+  "path": [
+   "公司:ok",
+   "离:ok",
+   "我:ok",
+   "家:ok",
+   "很:ok",
+   "远:ok",
+   "我:ok",
+   "每天:ok",
+   "坐:ok",
+   "出租车:ok",
+   "去:ok",
+   "公司:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "离",
+  "py": "lí",
+  "status": "ok",
+  "path": [
+   "离:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "教室",
+  "py": "jiàoshì",
+  "status": "ok",
+  "path": [
+   "教室:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "就",
+  "py": "jiù",
+  "status": "ok",
+  "path": [
+   "就:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "过",
+  "py": "guò",
+  "status": "ok",
+  "path": [
+   "过:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "公司",
+  "py": "gōngsī",
+  "status": "ok",
+  "path": [
+   "公司:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我家（　）学校不太远。",
+  "py": "Wǒ jiā (　) xuéxiào bú tài yuǎn.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "家:ok",
+   "学校:ok",
+   "不:sandhi",
+   "太:ok",
+   "远:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "北京到上海坐飞机一个多小时（　）到了。",
+  "py": "Běijīng dào Shànghǎi zuò fēijī yí ge duō xiǎoshí (　) dào le.",
+  "status": "ok",
+  "path": [
+   "北京:ok",
+   "到:ok",
+   "上海:ok",
+   "坐:ok",
+   "飞机:ok",
+   "一个:sandhi",
+   "多:ok",
+   "小时:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "晚上十点多了，爸爸还在（　）工作呢。",
+  "py": "Wǎnshang shí diǎn duō le, bàba hái zài (　) gōngzuò ne.",
+  "status": "ok",
+  "path": [
+   "晚上:ok",
+   "十:ok",
+   "点:ok",
+   "多:ok",
+   "了:ok",
+   "爸爸:ok",
+   "还:ok",
+   "在:ok",
+   "工作:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "明天有考试，大卫还在（　）学习呢。",
+  "py": "Míngtiān yǒu kǎoshì, Dàwèi hái zài (　) xuéxí ne.",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "有:ok",
+   "考试:ok",
+   "大卫:ok",
+   "还:ok",
+   "在:ok",
+   "学习:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "今天是你的生日，你想怎么（　）？",
+  "py": "Jīntiān shì nǐ de shēngrì, nǐ xiǎng zěnme (　)?",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "是:ok",
+   "你:ok",
+   "的:ok",
+   "生日:ok",
+   "你:ok",
+   "想:ok",
+   "怎么:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "大卫明天有考试，所以还在教室学习呢。",
+  "py": "Dàwèi míngtiān yǒu kǎoshì, suǒyǐ hái zài jiàoshì xuéxí ne.",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "明天:ok",
+   "有:ok",
+   "考试:ok",
+   "所以:ok",
+   "还:ok",
+   "在:ok",
+   "教室:ok",
+   "学习:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "大卫不在家。",
+  "py": "Dàwèi bú zài jiā.",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "不:sandhi",
+   "在家:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我在去机场的路上呢，还有十分钟就到了。",
+  "py": "Wǒ zài qù jīchǎng de lùshang ne, háiyǒu shí fēnzhōng jiù dào le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "在:ok",
+   "去:ok",
+   "机场:ok",
+   "的:ok",
+   "路上:ok",
+   "呢:ok",
+   "还有:ok",
+   "十:ok",
+   "分钟:ok",
+   "就:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我到机场十分钟了。",
+  "py": "Wǒ dào jīchǎng shí fēnzhōng le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "到:ok",
+   "机场:ok",
+   "十:ok",
+   "分钟:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "离我家不远有一个饭馆，走几分钟就到了。",
+  "py": "Lí wǒ jiā bù yuǎn yǒu yí ge fànguǎn, zǒu jǐ fēnzhōng jiù dào le.",
+  "status": "ok",
+  "path": [
+   "离:ok",
+   "我:ok",
+   "家:ok",
+   "不:ok",
+   "远:ok",
+   "有:ok",
+   "一个:sandhi",
+   "饭馆:ok",
+   "走:ok",
+   "几:ok",
+   "分钟:ok",
+   "就:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "饭馆离我家不远。",
+  "py": "Fànguǎn lí wǒ jiā bù yuǎn.",
+  "status": "ok",
+  "path": [
+   "饭馆:ok",
+   "离:ok",
+   "我:ok",
+   "家:ok",
+   "不:ok",
+   "远:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "坐公共汽车太慢了，我们还是坐出租车吧。",
+  "py": "Zuò gōnggòngqìchē tài màn le, wǒmen háishi zuò chūzūchē ba.",
+  "status": "ok",
+  "path": [
+   "坐:ok",
+   "公共汽车:ok",
+   "太:ok",
+   "慢:ok",
+   "了:ok",
+   "我们:ok",
+   "还是:ok",
+   "坐:ok",
+   "出租车:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "坐出租车也很慢。",
+  "py": "Zuò chūzūchē yě hěn màn.",
+  "status": "ok",
+  "path": [
+   "坐:ok",
+   "出租车:ok",
+   "也:ok",
+   "很:ok",
+   "慢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "从学校到机场，坐出租车要一个小时，我们八点走，可以吗？",
+  "py": "Cóng xuéxiào dào jīchǎng, zuò chūzūchē yào yí ge xiǎoshí, wǒmen bā diǎn zǒu, kěyǐ ma?",
+  "status": "ok",
+  "path": [
+   "从:ok",
+   "学校:ok",
+   "到:ok",
+   "机场:ok",
+   "坐:ok",
+   "出租车:ok",
+   "要:ok",
+   "一个:sandhi",
+   "小时:ok",
+   "我们:ok",
+   "八:ok",
+   "点:ok",
+   "走:ok",
+   "可以:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他们要坐八点的飞机。",
+  "py": "Tāmen yào zuò bā diǎn de fēijī.",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "要:ok",
+   "坐:ok",
+   "八:ok",
+   "点:ok",
+   "的:ok",
+   "飞机:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "还没有呢。",
+  "py": "Hái méiyǒu ne.",
+  "status": "ok",
+  "path": [
+   "还:ok",
+   "没有:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "坐公共汽车太慢了。",
+  "py": "Zuò gōnggòngqìchē tài màn le.",
+  "status": "ok",
+  "path": [
+   "坐:ok",
+   "公共汽车:ok",
+   "太:ok",
+   "慢:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "不远，我每天走路去学校。",
+  "py": "Bù yuǎn, wǒ měi tiān zǒu lù qù xuéxiào.",
+  "status": "ok",
+  "path": [
+   "不:ok",
+   "远:ok",
+   "我:ok",
+   "每天:ok",
+   "走路:ok",
+   "去:ok",
+   "学校:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我们家前面有一个小饭馆，走几分钟就到了，去那儿吃吧。",
+  "py": "Wǒmen jiā qiánmian yǒu yí ge xiǎo fànguǎn, zǒu jǐ fēnzhōng jiù dào le, qù nàr chī ba.",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "家:ok",
+   "前面:neutral",
+   "有:ok",
+   "一个:sandhi",
+   "小饭馆:ok",
+   "走:ok",
+   "几:ok",
+   "分钟:ok",
+   "就:ok",
+   "到:ok",
+   "了:ok",
+   "去:ok",
+   "那儿:ok",
+   "吃:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我在去机场的路上。",
+  "py": "Wǒ zài qù jīchǎng de lùshang.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "在:ok",
+   "去:ok",
+   "机场:ok",
+   "的:ok",
+   "路上:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "大卫回来了吗？",
+  "py": "Dàwèi huílai le ma?",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "回来:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你现在在哪儿呢？",
+  "py": "Nǐ xiànzài zài nǎr ne?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "现在:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你为什么不坐公共汽车去公司？",
+  "py": "Nǐ wèi shénme bú zuò gōnggòngqìchē qù gōngsī?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "为什么:ok",
+   "不:sandhi",
+   "坐:ok",
+   "公共汽车:ok",
+   "去:ok",
+   "公司:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我今天很累，不想做饭了，我们出去吃吧。",
+  "py": "Wǒ jīntiān hěn lèi, bù xiǎng zuò fàn le, wǒmen chūqu chī ba.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "今天:ok",
+   "很:ok",
+   "累:ok",
+   "不想:ok",
+   "做饭:ok",
+   "了:ok",
+   "我们:ok",
+   "出去:neutral",
+   "吃:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你家离学校远不远？",
+  "py": "Nǐ jiā lí xuéxiào yuǎn bu yuǎn?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "家:ok",
+   "离:ok",
+   "学校:ok",
+   "远:ok",
+   "不:neutral",
+   "远:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "黑",
+  "py": "hēi",
+  "status": "ok",
+  "path": [
+   "黑:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "天气",
+  "py": "tiānqì",
+  "status": "ok",
+  "path": [
+   "天气:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "运动",
+  "py": "yùndòng",
+  "status": "ok",
+  "path": [
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "服务员",
+  "py": "fúwùyuán",
+  "status": "ok",
+  "path": [
+   "服务员:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "等",
+  "py": "děng",
+  "status": "ok",
+  "path": [
+   "等:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "白",
+  "py": "bái",
+  "status": "ok",
+  "path": [
+   "白:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "试着说说下列词语的反义词",
+  "zh": "大——（　）",
+  "py": "dà",
+  "status": "ok",
+  "path": [
+   "大:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "试着说说下列词语的反义词",
+  "zh": "多——（　）",
+  "py": "duō",
+  "status": "ok",
+  "path": [
+   "多:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "试着说说下列词语的反义词",
+  "zh": "快——（　）",
+  "py": "kuài",
+  "status": "ok",
+  "path": [
+   "快:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "试着说说下列词语的反义词",
+  "zh": "冷——（　）",
+  "py": "lěng",
+  "status": "ok",
+  "path": [
+   "冷:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "试着说说下列词语的反义词",
+  "zh": "上——（　）",
+  "py": "shàng",
+  "status": "ok",
+  "path": [
+   "上:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "试着说说下列词语的反义词",
+  "zh": "黑——（　）",
+  "py": "hēi",
+  "status": "ok",
+  "path": [
+   "黑:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "妈妈，我们一起，好吗？",
+  "py": "Māma, wǒmen yìqǐ , hǎo ma?",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "好:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "再见，我明天再。",
+  "py": "Zàijiàn, wǒ míngtiān zài .",
+  "status": "ok",
+  "path": [
+   "再见:ok",
+   "我:ok",
+   "明天:ok",
+   "再:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "老师让我再。",
+  "py": "Lǎoshī ràng wǒ zài .",
+  "status": "ok",
+  "path": [
+   "老师:ok",
+   "让:ok",
+   "我:ok",
+   "再:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "老师叫同学们。",
+  "py": "Lǎoshī jiào tóngxuémen .",
+  "status": "ok",
+  "path": [
+   "老师:ok",
+   "叫:ok",
+   "同学:ok",
+   "们:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我今天很忙，没时间看电影。",
+  "py": "Wǒ jīntiān hěn máng, méi shíjiān kàn diànyǐng.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "今天:ok",
+   "很:ok",
+   "忙:ok",
+   "没:ok",
+   "时间:ok",
+   "看:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "外面天气很好，我们一起去运动运动吧。",
+  "py": "Wàimian tiānqì hěn hǎo, wǒmen yìqǐ qù yùndòng yùndòng ba.",
+  "status": "ok",
+  "path": [
+   "外面:neutral",
+   "天气:ok",
+   "很:ok",
+   "好:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "去:ok",
+   "运动:ok",
+   "运动:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "王老师让我给张朋打个电话。",
+  "py": "Wáng lǎoshī ràng wǒ gěi Zhāng Péng dǎ ge diànhuà.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "让:ok",
+   "我:ok",
+   "给:ok",
+   "张:ok",
+   "朋:ok",
+   "打:ok",
+   "个:neutral",
+   "电话:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "妈妈生病了，我们去医院看看她吧。",
+  "py": "Māma shēng bìng le, wǒmen qù yīyuàn kànkan tā ba.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "生病:ok",
+   "了:ok",
+   "我们:ok",
+   "去:ok",
+   "医院:ok",
+   "看看:ok",
+   "她:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "小王告诉我，这个商店的东西有点儿贵。",
+  "py": "Xiǎo Wáng gàosu wǒ, zhège shāngdiàn de dōngxi yǒudiǎnr guì.",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok",
+   "告诉:ok",
+   "我:ok",
+   "这个:ok",
+   "商店:ok",
+   "的:ok",
+   "东西:ok",
+   "有点儿:ok",
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "等",
+  "py": "děng",
+  "status": "ok",
+  "path": [
+   "等:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "让",
+  "py": "ràng",
+  "status": "ok",
+  "path": [
+   "让:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "再",
+  "py": "zài",
+  "status": "ok",
+  "path": [
+   "再:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "事情",
+  "py": "shìqing",
+  "status": "ok",
+  "path": [
+   "事情:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "找",
+  "py": "zhǎo",
+  "status": "ok",
+  "path": [
+   "找:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我这个星期太忙了，下个星期再（　）时间一起去看电影吧。",
+  "py": "Wǒ zhège xīngqī tài máng le, xià ge xīngqī zài (　) shíjiān yìqǐ qù kàn diànyǐng ba.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "这个:ok",
+   "星期:ok",
+   "太:ok",
+   "忙:ok",
+   "了:ok",
+   "下个:ok",
+   "星期:ok",
+   "再:ok",
+   "时间:ok",
+   "一起:sandhi",
+   "去:ok",
+   "看:ok",
+   "电影:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "张老师在上课呢，他让你（　）一会儿。",
+  "py": "Zhāng lǎoshī zài shàng kè ne, tā ràng nǐ (　) yíhuìr.",
+  "status": "ok",
+  "path": [
+   "张:ok",
+   "老师:ok",
+   "在:ok",
+   "上课:ok",
+   "呢:ok",
+   "他:ok",
+   "让:ok",
+   "你:ok",
+   "一会儿:sandhi"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "王老师（　）我告诉你，明天他有事，不能来上课了。",
+  "py": "Wáng lǎoshī (　) wǒ gàosu nǐ, míngtiān tā yǒu shì, bù néng lái shàng kè le.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "我:ok",
+   "告诉:ok",
+   "你:ok",
+   "明天:ok",
+   "他:ok",
+   "有事:ok",
+   "不能:ok",
+   "来:ok",
+   "上课:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "大卫今天不在家，你明天（　）给他打电话吧。",
+  "py": "Dàwèi jīntiān bú zài jiā, nǐ míngtiān (　) gěi tā dǎ diànhuà ba.",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "今天:ok",
+   "不:sandhi",
+   "在家:ok",
+   "你:ok",
+   "明天:ok",
+   "给:ok",
+   "他:ok",
+   "打电话:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "请问，你找服务员有什么（　）？",
+  "py": "Qǐngwèn, nǐ zhǎo fúwùyuán yǒu shénme (　)?",
+  "status": "ok",
+  "path": [
+   "请问:ok",
+   "你:ok",
+   "找:ok",
+   "服务员:ok",
+   "有:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "王老师让我给大卫打个电话。",
+  "py": "Wáng lǎoshī ràng wǒ gěi Dàwèi dǎ ge diànhuà.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "让:ok",
+   "我:ok",
+   "给:ok",
+   "大卫:ok",
+   "打:ok",
+   "个:neutral",
+   "电话:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "王老师给大卫打电话。",
+  "py": "Wáng lǎoshī gěi Dàwèi dǎ diànhuà.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "给:ok",
+   "大卫:ok",
+   "打电话:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "今天下午我没时间，明天再去看电影吧。",
+  "py": "Jīntiān xiàwǔ wǒ méi shíjiān, míngtiān zài qù kàn diànyǐng ba.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "下午:ok",
+   "我:ok",
+   "没:ok",
+   "时间:ok",
+   "明天:ok",
+   "再:ok",
+   "去:ok",
+   "看:ok",
+   "电影:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "今天不能去看电影。",
+  "py": "Jīntiān bù néng qù kàn diànyǐng.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "不能:ok",
+   "去:ok",
+   "看:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这件白的有点儿长，那件黑的有点儿贵。",
+  "py": "Zhè jiàn bái de yǒudiǎnr cháng, nà jiàn hēi de yǒudiǎnr guì.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "件:ok",
+   "白:ok",
+   "的:ok",
+   "有点儿:ok",
+   "长:ok",
+   "那:ok",
+   "件:ok",
+   "黑:ok",
+   "的:ok",
+   "有点儿:ok",
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "两件衣服，我都不喜欢。",
+  "py": "Liǎng jiàn yīfu, wǒ dōu bù xǐhuan.",
+  "status": "ok",
+  "path": [
+   "两:ok",
+   "件:ok",
+   "衣服:ok",
+   "我:ok",
+   "都:ok",
+   "不:ok",
+   "喜欢:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "今天天气不太好，等天气好的时候再去给你买自行车吧。",
+  "py": "Jīntiān tiānqì bú tài hǎo, děng tiānqì hǎo de shíhou zài qù gěi nǐ mǎi zìxíngchē ba.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "天气:ok",
+   "不太好:sandhi",
+   "等:ok",
+   "天气:ok",
+   "好:ok",
+   "的:ok",
+   "时候:ok",
+   "再:ok",
+   "去:ok",
+   "给:ok",
+   "你:ok",
+   "买:ok",
+   "自行车:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "外面正在下雨。",
+  "py": "Wàimian zhèngzài xià yǔ.",
+  "status": "ok",
+  "path": [
+   "外面:neutral",
+   "正在:ok",
+   "下雨:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "你看，这是我们家的猫，眼睛漂亮吧？是我姐姐送给我的。",
+  "py": "Nǐ kàn, zhè shì wǒmen jiā de māo, yǎnjing piàoliang ba? Shì wǒ jiějie sòng gěi wǒ de.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "看:ok",
+   "这:ok",
+   "是:ok",
+   "我们:ok",
+   "家的:ok",
+   "猫:ok",
+   "眼睛:ok",
+   "漂亮:ok",
+   "吧:ok",
+   "是:ok",
+   "我:ok",
+   "姐姐:ok",
+   "送给:ok",
+   "我:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "猫不是我家的。",
+  "py": "Māo bú shì wǒ jiā de.",
+  "status": "ok",
+  "path": [
+   "猫:ok",
+   "不是:sandhi",
+   "我:ok",
+   "家的:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这件白的有点儿长，这件黑的我也不太喜欢，我再看看吧。",
+  "py": "Zhè jiàn bái de yǒudiǎnr cháng, zhè jiàn hēi de wǒ yě bú tài xǐhuan, wǒ zài kànkan ba.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "件:ok",
+   "白:ok",
+   "的:ok",
+   "有点儿:ok",
+   "长:ok",
+   "这:ok",
+   "件:ok",
+   "黑:ok",
+   "的:ok",
+   "我:ok",
+   "也:ok",
+   "不:sandhi",
+   "太:ok",
+   "喜欢:ok",
+   "我:ok",
+   "再:ok",
+   "看看:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "服务员，我想要点儿热水。",
+  "py": "Fúwùyuán, wǒ xiǎng yào diǎnr rèshuǐ.",
+  "status": "ok",
+  "path": [
+   "服务员:ok",
+   "我:ok",
+   "想要:ok",
+   "点儿:ok",
+   "热水:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "明天要考试，考试后再去看吧。",
+  "py": "Míngtiān yào kǎoshì, kǎoshì hòu zài qù kàn ba.",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "要:ok",
+   "考试:ok",
+   "考试:ok",
+   "后:ok",
+   "再:ok",
+   "去:ok",
+   "看:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "让我想想再告诉你。",
+  "py": "Ràng wǒ xiǎngxiang zài gàosu nǐ.",
+  "status": "ok",
+  "path": [
+   "让:ok",
+   "我:ok",
+   "想:ok",
+   "想:neutral",
+   "再:ok",
+   "告诉:ok",
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "听说他生病了，我想去医院看看他。",
+  "py": "Tīngshuō tā shēng bìng le, wǒ xiǎng qù yīyuàn kànkan tā.",
+  "status": "ok",
+  "path": [
+   "听说:ok",
+   "他:ok",
+   "生病:ok",
+   "了:ok",
+   "我:ok",
+   "想:ok",
+   "去:ok",
+   "医院:ok",
+   "看看:ok",
+   "他:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你想看什么电影？",
+  "py": "Nǐ xiǎng kàn shénme diànyǐng?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "想:ok",
+   "看:ok",
+   "什么:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你找大卫有什么事情吗？",
+  "py": "Nǐ zhǎo Dàwèi yǒu shénme shìqing ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "找:ok",
+   "大卫:ok",
+   "有:ok",
+   "什么:ok",
+   "事情:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这些都是今天新来的衣服。",
+  "py": "Zhèxiē dōu shì jīntiān xīn lái de yīfu.",
+  "status": "ok",
+  "path": [
+   "这些:ok",
+   "都:ok",
+   "是:ok",
+   "今天:ok",
+   "新:ok",
+   "来:ok",
+   "的:ok",
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "好的，请问您住哪个房间？",
+  "py": "Hǎo de, qǐngwèn nín zhù nǎ ge fángjiān?",
+  "status": "ok",
+  "path": [
+   "好:ok",
+   "的:ok",
+   "请问:ok",
+   "您:ok",
+   "住:ok",
+   "哪个:ok",
+   "房间:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "晚上去看电影，好吗？",
+  "py": "Wǎnshang qù kàn diànyǐng, hǎo ma?",
+  "status": "ok",
+  "path": [
+   "晚上:ok",
+   "去:ok",
+   "看:ok",
+   "电影:ok",
+   "好:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "上班",
+  "py": "shàng bān",
+  "status": "ok",
+  "path": [
+   "上班:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "唱歌",
+  "py": "chàng gē",
+  "status": "ok",
+  "path": [
+   "唱歌:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "对错",
+  "py": "duì cuò",
+  "status": "ok",
+  "path": [
+   "对:ok",
+   "错:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "问题",
+  "py": "wèntí",
+  "status": "ok",
+  "path": [
+   "问题:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "第一",
+  "py": "dì yī",
+  "status": "ok",
+  "path": [
+   "第一:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "跳舞",
+  "py": "tiào wǔ",
+  "status": "ok",
+  "path": [
+   "跳舞:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "看",
+  "py": "kàn ",
+  "status": "ok",
+  "path": [
+   "看:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "写",
+  "py": "xiě ",
+  "status": "ok",
+  "path": [
+   "写:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "吃",
+  "py": "chī ",
+  "status": "ok",
+  "path": [
+   "吃:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "喝",
+  "py": "hē ",
+  "status": "ok",
+  "path": [
+   "喝:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "打",
+  "py": "dǎ ",
+  "status": "ok",
+  "path": [
+   "打:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "做",
+  "py": "zuò ",
+  "status": "ok",
+  "path": [
+   "做:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "衣服你了没有？",
+  "py": "Yīfu nǐ  le méiyǒu?",
+  "status": "ok",
+  "path": [
+   "衣服:ok",
+   "你:ok",
+   "了:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "作业太多了，我还。",
+  "py": "Zuòyè tài duō le, wǒ hái .",
+  "status": "ok",
+  "path": [
+   "作业:ok",
+   "太:ok",
+   "多:ok",
+   "了:ok",
+   "我:ok",
+   "还:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "从八点到十二点她们都在。",
+  "py": "Cóng bā diǎn dào shí'èr diǎn tāmen dōu zài .",
+  "status": "ok",
+  "path": [
+   "从:ok",
+   "八:ok",
+   "点:ok",
+   "到:ok",
+   "十二:ok",
+   "点:ok",
+   "她们:ok",
+   "都:ok",
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我第一次。",
+  "py": "Wǒ dì yī cì .",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "第一次:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "非常欢迎你来我们公司上班。",
+  "py": "Fēicháng huānyíng nǐ lái wǒmen gōngsī shàng bān.",
+  "status": "ok",
+  "path": [
+   "非常:ok",
+   "欢迎:ok",
+   "你:ok",
+   "来:ok",
+   "我们:ok",
+   "公司:ok",
+   "上班:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "吃完晚饭后，她还要慢跑一个小时。",
+  "py": "Chīwán wǎnfàn hòu, tā hái yào màn pǎo yí ge xiǎoshí.",
+  "status": "ok",
+  "path": [
+   "吃完:ok",
+   "晚饭:ok",
+   "后:ok",
+   "她:ok",
+   "还:ok",
+   "要:ok",
+   "慢跑:ok",
+   "一个:sandhi",
+   "小时:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "考试不难，我都做对了。",
+  "py": "Kǎoshì bù nán, wǒ dōu zuòduì le.",
+  "status": "ok",
+  "path": [
+   "考试:ok",
+   "不:ok",
+   "难:ok",
+   "我:ok",
+   "都:ok",
+   "做:ok",
+   "对了:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我希望能和朋友们一起过生日。",
+  "py": "Wǒ xīwàng néng hé péngyoumen yìqǐ guò shēngrì.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "希望:ok",
+   "能:ok",
+   "和:ok",
+   "朋友:ok",
+   "们:ok",
+   "一起:sandhi",
+   "过生日:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "从我家到学校要坐一个多小时的公共汽车。",
+  "py": "Cóng wǒ jiā dào xuéxiào yào zuò yí ge duō xiǎoshí de gōnggòngqìchē.",
+  "status": "ok",
+  "path": [
+   "从:ok",
+   "我:ok",
+   "家:ok",
+   "到:ok",
+   "学校:ok",
+   "要:ok",
+   "坐:ok",
+   "一个:sandhi",
+   "多:ok",
+   "小时:ok",
+   "的:ok",
+   "公共汽车:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "上班",
+  "py": "shàng bān",
+  "status": "ok",
+  "path": [
+   "上班:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "从",
+  "py": "cóng",
+  "status": "ok",
+  "path": [
+   "从:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "希望",
+  "py": "xīwàng",
+  "status": "ok",
+  "path": [
+   "希望:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "问题",
+  "py": "wèntí",
+  "status": "ok",
+  "path": [
+   "问题:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "懂",
+  "py": "dǒng",
+  "status": "ok",
+  "path": [
+   "懂:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我每天（　）八点到十二点都在公司工作。",
+  "py": "Wǒ měi tiān (　) bā diǎn dào shí'èr diǎn dōu zài gōngsī gōngzuò.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "八:ok",
+   "点:ok",
+   "到:ok",
+   "十二:ok",
+   "点:ok",
+   "都:ok",
+   "在:ok",
+   "公司:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我家离公司不太远，所以每天走路去（　）。",
+  "py": "Wǒ jiā lí gōngsī bú tài yuǎn, suǒyǐ měi tiān zǒu lù qù (　).",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "家:ok",
+   "离:ok",
+   "公司:ok",
+   "不:sandhi",
+   "太:ok",
+   "远:ok",
+   "所以:ok",
+   "每天:ok",
+   "走路:ok",
+   "去:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "今天的课你都听（　）了没有？",
+  "py": "Jīntiān de kè nǐ dōu tīng (　) le méiyǒu?",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "课:ok",
+   "你:ok",
+   "都:ok",
+   "听:ok",
+   "了:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "你有什么（　）都可以问老师。",
+  "py": "Nǐ yǒu shénme (　) dōu kěyǐ wèn lǎoshī.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "有:ok",
+   "什么:ok",
+   "都:ok",
+   "可以:ok",
+   "问:ok",
+   "老师:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我（　）能找到一个好的工作。",
+  "py": "Wǒ (　) néng zhǎodào yí ge hǎo de gōngzuò.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "能:ok",
+   "找到:ok",
+   "一个:sandhi",
+   "好:ok",
+   "的:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我女儿已经六岁了，我希望她能跟您学唱歌。",
+  "py": "Wǒ nǚ'ér yǐjīng liù suì le, wǒ xīwàng tā néng gēn nín xué chànggē.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "女儿:ok",
+   "已经:ok",
+   "六:ok",
+   "岁:ok",
+   "了:ok",
+   "我:ok",
+   "希望:ok",
+   "她:ok",
+   "能:ok",
+   "跟:ok",
+   "您:ok",
+   "学:ok",
+   "唱歌:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "她女儿唱歌非常好。",
+  "py": "Tā nǚ'ér chànggē fēicháng hǎo.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "女儿:ok",
+   "唱歌:ok",
+   "非常:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这是他的第一个工作，从下个星期开始上班，希望他能喜欢这个工作。",
+  "py": "Zhè shì tā de dì yī ge gōngzuò, cóng xià ge xīngqī kāishǐ shàng bān, xīwàng tā néng xǐhuan zhège gōngzuò.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "是:ok",
+   "他:ok",
+   "的:ok",
+   "第:ok",
+   "一个:ok",
+   "工作:ok",
+   "从:ok",
+   "下个:ok",
+   "星期:ok",
+   "开始:ok",
+   "上班:ok",
+   "希望:ok",
+   "他:ok",
+   "能:ok",
+   "喜欢:ok",
+   "这个:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他还没有上班呢。",
+  "py": "Tā hái méiyǒu shàng bān ne.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "还:ok",
+   "没有:ok",
+   "上班:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "昨天的考试不太难，题很多，我有两个题没有做完。",
+  "py": "Zuótiān de kǎoshì bú tài nán, tí hěn duō, wǒ yǒu liǎng ge tí méiyǒu zuòwán.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "的:ok",
+   "考试:ok",
+   "不:sandhi",
+   "太:ok",
+   "难题:ok",
+   "很:ok",
+   "多:ok",
+   "我:ok",
+   "有:ok",
+   "两:ok",
+   "个:neutral",
+   "题:ok",
+   "没有:ok",
+   "做完:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这次考试题很多，很难。",
+  "py": "Zhè cì kǎoshì tí hěn duō, hěn nán.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "次:ok",
+   "考:ok",
+   "试题:ok",
+   "很:ok",
+   "多:ok",
+   "很:ok",
+   "难:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "今天是9月20号，还有三天就是爸爸的生日了。我想送他一个新手机。",
+  "py": "Jīntiān shì jiǔ yuè èrshí hào, hái yǒu sān tiān jiù shì bàba de shēngrì le. Wǒ xiǎng sòng tā yí ge xīn shǒujī.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "是:ok",
+   "9:number",
+   "月:ok",
+   "20:number",
+   "号:ok",
+   "还有:ok",
+   "三:ok",
+   "天:ok",
+   "就是:ok",
+   "爸爸:ok",
+   "的:ok",
+   "生日:ok",
+   "了:ok",
+   "我:ok",
+   "想:ok",
+   "送:ok",
+   "他:ok",
+   "一个:sandhi",
+   "新:ok",
+   "手机:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "9月23号是我的生日。",
+  "py": "Jiǔ yuè èrshísān hào shì wǒ de shēngrì.",
+  "status": "ok",
+  "path": [
+   "9:number",
+   "月:ok",
+   "23:number",
+   "号:ok",
+   "是:ok",
+   "我:ok",
+   "的:ok",
+   "生日:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我的一个朋友正在找房子，希望离公司近一些，这样他每天七点起床就可以了。",
+  "py": "Wǒ de yí ge péngyou zhèngzài zhǎo fángzi, xīwàng lí gōngsī jìn yìxiē, zhèyàng tā měi tiān qī diǎn qǐ chuáng jiù kěyǐ le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "一个:sandhi",
+   "朋友:ok",
+   "正在:ok",
+   "找:ok",
+   "房子:ok",
+   "希望:ok",
+   "离:ok",
+   "公司:ok",
+   "近:ok",
+   "一些:sandhi",
+   "这样:ok",
+   "他:ok",
+   "每天:ok",
+   "七:ok",
+   "点:ok",
+   "起床:ok",
+   "就:ok",
+   "可以:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他的朋友现在每天七点起床。",
+  "py": "Tā de péngyou xiànzài měi tiān qī diǎn qǐ chuáng.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "的:ok",
+   "朋友:ok",
+   "现在:ok",
+   "每天:ok",
+   "七:ok",
+   "点:ok",
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "就在前面，你还没看见吗？",
+  "py": "Jiù zài qiánmian, nǐ hái méi kànjiàn ma?",
+  "status": "ok",
+  "path": [
+   "就:ok",
+   "在:ok",
+   "前面:neutral",
+   "你:ok",
+   "还:ok",
+   "没:ok",
+   "看见:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "非常好，我想明年再来一次。",
+  "py": "Fēicháng hǎo, wǒ xiǎng míngnián zài lái yí cì.",
+  "status": "ok",
+  "path": [
+   "非常:ok",
+   "好:ok",
+   "我:ok",
+   "想:ok",
+   "明年:ok",
+   "再:ok",
+   "来:ok",
+   "一次:sandhi"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "还可以，都做完了。",
+  "py": "Hái kěyǐ, dōu zuòwán le.",
+  "status": "ok",
+  "path": [
+   "还:ok",
+   "可以:ok",
+   "都:ok",
+   "做:ok",
+   "完了:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这些衣服你一个人能洗完吗？",
+  "py": "Zhèxiē yīfu nǐ yí ge rén néng xǐwán ma?",
+  "status": "ok",
+  "path": [
+   "这些:ok",
+   "衣服:ok",
+   "你:ok",
+   "一个:sandhi",
+   "人:ok",
+   "能:ok",
+   "洗:ok",
+   "完:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "等等我，我也想去。",
+  "py": "Děngdeng wǒ, wǒ yě xiǎng qù.",
+  "status": "ok",
+  "path": [
+   "等等:neutral",
+   "我:ok",
+   "我:ok",
+   "也:ok",
+   "想:ok",
+   "去:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "昨天的考试怎么样？题都做完了吗？",
+  "py": "Zuótiān de kǎoshì zěnmeyàng? Tí dōu zuòwán le ma?",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "的:ok",
+   "考试:ok",
+   "怎么样:ok",
+   "题:ok",
+   "都:ok",
+   "做:ok",
+   "完了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "没关系，今天洗一些，明天再洗一些。",
+  "py": "Méi guānxi, jīntiān xǐ yìxiē, míngtiān zài xǐ yìxiē.",
+  "status": "ok",
+  "path": [
+   "没关系:ok",
+   "今天:ok",
+   "洗:ok",
+   "一些:sandhi",
+   "明天:ok",
+   "再:ok",
+   "洗:ok",
+   "一些:sandhi"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你看见我哥哥了吗？",
+  "py": "Nǐ kànjiàn wǒ gēge le ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "看见:ok",
+   "我:ok",
+   "哥哥:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "羊肉吃完了，我再去商店买一些吧。",
+  "py": "Yángròu chīwán le, wǒ zài qù shāngdiàn mǎi yìxiē ba.",
+  "status": "ok",
+  "path": [
+   "羊肉:ok",
+   "吃:ok",
+   "完了:ok",
+   "我:ok",
+   "再:ok",
+   "去:ok",
+   "商店:ok",
+   "买:ok",
+   "一些:sandhi",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "第一次来北京吧？北京漂亮吗？",
+  "py": "Dì yī cì lái Běijīng ba? Běijīng piàoliang ma?",
+  "status": "ok",
+  "path": [
+   "第一次:ok",
+   "来:ok",
+   "北京:ok",
+   "吧:ok",
+   "北京:ok",
+   "漂亮:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "西瓜",
+  "py": "xīguā",
+  "status": "ok",
+  "path": [
+   "西瓜:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "鸡蛋",
+  "py": "jīdàn",
+  "status": "ok",
+  "path": [
+   "鸡蛋:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "休息",
+  "py": "xiūxi",
+  "status": "ok",
+  "path": [
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "吃药",
+  "py": "chī yào",
+  "status": "ok",
+  "path": [
+   "吃药:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "手机",
+  "py": "shǒujī",
+  "status": "ok",
+  "path": [
+   "手机:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "准备午饭",
+  "py": "zhǔnbèi wǔfàn",
+  "status": "ok",
+  "path": [
+   "准备:ok",
+   "午饭:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "听",
+  "py": "tīng ",
+  "status": "ok",
+  "path": [
+   "听:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "踢",
+  "py": "tī ",
+  "status": "ok",
+  "path": [
+   "踢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "玩儿",
+  "py": "wánr ",
+  "status": "ok",
+  "path": [
+   "玩儿:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "写",
+  "py": "xiě ",
+  "status": "ok",
+  "path": [
+   "写:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "下",
+  "py": "xià ",
+  "status": "ok",
+  "path": [
+   "下:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "开",
+  "py": "kāi ",
+  "status": "ok",
+  "path": [
+   "开:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "你的病已经好了，别了。",
+  "py": "Nǐ de bìng yǐjīng hǎo le, bié  le.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "病:ok",
+   "已经:ok",
+   "好:ok",
+   "了:ok",
+   "别:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "别了，明天还要上学呢。",
+  "py": "Bié  le, míngtiān hái yào shàng xué ne.",
+  "status": "ok",
+  "path": [
+   "别:ok",
+   "了:ok",
+   "明天:ok",
+   "还:ok",
+   "要:ok",
+   "上学:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "对身体很好。",
+  "py": " duì shēntǐ hěn hǎo.",
+  "status": "ok",
+  "path": [
+   "对:ok",
+   "身体:ok",
+   "很:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "对学习英语有帮助。",
+  "py": " duì xuéxí Yīngyǔ yǒu bāngzhù.",
+  "status": "ok",
+  "path": [
+   "对:ok",
+   "学习:ok",
+   "英语:ok",
+   "有帮助:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我每天早上都看报纸。",
+  "py": "Wǒ měi tiān zǎoshang dōu kàn bàozhǐ.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "早上:ok",
+   "都:ok",
+   "看:ok",
+   "报纸:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "妈妈正在给我们洗衣服呢。",
+  "py": "Māma zhèngzài gěi wǒmen xǐ yīfu ne.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "正在:ok",
+   "给:ok",
+   "我们:ok",
+   "洗:ok",
+   "衣服:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "别玩儿电脑了，看电脑时间长了对眼睛不好。",
+  "py": "Bié wánr diànnǎo le, kàn diànnǎo shíjiān cháng le duì yǎnjing bù hǎo.",
+  "status": "ok",
+  "path": [
+   "别:ok",
+   "玩儿:ok",
+   "电脑:ok",
+   "了:ok",
+   "看:ok",
+   "电脑:ok",
+   "时间:ok",
+   "长:ok",
+   "了:ok",
+   "对:ok",
+   "眼睛:ok",
+   "不好:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "别工作了，睡觉吧，明天早点儿起床。",
+  "py": "Bié gōngzuò le, shuì jiào ba, míngtiān zǎodiǎnr qǐ chuáng.",
+  "status": "ok",
+  "path": [
+   "别:ok",
+   "工作:ok",
+   "了:ok",
+   "睡觉:ok",
+   "吧:ok",
+   "明天:ok",
+   "早点儿:ok",
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "有什么问题，你可以打我的手机。",
+  "py": "Yǒu shénme wèntí, nǐ kěyǐ dǎ wǒ de shǒujī.",
+  "status": "ok",
+  "path": [
+   "有:ok",
+   "什么:ok",
+   "问题:ok",
+   "你:ok",
+   "可以:ok",
+   "打:ok",
+   "我:ok",
+   "的:ok",
+   "手机:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "帮助",
+  "py": "bāngzhù",
+  "status": "ok",
+  "path": [
+   "帮助:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "正在",
+  "py": "zhèngzài",
+  "status": "ok",
+  "path": [
+   "正在:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "课",
+  "py": "kè",
+  "status": "ok",
+  "path": [
+   "课:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "鸡蛋",
+  "py": "jīdàn",
+  "status": "ok",
+  "path": [
+   "鸡蛋:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "别",
+  "py": "bié",
+  "status": "ok",
+  "path": [
+   "别:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "明天的（　）我都准备好了，可以睡觉了。",
+  "py": "Míngtiān de (　) wǒ dōu zhǔnbèi hǎo le, kěyǐ shuì jiào le.",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "的:ok",
+   "我:ok",
+   "都:ok",
+   "准备好了:ok",
+   "可以:ok",
+   "睡觉:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "大卫是一个喜欢（　）别人的好孩子。",
+  "py": "Dàwèi shì yí ge xǐhuan (　) biéren de hǎo háizi.",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "是:ok",
+   "一个:sandhi",
+   "喜欢:ok",
+   "别人:ok",
+   "的:ok",
+   "好:ok",
+   "孩子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我每天早上吃一个（　），喝一杯牛奶。",
+  "py": "Wǒ měi tiān zǎoshang chī yí ge (　), hē yì bēi niúnǎi.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "早上:ok",
+   "吃:ok",
+   "一个:sandhi",
+   "喝:ok",
+   "一:sandhi",
+   "杯:ok",
+   "牛奶:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "妈妈睡觉了，我们（　）看电视了。",
+  "py": "Māma shuì jiào le, wǒmen (　) kàn diànshì le.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "睡觉:ok",
+   "了:ok",
+   "我们:ok",
+   "看:ok",
+   "电视:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "哥哥（　）玩儿电脑呢，没时间帮助我。",
+  "py": "Gēge (　) wánr diànnǎo ne, méi shíjiān bāngzhù wǒ.",
+  "status": "ok",
+  "path": [
+   "哥哥:ok",
+   "玩儿:ok",
+   "电脑:ok",
+   "呢:ok",
+   "没:ok",
+   "时间:ok",
+   "帮助:ok",
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这本书是我写的，希望能对你有帮助。",
+  "py": "Zhè běn shū shì wǒ xiě de, xīwàng néng duì nǐ yǒu bāngzhù.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "本:ok",
+   "书:ok",
+   "是:ok",
+   "我:ok",
+   "写:ok",
+   "的:ok",
+   "希望:ok",
+   "能:ok",
+   "对:ok",
+   "你:ok",
+   "有帮助:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这本书还没写完。",
+  "py": "Zhè běn shū hái méi xiěwán.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "本:ok",
+   "书:ok",
+   "还:ok",
+   "没:ok",
+   "写完:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "医生说这个药要饭前吃，吃药后两个小时别喝茶。",
+  "py": "Yīshēng shuō zhège yào yào fànqián chī, chī yào hòu liǎng ge xiǎoshí bié hē chá.",
+  "status": "ok",
+  "path": [
+   "医生:ok",
+   "说:ok",
+   "这个:ok",
+   "药:ok",
+   "要饭:ok",
+   "前:ok",
+   "吃:ok",
+   "吃药:ok",
+   "后:ok",
+   "两:ok",
+   "个:neutral",
+   "小时:ok",
+   "别:ok",
+   "喝茶:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "医生说多喝茶对身体好。",
+  "py": "Yīshēng shuō duō hē chá duì shēntǐ hǎo.",
+  "status": "ok",
+  "path": [
+   "医生:ok",
+   "说:ok",
+   "多:ok",
+   "喝茶:ok",
+   "对:ok",
+   "身体:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "别找了，你的手机在桌子上呢，电脑旁边。",
+  "py": "Bié zhǎo le, nǐ de shǒujī zài zhuōzi shang ne, diànnǎo pángbiān.",
+  "status": "ok",
+  "path": [
+   "别:ok",
+   "找:ok",
+   "了:ok",
+   "你:ok",
+   "的:ok",
+   "手机:ok",
+   "在:ok",
+   "桌子:ok",
+   "上:neutral",
+   "呢:ok",
+   "电脑:ok",
+   "旁边:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "电脑也在桌子上。",
+  "py": "Diànnǎo yě zài zhuōzi shang.",
+  "status": "ok",
+  "path": [
+   "电脑:ok",
+   "也:ok",
+   "在:ok",
+   "桌子:ok",
+   "上:neutral"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "那件白色的衣服我帮你洗了，在外面呢。",
+  "py": "Nà jiàn báisè de yīfu wǒ bāng nǐ xǐ le, zài wàimian ne.",
+  "status": "ok",
+  "path": [
+   "那:ok",
+   "件:ok",
+   "白色:ok",
+   "的:ok",
+   "衣服:ok",
+   "我:ok",
+   "帮:ok",
+   "你:ok",
+   "洗:ok",
+   "了:ok",
+   "在:ok",
+   "外面:neutral",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "衣服在外面。",
+  "py": "Yīfu zài wàimian.",
+  "status": "ok",
+  "path": [
+   "衣服:ok",
+   "在:ok",
+   "外面:neutral"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "机场离这儿很远，坐公共汽车要一个多小时，坐出租车也要四五十分钟吧。",
+  "py": "Jīchǎng lí zhèr hěn yuǎn, zuò gōnggòngqìchē yào yí ge duō xiǎoshí, zuò chūzūchē yě yào sì wǔshí fēnzhōng ba.",
+  "status": "ok",
+  "path": [
+   "机场:ok",
+   "离:ok",
+   "这儿:ok",
+   "很:ok",
+   "远:ok",
+   "坐:ok",
+   "公共汽车:ok",
+   "要:ok",
+   "一个:sandhi",
+   "多:ok",
+   "小时:ok",
+   "坐:ok",
+   "出租车:ok",
+   "也:ok",
+   "要:ok",
+   "四:ok",
+   "五十:ok",
+   "分钟:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "机场离这儿非常远。",
+  "py": "Jīchǎng lí zhèr fēicháng yuǎn.",
+  "status": "ok",
+  "path": [
+   "机场:ok",
+   "离:ok",
+   "这儿:ok",
+   "非常:ok",
+   "远:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "爸，我们明天去跑步吧。",
+  "py": "Bà, wǒmen míngtiān qù pǎo bù ba.",
+  "status": "ok",
+  "path": [
+   "爸:ok",
+   "我们:ok",
+   "明天:ok",
+   "去:ok",
+   "跑步:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你弟弟正在学习汉语吗？",
+  "py": "Nǐ dìdi zhèngzài xuéxí Hànyǔ ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "弟弟:ok",
+   "正在:ok",
+   "学习:ok",
+   "汉语:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "一个红的，一个白的，真漂亮。",
+  "py": "Yí ge hóng de, yí ge bái de, zhēn piàoliang.",
+  "status": "ok",
+  "path": [
+   "一个:sandhi",
+   "红:ok",
+   "的:ok",
+   "一个:sandhi",
+   "白:ok",
+   "的:ok",
+   "真:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你明天的课都准备好了吗？",
+  "py": "Nǐ míngtiān de kè dōu zhǔnbèi hǎo le ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "明天:ok",
+   "的:ok",
+   "课:ok",
+   "都:ok",
+   "准备好了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "别看电视了，明天还要考试呢。",
+  "py": "Bié kàn diànshì le, míngtiān hái yào kǎoshì ne.",
+  "status": "ok",
+  "path": [
+   "别看:ok",
+   "电视:ok",
+   "了:ok",
+   "明天:ok",
+   "还:ok",
+   "要:ok",
+   "考试:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你喜欢哪个？我可以送给你。",
+  "py": "Nǐ xǐhuan nǎ ge? Wǒ kěyǐ sòng gěi nǐ.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "喜欢:ok",
+   "哪个:ok",
+   "我:ok",
+   "可以:ok",
+   "送给:ok",
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "好啊，医生说多运动对我的身体好。",
+  "py": "Hǎo a, yīshēng shuō duō yùndòng duì wǒ de shēntǐ hǎo.",
+  "status": "ok",
+  "path": [
+   "好:ok",
+   "啊:ok",
+   "医生:ok",
+   "说:ok",
+   "多:ok",
+   "运动:ok",
+   "对:ok",
+   "我:ok",
+   "的:ok",
+   "身体:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "好吧，我这就去睡觉。",
+  "py": "Hǎo ba, wǒ zhè jiù qù shuì jiào.",
+  "status": "ok",
+  "path": [
+   "好:ok",
+   "吧:ok",
+   "我:ok",
+   "这就:ok",
+   "去:ok",
+   "睡觉:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "对，因为公司想让他明年去中国工作。",
+  "py": "Duì, yīnwèi gōngsī xiǎng ràng tā míngnián qù Zhōngguó gōngzuò.",
+  "status": "ok",
+  "path": [
+   "对:ok",
+   "因为:ok",
+   "公司:ok",
+   "想:ok",
+   "让:ok",
+   "他:ok",
+   "明年:ok",
+   "去:ok",
+   "中国:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "没问题，您放心吧。",
+  "py": "Méi wèntí, nín fàngxīn ba.",
+  "status": "ok",
+  "path": [
+   "没问题:ok",
+   "您:ok",
+   "放心:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "跳舞",
+  "py": "tiào wǔ",
+  "status": "ok",
+  "path": [
+   "跳舞:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "说话",
+  "py": "shuō huà",
+  "status": "ok",
+  "path": [
+   "说话:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "女",
+  "py": "nǚ",
+  "status": "ok",
+  "path": [
+   "女:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "孩子",
+  "py": "háizi",
+  "status": "ok",
+  "path": [
+   "孩子:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "唱歌",
+  "py": "chàng gē",
+  "status": "ok",
+  "path": [
+   "唱歌:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "男",
+  "py": "nán",
+  "status": "ok",
+  "path": [
+   "男:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "试着说说下面这些词语的反义词",
+  "zh": "贵——（　）",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "试着说说下面这些词语的反义词",
+  "zh": "对——（　）",
+  "py": "duì",
+  "status": "ok",
+  "path": [
+   "对:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "试着说说下面这些词语的反义词",
+  "zh": "左——（　）",
+  "py": "zuǒ",
+  "status": "ok",
+  "path": [
+   "左:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "试着说说下面这些词语的反义词",
+  "zh": "来——（　）",
+  "py": "lái",
+  "status": "ok",
+  "path": [
+   "来:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "试着说说下面这些词语的反义词",
+  "zh": "前——（　）",
+  "py": "qián",
+  "status": "ok",
+  "path": [
+   "前:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "试着说说下面这些词语的反义词",
+  "zh": "里——（　）",
+  "py": "lǐ",
+  "status": "ok",
+  "path": [
+   "里:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "绿苹果比红苹果。",
+  "py": "Lǜ píngguǒ bǐ hóng píngguǒ .",
+  "status": "ok",
+  "path": [
+   "绿:ok",
+   "苹果:ok",
+   "比:ok",
+   "红:ok",
+   "苹果:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "姐姐比我。",
+  "py": "Jiějie bǐ wǒ .",
+  "status": "ok",
+  "path": [
+   "姐姐:ok",
+   "比:ok",
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "昨天35°，今天没有。",
+  "py": "Zuótiān sānshíwǔ dù, jīntiān méiyǒu .",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 11,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "哥哥学习很好，我没有。",
+  "py": "Gēge xuéxí hěn hǎo, wǒ méiyǒu .",
+  "status": "ok",
+  "path": [
+   "哥哥:ok",
+   "学习:ok",
+   "很:ok",
+   "好:ok",
+   "我:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "昨天我和朋友们一起去喝咖啡了。",
+  "py": "Zuótiān wǒ hé péngyoumen yìqǐ qù hē kāfēi le.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "我:ok",
+   "和:ok",
+   "朋友:ok",
+   "们:ok",
+   "一起:sandhi",
+   "去:ok",
+   "喝:ok",
+   "咖啡:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "左边那个女孩子比右边的那个大两岁。",
+  "py": "Zuǒbian nàge nǚháizi bǐ yòubian de nàge dà liǎng suì.",
+  "status": "ok",
+  "path": [
+   "左边:ok",
+   "那个:ok",
+   "女孩子:ok",
+   "比:ok",
+   "右边:ok",
+   "的:ok",
+   "那个:ok",
+   "大:ok",
+   "两:ok",
+   "岁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "正在打电话的那个人可能是新来的王老师。",
+  "py": "Zhèngzài dǎ diànhuà de nàge rén kěnéng shì xīn lái de Wáng lǎoshī.",
+  "status": "ok",
+  "path": [
+   "正在:ok",
+   "打电话:ok",
+   "的:ok",
+   "那个:ok",
+   "人:ok",
+   "可能:ok",
+   "是:ok",
+   "新:ok",
+   "来:ok",
+   "的:ok",
+   "王:ok",
+   "老师:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "多吃水果对身体好，你也来一个吧。",
+  "py": "Duō chī shuǐguǒ duì shēntǐ hǎo, nǐ yě lái yí ge ba.",
+  "status": "ok",
+  "path": [
+   "多:ok",
+   "吃:ok",
+   "水果:ok",
+   "对:ok",
+   "身体:ok",
+   "好:ok",
+   "你:ok",
+   "也:ok",
+   "来:ok",
+   "一个:sandhi",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "这件衣服300块，比那件便宜50块。",
+  "py": "Zhè jiàn yīfu sānbǎi kuài, bǐ nà jiàn piányi wǔshí kuài.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "件:ok",
+   "衣服:ok",
+   "300:number",
+   "块:ok",
+   "比:ok",
+   "那:ok",
+   "件:ok",
+   "便宜:ok",
+   "50:number",
+   "块:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "唱歌",
+  "py": "chànggē",
+  "status": "ok",
+  "path": [
+   "唱歌:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "便宜",
+  "py": "piányi",
+  "status": "ok",
+  "path": [
+   "便宜:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "说话",
+  "py": "shuōhuà",
+  "status": "ok",
+  "path": [
+   "说话:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "可能",
+  "py": "kěnéng",
+  "status": "ok",
+  "path": [
+   "可能:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "比",
+  "py": "bǐ",
+  "status": "ok",
+  "path": [
+   "比:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "昨天25度，今天（　）昨天热一点儿。",
+  "py": "Zuótiān èrshíwǔ dù, jīntiān (　) zuótiān rè yìdiǎnr.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "25:number",
+   "度:ok",
+   "今天:ok",
+   "昨天:ok",
+   "热:ok",
+   "一点儿:sandhi"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "每个周末，我都喜欢和朋友们一起去（　）。",
+  "py": "Měi ge zhōumò, wǒ dōu xǐhuan hé péngyoumen yìqǐ qù (　).",
+  "status": "ok",
+  "path": [
+   "每个:neutral",
+   "周末:ok",
+   "我:ok",
+   "都:ok",
+   "喜欢:ok",
+   "和:ok",
+   "朋友:ok",
+   "们:ok",
+   "一起:sandhi",
+   "去:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "你认识前边（　）的那两个人吗？",
+  "py": "Nǐ rènshi qiánbian (　) de nà liǎng ge rén ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "认识:ok",
+   "前边:ok",
+   "的:ok",
+   "那:ok",
+   "两:ok",
+   "个人:neutral",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "天气不太好，我觉得（　）要下雨了。",
+  "py": "Tiānqì bú tài hǎo, wǒ juéde (　) yào xià yǔ le.",
+  "status": "ok",
+  "path": [
+   "天气:ok",
+   "不太好:sandhi",
+   "我:ok",
+   "觉得:ok",
+   "要:ok",
+   "下雨:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "苹果比西瓜（　），我想多买点儿苹果。",
+  "py": "Píngguǒ bǐ xīguā (　), wǒ xiǎng duō mǎi diǎnr píngguǒ.",
+  "status": "ok",
+  "path": [
+   "苹果:ok",
+   "比:ok",
+   "西瓜:ok",
+   "我:ok",
+   "想:ok",
+   "多:ok",
+   "买:ok",
+   "点儿:ok",
+   "苹果:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "左边看报纸的这个人是我姐姐，右边写字的那个人是我哥哥。",
+  "py": "Zuǒbian kàn bàozhǐ de zhège rén shì wǒ jiějie, yòubian xiězì de nàge rén shì wǒ gēge.",
+  "status": "ok",
+  "path": [
+   "左边:ok",
+   "看:ok",
+   "报纸:ok",
+   "的:ok",
+   "这个:ok",
+   "人:ok",
+   "是:ok",
+   "我:ok",
+   "姐姐:ok",
+   "右边:ok",
+   "写字:ok",
+   "的:ok",
+   "那个:ok",
+   "人:ok",
+   "是:ok",
+   "我:ok",
+   "哥哥:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他们家可能有三个孩子。",
+  "py": "Tāmen jiā kěnéng yǒu sān ge háizi.",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "家:ok",
+   "可能:ok",
+   "有:ok",
+   "三:ok",
+   "个:neutral",
+   "孩子:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "女儿让我告诉你，她今天晚上和朋友们一起去唱歌，不回来吃晚饭了。",
+  "py": "Nǚ'ér ràng wǒ gàosu nǐ, tā jīntiān wǎnshang hé péngyoumen yìqǐ qù chànggē, bù huílai chī wǎnfàn le.",
+  "status": "ok",
+  "path": [
+   "女儿:ok",
+   "让:ok",
+   "我:ok",
+   "告诉:ok",
+   "你:ok",
+   "她:ok",
+   "今天:ok",
+   "晚上:ok",
+   "和:ok",
+   "朋友:ok",
+   "们:ok",
+   "一起:sandhi",
+   "去:ok",
+   "唱歌:ok",
+   "不:ok",
+   "回来:ok",
+   "吃:ok",
+   "晚饭:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "女儿今天在家吃晚饭。",
+  "py": "Nǚ'ér jīntiān zài jiā chī wǎnfàn.",
+  "status": "ok",
+  "path": [
+   "女儿:ok",
+   "今天:ok",
+   "在家:ok",
+   "吃:ok",
+   "晚饭:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这是儿子送给我的手表，因为明天是我的生日。",
+  "py": "Zhè shì érzi sòng gěi wǒ de shǒubiǎo, yīnwèi míngtiān shì wǒ de shēngrì.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "是:ok",
+   "儿子:ok",
+   "送给:ok",
+   "我:ok",
+   "的:ok",
+   "手表:ok",
+   "因为:ok",
+   "明天:ok",
+   "是:ok",
+   "我:ok",
+   "的:ok",
+   "生日:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "她送给儿子一块手表。",
+  "py": "Tā sòng gěi érzi yí kuài shǒubiǎo.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "送给:ok",
+   "儿子:ok",
+   "一块:sandhi",
+   "手表:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "你问的这个问题很好，我要想一想，明天再告诉你，可以吗？",
+  "py": "Nǐ wèn de zhège wèntí hěn hǎo, wǒ yào xiǎng yi xiǎng, míngtiān zài gàosu nǐ, kěyǐ ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "问:ok",
+   "的:ok",
+   "这个:ok",
+   "问题:ok",
+   "很:ok",
+   "好:ok",
+   "我:ok",
+   "要:ok",
+   "想:ok",
+   "一:neutral",
+   "想:ok",
+   "明天:ok",
+   "再:ok",
+   "告诉:ok",
+   "你:ok",
+   "可以:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他现在没有回答这个问题。",
+  "py": "Tā xiànzài méiyǒu huídá zhège wèntí.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "现在:ok",
+   "没有:ok",
+   "回答:ok",
+   "这个:ok",
+   "问题:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "哥哥的汉语比我好，姐姐的汉语也比我好。",
+  "py": "Gēge de Hànyǔ bǐ wǒ hǎo, jiějie de Hànyǔ yě bǐ wǒ hǎo.",
+  "status": "ok",
+  "path": [
+   "哥哥:ok",
+   "的:ok",
+   "汉语:ok",
+   "比:ok",
+   "我:ok",
+   "好:ok",
+   "姐姐:ok",
+   "的:ok",
+   "汉语:ok",
+   "也:ok",
+   "比:ok",
+   "我:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我的汉语没有哥哥和姐姐那么好。",
+  "py": "Wǒ de Hànyǔ méiyǒu gēge hé jiějie nàme hǎo.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "汉语:ok",
+   "没有:ok",
+   "哥哥:ok",
+   "和:ok",
+   "姐姐:ok",
+   "那么:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这两天怎么没看见王老师？",
+  "py": "Zhè liǎng tiān zěnme méi kànjiàn Wáng lǎoshī?",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "两:ok",
+   "天:ok",
+   "怎么:ok",
+   "没:ok",
+   "看见:ok",
+   "王:ok",
+   "老师:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我哥哥比我姐姐大三岁。",
+  "py": "Wǒ gēge bǐ wǒ jiějie dà sān suì.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "哥哥:ok",
+   "比:ok",
+   "我:ok",
+   "姐姐:ok",
+   "大三:ok",
+   "岁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "家里还有呢，来点儿水果吧。",
+  "py": "Jiāli hái yǒu ne, lái diǎnr shuǐguǒ ba.",
+  "status": "ok",
+  "path": [
+   "家里:neutral",
+   "还有:ok",
+   "呢:ok",
+   "来:ok",
+   "点儿:ok",
+   "水果:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这是我爸爸送给我的，昨天是我的生日。",
+  "py": "Zhè shì wǒ bàba sòng gěi wǒ de, zuótiān shì wǒ de shēngrì.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "是:ok",
+   "我:ok",
+   "爸爸:ok",
+   "送给:ok",
+   "我:ok",
+   "的:ok",
+   "昨天:ok",
+   "是:ok",
+   "我:ok",
+   "的:ok",
+   "生日:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我觉得公共汽车没有自行车快。因为路上车太多了。",
+  "py": "Wǒ juéde gōnggòngqìchē méiyǒu zìxíngchē kuài. Yīnwèi lùshang chē tài duō le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "觉得:ok",
+   "公共汽车:ok",
+   "没有:ok",
+   "自行车:ok",
+   "快:ok",
+   "因为:ok",
+   "路上:ok",
+   "车:ok",
+   "太:ok",
+   "多:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "今天的鸡蛋比昨天的便宜一些，您来点儿吧。",
+  "py": "Jīntiān de jīdàn bǐ zuótiān de piányi yìxiē, nín lái diǎnr ba.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "鸡蛋:ok",
+   "比:ok",
+   "昨天:ok",
+   "的:ok",
+   "便宜:ok",
+   "一些:sandhi",
+   "您:ok",
+   "来:ok",
+   "点儿:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你哥哥大还是你姐姐大？",
+  "py": "Nǐ gēge dà háishi nǐ jiějie dà?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "哥哥:ok",
+   "大:ok",
+   "还是:ok",
+   "你:ok",
+   "姐姐:ok",
+   "大:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这是你的自行车吗？真漂亮。",
+  "py": "Zhè shì nǐ de zìxíngchē ma? Zhēn piàoliang.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "是:ok",
+   "你:ok",
+   "的:ok",
+   "自行车:ok",
+   "吗:ok",
+   "真:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你每天坐公共汽车去学校吗？",
+  "py": "Nǐ měi tiān zuò gōnggòngqìchē qù xuéxiào ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "每天:ok",
+   "坐:ok",
+   "公共汽车:ok",
+   "去:ok",
+   "学校:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "她可能去旅游了。",
+  "py": "Tā kěnéng qù lǚyóu le.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "可能:ok",
+   "去:ok",
+   "旅游:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "妻子",
+  "py": "qīzi",
+  "status": "ok",
+  "path": [
+   "妻子:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "睡觉",
+  "py": "shuì jiào",
+  "status": "ok",
+  "path": [
+   "睡觉:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "房间",
+  "py": "fángjiān",
+  "status": "ok",
+  "path": [
+   "房间:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "下雪",
+  "py": "xià xuě",
+  "status": "ok",
+  "path": [
+   "下雪:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "起床",
+  "py": "qǐ chuáng",
+  "status": "ok",
+  "path": [
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "房子",
+  "py": "fángzi",
+  "status": "ok",
+  "path": [
+   "房子:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "说",
+  "py": "shuō ",
+  "status": "ok",
+  "path": [
+   "说:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "开",
+  "py": "kāi ",
+  "status": "ok",
+  "path": [
+   "开:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "准备",
+  "py": "zhǔnbèi ",
+  "status": "ok",
+  "path": [
+   "准备:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "读",
+  "py": "dú ",
+  "status": "ok",
+  "path": [
+   "读:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "找",
+  "py": "zhǎo ",
+  "status": "ok",
+  "path": [
+   "找:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "学习",
+  "py": "xuéxí ",
+  "status": "ok",
+  "path": [
+   "学习:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "她唱得。",
+  "py": "Tā chàng de .",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "唱:ok",
+   "得:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "爸爸开车开得。",
+  "py": "Bàba kāi chē kāi de .",
+  "status": "ok",
+  "path": [
+   "爸爸:ok",
+   "开车:ok",
+   "开:ok",
+   "得:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "哥哥比我吃得。",
+  "py": "Gēge bǐ wǒ chī de .",
+  "status": "ok",
+  "path": [
+   "哥哥:ok",
+   "比:ok",
+   "我:ok",
+   "吃:ok",
+   "得:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "爸爸比妈妈做饭做得。",
+  "py": "Bàba bǐ māma zuò fàn zuò de .",
+  "status": "ok",
+  "path": [
+   "爸爸:ok",
+   "比:ok",
+   "妈妈:ok",
+   "做饭:ok",
+   "做:ok",
+   "得:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "别离电脑太近，对眼睛不好。",
+  "py": "Bié lí diànnǎo tài jìn, duì yǎnjing bù hǎo.",
+  "status": "ok",
+  "path": [
+   "别离:ok",
+   "电脑:ok",
+   "太:ok",
+   "近:ok",
+   "对:ok",
+   "眼睛:ok",
+   "不好:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "妻子这几天很忙，所以我洗衣服。",
+  "py": "Qīzi zhè jǐ tiān hěn máng, suǒyǐ wǒ xǐ yīfu.",
+  "status": "ok",
+  "path": [
+   "妻子:ok",
+   "这几天:ok",
+   "很:ok",
+   "忙:ok",
+   "所以:ok",
+   "我:ok",
+   "洗:ok",
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "今天零下十度，比昨天冷多了。你多穿点儿衣服吧。",
+  "py": "Jīntiān língxià shí dù, bǐ zuótiān lěng duō le. Nǐ duō chuān diǎnr yīfu ba.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "零下:ok",
+   "十:ok",
+   "度:ok",
+   "比:ok",
+   "昨:ok",
+   "天冷:ok",
+   "多:ok",
+   "了:ok",
+   "你:ok",
+   "多:ok",
+   "穿:ok",
+   "点儿:ok",
+   "衣服:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "你唱歌唱得太好了，再来一个吧。",
+  "py": "Nǐ chànggē chàng de tài hǎo le, zài lái yí ge ba.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "唱:ok",
+   "歌唱:ok",
+   "得:ok",
+   "太好了:ok",
+   "再:ok",
+   "来:ok",
+   "一个:sandhi",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "今天比昨天起得早，所以我走路去上班。",
+  "py": "Jīntiān bǐ zuótiān qǐ de zǎo, suǒyǐ wǒ zǒu lù qù shàng bān.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "比:ok",
+   "昨天:ok",
+   "起:ok",
+   "得:ok",
+   "早:ok",
+   "所以:ok",
+   "我:ok",
+   "走路:ok",
+   "去:ok",
+   "上班:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "穿",
+  "py": "chuān",
+  "status": "ok",
+  "path": [
+   "穿:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "进",
+  "py": "jìn",
+  "status": "ok",
+  "path": [
+   "进:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "近",
+  "py": "jìn",
+  "status": "ok",
+  "path": [
+   "近:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "让",
+  "py": "ràng",
+  "status": "ok",
+  "path": [
+   "让:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "希望",
+  "py": "xīwàng",
+  "status": "ok",
+  "path": [
+   "希望:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "他的家比我的家离公司（　）一点儿。",
+  "py": "Tā de jiā bǐ wǒ de jiā lí gōngsī (　) yìdiǎnr.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "的:ok",
+   "家:ok",
+   "比:ok",
+   "我:ok",
+   "的:ok",
+   "家:ok",
+   "离:ok",
+   "公司:ok",
+   "一点儿:sandhi"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我（　）找一个比现在钱多一点儿的工作。",
+  "py": "Wǒ (　) zhǎo yí ge bǐ xiànzài qián duō yìdiǎnr de gōngzuò.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "找:ok",
+   "一个:sandhi",
+   "比:ok",
+   "现在:ok",
+   "钱:ok",
+   "多:ok",
+   "一点儿:sandhi",
+   "的:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "外面太冷了，快请（　）房间里来吧。",
+  "py": "Wàimian tài lěng le, kuài qǐng (　) fángjiān li lái ba.",
+  "status": "ok",
+  "path": [
+   "外面:neutral",
+   "太:ok",
+   "冷:ok",
+   "了:ok",
+   "快:ok",
+   "请:ok",
+   "房间:ok",
+   "里:neutral",
+   "来:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "明天有一个新年晚会，我想（　）得漂亮一点儿。",
+  "py": "Míngtiān yǒu yí ge xīnnián wǎnhuì, wǒ xiǎng (　) de piàoliang yìdiǎnr.",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "有:ok",
+   "一个:sandhi",
+   "新年:ok",
+   "晚会:ok",
+   "我:ok",
+   "想:ok",
+   "得:ok",
+   "漂亮:ok",
+   "一点儿:sandhi"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "大卫生病了，他（　）我告诉王老师。",
+  "py": "Dàwèi shēng bìng le, tā (　) wǒ gàosu Wáng lǎoshī.",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "生病:ok",
+   "了:ok",
+   "他:ok",
+   "我:ok",
+   "告诉:ok",
+   "王:ok",
+   "老师:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "今年没有去年冷，北京到现在还没下雪呢。去年这个时候已经下雪了。",
+  "py": "Jīnnián méiyǒu qùnián lěng, Běijīng dào xiànzài hái méi xià xuě ne. Qùnián zhège shíhou yǐjīng xià xuě le.",
+  "status": "ok",
+  "path": [
+   "今年:ok",
+   "没有:ok",
+   "去年:ok",
+   "冷:ok",
+   "北京:ok",
+   "到现在:ok",
+   "还:ok",
+   "没:ok",
+   "下雪:ok",
+   "呢:ok",
+   "去年:ok",
+   "这个:ok",
+   "时候:ok",
+   "已经:ok",
+   "下雪:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "北京今年比去年冷。",
+  "py": "Běijīng jīnnián bǐ qùnián lěng.",
+  "status": "ok",
+  "path": [
+   "北京:ok",
+   "今年:ok",
+   "比:ok",
+   "去年:ok",
+   "冷:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "你上个月没怎么运动吧？明天和我一起去踢足球怎么样？打篮球也可以。",
+  "py": "Nǐ shàng ge yuè méi zěnme yùndòng ba? Míngtiān hé wǒ yìqǐ qù tī zúqiú zěnmeyàng? Dǎ lánqiú yě kěyǐ.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "上个:ok",
+   "月:ok",
+   "没:ok",
+   "怎么:ok",
+   "运动:ok",
+   "吧:ok",
+   "明天:ok",
+   "和:ok",
+   "我:ok",
+   "一起:sandhi",
+   "去:ok",
+   "踢:ok",
+   "足球:ok",
+   "怎么样:ok",
+   "打:ok",
+   "篮球:ok",
+   "也:ok",
+   "可以:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他们可能明天一起运动。",
+  "py": "Tāmen kěnéng míngtiān yìqǐ yùndòng.",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "可能:ok",
+   "明天:ok",
+   "一起:sandhi",
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "妻子每天睡觉前都要喝一杯牛奶，她说这样可以睡得好一些。",
+  "py": "Qīzi měi tiān shuì jiào qián dōu yào hē yì bēi niúnǎi, tā shuō zhèyàng kěyǐ shuì de hǎo yìxiē.",
+  "status": "ok",
+  "path": [
+   "妻子:ok",
+   "每天:ok",
+   "睡觉:ok",
+   "前:ok",
+   "都:ok",
+   "要:ok",
+   "喝:ok",
+   "一:sandhi",
+   "杯:ok",
+   "牛奶:ok",
+   "她:ok",
+   "说:ok",
+   "这样:ok",
+   "可以:ok",
+   "睡:ok",
+   "得:ok",
+   "好:ok",
+   "一些:sandhi"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "妻子起床后要喝牛奶。",
+  "py": "Qīzi qǐ chuáng hòu yào hē niúnǎi.",
+  "status": "ok",
+  "path": [
+   "妻子:ok",
+   "起床:ok",
+   "后:ok",
+   "要:ok",
+   "喝:ok",
+   "牛奶:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "谢谢您，没有您的帮助，这件事情可能到今天晚上也做不完。",
+  "py": "Xièxie nín, méiyǒu nín de bāngzhù, zhè jiàn shìqing kěnéng dào jīntiān wǎnshang yě zuò bu wán.",
+  "status": "ok",
+  "path": [
+   "谢谢:ok",
+   "您:ok",
+   "没有:ok",
+   "您:ok",
+   "的:ok",
+   "帮助:ok",
+   "这:ok",
+   "件:ok",
+   "事情:ok",
+   "可能:ok",
+   "到:ok",
+   "今天:ok",
+   "晚上:ok",
+   "也:ok",
+   "做:ok",
+   "不:neutral",
+   "完:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "事情已经做完了。",
+  "py": "Shìqing yǐjīng zuòwán le.",
+  "status": "ok",
+  "path": [
+   "事情:ok",
+   "已经:ok",
+   "做:ok",
+   "完了:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "慢一点儿，你走得太快了，我们去那个茶馆喝杯茶好不好？",
+  "py": "Màn yìdiǎnr, nǐ zǒu de tài kuài le, wǒmen qù nàge cháguǎn hē bēi chá hǎo bu hǎo?",
+  "status": "ok",
+  "path": [
+   "慢:ok",
+   "一点儿:sandhi",
+   "你:ok",
+   "走:ok",
+   "得:ok",
+   "太:ok",
+   "快:ok",
+   "了:ok",
+   "我们:ok",
+   "去:ok",
+   "那个:ok",
+   "茶馆:ok",
+   "喝:ok",
+   "杯:ok",
+   "茶:ok",
+   "好不好:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他想去喝茶。",
+  "py": "Tā xiǎng qù hē chá.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "想:ok",
+   "去:ok",
+   "喝茶:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "路上车太多，坐公共汽车还没有走路快呢。",
+  "py": "Lùshang chē tài duō, zuò gōnggòngqìchē hái méiyǒu zǒu lù kuài ne.",
+  "status": "ok",
+  "path": [
+   "路上:ok",
+   "车:ok",
+   "太:ok",
+   "多:ok",
+   "坐:ok",
+   "公共汽车:ok",
+   "还:ok",
+   "没有:ok",
+   "走路:ok",
+   "快:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "上个星期怎么没看到你？",
+  "py": "Shàng ge xīngqī zěnme méi kàndào nǐ?",
+  "status": "ok",
+  "path": [
+   "上个:ok",
+   "星期:ok",
+   "怎么:ok",
+   "没:ok",
+   "看到:ok",
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "天气太冷了，都零下十度了。",
+  "py": "Tiānqì tài lěng le, dōu língxià shí dù le.",
+  "status": "ok",
+  "path": [
+   "天气:ok",
+   "太:ok",
+   "冷:ok",
+   "了:ok",
+   "都:ok",
+   "零下:ok",
+   "十:ok",
+   "度:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他比我游得快，但是没有大卫游得快。",
+  "py": "Tā bǐ wǒ yóu de kuài, dànshì méiyǒu Dàwèi yóu de kuài.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "比:ok",
+   "我:ok",
+   "游:ok",
+   "得:ok",
+   "快:ok",
+   "但是:ok",
+   "没有:ok",
+   "大卫:ok",
+   "游:ok",
+   "得:ok",
+   "快:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "住得远真的很累。",
+  "py": "Zhù de yuǎn zhēn de hěn lèi.",
+  "status": "ok",
+  "path": [
+   "住:ok",
+   "得:ok",
+   "远:ok",
+   "真的:ok",
+   "很:ok",
+   "累:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你今天怎么穿得这么多？",
+  "py": "Nǐ jīntiān zěnme chuān de zhème duō?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "今天:ok",
+   "怎么:ok",
+   "穿:ok",
+   "得:ok",
+   "这么:ok",
+   "多:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我每天要坐一个多小时的公共汽车去上班。",
+  "py": "Wǒ měi tiān yào zuò yí ge duō xiǎoshí de gōnggòngqìchē qù shàng bān.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "要:ok",
+   "坐:ok",
+   "一个:sandhi",
+   "多:ok",
+   "小时:ok",
+   "的:ok",
+   "公共汽车:ok",
+   "去:ok",
+   "上班:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "小王每天都游泳，他游得快吗？",
+  "py": "Xiǎo Wáng měi tiān dōu yóuyǒng, tā yóu de kuài ma?",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok",
+   "每天:ok",
+   "都:ok",
+   "游泳:ok",
+   "他:ok",
+   "游:ok",
+   "得:ok",
+   "快:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你每天坐公共汽车去学校吗？",
+  "py": "Nǐ měi tiān zuò gōnggòngqìchē qù xuéxiào ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "每天:ok",
+   "坐:ok",
+   "公共汽车:ok",
+   "去:ok",
+   "学校:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我和妻子一起去北京旅游了几天。",
+  "py": "Wǒ hé qīzi yìqǐ qù Běijīng lǚyóu le jǐ tiān.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "和:ok",
+   "妻子:ok",
+   "一起:sandhi",
+   "去:ok",
+   "北京:ok",
+   "旅游:ok",
+   "了:ok",
+   "几天:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "铅笔",
+  "py": "qiānbǐ",
+  "status": "ok",
+  "path": [
+   "铅笔:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "手",
+  "py": "shǒu",
+  "status": "ok",
+  "path": [
+   "手:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "宾馆",
+  "py": "bīnguǎn",
+  "status": "ok",
+  "path": [
+   "宾馆:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "拿",
+  "py": "ná",
+  "status": "ok",
+  "path": [
+   "拿:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "眼睛",
+  "py": "yǎnjing",
+  "status": "ok",
+  "path": [
+   "眼睛:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "路口",
+  "py": "lùkǒu",
+  "status": "ok",
+  "path": [
+   "路口:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "下",
+  "py": "xià ",
+  "status": "ok",
+  "path": [
+   "下:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "坐",
+  "py": "zuò ",
+  "status": "ok",
+  "path": [
+   "坐:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "听",
+  "py": "tīng ",
+  "status": "ok",
+  "path": [
+   "听:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "上",
+  "py": "shàng ",
+  "status": "ok",
+  "path": [
+   "上:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "送",
+  "py": "sòng ",
+  "status": "ok",
+  "path": [
+   "送:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "给下面的动词加上合适的宾语",
+  "zh": "拿",
+  "py": "ná ",
+  "status": "ok",
+  "path": [
+   "拿:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他。（拿）",
+  "py": "Tā . (ná)",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "拿:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他。（穿）",
+  "py": "Tā . (chuān)",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "穿:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "电视。（开）",
+  "py": "Diànshì . (kāi)",
+  "status": "ok",
+  "path": [
+   "电视:ok",
+   "开:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他呢。（开）",
+  "py": "Tā  ne. (kāi)",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "呢:ok",
+   "开:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "晚上十点了，咖啡店还开着门呢。",
+  "py": "Wǎnshang shí diǎn le, kāfēidiàn hái kāizhe mén ne.",
+  "status": "ok",
+  "path": [
+   "晚上:ok",
+   "十:ok",
+   "点:ok",
+   "了:ok",
+   "咖啡店:ok",
+   "还:ok",
+   "开:ok",
+   "着:ok",
+   "门:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "老师每天都坐着给学生们上课。",
+  "py": "Lǎoshī měi tiān dōu zuòzhe gěi xuéshengmen shàng kè.",
+  "status": "ok",
+  "path": [
+   "老师:ok",
+   "每天:ok",
+   "都:ok",
+   "坐:ok",
+   "着:ok",
+   "给:ok",
+   "学生:ok",
+   "们:ok",
+   "上课:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "妈妈笑着说：“今天给你们做了很多好吃的东西”。",
+  "py": "Māma xiàozhe shuō: “jīntiān gěi nǐmen zuòle hěn duō hǎochī de dōngxi”.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "笑:ok",
+   "着:ok",
+   "说:ok",
+   "今天:ok",
+   "给:ok",
+   "你们:ok",
+   "做:ok",
+   "了:ok",
+   "很:ok",
+   "多:ok",
+   "好:ok",
+   "吃的:ok",
+   "东西:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "学校离我家很近，我每天走着去上课。",
+  "py": "Xuéxiào lí wǒ jiā hěn jìn, wǒ měi tiān zǒuzhe qù shàng kè.",
+  "status": "ok",
+  "path": [
+   "学校:ok",
+   "离:ok",
+   "我:ok",
+   "家:ok",
+   "很:ok",
+   "近:ok",
+   "我:ok",
+   "每天:ok",
+   "走:ok",
+   "着:ok",
+   "去:ok",
+   "上课:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "拿着这么多东西，我们还是坐出租车回家吧。",
+  "py": "Názhe zhème duō dōngxi, wǒmen háishi zuò chūzūchē huí jiā ba.",
+  "status": "ok",
+  "path": [
+   "拿:ok",
+   "着:ok",
+   "这么:ok",
+   "多:ok",
+   "东西:ok",
+   "我们:ok",
+   "还是:ok",
+   "坐:ok",
+   "出租车:ok",
+   "回家:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "拿",
+  "py": "ná",
+  "status": "ok",
+  "path": [
+   "拿:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "笑",
+  "py": "xiào",
+  "status": "ok",
+  "path": [
+   "笑:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "长",
+  "py": "zhǎng",
+  "status": "ok",
+  "path": [
+   "长:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "往",
+  "py": "wǎng",
+  "status": "ok",
+  "path": [
+   "往:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "一直",
+  "py": "yìzhí",
+  "status": "ok",
+  "path": [
+   "一直:sandhi"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "妹妹是一个非常爱（　）的女孩儿。",
+  "py": "Mèimei shì yí ge fēicháng ài (　) de nǚháir.",
+  "status": "ok",
+  "path": [
+   "妹妹:ok",
+   "是:ok",
+   "一个:sandhi",
+   "非常:ok",
+   "爱:ok",
+   "的:ok",
+   "女孩儿:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "你手里（　）着的是什么东西，我能看看吗？",
+  "py": "Nǐ shǒuli (　) zhe de shì shénme dōngxi, wǒ néng kànkan ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "手里:neutral",
+   "着:ok",
+   "的:ok",
+   "是:ok",
+   "什么:ok",
+   "东西:ok",
+   "我:ok",
+   "能:ok",
+   "看看:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "从这儿（　）右走，过一个路口，就是北京医院。",
+  "py": "Cóng zhèr (　) yòu zǒu, guò yí ge lùkǒu, jiù shì Běijīng Yīyuàn.",
+  "status": "ok",
+  "path": [
+   "从:ok",
+   "这儿:ok",
+   "右:ok",
+   "走过:ok",
+   "一个:sandhi",
+   "路口:ok",
+   "就是:ok",
+   "北京:ok",
+   "医院:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "你们班有没有一个（　）着大眼睛、爱穿红衣服的学生？",
+  "py": "Nǐmen bān yǒu méiyǒu yí ge (　) zhe dà yǎnjing, ài chuān hóng yīfu de xuésheng?",
+  "status": "ok",
+  "path": [
+   "你们:ok",
+   "班:ok",
+   "有没有:ok",
+   "一个:sandhi",
+   "着:ok",
+   "大:ok",
+   "眼睛:ok",
+   "爱:ok",
+   "穿:ok",
+   "红:ok",
+   "衣服:ok",
+   "的:ok",
+   "学生:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "从这个路口（　）走，就能看到你们学校了。",
+  "py": "Cóng zhège lùkǒu (　) zǒu, jiù néng kàndào nǐmen xuéxiào le.",
+  "status": "ok",
+  "path": [
+   "从:ok",
+   "这个:ok",
+   "路口:ok",
+   "走:ok",
+   "就:ok",
+   "能:ok",
+   "看到:ok",
+   "你们:ok",
+   "学校:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "大卫不是找到新工作了吗？怎么还天天在家玩儿电脑？",
+  "py": "Dàwèi bú shì zhǎodào xīn gōngzuò le ma? Zěnme hái tiāntiān zài jiā wánr diànnǎo?",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "不是:sandhi",
+   "找到:ok",
+   "新:ok",
+   "工作:ok",
+   "了:ok",
+   "吗:ok",
+   "怎么:ok",
+   "还:ok",
+   "天天:ok",
+   "在家:ok",
+   "玩儿:ok",
+   "电脑:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "大卫每天工作。",
+  "py": "Dàwèi měi tiān gōngzuò.",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "每天:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我的一个朋友正在找房子，他希望住得离公司近一些。",
+  "py": "Wǒ de yí ge péngyou zhèngzài zhǎo fángzi, tā xīwàng zhù de lí gōngsī jìn yìxiē.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "一个:sandhi",
+   "朋友:ok",
+   "正在:ok",
+   "找:ok",
+   "房子:ok",
+   "他:ok",
+   "希望:ok",
+   "住:ok",
+   "得:ok",
+   "离:ok",
+   "公司:ok",
+   "近:ok",
+   "一些:sandhi"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他家离公司很远。",
+  "py": "Tā jiā lí gōngsī hěn yuǎn.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "家:ok",
+   "离:ok",
+   "公司:ok",
+   "很:ok",
+   "远:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "妈妈告诉我说，不要开着车听音乐。",
+  "py": "Māma gàosu wǒ shuō, bú yào kāizhe chē tīng yīnyuè.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "告诉:ok",
+   "我:ok",
+   "说:ok",
+   "不要:sandhi",
+   "开:ok",
+   "着:ok",
+   "车:ok",
+   "听:ok",
+   "音乐:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "开着车听音乐不好。",
+  "py": "Kāizhe chē tīng yīnyuè bù hǎo.",
+  "status": "ok",
+  "path": [
+   "开:ok",
+   "着:ok",
+   "车:ok",
+   "听:ok",
+   "音乐:ok",
+   "不好:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "从我家到北京，坐火车就5个小时，比坐飞机便宜多了。所以我明天准备坐火车去北京。",
+  "py": "Cóng wǒ jiā dào Běijīng, zuò huǒchē jiù wǔ ge xiǎoshí, bǐ zuò fēijī piányi duō le. Suǒyǐ wǒ míngtiān zhǔnbèi zuò huǒchē qù Běijīng.",
+  "status": "ok",
+  "path": [
+   "从:ok",
+   "我:ok",
+   "家:ok",
+   "到:ok",
+   "北京:ok",
+   "坐:ok",
+   "火车:ok",
+   "就:ok",
+   "5:number",
+   "个:neutral",
+   "小时:ok",
+   "比:ok",
+   "坐:ok",
+   "飞机:ok",
+   "便宜:ok",
+   "多:ok",
+   "了:ok",
+   "所以:ok",
+   "我:ok",
+   "明天:ok",
+   "准备:ok",
+   "坐:ok",
+   "火车:ok",
+   "去:ok",
+   "北京:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我正在坐火车去北京。",
+  "py": "Wǒ zhèngzài zuò huǒchē qù Běijīng.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "正在:ok",
+   "坐:ok",
+   "火车:ok",
+   "去:ok",
+   "北京:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "李哥，你手里拿着的是电影票吗？我也想跟你一起去看电影。",
+  "py": "Lǐ gē, nǐ shǒuli názhe de shì diànyǐngpiào ma? Wǒ yě xiǎng gēn nǐ yìqǐ qù kàn diànyǐng.",
+  "status": "ok",
+  "path": [
+   "李:ok",
+   "哥:ok",
+   "你:ok",
+   "手里:neutral",
+   "拿:ok",
+   "着:ok",
+   "的:ok",
+   "是:ok",
+   "电影票:ok",
+   "吗:ok",
+   "我:ok",
+   "也:ok",
+   "想:ok",
+   "跟:ok",
+   "你:ok",
+   "一起:sandhi",
+   "去:ok",
+   "看:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "李哥可能有电影票。",
+  "py": "Lǐ gē kěnéng yǒu diànyǐngpiào.",
+  "status": "ok",
+  "path": [
+   "李:ok",
+   "哥:ok",
+   "可能:ok",
+   "有:ok",
+   "电影票:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "是给我妈妈买的新衣服，明天是她的生日。",
+  "py": "Shì gěi wǒ māma mǎi de xīn yīfu, míngtiān shì tā de shēngrì.",
+  "status": "ok",
+  "path": [
+   "是:ok",
+   "给:ok",
+   "我:ok",
+   "妈妈:ok",
+   "买:ok",
+   "的:ok",
+   "新:ok",
+   "衣服:ok",
+   "明天:ok",
+   "是:ok",
+   "她:ok",
+   "的:ok",
+   "生日:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他开着车出去了。下午可能回来。",
+  "py": "Tā kāizhe chē chūqu le. Xiàwǔ kěnéng huílai.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "开:ok",
+   "着:ok",
+   "车:ok",
+   "出去:neutral",
+   "了:ok",
+   "下午:ok",
+   "可能:ok",
+   "回来:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "大卫也想跟我们一起去。",
+  "py": "Dàwèi yě xiǎng gēn wǒmen yìqǐ qù.",
+  "status": "ok",
+  "path": [
+   "大卫:ok",
+   "也:ok",
+   "想:ok",
+   "跟:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "去:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "不是两年，是一年半。",
+  "py": "Bú shì liǎng nián, shì yì nián bàn.",
+  "status": "ok",
+  "path": [
+   "不是:sandhi",
+   "两:ok",
+   "年:ok",
+   "是:ok",
+   "一年半:sandhi"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "教室前面还有一位老师，他正在给学生们上课呢。",
+  "py": "Jiàoshì qiánmian hái yǒu yí wèi lǎoshī, tā zhèngzài gěi xuéshengmen shàng kè ne.",
+  "status": "ok",
+  "path": [
+   "教室:ok",
+   "前面:neutral",
+   "还有:ok",
+   "一:sandhi",
+   "位:ok",
+   "老师:ok",
+   "他:ok",
+   "正在:ok",
+   "给:ok",
+   "学生:ok",
+   "们:ok",
+   "上课:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我看见在教室里坐着很多学生。",
+  "py": "Wǒ kànjiàn zài jiàoshì li zuòzhe hěn duō xuésheng.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "看见:ok",
+   "在:ok",
+   "教室:ok",
+   "里:neutral",
+   "坐:ok",
+   "着:ok",
+   "很:ok",
+   "多:ok",
+   "学生:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你手里拿着什么？",
+  "py": "Nǐ shǒu li názhe shénme?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "手里:neutral",
+   "拿:ok",
+   "着:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "张先生呢？我今天怎么没看见他？",
+  "py": "Zhāng xiānsheng ne? Wǒ jīntiān zěnme méi kànjiàn tā?",
+  "status": "ok",
+  "path": [
+   "张:ok",
+   "先生:ok",
+   "呢:ok",
+   "我:ok",
+   "今天:ok",
+   "怎么:ok",
+   "没:ok",
+   "看见:ok",
+   "他:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "下午三点，你在学校门口等着我。我们一起去打篮球。",
+  "py": "Xiàwǔ sān diǎn, nǐ zài xuéxiào ménkǒu děngzhe wǒ. Wǒmen yìqǐ qù dǎ lánqiú.",
+  "status": "ok",
+  "path": [
+   "下午:ok",
+   "三:ok",
+   "点:ok",
+   "你:ok",
+   "在:ok",
+   "学校:ok",
+   "门口:ok",
+   "等:ok",
+   "着:ok",
+   "我:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "去:ok",
+   "打:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你不是学过两年汉语吗？",
+  "py": "Nǐ bú shì xuéguo liǎng nián Hànyǔ ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "不是:sandhi",
+   "学:ok",
+   "过:ok",
+   "两:ok",
+   "年:ok",
+   "汉语:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "电影院",
+  "py": "diànyǐngyuàn",
+  "status": "ok",
+  "path": [
+   "电影院:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "等",
+  "py": "děng",
+  "status": "ok",
+  "path": [
+   "等:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "晴",
+  "py": "qíng",
+  "status": "ok",
+  "path": [
+   "晴:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "一百",
+  "py": "yìbǎi",
+  "status": "ok",
+  "path": [
+   "一:sandhi",
+   "百:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "打电话",
+  "py": "dǎ diànhuà",
+  "status": "ok",
+  "path": [
+   "打电话:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "玩儿",
+  "py": "wánr",
+  "status": "ok",
+  "path": [
+   "玩儿:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "你以前这种水果吗？",
+  "py": "Nǐ yǐqián  zhè zhǒng shuǐguǒ ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "以前:ok",
+   "这种:ok",
+   "水果:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我去年你姐姐一次。",
+  "py": "Wǒ qùnián  nǐ jiějie yí cì.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "去年:ok",
+   "你:ok",
+   "姐姐:ok",
+   "一次:sandhi"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "虽然天气很冷，但是他。",
+  "py": "Suīrán tiānqì hěn lěng, dànshì tā .",
+  "status": "ok",
+  "path": [
+   "虽然:ok",
+   "天气:ok",
+   "很:ok",
+   "冷:ok",
+   "但是:ok",
+   "他:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "虽然英语很难，但是她。",
+  "py": "Suīrán Yīngyǔ hěn nán, dànshì tā .",
+  "status": "ok",
+  "path": [
+   "虽然:ok",
+   "英语:ok",
+   "很:ok",
+   "难:ok",
+   "但是:ok",
+   "她:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "长城很漂亮，我已经去过三次了。",
+  "py": "Chángchéng hěn piàoliang, wǒ yǐjīng qùguo sān cì le.",
+  "status": "ok",
+  "path": [
+   "长城:ok",
+   "很:ok",
+   "漂亮:ok",
+   "我:ok",
+   "已经:ok",
+   "去:ok",
+   "过:ok",
+   "三次:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "来中国以后，我已经得过两次病了。",
+  "py": "Lái Zhōngguó yǐhòu, wǒ yǐjīng déguo liǎng cì bìng le.",
+  "status": "ok",
+  "path": [
+   "来:ok",
+   "中国:ok",
+   "以后:ok",
+   "我:ok",
+   "已经:ok",
+   "得:ok",
+   "过:ok",
+   "两:ok",
+   "次:ok",
+   "病:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "虽然是晴天，但是很冷。",
+  "py": "Suīrán shì qíngtiān, dànshì hěn lěng.",
+  "status": "ok",
+  "path": [
+   "虽然:ok",
+   "是:ok",
+   "晴天:ok",
+   "但是:ok",
+   "很:ok",
+   "冷:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "不下雨了，天晴了。",
+  "py": "Bú xià yǔ le, tiān qíng le.",
+  "status": "ok",
+  "path": [
+   "不:sandhi",
+   "下雨:ok",
+   "了:ok",
+   "天:ok",
+   "晴:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我们已经学过这个汉字了。",
+  "py": "Wǒmen yǐjīng xuéguo zhège Hànzì le.",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "已:ok",
+   "经学:ok",
+   "过:ok",
+   "这个:ok",
+   "汉字:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "有意思",
+  "py": "yǒu yìsi",
+  "status": "ok",
+  "path": [
+   "有意思:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "但是",
+  "py": "dànshì",
+  "status": "ok",
+  "path": [
+   "但是:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "意思",
+  "py": "yìsi",
+  "status": "ok",
+  "path": [
+   "意思:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "过",
+  "py": "guò",
+  "status": "ok",
+  "path": [
+   "过:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "听说",
+  "py": "tīngshuō",
+  "status": "ok",
+  "path": [
+   "听说:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "老师的话是什么（　），我没听懂。",
+  "py": "Lǎoshī de huà shì shénme (　), wǒ méi tīngdǒng.",
+  "status": "ok",
+  "path": [
+   "老师:ok",
+   "的话:ok",
+   "是:ok",
+   "什么:ok",
+   "我:ok",
+   "没:ok",
+   "听懂:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我（　）这本书非常好看，但是我还没看过。",
+  "py": "Wǒ (　) zhè běn shū fēicháng hǎokàn, dànshì wǒ hái méi kànguo.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "这:ok",
+   "本:ok",
+   "书:ok",
+   "非常:ok",
+   "好看:ok",
+   "但是:ok",
+   "我:ok",
+   "还:ok",
+   "没:ok",
+   "看:ok",
+   "过:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "那个电影太（　）了，我已经看过两次了。",
+  "py": "Nàge diànyǐng tài (　) le, wǒ yǐjīng kànguo liǎng cì le.",
+  "status": "ok",
+  "path": [
+   "那个:ok",
+   "电影:ok",
+   "太:ok",
+   "了:ok",
+   "我:ok",
+   "已经:ok",
+   "看:ok",
+   "过:ok",
+   "两:ok",
+   "次:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "虽然工作很忙，（　）我每个星期都要运动。",
+  "py": "Suīrán gōngzuò hěn máng, (　) wǒ měi ge xīngqī dōu yào yùndòng.",
+  "status": "ok",
+  "path": [
+   "虽然:ok",
+   "工作:ok",
+   "很:ok",
+   "忙:ok",
+   "我:ok",
+   "每个:neutral",
+   "星期:ok",
+   "都:ok",
+   "要:ok",
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我已经去（　）北京好几次了，但是还想再去玩儿玩儿。",
+  "py": "Wǒ yǐjīng qù (　) Běijīng hǎo jǐ cì le, dànshì hái xiǎng zài qù wánrwanr.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "已经:ok",
+   "去:ok",
+   "北京:ok",
+   "好:ok",
+   "几次:ok",
+   "了:ok",
+   "但是:ok",
+   "还:ok",
+   "想:ok",
+   "再:ok",
+   "去:ok",
+   "玩儿:ok",
+   "玩儿:neutral"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "昨天和朋友们在外面玩儿了一个晚上，很累，但是非常高兴。",
+  "py": "Zuótiān hé péngyoumen zài wàimian wánr le yí ge wǎnshang, hěn lèi, dànshì fēicháng gāoxìng.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "和:ok",
+   "朋友:ok",
+   "们:ok",
+   "在:ok",
+   "外面:neutral",
+   "玩儿:ok",
+   "了:ok",
+   "一个:sandhi",
+   "晚上:ok",
+   "很:ok",
+   "累:ok",
+   "但是:ok",
+   "非常:ok",
+   "高兴:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "昨天玩儿得不好。",
+  "py": "Zuótiān wánr de bù hǎo.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "玩儿:ok",
+   "得:ok",
+   "不好:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他做的菜比我做的好吃，但是因为工作忙，他很少做。",
+  "py": "Tā zuò de cài bǐ wǒ zuò de hǎochī, dànshì yīnwèi gōngzuò máng, tā hěn shǎo zuò.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "做:ok",
+   "的:ok",
+   "菜:ok",
+   "比:ok",
+   "我:ok",
+   "做:ok",
+   "的:ok",
+   "好吃:ok",
+   "但是:ok",
+   "因为:ok",
+   "工作:ok",
+   "忙:ok",
+   "他:ok",
+   "很:ok",
+   "少:ok",
+   "做:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他不会做菜。",
+  "py": "Tā bú huì zuò cài.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "不会:sandhi",
+   "做菜:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我和朋友们去过这家商店，还在这儿买过两次东西。",
+  "py": "Wǒ hé péngyoumen qùguo zhè jiā shāngdiàn, hái zài zhèr mǎiguo liǎng cì dōngxi.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "和:ok",
+   "朋友:ok",
+   "们:ok",
+   "去:ok",
+   "过:ok",
+   "这:ok",
+   "家:ok",
+   "商店:ok",
+   "还:ok",
+   "在:ok",
+   "这儿:ok",
+   "买:ok",
+   "过:ok",
+   "两:ok",
+   "次:ok",
+   "东西:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "这个商店他去过两次。",
+  "py": "Zhège shāngdiàn tā qùguo liǎng cì.",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "商店:ok",
+   "他:ok",
+   "去:ok",
+   "过:ok",
+   "两:ok",
+   "次:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "从学校到机场，坐出租车要一个小时，我们10点的飞机，8点从学校走可以吗？",
+  "py": "Cóng xuéxiào dào jīchǎng, zuò chūzūchē yào yí ge xiǎoshí, wǒmen shí diǎn de fēijī, bā diǎn cóng xuéxiào zǒu kěyǐ ma?",
+  "status": "ok",
+  "path": [
+   "从:ok",
+   "学校:ok",
+   "到:ok",
+   "机场:ok",
+   "坐:ok",
+   "出租车:ok",
+   "要:ok",
+   "一个:sandhi",
+   "小时:ok",
+   "我们:ok",
+   "10:number",
+   "点:ok",
+   "的:ok",
+   "飞机:ok",
+   "8:number",
+   "点:ok",
+   "从:ok",
+   "学校:ok",
+   "走:ok",
+   "可以:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他们要坐8点的飞机。",
+  "py": "Tāmen yào zuò bā diǎn de fēijī.",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "要:ok",
+   "坐:ok",
+   "8:number",
+   "点:ok",
+   "的:ok",
+   "飞机:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "小李说这个电影很有意思，但是我没看过。",
+  "py": "Xiǎo Lǐ shuō zhège diànyǐng hěn yǒu yìsi, dànshì wǒ méi kànguo.",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "李:ok",
+   "说:ok",
+   "这个:ok",
+   "电影:ok",
+   "很:ok",
+   "有意思:ok",
+   "但是:ok",
+   "我:ok",
+   "没:ok",
+   "看:ok",
+   "过:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "小李看过这个电影。",
+  "py": "Xiǎo Lǐ kànguo zhège diànyǐng.",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "李:ok",
+   "看:ok",
+   "过:ok",
+   "这个:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你出去的时候多穿些衣服。",
+  "py": "Nǐ chūqu de shíhou duō chuān xiē yīfu.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "出去:neutral",
+   "的:ok",
+   "时候:ok",
+   "多:ok",
+   "穿:ok",
+   "些:ok",
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你在那个商店买过东西没有？",
+  "py": "Nǐ zài nàge shāngdiàn mǎiguo dōngxi méiyǒu?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "在:ok",
+   "那个:ok",
+   "商店:ok",
+   "买:ok",
+   "过:ok",
+   "东西:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "妈妈告诉过我很多次，长时间玩儿电脑和手机对眼睛不好。",
+  "py": "Māma gàosu guo wǒ hěn duō cì, cháng shíjiān wánr diànnǎo hé shǒujī duì yǎnjing bù hǎo.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "告诉:ok",
+   "过:ok",
+   "我:ok",
+   "很:ok",
+   "多次:ok",
+   "长:ok",
+   "时间:ok",
+   "玩儿:ok",
+   "电脑:ok",
+   "和:ok",
+   "手机:ok",
+   "对:ok",
+   "眼睛:ok",
+   "不好:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "没学过，听说很难，但是很有意思。",
+  "py": "Méi xuéguo, tīngshuō hěn nán, dànshì hěn yǒu yìsi.",
+  "status": "ok",
+  "path": [
+   "没:ok",
+   "学:ok",
+   "过:ok",
+   "听说:ok",
+   "很:ok",
+   "难:ok",
+   "但是:ok",
+   "很:ok",
+   "有意思:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "没关系，喜欢就买吧。",
+  "py": "Méi guānxi, xǐhuan jiù mǎi ba.",
+  "status": "ok",
+  "path": [
+   "没关系:ok",
+   "喜欢:ok",
+   "就:ok",
+   "买:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你学过汉语吗？",
+  "py": "Nǐ xuéguo Hànyǔ ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "学:ok",
+   "过:ok",
+   "汉语:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "今天真冷，第一次到了零下10度。",
+  "py": "Jīntiān zhēn lěng, dì yī cì dàole língxià shí dù.",
+  "status": "ok",
+  "path": [
+   "今:ok",
+   "天真:ok",
+   "冷:ok",
+   "第一次:ok",
+   "到:ok",
+   "了:ok",
+   "零下:ok",
+   "10:number",
+   "度:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "所以我现在很少玩儿电脑和手机了。",
+  "py": "Suǒyǐ wǒ xiànzài hěn shǎo wánr diànnǎo hé shǒujī le.",
+  "status": "ok",
+  "path": [
+   "所以:ok",
+   "我:ok",
+   "现在:ok",
+   "很:ok",
+   "少:ok",
+   "玩儿:ok",
+   "电脑:ok",
+   "和:ok",
+   "手机:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我很喜欢这件衣服，但是觉得有点儿贵。",
+  "py": "Wǒ hěn xǐhuan zhè jiàn yīfu, dànshì juéde yǒudiǎnr guì.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "很:ok",
+   "喜欢:ok",
+   "这:ok",
+   "件:ok",
+   "衣服:ok",
+   "但是:ok",
+   "觉得:ok",
+   "有点儿:ok",
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "东西还可以，而且很便宜。",
+  "py": "Dōngxi hái kěyǐ, érqiě hěn piányi.",
+  "status": "ok",
+  "path": [
+   "东西:ok",
+   "还:ok",
+   "可以:ok",
+   "而且:ok",
+   "很:ok",
+   "便宜:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "新年",
+  "py": "xīnnián",
+  "status": "ok",
+  "path": [
+   "新年:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "票",
+  "py": "piào",
+  "status": "ok",
+  "path": [
+   "票:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "旅游",
+  "py": "lǚyóu",
+  "status": "ok",
+  "path": [
+   "旅游:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "帮助",
+  "py": "bāngzhù",
+  "status": "ok",
+  "path": [
+   "帮助:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "阴",
+  "py": "yīn",
+  "status": "ok",
+  "path": [
+   "阴:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "给下面的词语选择对应的图片",
+  "zh": "火车站",
+  "py": "huǒchēzhàn",
+  "status": "ok",
+  "path": [
+   "火车站:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "姐姐就要回国了。",
+  "py": "Jiějie  jiù yào huí guó le.",
+  "status": "ok",
+  "path": [
+   "姐姐:ok",
+   "就要:ok",
+   "回国:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "7点50分了，我们。",
+  "py": "Qī diǎn wǔshí fēn le, wǒmen .",
+  "status": "ok",
+  "path": [
+   "7:number",
+   "点:ok",
+   "50:number",
+   "分:ok",
+   "了:ok",
+   "我们:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "弟弟都了，可以自己吃饭了。",
+  "py": "Dìdi dōu  le, kěyǐ zìjǐ chī fàn le.",
+  "status": "ok",
+  "path": [
+   "弟弟:ok",
+   "都:ok",
+   "了:ok",
+   "可以:ok",
+   "自己:ok",
+   "吃饭:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "都十二点了，商店了。",
+  "py": "Dōu shí'èr diǎn le, shāngdiàn  le.",
+  "status": "ok",
+  "path": [
+   "都:ok",
+   "十二:ok",
+   "点:ok",
+   "了:ok",
+   "商店:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "小王怎么还没来？都快十点了。",
+  "py": "Xiǎo Wáng zěnme hái méi lái? Dōu kuài shí diǎn le.",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok",
+   "怎么:ok",
+   "还:ok",
+   "没:ok",
+   "来:ok",
+   "都:ok",
+   "快:ok",
+   "十:ok",
+   "点:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "妹妹还没睡觉，正在看电视呢。",
+  "py": "Mèimei hái méi shuì jiào, zhèngzài kàn diànshì ne.",
+  "status": "ok",
+  "path": [
+   "妹妹:ok",
+   "还:ok",
+   "没:ok",
+   "睡觉:ok",
+   "正在:ok",
+   "看:ok",
+   "电视:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "你都玩儿了一个多小时的手机了，快点儿工作吧。",
+  "py": "Nǐ dōu wánr le yí ge duō xiǎoshí de shǒujī le, kuàidiǎnr gōngzuò ba.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "都:ok",
+   "玩儿:ok",
+   "了:ok",
+   "一个:sandhi",
+   "多:ok",
+   "小时:ok",
+   "的:ok",
+   "手机:ok",
+   "了:ok",
+   "快点儿:ok",
+   "工作:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "非常欢迎你来我们公司工作。",
+  "py": "Fēicháng huānyíng nǐ lái wǒmen gōngsī gōngzuò.",
+  "status": "ok",
+  "path": [
+   "非常:ok",
+   "欢迎:ok",
+   "你:ok",
+   "来:ok",
+   "我们:ok",
+   "公司:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第一部分：看图片，选择与句子内容一致的图片",
+  "zh": "我觉得你姐姐比你妹妹更漂亮。",
+  "py": "Wǒ juéde nǐ jiějie bǐ nǐ mèimei gèng piàoliang.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "觉得:ok",
+   "你:ok",
+   "姐姐:ok",
+   "比:ok",
+   "你:ok",
+   "妹妹:ok",
+   "更:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "新年",
+  "py": "xīnnián",
+  "status": "ok",
+  "path": [
+   "新年:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "更",
+  "py": "gèng",
+  "status": "ok",
+  "path": [
+   "更:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "大家",
+  "py": "dàjiā",
+  "status": "ok",
+  "path": [
+   "大家:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "帮助",
+  "py": "bāngzhù",
+  "status": "ok",
+  "path": [
+   "帮助:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "阴",
+  "py": "yīn",
+  "status": "ok",
+  "path": [
+   "阴:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "天（　）了，可能要下雨了，我们快点儿回家吧。",
+  "py": "Tiān (　) le, kěnéng yào xià yǔ le, wǒmen kuàidiǎnr huí jiā ba.",
+  "status": "ok",
+  "path": [
+   "天:ok",
+   "了:ok",
+   "可能:ok",
+   "要:ok",
+   "下雨:ok",
+   "了:ok",
+   "我们:ok",
+   "快点儿:ok",
+   "回家:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "我喜欢吃苹果，但是我（　）喜欢吃西瓜。",
+  "py": "Wǒ xǐhuan chī píngguǒ, dànshì wǒ (　) xǐhuan chī xīguā.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "喜欢:ok",
+   "吃:ok",
+   "苹果:ok",
+   "但是:ok",
+   "我:ok",
+   "喜欢:ok",
+   "吃:ok",
+   "西瓜:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "听说北京很漂亮，（　）都想去北京旅行。",
+  "py": "Tīngshuō Běijīng hěn piàoliang, (　) dōu xiǎng qù Běijīng lǚxíng.",
+  "status": "ok",
+  "path": [
+   "听说:ok",
+   "北京:ok",
+   "很:ok",
+   "漂亮:ok",
+   "都:ok",
+   "想:ok",
+   "去:ok",
+   "北京:ok",
+   "旅行:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "谢谢大家这一年对我的（　）。",
+  "py": "Xièxie dàjiā zhè yì nián duì wǒ de (　).",
+  "status": "ok",
+  "path": [
+   "谢谢:ok",
+   "大家:ok",
+   "这:ok",
+   "一:sandhi",
+   "年:ok",
+   "对:ok",
+   "我:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第二部分：选择合适的词语填空",
+  "zh": "今天是12月28号了，（　）快要到了。",
+  "py": "Jīntiān shì shí'èr yuè èrshíbā hào le, (　) kuài yào dào le.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "是:ok",
+   "12:number",
+   "月:ok",
+   "28:number",
+   "号:ok",
+   "了:ok",
+   "快要:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我看过那个电影，还不错，但是我更喜欢今天这个电影，太有意思了。",
+  "py": "Wǒ kànguo nàge diànyǐng, hái búcuò, dànshì wǒ gèng xǐhuan jīntiān zhège diànyǐng, tài yǒu yìsi le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "看:ok",
+   "过:ok",
+   "那个:ok",
+   "电影:ok",
+   "还:ok",
+   "不错:sandhi",
+   "但是:ok",
+   "我:ok",
+   "更:ok",
+   "喜欢:ok",
+   "今天:ok",
+   "这个:ok",
+   "电影:ok",
+   "太:ok",
+   "有意思:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "今天的电影更好。",
+  "py": "Jīntiān de diànyǐng gèng hǎo.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "电影:ok",
+   "更:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我弟弟在一家电脑公司找了个工作。今天是他第一天上班，他早上六点就起床了。",
+  "py": "Wǒ dìdi zài yì jiā diànnǎo gōngsī zhǎole ge gōngzuò. Jīntiān shì tā dì yī tiān shàng bān, tā zǎoshang liù diǎn jiù qǐ chuáng le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "弟弟:ok",
+   "在:ok",
+   "一家:sandhi",
+   "电脑:ok",
+   "公司:ok",
+   "找:ok",
+   "了:ok",
+   "个:neutral",
+   "工作:ok",
+   "今天:ok",
+   "是:ok",
+   "他:ok",
+   "第一:ok",
+   "天:ok",
+   "上班:ok",
+   "他:ok",
+   "早上:ok",
+   "六:ok",
+   "点:ok",
+   "就:ok",
+   "起床:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "弟弟今天开始上班。",
+  "py": "Dìdi jīntiān kāishǐ shàng bān.",
+  "status": "ok",
+  "path": [
+   "弟弟:ok",
+   "今天:ok",
+   "开始:ok",
+   "上班:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我每天早上都出去跑步。昨天天气不太好，是阴天。等我跑回家时，天晴了。",
+  "py": "Wǒ měi tiān zǎoshang dōu chūqu pǎo bù. Zuótiān tiānqì bú tài hǎo, shì yīntiān. Děng wǒ pǎo huí jiā shí, tiān qíng le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "早上:ok",
+   "都:ok",
+   "出去:neutral",
+   "跑步:ok",
+   "昨天:ok",
+   "天气:ok",
+   "不太好:sandhi",
+   "是:ok",
+   "阴:ok",
+   "天等:ok",
+   "我:ok",
+   "跑:ok",
+   "回家:ok",
+   "时:ok",
+   "天:ok",
+   "晴:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "昨天下雨了。",
+  "py": "Zuótiān xià yǔ le.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "下雨:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "火车站前面有个“一元店”，在那儿一块钱就可以买一件东西。我都去过很多次了。",
+  "py": "Huǒchēzhàn qiánmian yǒu ge “Yì Yuán Diàn”, zài nàr yí kuài qián jiù kěyǐ mǎi yí jiàn dōngxi. Wǒ dōu qùguo hěn duō cì le.",
+  "status": "ok",
+  "path": [
+   "火车站:ok",
+   "前面:neutral",
+   "有:ok",
+   "个:neutral",
+   "一元:sandhi",
+   "店:ok",
+   "在:ok",
+   "那儿:ok",
+   "一块:sandhi",
+   "钱:ok",
+   "就:ok",
+   "可以:ok",
+   "买:ok",
+   "一:sandhi",
+   "件:ok",
+   "东西:ok",
+   "我:ok",
+   "都:ok",
+   "去:ok",
+   "过:ok",
+   "很:ok",
+   "多次:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "“一元店”的东西很贵。",
+  "py": "“Yì Yuán Diàn” de dōngxi hěn guì.",
+  "status": "ok",
+  "path": [
+   "一元:sandhi",
+   "店:ok",
+   "的:ok",
+   "东西:ok",
+   "很:ok",
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "我来北京已经三个多月了，下个月我就要回国了。",
+  "py": "Wǒ lái Běijīng yǐjīng sān ge duō yuè le, xià ge yuè wǒ jiù yào huí guó le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "来:ok",
+   "北京:ok",
+   "已经:ok",
+   "三:ok",
+   "个:neutral",
+   "多:ok",
+   "月:ok",
+   "了:ok",
+   "下个:ok",
+   "月:ok",
+   "我:ok",
+   "就要:ok",
+   "回国:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第三部分：判断下列句子的意思是否正确",
+  "zh": "他可能在北京住四个月。",
+  "py": "Tā kěnéng zài Běijīng zhù sì ge yuè.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "可能:ok",
+   "在:ok",
+   "北京:ok",
+   "住:ok",
+   "四:ok",
+   "个:neutral",
+   "月:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我想新年的时候休息休息。你们自己去玩儿吧。",
+  "py": "Wǒ xiǎng xīnnián de shíhou xiūxi xiūxi. Nǐmen zìjǐ qù wánr ba.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "想:ok",
+   "新年:ok",
+   "的:ok",
+   "时候:ok",
+   "休息:ok",
+   "休息:ok",
+   "你们:ok",
+   "自己:ok",
+   "去:ok",
+   "玩儿:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这件衣服的颜色我不喜欢。",
+  "py": "Zhè jiàn yīfu de yánsè wǒ bù xǐhuan.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "件:ok",
+   "衣服:ok",
+   "的:ok",
+   "颜色:ok",
+   "我:ok",
+   "不:ok",
+   "喜欢:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "你的生日是几月几号？我们一起吃饭吧。",
+  "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào? Wǒmen yìqǐ chī fàn ba.",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "生日:ok",
+   "是:ok",
+   "几:ok",
+   "月:ok",
+   "几号:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "吃饭:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "这是我第二次来北京。",
+  "py": "Zhè shì wǒ dì èr cì lái Běijīng.",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "是:ok",
+   "我:ok",
+   "第二次:ok",
+   "来:ok",
+   "北京:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "他在哪儿呢？你看见他了吗？",
+  "py": "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok",
+   "你:ok",
+   "看见:ok",
+   "他:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "十分钟以后就要开始了。",
+  "py": "Shí fēnzhōng yǐhòu jiù yào kāishǐ le.",
+  "status": "ok",
+  "path": [
+   "十:ok",
+   "分钟:ok",
+   "以后:ok",
+   "就要:ok",
+   "开始:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "希望这次你能在这儿多住几天。",
+  "py": "Xīwàng zhè cì nǐ néng zài zhèr duō zhù jǐ tiān.",
+  "status": "ok",
+  "path": [
+   "希望:ok",
+   "这:ok",
+   "次:ok",
+   "你:ok",
+   "能:ok",
+   "在:ok",
+   "这儿:ok",
+   "多:ok",
+   "住:ok",
+   "几天:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "电影什么时候开始？",
+  "py": "Diànyǐng shénme shíhou kāishǐ?",
+  "status": "ok",
+  "path": [
+   "电影:ok",
+   "什么时候:ok",
+   "开始:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "我的生日快要到了。",
+  "py": "Wǒ de shēngrì kuài yào dào le.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok",
+   "生日:ok",
+   "快要:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "新年快要到了，你想和大家一起去旅游吗？",
+  "py": "Xīnnián kuài yào dào le, nǐ xiǎng hé dàjiā yìqǐ qù lǚyóu ma?",
+  "status": "ok",
+  "path": [
+   "新年:ok",
+   "快要:ok",
+   "到:ok",
+   "了:ok",
+   "你:ok",
+   "想:ok",
+   "和:ok",
+   "大家:ok",
+   "一起:sandhi",
+   "去:ok",
+   "旅游:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "阅读 第四部分：选择合适的问答",
+  "zh": "没关系，我们再去别的商店看看吧。",
+  "py": "Méi guānxi, wǒmen zài qù biéde shāngdiàn kànkan ba.",
+  "status": "ok",
+  "path": [
+   "没关系:ok",
+   "我们:ok",
+   "再:ok",
+   "去:ok",
+   "别的:ok",
+   "商店:ok",
+   "看看:ok",
+   "吧:ok"
+  ]
+ }
+]

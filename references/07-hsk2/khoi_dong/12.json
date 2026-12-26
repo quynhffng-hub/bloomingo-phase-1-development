@@ -1,0 +1,8 @@
+{"lesson": 12, "sections": [
+ {"kind": "warmup", "page": 103, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [278, 400, 985, 885],
+  "items": [["妻子", "qīzi", null], ["睡觉", "shuì jiào", null], ["房间", "fángjiān", null], ["下雪", "xià xuě", null], ["起床", "qǐ chuáng", null], ["房子", "fángzi", null]], "tables": []},
+ {"kind": "warmup", "page": 103, "titleZh": "给下面的动词加上合适的宾语", "titleVi": "Thêm tân ngữ phù hợp vào sau các động từ dưới đây", "bodyZh": "例如：学汉语", "bodyVi": "Ví dụ: 学汉语 (xué Hànyǔ)",
+  "items": [["说___", "shuō ___", null], ["开___", "kāi ___", null], ["准备___", "zhǔnbèi ___", null], ["读___", "dú ___", null], ["找___", "zhǎo ___", null], ["学习___", "xuéxí ___", null]], "tables": []},
+ {"kind": "exercise", "page": 108, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [225, 740, 960, 1165],
+  "items": [["她唱得___。", "Tā chàng de ___.", null], ["爸爸开车开得___。", "Bàba kāi chē kāi de ___.", null], ["哥哥比我吃得___。", "Gēge bǐ wǒ chī de ___.", null], ["爸爸比妈妈做饭做得___。", "Bàba bǐ māma zuò fàn zuò de ___.", null]], "tables": []}
+]}

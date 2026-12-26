@@ -1,0 +1,8 @@
+{"lesson": 7, "sections": [
+ {"kind": "warmup", "page": 63, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [280, 400, 990, 880],
+  "items": [["考试", "kǎo shì", null], ["商店", "shāngdiàn", null], ["机场", "jīchǎng", null], ["路", "lù", null], ["教室", "jiàoshì", null], ["时间", "shíjiān", null]], "tables": []},
+ {"kind": "warmup", "page": 63, "titleZh": "看下面的图片，用汉语说出它们的名字", "titleVi": "Xem các hình dưới đây và cho biết tên của các vật trong hình bằng tiếng Trung Quốc", "crop": [280, 1050, 970, 1400],
+  "items": [], "tables": []},
+ {"kind": "exercise", "page": 67, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [245, 1000, 985, 1325],
+  "items": [["两点多了，她还___。", "Liǎng diǎn duō le, tā hái ___.", null], ["下课了，同学们还在___。", "Xià kè le, tóngxuémen hái zài ___.", null], ["离___还有一个多星期呢。", "Lí ___ hái yǒu yí ge duō xīngqī ne.", null], ["我家___学校不太远。", "Wǒ jiā ___ xuéxiào bú tài yuǎn.", null]], "tables": []}
+]}

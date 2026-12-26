@@ -1,0 +1,41 @@
+{"lesson":6,"titleZh":"怎么突然找不到了？","titlePinyin":"Zěnme tūrán zhǎo bu dào le?","titleVi":"Sao bỗng dưng lại không tìm thấy?","page":62,
+"texts":[
+{"n":1,"sceneZh":"在客厅","sceneVi":"Trong phòng khách","page":63,"lines":[
+{"s":"周明","zh":"我的眼镜呢？怎么突然找不到了？你看见了吗？","py":"Wǒ de yǎnjìng ne? Zěnme tūrán zhǎo bu dào le? Nǐ kànjiàn le ma?"},
+{"s":"周太太","zh":"我没看见啊。","py":"Wǒ méi kànjiàn a."},
+{"s":"周明","zh":"我离不开眼镜，没有眼镜，我一个字也看不清楚。","py":"Wǒ lí bu kāi yǎnjìng, méiyǒu yǎnjìng, wǒ yí ge zì yě kàn bu qīngchu."},
+{"s":"周太太","zh":"你去房间找找，是不是刚才放在桌子上了？","py":"Nǐ qù fángjiān zhǎozhao, shì bu shì gāngcái fàng zài zhuōzi shang le?"},
+{"s":"周明","zh":"我怎么看得到啊？你快过来帮忙啊。","py":"Wǒ zěnme kàn de dào a? Nǐ kuài guòlai bāng máng a."},
+{"s":"周太太","zh":"好吧，我帮你去找找。","py":"Hǎo ba, wǒ bāng nǐ qù zhǎozhao."}],
+"words":[["*眼镜","yǎnjìng","dt.","mắt kính"],["突然","tūrán","phó.","bỗng nhiên, bỗng dưng"],["离开","lí kāi","đgt.","rời khỏi, tách khỏi"],["清楚","qīngchu","tt.","rõ ràng"],["刚才","gāngcái","dt.","lúc nãy"],["帮忙","bāng máng","đgt.","giúp, giúp đỡ"]]},
+{"n":2,"sceneZh":"在打电话","sceneVi":"Nói chuyện qua điện thoại","page":63,"lines":[
+{"s":"同学","zh":"今天的作业你做完了吗？","py":"Jīntiān de zuòyè nǐ zuòwán le ma?"},
+{"s":"儿子","zh":"刚做完，你呢？","py":"Gāng zuòwán, nǐ ne?"},
+{"s":"同学","zh":"今天这些题特别难，我看不懂，不会做，你能帮我吗？","py":"Jīntiān zhèxiē tí tèbié nán, wǒ kàn bu dǒng, bú huì zuò, nǐ néng bāng wǒ ma?"},
+{"s":"儿子","zh":"电话里讲不明白，你来我家吧，我给你讲讲。","py":"Diànhuà li jiǎng bu míngbai, nǐ lái wǒ jiā ba, wǒ gěi nǐ jiǎngjiang."},
+{"s":"同学","zh":"好啊，我锻炼完了就过去。","py":"Hǎo a, wǒ duànliàn wán le jiù guòqu."}],
+"words":[["特别","tèbié","phó.","vô cùng, rất"],["讲","jiǎng","đgt.","giải thích, nói"],["明白","míngbai","tt.","rõ ràng, dễ hiểu"],["锻炼","duànliàn","đgt.","tập thể dục"]]},
+{"n":3,"sceneZh":"在休息室","sceneVi":"Trong phòng giải lao","page":63,"lines":[
+{"s":"同事","zh":"你怎么有点儿不高兴？","py":"Nǐ zěnme yǒudiǎnr bù gāoxìng?"},
+{"s":"小刚","zh":"我想请小丽吃饭，但是找不到好饭馆儿。","py":"Wǒ xiǎng qǐng Xiǎolì chī fàn, dànshì zhǎo bu dào hǎo fànguǎnr."},
+{"s":"同事","zh":"那你请她听音乐会吧，她喜欢听音乐。","py":"Nà nǐ qǐng tā tīng yīnyuèhuì ba, tā xǐhuan tīng yīnyuè."},
+{"s":"小刚","zh":"音乐会人太多，买不到票。","py":"Yīnyuèhuì rén tài duō, mǎi bu dào piào."},
+{"s":"同事","zh":"那去公园走走，聊聊天儿吧。","py":"Nà qù gōngyuán zǒuzou, liáoliao tiānr ba."},
+{"s":"小刚","zh":"公园太大，多累啊。","py":"Gōngyuán tài dà, duō lèi a."}],
+"words":[["音乐","yīnyuè","dt.","âm nhạc"],["公园","gōngyuán","dt.","công viên"],["聊天(儿)","liáo tiān(r)","đgt.","tán gẫu"]]},
+{"n":4,"sceneZh":"在客厅","sceneVi":"Trong phòng khách","page":64,"lines":[
+{"s":"周太太","zh":"你怎么还喝咖啡？","py":"Nǐ zěnme hái hē kāfēi?"},
+{"s":"周明","zh":"怎么了？","py":"Zěnme le?"},
+{"s":"周太太","zh":"你不是说晚上睡不着觉吗？","py":"Nǐ bú shì shuō wǎnshang shuì bu zháo jiào ma?"},
+{"s":"周明","zh":"没事，我只喝一杯。","py":"Méi shì, wǒ zhǐ hē yì bēi."},
+{"s":"周太太","zh":"你还是喝杯牛奶吧，可以睡得更好些。","py":"Nǐ háishi hē bēi niúnǎi ba, kěyǐ shuì de gèng hǎo xiē."},
+{"s":"周明","zh":"好吧，牛奶呢？","py":"Hǎo ba, niúnǎi ne?"},
+{"s":"周太太","zh":"还没买呢。","py":"Hái méi mǎi ne."}],
+"words":[["*睡着","shuì zháo","đgt.","ngủ được"],["更","gèng","phó.","càng, hơn nữa"]]}],
+"notes":[
+{"titleZh":"可能补语：动词得/不+可能补语","titleVi":"Bổ ngữ chỉ khả năng: Động từ + 得/不 + bổ ngữ chỉ khả năng","page":65,"vi":"Cấu trúc “động từ + 得 + bổ ngữ”, “động từ + 不 + bổ ngữ” được dùng để diễn tả rằng một người có thể thu được kết quả hoặc đạt được mục đích nào đó hay không. “Động từ + 得 + bổ ngữ” là hình thức khẳng định còn “động từ + 不 + bổ ngữ” là hình thức phủ định. Bổ ngữ đứng sau 得 thường là bổ ngữ chỉ kết quả, bổ ngữ chỉ phương hướng, một số tính từ hoặc động từ. Hình thức nghi vấn của cấu trúc này là “động từ + 得 + bổ ngữ + động từ + 不 + bổ ngữ”, “động từ + 得 + bổ ngữ + 吗”.","examples":[{"zh":"我看得清楚那个汉字。"},{"zh":"楼太高了，我上不去。"},{"zh":"老师说的话你听得见听不见？"},{"zh":"我找不到好饭馆。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["你说话说得太快了，我____。","那么多饭你____？","今天的作业一点儿也不多，7点以前____。"]}},
+{"titleZh":"“呢”询问处所：“名词+呢”","titleVi":"Cấu trúc được dùng để hỏi vị trí: Danh từ + 呢","page":65,"vi":"Cấu trúc “danh từ + 呢” được dùng để hỏi người hay sự vật nào đó ở đâu/ở vị trí nào, ví dụ: 妈妈呢？(Mẹ đâu rồi?), 小狗呢？(Con chó đâu rồi?).","examples":[{"zh":"A：你的书呢？放在哪儿了？"},{"zh":"B：就在桌子上啊。"},{"zh":"A：我的眼镜呢？你看见了吗？"},{"zh":"B：我没看见啊。"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：你的手机呢？B：____。","A：你的车呢？B：____。","A：____？B：爸爸拿走了。"]}},
+{"titleZh":"“刚”和“刚才”","titleVi":"刚 và 刚才","page":66,"vi":"刚 là phó từ, 刚才 là danh từ, cả hai đều được dùng để chỉ hành động xảy ra cách đây không lâu, nhưng 刚才 thường mang nghĩa là cách đây vài phút còn 刚 chỉ thời gian ngắn theo quan điểm của người nói (có thể là vài phút, vài ngày, thậm chí vài tháng). Ví dụ, câu 我刚来中国两个月 cho thấy đối với người nói, thời gian hai tháng là rất ngắn. 刚 chỉ đứng trước động từ còn 刚才 có thể được dùng ở trước động từ hoặc ở đầu câu.","tables":[{"head":["刚","刚才"],"rows":[["爸爸刚出去。","爸爸刚才出去了。"],["我刚喝完一杯咖啡。","刚才我喝了一杯咖啡。"],["我刚放在桌子上，现在就没了。","眼镜周明刚才放在桌子上了。"],["儿子刚做完作业。","刚才儿子在做作业。"]]}],"examples":[],
+"practice":{"vi":"Hoàn thành các câu sau với 刚 hoặc 刚才.","items":["____你去哪儿了？","我____做完作业，真累啊！","白先生____到北京，还没休息呢。"]}}]}

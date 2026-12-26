@@ -1,0 +1,399 @@
+{
+"lesson": 4,
+"sections": [
+{
+"kind": "exercise",
+"page": 37,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh",
+"bodyVi": "Sách không in đáp án — hãy tự điền dựa vào hình trong sách và bài khóa.",
+"items": [
+[
+"他是乔布斯（Steve Jobs），他是___人。",
+"Tā shì Qiáobùsī, tā shì ___ rén.",
+""
+],
+[
+"她是李娜（Li Na），她是___人。",
+"Tā shì Lǐ Nà, tā shì ___ rén.",
+""
+],
+[
+"她叫玛丽（Mary），她不是我___，她是我___。",
+"Tā jiào Mǎlì, tā bú shì wǒ ___, tā shì wǒ ___.",
+""
+],
+[
+"他叫大卫（David），他是我们的___。",
+"Tā jiào Dàwèi, tā shì wǒmen de ___.",
+""
+]
+]
+},
+{
+"kind": "phonetics",
+"page": 37,
+"titleZh": "发音辨析：声母zh、ch、sh、r",
+"titleVi": "Sự khác biệt trong cách phát âm: thanh mẫu zh, ch, sh, r",
+"bodyVi": "zh, ch, sh, r là các âm uốn lưỡi, được phát âm với sự phối hợp giữa đầu lưỡi (được uốn cong) và phần trước của ngạc cứng. Khi phát âm zh và ch, đầu lưỡi tiếp xúc với ngạc cứng trước rồi mở ra khe hở, nhưng với zh thì không có luồng hơi mạnh thoát ra còn với ch thì luồng hơi được đẩy ra rất mạnh. Khi phát âm sh, đầu lưỡi không tiếp xúc với ngạc cứng, giữa chúng có khe hở. Khác với sh, khi phát âm r, dây thanh sẽ rung lên.",
+"tables": [
+{
+"head": [
+"Nghe và đọc theo (zh, ch, sh, r)",
+"",
+"",
+""
+],
+"rows": [
+[
+"zhīshi",
+"chúshī",
+"shēngrì",
+"shàng chē"
+],
+[
+"rènshi",
+"chángshí",
+"shìshí",
+"chāorén"
+],
+[
+"ránshāo",
+"rènao",
+"chū chāi",
+"Chángchéng"
+],
+[
+"shǒushù",
+"shāngchǎng",
+"chāoshì",
+"chōng zhí"
+]
+]
+}
+]
+},
+{
+"kind": "phonetics",
+"page": 38,
+"titleZh": "发音辨析：前鼻音韵母n和后鼻音韵母ng",
+"titleVi": "Sự khác biệt trong cách phát âm: vận mẫu âm mũi trước n và vận mẫu âm mũi sau ng",
+"bodyVi": "Khi phát âm n [n], đầu lưỡi áp vào lợi trên; khi phát âm ng [ŋ], phần sau của lưỡi cong vồng lên, lưỡi được uốn cong và thụt về sau, áp chặt vào ngạc mềm. Khi phát âm n [n], răng trên và răng dưới đối nhau, miệng mở hẹp; khi phát âm ng [ŋ], miệng mở rộng hơn.",
+"tables": [
+{
+"head": [
+"Âm mũi trước",
+"Âm mũi sau"
+],
+"rows": [
+[
+"an",
+"ang"
+],
+[
+"ian",
+"iang"
+],
+[
+"uan",
+"uang"
+],
+[
+"en",
+"eng"
+],
+[
+"in",
+"ing"
+],
+[
+"uen",
+"ueng"
+]
+]
+}
+]
+},
+{
+"kind": "phonetics",
+"page": 39,
+"titleZh": "“一”的变调",
+"titleVi": "Sự biến đổi thanh điệu của 一 (yī)",
+"bodyVi": "Khi đứng trước âm tiết mang thanh 1, 2 và 3, 一 chuyển thành thanh 4. Khi đứng trước âm tiết mang thanh 4, 一 chuyển thành thanh 2. Khi được dùng riêng, chỉ con số thì 一 không thay đổi thanh điệu.",
+"tables": [
+{
+"head": [
+"Trước thanh 1, 2, 3 (đọc thanh 4)",
+"Nghĩa"
+],
+"rows": [
+[
+"yì zhāng",
+"một tờ"
+],
+[
+"yì tiáo",
+"một sợi"
+],
+[
+"yì zhǒng",
+"một loại"
+]
+]
+},
+{
+"head": [
+"Trước thanh 4 (đọc thanh 2)",
+"Nghĩa"
+],
+"rows": [
+[
+"yídìng",
+"chắc chắn"
+],
+[
+"yí kuài",
+"một miếng"
+]
+]
+},
+{
+"head": [
+"Dùng riêng / chỉ số (giữ thanh 1)",
+"Nghĩa"
+],
+"rows": [
+[
+"dì yī",
+"thứ nhất"
+],
+[
+"yī èr sān",
+"một, hai, ba"
+],
+[
+"xīngqī yī",
+"thứ hai"
+],
+[
+"shíyī",
+"mười một"
+],
+[
+"bǎifēnzhī yī",
+"một phần trăm"
+]
+]
+}
+]
+},
+{
+"kind": "phonetics",
+"page": 39,
+"titleZh": "拼音规则（3）：y、w的用法",
+"titleVi": "Các quy tắc ghép âm (3): cách dùng y và w",
+"bodyVi": "Nếu âm bắt đầu bằng i, u hoặc ü (không có thanh mẫu) thì khi viết phiên âm, ta phải sử dụng y hoặc w.",
+"tables": [
+{
+"head": [
+"",
+"Vận mẫu",
+"Cách viết"
+],
+"rows": [
+[
+"Bắt đầu bằng i",
+"i, in, ing",
+"yi, yin, ying"
+],
+[
+"Bắt đầu bằng i",
+"ia, ie, iao, ian, iang, iong",
+"ya, ye, yao, yan, yang, yong"
+],
+[
+"Bắt đầu bằng i",
+"iu",
+"you"
+],
+[
+"Bắt đầu bằng u",
+"u",
+"wu"
+],
+[
+"Bắt đầu bằng u",
+"ua, uo, uai, uan, uang, ueng",
+"wa, wo, wai, wan, wang, weng"
+],
+[
+"Bắt đầu bằng u",
+"ui, un",
+"wei, wen"
+],
+[
+"Bắt đầu bằng ü",
+"ü, üe, üan, ün",
+"yu, yue, yuan, yun"
+]
+]
+},
+{
+"head": [
+"Nghe và đọc theo (y, w)",
+"",
+"",
+""
+],
+"rows": [
+[
+"yóu yǒng",
+"yǒuyì",
+"yīnyuè",
+"yuányīn"
+],
+[
+"qīngwā",
+"yǐngxīng",
+"yīngxióng",
+"wēixiǎn"
+],
+[
+"guó wài",
+"yīntiān",
+"yǔyán",
+"wǎngwǎng"
+],
+[
+"wǎnyàn",
+"yéye",
+"yíngyǎng",
+"wǒmen"
+]
+]
+}
+]
+},
+{
+"kind": "hanzi",
+"page": 40,
+"titleZh": "汉字的笔画（4）：㇄、㇈",
+"titleVi": "Các nét của chữ Hán (4)",
+"tables": [
+{
+"head": [
+"Nét",
+"Tên nét",
+"Chữ ví dụ"
+],
+"rows": [
+[
+"㇄",
+"竖弯钩 shùwāngōu — sổ cong móc",
+"七 qī (bảy), 儿 ér (con trai)"
+],
+[
+"㇈",
+"横折弯钩 héngzhéwāngōu — ngang gập cong móc",
+"九 jiǔ (chín), 几 jǐ (mấy)"
+]
+]
+}
+]
+},
+{
+"kind": "hanzi",
+"page": 40,
+"titleZh": "认识独体字",
+"titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+"items": [
+[
+"七",
+"qī",
+"số 7"
+],
+[
+"儿",
+"ér",
+"儿 có nghĩa gốc là trẻ con, hiện nay thường được dùng để chỉ con trai."
+],
+[
+"几",
+"jǐ",
+"几 có nghĩa gốc là cái bàn nhỏ và thấp."
+],
+[
+"九",
+"jiǔ",
+"số 9"
+]
+]
+},
+{
+"kind": "hanzi",
+"page": 41,
+"titleZh": "汉字的笔顺（2）：从上到下，从左到右",
+"titleVi": "Thứ tự nét viết trong chữ Hán (2): từ trên xuống dưới, từ trái sang phải",
+"tables": [
+{
+"head": [
+"Thứ tự nét viết",
+"Chữ ví dụ"
+],
+"rows": [
+[
+"从上到下 — từ trên xuống dưới",
+"二 èr (hai), 三 sān (ba)"
+],
+[
+"从左到右 — từ trái sang phải",
+"几 jǐ (mấy), 八 bā (tám)"
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 41,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp: hỏi và trả lời dựa theo các hình",
+"items": [
+[
+"A：他/她是谁？",
+"Tā/Tā shì shéi?",
+""
+],
+[
+"B：他/她是……",
+"Tā/Tā shì……",
+""
+],
+[
+"A：他/她是哪国人？",
+"Tā/Tā shì nǎ guó rén?",
+""
+],
+[
+"B：他/她是……",
+"Tā/Tā shì……",
+""
+]
+]
+},
+{
+"kind": "application",
+"page": 41,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyVi": "Lập nhóm từ 3 đến 4 người. Mỗi người chuẩn bị một tấm ảnh của mình chụp chung với bạn bè/các bạn cùng lớp và giới thiệu với các thành viên trong nhóm về những người bạn có trong hình.",
+"items": [
+[
+"他/她是我同学/朋友，他/她叫……，他/她是……",
+"Tā/Tā shì wǒ tóngxué/péngyou, tā/tā jiào……, tā/tā shì……",
+""
+]
+]
+}
+]
+}

@@ -1,0 +1,8 @@
+{"lesson": 8, "sections": [
+ {"kind": "warmup", "page": 71, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [282, 400, 975, 885],
+  "items": [["黑", "hēi", null], ["天气", "tiānqì", null], ["运动", "yùndòng", null], ["服务员", "fúwùyuán", null], ["等", "děng", null], ["白", "bái", null]], "tables": []},
+ {"kind": "warmup", "page": 71, "titleZh": "试着说说下列词语的反义词", "titleVi": "Cho biết từ trái nghĩa của các từ sau",
+  "items": [["大——（　）", "dà", null], ["多——（　）", "duō", null], ["快——（　）", "kuài", null], ["冷——（　）", "lěng", null], ["上——（　）", "shàng", null], ["黑——（　）", "hēi", null]], "tables": []},
+ {"kind": "exercise", "page": 76, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [220, 295, 965, 705],
+  "items": [["妈妈，我们一起___，好吗？", "Māma, wǒmen yìqǐ ___, hǎo ma?", null], ["再见，我明天再___。", "Zàijiàn, wǒ míngtiān zài ___.", null], ["老师让我再___。", "Lǎoshī ràng wǒ zài ___.", null], ["老师叫同学们___。", "Lǎoshī jiào tóngxuémen ___.", null]], "tables": []}
+]}

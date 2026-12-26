@@ -1,0 +1,41 @@
+{"lesson":1,"titleZh":"九月去北京旅游最好。","titlePinyin":"Jiǔ yuè qù Běijīng lǚyóu zuì hǎo.","titleVi":"Nếu đi Bắc Kinh để du lịch thì tốt nhất là đi vào tháng chín.","page":15,
+"texts":[
+{"n":1,"sceneZh":"在学校","sceneVi":"Ở trường","lines":[
+{"s":"A","zh":"我要去北京旅游，你觉得什么时候去最好？","py":"Wǒ yào qù Běijīng lǚyóu, nǐ juéde shénme shíhou qù zuì hǎo?","vi":"Mình sẽ đi Bắc Kinh để du lịch, theo bạn thì đi vào lúc nào là tốt nhất?"},
+{"s":"B","zh":"九月去北京旅游最好。","py":"Jiǔ yuè qù Běijīng lǚyóu zuì hǎo.","vi":"Nếu đi Bắc Kinh để du lịch thì tốt nhất là đi vào tháng chín."},
+{"s":"A","zh":"为什么？","py":"Wèi shénme?","vi":"Tại sao vậy?"},
+{"s":"B","zh":"九月的北京天气不冷也不热。","py":"Jiǔ yuè de Běijīng tiānqì bù lěng yě bú rè.","vi":"Vì vào tháng chín, thời tiết ở Bắc Kinh không lạnh cũng không nóng."}],
+"words":[["旅游","lǚyóu","đgt.","du lịch"],["觉得","juéde","đgt.","cho rằng, nghĩ rằng"],["最","zuì","phó.","nhất"],["为什么","wèi shénme","","tại sao"],["也","yě","phó.","cũng"]]},
+{"n":2,"sceneZh":"看照片","sceneVi":"Xem ảnh","lines":[
+{"s":"A","zh":"你喜欢什么运动？","py":"Nǐ xǐhuan shénme yùndòng?","vi":"Bạn thích môn thể thao nào?"},
+{"s":"B","zh":"我最喜欢踢足球。","py":"Wǒ zuì xǐhuan tī zúqiú.","vi":"Mình thích đá bóng nhất."},
+{"s":"A","zh":"下午我们一起去踢足球吧。","py":"Xiàwǔ wǒmen yìqǐ qù tī zúqiú ba.","vi":"Vậy buổi chiều chúng ta cùng đi đá bóng nhé."},
+{"s":"B","zh":"好啊！","py":"Hǎo a!","vi":"Được đấy!"}],
+"words":[["运动","yùndòng","dt./đgt.","môn thể thao; tập thể dục/thể thao"],["踢足球","tī zúqiú","","đá bóng"],["一起","yìqǐ","phó.","cùng"]]},
+{"n":3,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"我们要不要买几个新的椅子？","py":"Wǒmen yào bu yào mǎi jǐ ge xīn de yǐzi?","vi":"Chúng ta có cần mua mấy chiếc ghế dựa mới không?"},
+{"s":"B","zh":"好啊。什么时候去买？","py":"Hǎo a. Shénme shíhou qù mǎi?","vi":"Được thôi. Khi nào đi mua?"},
+{"s":"A","zh":"明天下午怎么样？你明天几点能回来？","py":"Míngtiān xiàwǔ zěnmeyàng? Nǐ míngtiān jǐ diǎn néng huílai?","vi":"Chiều mai được không? Ngày mai anh có thể về lúc mấy giờ?"},
+{"s":"B","zh":"三点多。","py":"Sān diǎn duō.","vi":"Hơn 3 giờ."}],
+"words":[["要","yào","trđgt.","muốn, cần"],["新","xīn","tt.","mới"]]},
+{"n":4,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"桌子下面有个猫。","py":"Zhuōzi xiàmiàn yǒu ge māo.","vi":"Ở dưới bàn có con mèo kìa."},
+{"s":"B","zh":"那是我的猫，它叫花花。","py":"Nà shì wǒ de māo, tā jiào Huāhua.","vi":"Đó là con mèo của mình, nó tên là Hoa Hoa."},
+{"s":"A","zh":"它很漂亮。","py":"Tā hěn piàoliang.","vi":"Con mèo này đẹp quá."},
+{"s":"B","zh":"是啊，我觉得它的眼睛最漂亮。","py":"Shì a, wǒ juéde tā de yǎnjing zuì piàoliang.","vi":"Đúng vậy, mình nghĩ đôi mắt của nó đẹp nhất."},
+{"s":"A","zh":"它多大了？","py":"Tā duō dà le?","vi":"Nó được bao nhiêu tuổi rồi?"},
+{"s":"B","zh":"六个多月。","py":"Liù ge duō yuè.","vi":"Hơn 6 tháng tuổi."}],
+"words":[["它","tā","đt.","nó"],["眼睛","yǎnjing","dt.","mắt"]],"proper":[["花花","Huāhua","Hoa Hoa (tên con mèo)"]]}],
+"notes":[
+{"titleZh":"助动词：要","titleVi":"Trợ động từ 要","vi":"要 được dùng trước động từ để cho biết người nào đó có nguyện vọng thực hiện việc gì. Ở dạng phủ định, người ta thường dùng 不想.",
+ "table":{"head":["Chủ ngữ","Trợ động từ 要","Vị ngữ"],"rows":[["王方","要","学习英语。"],["我","要","吃米饭。"],["我们","要不要","买几个新的椅子？"]]},
+ "examples":[{"zh":"小王要去，我不想去。"},{"zh":"A：你要吃米饭吗？"},{"zh":"B：我不想吃米饭。"},{"zh":"A：我要去商店买椅子，你去吗？"},{"zh":"B：我不去，我不想买椅子。"}]},
+{"titleZh":"程度副词：最","titleVi":"Phó từ chỉ mức độ 最","vi":"最 có nghĩa là giữ vị trí hàng đầu trong các sự vật cùng loại, giữ vị trí thứ nhất xét về khía cạnh nào đó.",
+ "examples":[{"zh":"大卫的汉语最好。"},{"zh":"我最喜欢吃米饭。"},{"zh":"它的眼睛最漂亮。"}]},
+{"titleZh":"概数的表达：几、多","titleVi":"Cách diễn tả số ước lượng: 几 và 多","vi":"几 được dùng để chỉ con số không xác định nhỏ hơn 10, phía sau phải có lượng từ. 几 được dùng sau 十 để chỉ con số lớn hơn 10 và nhỏ hơn 20, ví dụ 十几个人 (mười mấy người). Ngoài ra, nó cũng được dùng trước 十 để chỉ con số lớn hơn 20 và nhỏ hơn 100, ví dụ 几十个人 (mấy chục người).\n多 được dùng khi nói về số lượng. Nếu đề cập đến con số nhỏ hơn 10, ta dùng 多 sau lượng từ. Khi nói về con số hàng chục lớn hơn 10, ta dùng 多 trước lượng từ. Trong trường hợp này, 多 và 几 có thể được dùng thay thế cho nhau.",
+ "table":{"head":["几","Lượng từ","Danh từ"],"rows":[["几","个","人"],["几","本","书"],["几","个","新的椅子"]]},
+ "table2":{"head":["Từ chỉ số đếm","Lượng từ","多","Danh từ"],"rows":[["三","个","多","星期"],["五","年","多",""],["六","个","多","月"]]},
+ "table3":{"head":["Từ chỉ số đếm","多","Lượng từ","Danh từ"],"rows":[["十","多","个","月"],["二十","多","块","钱"],["八十","多","个","人"]]},
+ "examples":[{"zh":"车上有几个人。"},{"zh":"我想买几本书。"},{"zh":"我们要不要买几个新的椅子？"}]}],
+"questionsKind":"comprehension",
+"questions":[["什么时候去北京旅游最好？为什么？","Shénme shíhou qù Běijīng lǚyóu zuì hǎo? Wèi shénme?"],["他们下午要做什么？","Tāmen xiàwǔ yào zuò shénme?"],["他们想什么时候去买椅子？","Tāmen xiǎng shénme shíhou qù mǎi yǐzi?"],["花花在哪儿？","Huāhua zài nǎr?"],["花花多大了？","Huāhua duō dà le?"]]}

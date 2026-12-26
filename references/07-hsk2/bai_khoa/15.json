@@ -1,0 +1,35 @@
+{"lesson":15,"titleZh":"新年就要到了。","titlePinyin":"Xīnnián jiù yào dào le.","titleVi":"Năm mới sắp đến rồi.","page":127,
+"texts":[
+{"n":1,"sceneZh":"在朋友家","sceneVi":"Ở nhà bạn","lines":[
+{"s":"A","zh":"今天是12月20日，新年就要到了。","py":"Jīntiān shì shí'èr yuè èrshí rì, xīnnián jiù yào dào le.","vi":"Hôm nay là ngày 20 tháng 12, năm mới sắp đến rồi."},
+{"s":"B","zh":"新年你准备做什么？","py":"Xīnnián nǐ zhǔnbèi zuò shénme?","vi":"Bạn định làm gì vào năm mới vậy?"},
+{"s":"A","zh":"我想去北京旅游，北京很不错，我去过一次。","py":"Wǒ xiǎng qù Běijīng lǚyóu, Běijīng hěn búcuò, wǒ qùguo yí cì.","vi":"Mình muốn đi du lịch ở Bắc Kinh. Bắc Kinh rất tuyệt, mình từng đến đó một lần."},
+{"s":"B","zh":"你买票了吗？","py":"Nǐ mǎi piào le ma?","vi":"Bạn đã mua vé chưa?"},
+{"s":"A","zh":"还没有呢，明天就去火车站买票。","py":"Hái méiyǒu ne, míngtiān jiù qù huǒchēzhàn mǎi piào.","vi":"Chưa, ngày mai mình sẽ đến ga tàu hỏa để mua."}],
+"words":[["日","rì","dt.","ngày"],["新年","xīnnián","dt.","năm mới, Tết"],["票","piào","dt.","vé"],["火车站","huǒchēzhàn","dt.","ga tàu hỏa"]]},
+{"n":2,"sceneZh":"在公司","sceneVi":"Trong công ty","lines":[
+{"s":"A","zh":"时间过得真快，新的一年快要到了！","py":"Shíjiān guò de zhēn kuài, xīn de yì nián kuàiyào dào le!","vi":"Thời gian trôi qua nhanh thật, năm mới sắp đến rồi!"},
+{"s":"B","zh":"是啊，谢谢大家这一年对我的帮助！","py":"Shì a, xièxie dàjiā zhè yì nián duì wǒ de bāngzhù!","vi":"Đúng vậy, cám ơn mọi người vì đã giúp đỡ tôi trong suốt năm nay!"},
+{"s":"C","zh":"希望我们的公司明年更好！","py":"Xīwàng wǒmen de gōngsī míngnián gèng hǎo!","vi":"Hy vọng sang năm công ty của chúng ta sẽ phát triển hơn nữa!"}],
+"words":[["大家","dàjiā","dt.","mọi người"],["*更","gèng","phó.","càng, hơn nữa"]]},
+{"n":3,"sceneZh":"在车站","sceneVi":"Ở bến xe","lines":[
+{"s":"A","zh":"你妹妹怎么还没来？都八点四十了！","py":"Nǐ mèimei zěnme hái méi lái? Dōu bā diǎn sìshí le!","vi":"Em gái của em sao vẫn chưa đến vậy? Đã 8 giờ 40 phút rồi!"},
+{"s":"B","zh":"我们再等她几分钟吧。","py":"Wǒmen zài děng tā jǐ fēnzhōng ba.","vi":"Chúng ta đợi em ấy vài phút nữa đi."},
+{"s":"A","zh":"都等她半个小时了！","py":"Dōu děng tā bàn ge xiǎoshí le!","vi":"Đã đợi nửa giờ đồng hồ rồi!"},
+{"s":"B","zh":"她来了，我听见她说话了。","py":"Tā lái le, wǒ tīngjiàn tā shuō huà le.","vi":"Em ấy đến rồi, em nghe thấy tiếng nó rồi."}],
+"words":[["妹妹","mèimei","dt.","em gái"]]},
+{"n":4,"sceneZh":"在咖啡馆门口","sceneVi":"Ở trước quán cà phê","lines":[
+{"s":"A","zh":"天阴了，我要回去了。","py":"Tiān yīn le, wǒ yào huíqu le.","vi":"Trời u ám rồi, anh phải về đây."},
+{"s":"B","zh":"好的。快要下雨了，你路上慢点儿。","py":"Hǎo de. Kuàiyào xià yǔ le, nǐ lùshang màn diǎnr.","vi":"Vâng. Trời sắp mưa rồi đó. Trên đường, anh đi chậm thôi nhé."},
+{"s":"A","zh":"没关系，我坐公共汽车。","py":"Méi guānxi, wǒ zuò gōnggòng qìchē.","vi":"Không sao đâu, anh sẽ đi xe buýt."},
+{"s":"B","zh":"好的。再见。","py":"Hǎo de. Zàijiàn.","vi":"Vậy thì tốt. Tạm biệt."}],
+"words":[["阴","yīn","tt.","u ám, nhiều mây"]]}],
+"notes":[
+{"titleZh":"动作的状态“要……了”","titleVi":"Cấu trúc diễn tả trạng thái của hành động: 要……了","vi":"Cấu trúc 快要/快/就要/要……了 được dùng để chỉ sự việc sắp xảy ra.\nNếu câu có trạng ngữ chỉ thời gian thì ta chỉ dùng 就要……了.",
+ "tables":[
+ {"head":["Chủ ngữ","快要/快/就要/要","Động từ (+ Tân ngữ)","了"],"rows":[["火车","快要","来","了。"],["","要","下雨","了。"],["新的一年","快要","到","了。"]]},
+ {"head":["Trạng ngữ chỉ thời gian","Chủ ngữ","就要","Động từ (+ Tân ngữ)","了"],"rows":[["下个月","我们","就要","回国","了。"],["明天","姐姐","就要","走","了。"],["下个星期","我们","就要","考试","了。"]]}]},
+{"titleZh":"“都……了”","titleVi":"Cấu trúc 都……了","vi":"都……了 có nghĩa là đã, thường được dùng để nhấn mạnh hoặc diễn tả thái độ không hài lòng.",
+ "examples":[{"zh":"都8点了，快点儿起床吧。"},{"zh":"你都十岁了，可以自己洗衣服了。"},{"zh":"都等她半个小时了。"}]}],
+"questionsKind":"comprehension",
+"questions":[["新年的时候他准备做什么？","Xīnnián de shíhou tā zhǔnbèi zuò shénme?"],["明天他有什么事要做？","Míngtiān tā yǒu shénme shì yào zuò?"],["他们两个人在等谁呢？","Tāmen liǎng ge rén zài děng shéi ne?"],["他们等的人来了没有？","Tāmen děng de rén láile méiyǒu?"],["外面的天气怎么样？","Wàimiàn de tiānqì zěnmeyàng?"]]}

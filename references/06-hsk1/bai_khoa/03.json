@@ -1,0 +1,18 @@
+{"lesson":3,"titleZh":"你叫什么名字？","titlePinyin":"Nǐ jiào shénme míngzi?","titleVi":"Cô tên gì?","page":26,
+"texts":[
+ {"n":1,"sceneZh":"在学校","sceneVi":"Ở trường","lines":[{"s":"A","zh":"你叫什么名字？","py":"Nǐ jiào shénme míngzi?","vi":"Cô tên gì?"},{"s":"B","zh":"我叫李月。","py":"Wǒ jiào Lǐ Yuè.","vi":"Tôi tên là Lý Nguyệt."}],
+  "words":[["叫","jiào","đgt.","tên (là)"],["什么","shénme","đt.","gì, cái gì"],["名字","míngzi","dt.","tên"],["我","wǒ","đt.","tôi, ta, mình..."]],"proper":[["李月","Lǐ Yuè","Lý Nguyệt (tên người)"]]},
+ {"n":2,"sceneZh":"在教室","sceneVi":"Trong lớp học","lines":[{"s":"A","zh":"你是老师吗？","py":"Nǐ shì lǎoshī ma?","vi":"Cô là cô giáo phải không?"},{"s":"B","zh":"我不是老师，我是学生。","py":"Wǒ bú shì lǎoshī, wǒ shì xuésheng.","vi":"Không phải, tôi là học sinh."}],
+  "words":[["是","shì","đgt.","là"],["老师","lǎoshī","dt.","thầy/cô giáo"],["吗","ma","trợ.","được dùng ở cuối câu hỏi"],["学生","xuésheng","dt.","học sinh"]]},
+ {"n":3,"sceneZh":"在学校","sceneVi":"Ở trường","lines":[{"s":"A","zh":"你是中国人吗？","py":"Nǐ shì Zhōngguó rén ma?","vi":"Bạn là người Trung Quốc phải không?"},{"s":"B","zh":"我不是中国人，我是美国人。","py":"Wǒ bú shì Zhōngguó rén, wǒ shì Měiguó rén.","vi":"Không phải, mình là người Mỹ."}],
+  "words":[["人","rén","dt.","người"]],"proper":[["中国","Zhōngguó","Trung Quốc"],["美国","Měiguó","nước Mỹ"]]}
+],
+"notes":[
+ {"titleZh":"疑问代词“什么”","titleVi":"Đại từ nghi vấn 什么","vi":"Đại từ nghi vấn 什么 được dùng trong câu nghi vấn, có thể đứng một mình làm tân ngữ hoặc kết hợp với thành phần theo sau làm tân ngữ (thành phần theo sau phải có tính chất như danh từ).",
+  "examples":[{"zh":"你叫什么名字？"},{"zh":"这是什么？","gloss":[["这","zhè","đây"]]},{"zh":"这是什么书？","gloss":[["这","zhè","đây"],["书","shū","sách"]]}]},
+ {"titleZh":"“是”字句","titleVi":"Câu có từ 是","vi":"Câu có từ 是 là câu phán đoán, được dùng để chỉ người hay sự vật ngang bằng với/thuộc về cái gì. Để có dạng phủ định, ta thêm phó từ phủ định 不 vào trước 是.",
+  "table":{"head":["Chủ ngữ","(不)是","Danh từ/Cụm danh từ"],"rows":[["李月","是","老师。"],["我","是","美国人。"],["我","不是","老师。"]]}},
+ {"titleZh":"用“吗”的疑问句","titleVi":"Câu hỏi có từ 吗","vi":"吗 là trợ từ nghi vấn, được thêm vào cuối câu trần thuật để tạo câu hỏi.",
+  "table":{"head":["Chủ ngữ","Động từ","Danh từ/Cụm danh từ","吗？"],"rows":[["你","是","美国人","吗？"],["你","是","中国人","吗？"],["你","是","老师","吗？"]]}}
+],
+"questions":[["你叫什么名字？","Nǐ jiào shénme míngzi?"],["你是中国人吗？","Nǐ shì Zhōngguó rén ma?"],["你是美国人吗？","Nǐ shì Měiguó rén ma?"],["你是老师吗？","Nǐ shì lǎoshī ma?"],["你是学生吗？","Nǐ shì xuésheng ma?"]]}

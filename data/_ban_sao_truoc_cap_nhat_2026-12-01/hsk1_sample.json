@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "Bloomingo beginner vocabulary sample",
+    "level": "beginner-sample",
+    "note": "Small demo set, not a complete or officially certified HSK list."
+  },
+  "items": [
+    {
+      "id": "v001",
+      "simplified": "你好",
+      "traditional": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaningVi": "xin chào",
+      "partOfSpeech": "greeting",
+      "exampleZh": "你好！",
+      "examplePinyin": "Nǐ hǎo!",
+      "exampleVi": "Xin chào!",
+      "level": "starter",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "v002",
+      "simplified": "谢谢",
+      "traditional": "謝謝",
+      "pinyin": "xièxie",
+      "meaningVi": "cảm ơn",
+      "partOfSpeech": "verb/expression",
+      "exampleZh": "谢谢你。",
+      "examplePinyin": "Xièxie nǐ.",
+      "exampleVi": "Cảm ơn bạn.",
+      "level": "starter",
+      "tags": [
+        "politeness"
+      ]
+    },
+    {
+      "id": "v003",
+      "simplified": "再见",
+      "traditional": "再見",
+      "pinyin": "zàijiàn",
+      "meaningVi": "tạm biệt",
+      "partOfSpeech": "greeting",
+      "exampleZh": "明天见，再见！",
+      "examplePinyin": "Míngtiān jiàn, zàijiàn!",
+      "exampleVi": "Hẹn gặp ngày mai, tạm biệt!",
+      "level": "starter",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "v004",
+      "simplified": "我",
+      "traditional": "我",
+      "pinyin": "wǒ",
+      "meaningVi": "tôi, mình",
+      "partOfSpeech": "pronoun",
+      "exampleZh": "我是学生。",
+      "examplePinyin": "Wǒ shì xuésheng.",
+      "exampleVi": "Tôi là học sinh/sinh viên.",
+      "level": "starter",
+      "tags": [
+        "pronoun"
+      ]
+    },
+    {
+      "id": "v005",
+      "simplified": "你",
+      "traditional": "你",
+      "pinyin": "nǐ",
+      "meaningVi": "bạn",
+      "partOfSpeech": "pronoun",
+      "exampleZh": "你好吗？",
+      "examplePinyin": "Nǐ hǎo ma?",
+      "exampleVi": "Bạn khỏe không?",
+      "level": "starter",
+      "tags": [
+        "pronoun"
+      ]
+    },
+    {
+      "id": "v006",
+      "simplified": "是",
+      "traditional": "是",
+      "pinyin": "shì",
+      "meaningVi": "là",
+      "partOfSpeech": "verb",
+      "exampleZh": "我是越南人。",
+      "examplePinyin": "Wǒ shì Yuènán rén.",
+      "exampleVi": "Tôi là người Việt Nam.",
+      "level": "starter",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "v007",
+      "simplified": "水",
+      "traditional": "水",
+      "pinyin": "shuǐ",
+      "meaningVi": "nước",
+      "partOfSpeech": "noun",
+      "exampleZh": "我喝水。",
+      "examplePinyin": "Wǒ hē shuǐ.",
+      "exampleVi": "Tôi uống nước.",
+      "level": "starter",
+      "tags": [
+        "food-drink"
+      ]
+    },
+    {
+      "id": "v008",
+      "simplified": "人",
+      "traditional": "人",
+      "pinyin": "rén",
+      "meaningVi": "người",
+      "partOfSpeech": "noun",
+      "exampleZh": "那个人是老师。",
+      "examplePinyin": "Nà ge rén shì lǎoshī.",
+      "exampleVi": "Người kia là giáo viên.",
+      "level": "starter",
+      "tags": [
+        "people"
+      ]
+    }
+  ]
+}

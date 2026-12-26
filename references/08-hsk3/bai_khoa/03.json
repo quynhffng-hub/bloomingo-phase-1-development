@@ -1,0 +1,42 @@
+{"lesson":3,"titleZh":"桌子上放着很多饮料。","titlePinyin":"Zhuōzi shang fàngzhe hěn duō yǐnliào.","titleVi":"Trên bàn có rất nhiều thức uống.","page":36,
+"texts":[
+{"n":1,"sceneZh":"在小丽家","sceneVi":"Ở nhà của chị Lệ","page":37,"lines":[
+{"s":"小刚","zh":"明天是晴天还是阴天？","py":"Míngtiān shì qíngtiān háishi yīntiān?"},
+{"s":"小丽","zh":"阴天，电视上说多云。怎么了？有事？","py":"Yīntiān, diànshì shang shuō duōyún. Zěnme le? Yǒu shì?"},
+{"s":"小刚","zh":"没事，我们明天要去爬山。","py":"Méi shì, wǒmen míngtiān yào qù pá shān."},
+{"s":"小丽","zh":"爬山的时候要小心点儿。","py":"Pá shān de shíhou yào xiǎoxīn diǎnr."},
+{"s":"小刚","zh":"好，你也去吗？","py":"Hǎo, nǐ yě qù ma?"},
+{"s":"小丽","zh":"我不去，我有事。","py":"Wǒ bú qù, wǒ yǒu shì."}],
+"words":[["还是","háishi","liên.","hay"],["爬山","pá shān","đgt.","leo núi"],["小心","xiǎoxīn","tt.","cẩn thận"]]},
+{"n":2,"sceneZh":"在商场","sceneVi":"Ở cửa hàng bách hóa","page":37,"lines":[
+{"s":"周太太","zh":"你觉得这条裤子怎么样？","py":"Nǐ juéde zhè tiáo kùzi zěnmeyàng?"},
+{"s":"周明","zh":"我记得你已经有两条这样的裤子了。","py":"Wǒ jìde nǐ yǐjīng yǒu liǎng tiáo zhèyàng de kùzi le."},
+{"s":"周太太","zh":"那我们再看看别的。","py":"Nà wǒmen zài kànkan biéde."},
+{"s":"周明","zh":"这件衬衫怎么样？","py":"Zhè jiàn chènshān zěnmeyàng?"},
+{"s":"周太太","zh":"还不错，多少钱？","py":"Hái búcuò, duōshao qián?"},
+{"s":"周明","zh":"这上面写着320元。","py":"Zhè shàngmian xiězhe sān bǎi èrshí yuán."},
+{"s":"周太太","zh":"买一件。","py":"Mǎi yí jiàn."}],
+"words":[["条","tiáo","lượng.","(được dùng cho quần, váy...) cái"],["裤子","kùzi","dt.","quần"],["记得","jìde","đgt.","nhớ, còn nhớ"],["衬衫","chènshān","dt.","áo sơmi"],["元","yuán","lượng.","(đơn vị tiền tệ) đồng"]]},
+{"n":3,"sceneZh":"在水果店","sceneVi":"Ở cửa hàng trái cây","page":37,"lines":[
+{"s":"周太太","zh":"这些水果真新鲜，我们买西瓜还是苹果？","py":"Zhèxiē shuǐguǒ zhēn xīnxiān, wǒmen mǎi xīguā háishi píngguǒ?"},
+{"s":"周明","zh":"西瓜吧。你看，这上面写着“西瓜不甜不要钱”。","py":"Xīguā ba. Nǐ kàn, zhè shàngmian xiězhe “xīguā bù tián bú yào qián”."},
+{"s":"周太太","zh":"那我们买一个大点儿的吧。","py":"Nà wǒmen mǎi yí ge dà diǎnr de ba."},
+{"s":"周明","zh":"再买几个苹果。","py":"Zài mǎi jǐ ge píngguǒ."},
+{"s":"周太太","zh":"好啊，今天晚上只吃水果不吃饭！","py":"Hǎo a, jīntiān wǎnshang zhǐ chī shuǐguǒ bù chī fàn!"}],
+"words":[["新鲜","xīnxiān","tt.","tươi"],["甜","tián","tt.","ngọt"],["只","zhǐ","phó.","chỉ"]]},
+{"n":4,"sceneZh":"在休息室","sceneVi":"Trong phòng giải lao","page":38,"lines":[
+{"s":"小丽","zh":"桌子上放着很多饮料，你喝什么？","py":"Zhuōzi shang fàngzhe hěn duō yǐnliào, nǐ hē shénme?"},
+{"s":"小刚","zh":"茶或者咖啡都可以。你呢？你喝什么？","py":"Chá huòzhě kāfēi dōu kěyǐ. Nǐ ne? Nǐ hē shénme?"},
+{"s":"小丽","zh":"我喝茶，茶是我的最爱。天冷了或者工作累了的时候，喝杯热茶会很舒服。","py":"Wǒ hē chá, chá shì wǒ de zuì ài. Tiān lěngle huòzhě gōngzuò lèile de shíhou, hē bēi rè chá huì hěn shūfu."},
+{"s":"小刚","zh":"你喜欢喝什么茶？","py":"Nǐ xǐhuan hē shénme chá?"},
+{"s":"小丽","zh":"花茶、绿茶、红茶，我都喜欢。","py":"Huāchá, lǜchá, hóngchá, wǒ dōu xǐhuan."}],
+"words":[["放","fàng","đgt.","đặt, để"],["饮料","yǐnliào","dt.","đồ uống, thức uống"],["或者","huòzhě","liên.","hoặc"],["舒服","shūfu","tt.","dễ chịu"],["花","huā","dt.","hoa"],["绿","lǜ","tt.","có màu xanh lá cây"]]}],
+"notes":[
+{"titleZh":"“还是”和“或者”","titleVi":"还是 và 或者","page":39,"vi":"还是 và 或者 được dùng để diễn tả sự lựa chọn. Thông thường 还是 được dùng trong câu hỏi còn 或者 được dùng trong câu trần thuật. Đối với những câu có mệnh đề mang hình thức nghi vấn, ta chỉ được dùng 还是 trong mệnh đề đó.","examples":[{"zh":"你要喝咖啡还是喝茶？"},{"zh":"明天是晴天还是阴天？"},{"zh":"今天晚上吃米饭或者面条都可以。"},{"zh":"天冷了或者工作累了的时候，喝杯热茶很舒服。"},{"zh":"周太太40岁还是50岁，我们不知道。"},{"zh":"小丽还没想好周末去爬山还是去看电影。"},{"zh":"他的生日是10月还是11月，我不记得了。"},{"zh":"我不知道这个人是男的还是女的。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["你喜欢看书____玩儿电子游戏？","我们出去吧，买东西____看电影。","我还没想好穿红色的裤子____咖啡色的裤子。"]}},
+{"titleZh":"存在的表达：处所词+动词着+数词+量词+名词","titleVi":"Cách diễn tả sự tồn tại: Từ/cụm từ chỉ vị trí + động từ + 着 + từ chỉ số đếm + lượng từ + danh từ","page":39,"vi":"Cấu trúc “từ/cụm từ chỉ vị trí + động từ + 着 + cụm danh từ” diễn tả ý ở nơi nào đó có vật gì. Các động từ thường được dùng trong cấu trúc này là 放, 写, 坐, 住... Thông thường người ta dùng cụm danh từ chỉ sự vật không xác định như 一本书 (một quyển sách), 几个人 (vài người) chứ không dùng cụm danh từ chỉ sự vật xác định như 这本书 (quyển sách này), 周经理 (giám đốc Châu). Dạng phủ định của cấu trúc này là “từ/cụm từ chỉ vị trí + 没 + động từ + 着 + cụm danh từ”, trước cụm danh từ không có lượng từ.","tables":[
+{"head":["Từ/cụm từ chỉ vị trí","Động từ + 着","Cụm danh từ"],"rows":[["桌子上","放着","一杯咖啡。"],["我家楼上","住着","一个老师。"],["上面","写着","320元。"],["桌子上","放着","很多饮料。"]]},
+{"head":["Từ/cụm từ chỉ vị trí","没 + Động từ + 着","Cụm danh từ"],"rows":[["桌子上","没放着","咖啡。"],["我家楼上","没住着","老师。"],["上面","没写着","多少钱。"],["桌子上","没放着","饮料。"]]}],"examples":[],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["我家的桌子上放着____。","我的电脑旁边没放着____。","公共汽车上坐着____。"]}},
+{"titleZh":"“会”表示可能","titleVi":"Trợ động từ 会","page":40,"vi":"Trợ động từ 会 được dùng trong câu để chỉ khả năng, thường được sử dụng để diễn tả những sự việc chưa xảy ra.","examples":[{"zh":"你穿得那么少，会感冒的。"},{"zh":"别担心，我会照顾好自己。"},{"zh":"你不给他打电话吗，他会不高兴的。"},{"zh":"喝杯热茶会很舒服。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["快起床吧，你____。","你怎么又没吃早饭，____。","医生告诉我，不运动，____。"]}}]}

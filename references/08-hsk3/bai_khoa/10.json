@@ -1,0 +1,39 @@
+{"lesson":10,"titleZh":"数学比历史难多了。","titlePinyin":"Shùxué bǐ lìshǐ nán duō le.","titleVi":"Môn Toán khó hơn môn Lịch Sử nhiều.","page":97,
+"texts":[
+{"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","page":98,"lines":[
+{"s":"朋友","zh":"大山，你和马可谁个子高？","py":"Dàshān, nǐ hé Mǎkě shéi gèzi gāo?"},
+{"s":"大山","zh":"马可比我高，我比马可矮一点儿。","py":"Mǎkě bǐ wǒ gāo, wǒ bǐ Mǎkě ǎi yìdiǎnr."},
+{"s":"朋友","zh":"那你们谁大？","py":"Nà nǐmen shéi dà?"},
+{"s":"大山","zh":"我比马可大两岁。","py":"Wǒ bǐ Mǎkě dà liǎng suì."},
+{"s":"朋友","zh":"你们谁的汉语说得更好？","py":"Nǐmen shéi de Hànyǔ shuō de gèng hǎo?"},
+{"s":"大山","zh":"马可比我说得好一些，我的汉语没有他好。","py":"Mǎkě bǐ wǒ shuō de hǎo yìxiē, wǒ de Hànyǔ méiyǒu tā hǎo."}],
+"words":[["个子","gèzi","dt.","vóc dáng, thân hình"],["矮","ǎi","tt.","thấp"]]},
+{"n":2,"sceneZh":"在教室","sceneVi":"Trong lớp học","page":98,"lines":[
+{"s":"小明","zh":"我喜欢历史课、体育课，不喜欢数学课。","py":"Wǒ xǐhuan lìshǐ kè, tǐyù kè, bù xǐhuan shùxué kè."},
+{"s":"同学","zh":"为什么？数学也很有意思啊。","py":"Wèi shénme? Shùxué yě hěn yǒu yìsi a."},
+{"s":"小明","zh":"我觉得数学比历史难多了，我听不懂。","py":"Wǒ juéde shùxué bǐ lìshǐ nánduō le, wǒ tīng bu dǒng."},
+{"s":"同学","zh":"别担心，我可以帮你。","py":"Bié dān xīn, wǒ kěyǐ bāng nǐ."},
+{"s":"小明","zh":"好啊，我们每天学多长时间？","py":"Hǎo a, wǒmen měi tiān xué duō cháng shíjiān?"},
+{"s":"同学","zh":"一两个小时吧。","py":"Yì-liǎng ge xiǎoshí ba."}],
+"words":[["历史","lìshǐ","dt.","môn Lịch Sử"],["体育","tǐyù","dt.","môn Thể Dục"],["数学","shùxué","dt.","môn Toán"]]},
+{"n":3,"sceneZh":"在休息室","sceneVi":"Trong phòng giải lao","page":98,"lines":[
+{"s":"同事","zh":"你最近比以前来得早多了，搬家了？","py":"Nǐ zuìjìn bǐ yǐqián lái de zǎoduō le, bān jiā le?"},
+{"s":"小丽","zh":"是啊，你不知道？我上个月就搬家了，走路二十分钟就到。","py":"Shì a, nǐ bù zhīdào? Wǒ shàng ge yuè jiù bān jiā le, zǒu lù èrshí fēnzhōng jiù dào."},
+{"s":"同事","zh":"那很方便啊。","py":"Nà hěn fāngbiàn a."},
+{"s":"小丽","zh":"我还打算买辆自行车，骑车七八分钟就能到。","py":"Wǒ hái dǎsuàn mǎi liàng zìxíngchē, qí chē qī-bā fēnzhōng jiù néng dào."},
+{"s":"同事","zh":"你不是有一辆吗？","py":"Nǐ bú shì yǒu yí liàng ma?"},
+{"s":"小丽","zh":"那辆太旧了，要换一辆，很便宜，两三百块钱。","py":"Nà liàng tài jiù le, yào huàn yí liàng, hěn piányi, liǎng-sān bǎi kuài qián."}],
+"words":[["方便","fāngbiàn","tt.","thuận tiện"],["自行车","zìxíngchē","dt.","xe đạp"],["骑","qí","đgt.","cưỡi, đi"],["旧","jiù","tt.","cũ"],["换","huàn","đgt.","đổi, thay thế"]]},
+{"n":4,"sceneZh":"在看房子","sceneVi":"Đang xem nhà","page":99,"lines":[
+{"s":"大山","zh":"这两个地方的房子一样吗？","py":"Zhè liǎng ge dìfang de fángzi yíyàng ma?"},
+{"s":"中介","zh":"不一样。您看，学校外边的房子比学校里边的大一些。","py":"Bù yíyàng. Nín kàn, xuéxiào wàibian de fángzi bǐ xuéxiào lǐbian de dà yìxiē."},
+{"s":"大山","zh":"大小没关系，主要是环境，哪个更安静？","py":"Dàxiǎo méi guānxi, zhǔyào shì huánjìng, nǎge gèng ānjìng?"},
+{"s":"中介","zh":"学校里边的没有学校外边的那么安静。","py":"Xuéxiào lǐbian de méiyǒu xuéxiào wàibian de nàme ānjìng."},
+{"s":"大山","zh":"哪个方便一些呢？","py":"Nǎge fāngbiàn yìxiē ne?"},
+{"s":"中介","zh":"学校里边比学校外边方便，附近有三四个车站。","py":"Xuéxiào lǐbian bǐ xuéxiào wàibian fāngbiàn, fùjìn yǒu sān-sì ge chēzhàn."}],
+"words":[["地方","dìfang","dt.","chỗ, nơi"],["*中介","zhōngjiè","dt.","môi giới"],["主要","zhǔyào","tt.","chủ yếu"],["环境","huánjìng","dt.","môi trường"],["附近","fùjìn","dt.","vùng lân cận"]]}],
+"notes":[
+{"titleZh":"比较句2：A比B+形容词+一点儿/一些/得多/多了","titleVi":"Cấu trúc so sánh (2): A比B + tính từ + 一点儿/一些/得多/多了","page":100,"vi":"Những từ như 一点儿, 一些, 得多 hoặc 多了... có thể được dùng sau tính từ trong câu có từ 比 để chỉ mức độ chênh lệch giữa các sự vật. 一点儿 và 一些 chỉ mức độ chênh lệch không lớn, còn 得多 và 多了 chỉ mức độ chênh lệch rất lớn. Hình thức phủ định của cấu trúc này là “A没有B (+ 这么/那么) + tính từ”.","examples":[{"zh":"大山比大卫矮一点儿。"},{"zh":"我今天起得比昨天晚一些。"},{"zh":"今天的作业比昨天多得多。"},{"zh":"数学比历史难多了。"},{"zh":"咖啡没有茶好喝。"},{"zh":"他没有我这么高。"},{"zh":"这个电影没有那个电影那么有意思。"},{"zh":"学校里边的（房子）没有学校外边的那么安静。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["今天的天气比____。","我做的饭没有____。","骑自行车____。"]}},
+{"titleZh":"概数的表达1","titleVi":"Cách diễn tả số ước lượng (1)","page":100,"vi":"Trong tiếng Trung Quốc, hai từ chỉ số đếm liên tiếp có thể được đặt cạnh nhau để diễn tả số ước lượng, chẳng hạn 一二(两) (một hai), 两三 (hai ba), 三四 (ba bốn), 五六 (năm sáu), 七八 (bảy tám), 八九 (tám chín).","examples":[{"zh":"我每天学习一两个小时汉语。"},{"zh":"你都喝了三四杯咖啡了，别再喝了！"},{"zh":"从小丽家到公司骑车七八分钟就能到。"},{"zh":"学校里边比学校外边方便，附近有三四个车站。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["这辆自行车____。","今天的作业我____能做完。","我有____条黑色的裤子。"]}}]}

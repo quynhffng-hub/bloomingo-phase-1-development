@@ -1,0 +1,35 @@
+{"lesson":14,"titleZh":"你把水果拿过来。","titlePinyin":"Nǐ bǎ shuǐguǒ ná guolai.","titleVi":"Cậu hãy mang trái cây đến đây.","page":132,
+"texts":[
+{"n":1,"sceneZh":"在家","sceneVi":"Ở nhà","page":133,"lines":[
+{"s":"周太太","zh":"客人就要来了，你怎么还不打扫房间啊？","py":"Kèrén jiù yào lái le, nǐ zěnme hái bù dǎsǎo fángjiān a?"},
+{"s":"周明","zh":"别着急，我让孩子们打扫呢，客人来的时候，他们会把房间打扫干净。","py":"Bié zháojí, wǒ ràng háizimen dǎsǎo ne, kèrén lái de shíhou, tāmen huì bǎ fángjiān dǎsǎo gānjìng."},
+{"s":"周太太","zh":"那你也不能看电视啊。","py":"Nà nǐ yě bù néng kàn diànshì a."},
+{"s":"周明","zh":"你让我做什么？","py":"Nǐ ràng wǒ zuò shénme?"},
+{"s":"周太太","zh":"先把茶和杯子放好，然后把冰箱里的西瓜拿出来。","py":"Xiān bǎ chá hé bēizi fànghǎo, ránhòu bǎ bīngxiāng li de xīguā ná chulai."},
+{"s":"周明","zh":"太热了，我还是先把空调打开吧。","py":"Tài rè le, wǒ háishi xiān bǎ kōngtiáo dǎ kāi ba."}],
+"words":[["打扫","dǎsǎo","đgt.","quét dọn"],["干净","gānjìng","tt.","sạch sẽ"],["然后","ránhòu","liên.","sau đó"],["冰箱","bīngxiāng","dt.","tủ lạnh"]]},
+{"n":2,"sceneZh":"在打电话","sceneVi":"Nói chuyện qua điện thoại","page":133,"lines":[
+{"s":"同事","zh":"你在忙什么呢？刚才打你的手机你也不接。","py":"Nǐ zài máng shénme ne? Gāngcái dǎ nǐ de shǒujī nǐ yě bù jiē."},
+{"s":"小刚","zh":"对不起，我刚洗了个澡，没听见。有什么事吗？","py":"Duìbuqǐ, wǒ gāng xǐle ge zǎo, méi tīngjiàn. Yǒu shénme shì ma?"},
+{"s":"同事","zh":"我想问问你公司里的一些事情。","py":"Wǒ xiǎng wènwen nǐ gōngsī li de yìxiē shìqing."},
+{"s":"小刚","zh":"你先等一下，我去把电视关了。","py":"Nǐ xiān děng yíxià, wǒ qù bǎ diànshì guān le."},
+{"s":"同事","zh":"没关系，你先把电视节目看完吧，然后再给我回电话。","py":"Méi guānxi, nǐ xiān bǎ diànshì jiémù kànwán ba, ránhòu zài gěi wǒ huí diànhuà."}],
+"words":[["洗澡","xǐ zǎo","đgt.","tắm, tắm rửa"],["节目","jiémù","dt.","chương trình (truyền hình)"]]},
+{"n":3,"sceneZh":"在小明家","sceneVi":"Tại nhà bạn Minh","page":133,"lines":[
+{"s":"同学","zh":"今晚的月亮真漂亮，像白色的盘子一样。","py":"Jīn wǎn de yuèliang zhēn piàoliang, xiàng báisè de pánzi yíyàng."},
+{"s":"小明","zh":"是啊，外边也不刮风，我们坐在外边一边看月亮一边吃东西，怎么样？","py":"Shì a, wàibian yě bù guā fēng, wǒmen zuò zài wàibian yìbiān kàn yuèliang yìbiān chī dōngxi, zěnmeyàng?"},
+{"s":"同学","zh":"好啊，我先把桌椅搬出去，然后你把水果拿过来，我们听叔叔阿姨讲讲他们年轻时候的故事。","py":"Hǎo a, wǒ xiān bǎ zhuōyǐ bān chuqu, ránhòu nǐ bǎ shuǐguǒ ná guolai, wǒmen tīng shūshu āyí jiǎngjiang tāmen niánqīng shíhou de gùshi."},
+{"s":"小明","zh":"太好了！记得给大山打个电话，让他马上过来。","py":"Tài hǎo le! Jìde gěi Dàshān dǎ ge diànhuà, ràng tā mǎshàng guòlai."},
+{"s":"同学","zh":"不用打了，你听外边的声音，一定是大山。","py":"Búyòng dǎ le, nǐ tīng wàibian de shēngyīn, yídìng shì Dàshān."}],
+"words":[["月亮","yuèliang","dt.","mặt trăng"],["像","xiàng","đgt.","giống"],["盘子","pánzi","dt.","đĩa, mâm"],["刮风","guā fēng","đgt.","nổi gió"],["叔叔","shūshu","dt.","chú"],["阿姨","āyí","dt.","dì, cô"],["故事","gùshi","dt.","truyện, câu chuyện"],["声音","shēngyīn","dt.","âm thanh, tiếng"]]},
+{"n":4,"sceneZh":null,"sceneVi":null,"page":134,"lines":[
+{"s":null,"zh":"你吃过水果饭吗？你在饭馆儿的菜单上见过水果饭吗？你想学着做水果饭吗？","py":"Nǐ chīguo shuǐguǒ fàn ma? Nǐ zài fànguǎnr de càidān shang jiànguo shuǐguǒ fàn ma? Nǐ xiǎng xuézhe zuò shuǐguǒ fàn ma?"},
+{"s":null,"zh":"其实做水果饭很简单，先把米饭做好，然后再把一块块新鲜的水果放进去，水果饭就做好了。","py":"Qíshí zuò shuǐguǒ fàn hěn jiǎndān, xiān bǎ mǐfàn zuòhǎo, ránhòu zài bǎ yí kuàikuài xīnxiān de shuǐguǒ fàng jinqu, shuǐguǒ fàn jiù zuòhǎo le."},
+{"s":null,"zh":"你可以做苹果饭、香蕉饭，要是你愿意，还可以做西瓜饭。","py":"Nǐ kěyǐ zuò píngguǒ fàn, xiāngjiāo fàn, yàoshi nǐ yuànyì, hái kěyǐ zuò xīguā fàn."},
+{"s":null,"zh":"多吃新鲜水果对身体好。","py":"Duō chī xīnxiān shuǐguǒ duì shēntǐ hǎo."}],
+"words":[["菜单","càidān","dt.","thực đơn"],["简单","jiǎndān","tt.","đơn giản"],["香蕉","xiāngjiāo","dt.","chuối tiêu"]]}],
+"notes":[
+{"titleZh":"“把”字句3：A把B+动词+结果补语/趋向补语","titleVi":"Câu có từ 把 (3): A 把 B + động từ + bổ ngữ chỉ kết quả/bổ ngữ chỉ phương hướng","page":135,"vi":"Mẫu câu “A 把 B + động từ + bổ ngữ chỉ kết quả/bổ ngữ chỉ phương hướng” có thể được dùng để diễn tả một hành động mang lại kết quả nào đó cho người hay một sự vật xác định, hoặc làm thay đổi vị trí của người hay sự vật đó.","tables":[{"head":["A把B","动词","结果补语/趋向补语"],"rows":[["我把衣服","洗","干净了。"],["妈妈还没把饭","做","好呢。"],["请同学们把铅笔","拿","出来。"],["你把水果","拿","过来。"]]}],"examples":[],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：妈妈，让我再看一会儿这个节目吧。B：好吧。你把这个节目____就去写作业。","A：房间里太热了。B：____。","A：我的行李呢？B：别着急，____房间里去了。"]}},
+{"titleZh":"先……，再/又……，然后……","titleVi":"Cấu trúc 先……, 再/又……, 然后……","page":135,"vi":"Cấu trúc 先……, 再/又……, 然后…… diễn tả trình tự của các hành động. 再 chỉ hành động chưa xảy ra còn 又 chỉ hành động đã xảy ra.","examples":[{"zh":"回家以后，我先做作业，然后吃饭。"},{"zh":"我先坐了一个小时公共汽车，又坐了一会儿地铁才到小刚家。"},{"zh":"你先把电视节目看完吧，然后再给我回电话。"},{"zh":"先把米饭做好，然后再把一块块新鲜的水果放进去。"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：下课以后，你做什么？B：____。","A：你妈妈来了，你打算带她去哪儿玩儿？B：____。","A：考完试了，你有什么打算？B：____。"]}}]}

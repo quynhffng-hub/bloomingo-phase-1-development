@@ -1,0 +1,190 @@
+{
+ "lesson": 13,
+ "start": 121,
+ "r1": {
+  "page": 124,
+  "crop": null,
+  "items": [
+   [
+    "晚上十点了，咖啡店还开着门呢。",
+    "Wǎnshang shí diǎn le, kāfēidiàn hái kāizhe mén ne."
+   ],
+   [
+    "老师每天都坐着给学生们上课。",
+    "Lǎoshī měi tiān dōu zuòzhe gěi xuéshengmen shàng kè."
+   ],
+   [
+    "妈妈笑着说：“今天给你们做了很多好吃的东西”。",
+    "Māma xiàozhe shuō: “jīntiān gěi nǐmen zuòle hěn duō hǎochī de dōngxi”."
+   ],
+   [
+    "学校离我家很近，我每天走着去上课。",
+    "Xuéxiào lí wǒ jiā hěn jìn, wǒ měi tiān zǒuzhe qù shàng kè."
+   ],
+   [
+    "拿着这么多东西，我们还是坐出租车回家吧。",
+    "Názhe zhème duō dōngxi, wǒmen háishi zuò chūzūchē huí jiā ba."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 125,
+  "options": [
+   [
+    "拿",
+    "ná"
+   ],
+   [
+    "笑",
+    "xiào"
+   ],
+   [
+    "长",
+    "zhǎng"
+   ],
+   [
+    "往",
+    "wǎng"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "一直",
+    "yìzhí"
+   ]
+  ],
+  "items": [
+   [
+    "妹妹是一个非常爱（　）的女孩儿。",
+    "Mèimei shì yí ge fēicháng ài (　) de nǚháir."
+   ],
+   [
+    "你手里（　）着的是什么东西，我能看看吗？",
+    "Nǐ shǒuli (　) zhe de shì shénme dōngxi, wǒ néng kànkan ma?"
+   ],
+   [
+    "从这儿（　）右走，过一个路口，就是北京医院。",
+    "Cóng zhèr (　) yòu zǒu, guò yí ge lùkǒu, jiù shì Běijīng Yīyuàn."
+   ],
+   [
+    "你们班有没有一个（　）着大眼睛、爱穿红衣服的学生？",
+    "Nǐmen bān yǒu méiyǒu yí ge (　) zhe dà yǎnjing, ài chuān hóng yīfu de xuésheng?"
+   ],
+   [
+    "从这个路口（　）走，就能看到你们学校了。",
+    "Cóng zhège lùkǒu (　) zǒu, jiù néng kàndào nǐmen xuéxiào le."
+   ]
+  ]
+ },
+ "r3": {
+  "page": 126,
+  "items": [
+   [
+    "大卫不是找到新工作了吗？怎么还天天在家玩儿电脑？",
+    "Dàwèi bú shì zhǎodào xīn gōngzuò le ma? Zěnme hái tiāntiān zài jiā wánr diànnǎo?",
+    "大卫每天工作。",
+    "Dàwèi měi tiān gōngzuò."
+   ],
+   [
+    "我的一个朋友正在找房子，他希望住得离公司近一些。",
+    "Wǒ de yí ge péngyou zhèngzài zhǎo fángzi, tā xīwàng zhù de lí gōngsī jìn yìxiē.",
+    "他家离公司很远。",
+    "Tā jiā lí gōngsī hěn yuǎn."
+   ],
+   [
+    "妈妈告诉我说，不要开着车听音乐。",
+    "Māma gàosu wǒ shuō, bú yào kāizhe chē tīng yīnyuè.",
+    "开着车听音乐不好。",
+    "Kāizhe chē tīng yīnyuè bù hǎo."
+   ],
+   [
+    "从我家到北京，坐火车就5个小时，比坐飞机便宜多了。所以我明天准备坐火车去北京。",
+    "Cóng wǒ jiā dào Běijīng, zuò huǒchē jiù wǔ ge xiǎoshí, bǐ zuò fēijī piányi duō le. Suǒyǐ wǒ míngtiān zhǔnbèi zuò huǒchē qù Běijīng.",
+    "我正在坐火车去北京。",
+    "Wǒ zhèngzài zuò huǒchē qù Běijīng."
+   ],
+   [
+    "李哥，你手里拿着的是电影票吗？我也想跟你一起去看电影。",
+    "Lǐ gē, nǐ shǒuli názhe de shì diànyǐngpiào ma? Wǒ yě xiǎng gēn nǐ yìqǐ qù kàn diànyǐng.",
+    "李哥可能有电影票。",
+    "Lǐ gē kěnéng yǒu diànyǐngpiào."
+   ]
+  ]
+ },
+ "r4": {
+  "page": 127,
+  "options": [
+   [
+    "是给我妈妈买的新衣服，明天是她的生日。",
+    "Shì gěi wǒ māma mǎi de xīn yīfu, míngtiān shì tā de shēngrì."
+   ],
+   [
+    "他开着车出去了。下午可能回来。",
+    "Tā kāizhe chē chūqu le. Xiàwǔ kěnéng huílai."
+   ],
+   [
+    "大卫也想跟我们一起去。",
+    "Dàwèi yě xiǎng gēn wǒmen yìqǐ qù."
+   ],
+   [
+    "不是两年，是一年半。",
+    "Bú shì liǎng nián, shì yì nián bàn."
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "教室前面还有一位老师，他正在给学生们上课呢。",
+    "Jiàoshì qiánmian hái yǒu yí wèi lǎoshī, tā zhèngzài gěi xuéshengmen shàng kè ne."
+   ]
+  ],
+  "items": [
+   [
+    "我看见在教室里坐着很多学生。",
+    "Wǒ kànjiàn zài jiàoshì li zuòzhe hěn duō xuésheng."
+   ],
+   [
+    "你手里拿着什么？",
+    "Nǐ shǒu li názhe shénme?"
+   ],
+   [
+    "张先生呢？我今天怎么没看见他？",
+    "Zhāng xiānsheng ne? Wǒ jīntiān zěnme méi kànjiàn tā?"
+   ],
+   [
+    "下午三点，你在学校门口等着我。我们一起去打篮球。",
+    "Xiàwǔ sān diǎn, nǐ zài xuéxiào ménkǒu děngzhe wǒ. Wǒmen yìqǐ qù dǎ lánqiú."
+   ],
+   [
+    "你不是学过两年汉语吗？",
+    "Nǐ bú shì xuéguo liǎng nián Hànyǔ ma?"
+   ]
+  ]
+ },
+ "h1": {
+  "page": 129,
+  "radicals": [
+   "斤",
+   "页"
+  ],
+  "chars": "新颜所额斧须忻项"
+ },
+ "h2": {
+  "page": 129,
+  "crop": [
+   300,
+   1150,
+   940,
+   1630
+  ],
+  "words": [
+   "钢笔",
+   "毛笔",
+   "铅笔",
+   "画笔"
+  ]
+ }
+}

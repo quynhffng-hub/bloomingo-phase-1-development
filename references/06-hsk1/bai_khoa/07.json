@@ -1,0 +1,19 @@
+{"lesson":7,"titleZh":"今天几号？","titlePinyin":"Jīntiān jǐ hào?","titleVi":"Hôm nay là ngày mấy?","page":60,
+"texts":[
+ {"n":1,"sceneZh":"在银行","sceneVi":"Ở ngân hàng","lines":[{"s":"A","zh":"请问，今天几号？","py":"Qǐngwèn, jīntiān jǐ hào?","vi":"Xin hỏi hôm nay là ngày mấy?"},{"s":"B","zh":"今天9月1号。","py":"Jīntiān jiǔ yuè yī hào.","vi":"Ngày 1 tháng 9."},{"s":"A","zh":"今天星期几？","py":"Jīntiān xīngqī jǐ?","vi":"Hôm nay là thứ mấy?"},{"s":"B","zh":"星期三。","py":"Xīngqī sān.","vi":"Thứ tư."}],
+  "words":[["请","qǐng","đgt.","(lịch sự) mời, xin"],["*问","wèn","đgt.","hỏi"],["今天","jīntiān","dt.","hôm nay"],["号","hào","dt.","ngày"],["月","yuè","dt.","tháng"],["星期","xīngqī","dt.","tuần, thứ"]]},
+ {"n":2,"sceneZh":"看日历","sceneVi":"Xem lịch","lines":[{"s":"A","zh":"昨天是几月几号？","py":"Zuótiān shì jǐ yuè jǐ hào?","vi":"Hôm qua là ngày mấy tháng mấy?"},{"s":"B","zh":"昨天是8月31号，星期二。","py":"Zuótiān shì bā yuè sānshíyī hào, xīngqī èr.","vi":"Hôm qua là thứ ba, ngày 31 tháng 8."},{"s":"A","zh":"明天呢？","py":"Míngtiān ne?","vi":"Còn ngày mai?"},{"s":"B","zh":"明天是9月2号，星期四。","py":"Míngtiān shì jiǔ yuè èr hào, xīngqī sì.","vi":"Ngày mai là thứ năm, ngày 2 tháng 9."}],
+  "words":[["昨天","zuótiān","dt.","hôm qua"],["明天","míngtiān","dt.","ngày mai"]]},
+ {"n":3,"sceneZh":"在咖啡馆儿","sceneVi":"Ở quán cà phê","lines":[{"s":"A","zh":"明天星期六，你去学校吗？","py":"Míngtiān xīngqī liù, nǐ qù xuéxiào ma?","vi":"Ngày mai là thứ bảy, bạn có đến trường không?"},{"s":"B","zh":"我去学校。","py":"Wǒ qù xuéxiào.","vi":"Có, tôi đến trường."},{"s":"A","zh":"你去学校做什么？","py":"Nǐ qù xuéxiào zuò shénme?","vi":"Bạn đến trường để làm gì?"},{"s":"B","zh":"我去学校看书。","py":"Wǒ qù xuéxiào kàn shū.","vi":"Để đọc sách."}],
+  "words":[["去","qù","đgt.","đi, đi đến"],["学校","xuéxiào","dt.","trường"],["看","kàn","đgt.","nhìn, xem"],["书","shū","dt.","sách"]]}
+],
+"notes":[
+ {"titleZh":"日期的表达(1)：月、日/号、星期","titleVi":"Cách diễn tả ngày tháng (1): tháng, ngày, thứ","vi":"Trong tiếng Trung Quốc, người ta nói về ngày tháng theo trình tự từ đơn vị lớn đến đơn vị nhỏ: trước tiên là 月 (tháng), sau đó đến 日/号 (ngày), cuối cùng là 星期 (thứ). Trong văn nói, người ta thường dùng 号 thay cho 日.",
+  "examples":[{"zh":"9月1号，星期三。"},{"zh":"9月2号，星期四。"},{"zh":"8月31号，星期二。"}],"gloss":[["日","rì","ngày"]]},
+ {"titleZh":"名词谓语句","titleVi":"Câu có vị ngữ là danh từ","vi":"Đây là kiểu câu có vị ngữ là thành phần mang đặc điểm của danh từ, thường được dùng để nói về tuổi tác, thời gian, ngày tháng...",
+  "table":{"head":["Chủ ngữ","Vị ngữ"],"rows":[["我的汉语老师","33岁。"],["明天","星期三。"],["今天","9月1号。"]]}},
+ {"titleZh":"连动句(1)：去+地方+做什么","titleVi":"Câu liên động từ (1): 去 + nơi chốn + làm gì","vi":"Trong câu liên động từ, vị ngữ có từ hai động từ trở lên, trong đó động từ đứng sau có thể diễn tả mục đích của động từ đứng trước. Đôi lúc ta có thể lược bỏ tân ngữ chỉ nơi chốn theo sau động từ thứ nhất.",
+  "table":{"head":["Chủ ngữ","去","(nơi chốn)","làm gì"],"rows":[["我","去","(中国)","学习汉语。"],["我们","去","(中国饭馆儿)","吃中国菜。"],["我","去","(学校)","看书。"]]}}
+],
+"readingList":[["一月","yī yuè","tháng một"],["二月","èr yuè","tháng hai"],["三月","sān yuè","tháng ba"],["四月","sì yuè","tháng tư"],["五月","wǔ yuè","tháng năm"],["六月","liù yuè","tháng sáu"],["七月","qī yuè","tháng bảy"],["八月","bā yuè","tháng tám"],["九月","jiǔ yuè","tháng chín"],["十月","shí yuè","tháng mười"],["十一月","shíyī yuè","tháng mười một"],["十二月","shí'èr yuè","tháng mười hai"],["星期一","xīngqī yī","thứ hai"],["星期二","xīngqī èr","thứ ba"],["星期三","xīngqī sān","thứ tư"],["星期四","xīngqī sì","thứ năm"],["星期五","xīngqī wǔ","thứ sáu"],["星期六","xīngqī liù","thứ bảy"],["星期日","xīngqīrì","chủ nhật"],["星期天","xīngqītiān","chủ nhật"]],
+"questions":[["今天几月几号星期几？","Jīntiān jǐ yuè jǐ hào xīngqī jǐ?"],["明天几月几号星期几？","Míngtiān jǐ yuè jǐ hào xīngqī jǐ?"],["昨天几月几号星期几？","Zuótiān jǐ yuè jǐ hào xīngqī jǐ?"],["明天你去哪儿做什么？","Míngtiān nǐ qù nǎr zuò shénme?"],["星期日你去哪儿做什么？","Xīngqīrì nǐ qǔ nǎr zuò shénme?"]]}

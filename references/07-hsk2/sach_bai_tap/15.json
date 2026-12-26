@@ -1,0 +1,185 @@
+{
+ "lesson": 15,
+ "start": 139,
+ "r1": {
+  "page": 142,
+  "crop": null,
+  "items": [
+   [
+    "小王怎么还没来？都快十点了。",
+    "Xiǎo Wáng zěnme hái méi lái? Dōu kuài shí diǎn le."
+   ],
+   [
+    "妹妹还没睡觉，正在看电视呢。",
+    "Mèimei hái méi shuì jiào, zhèngzài kàn diànshì ne."
+   ],
+   [
+    "你都玩儿了一个多小时的手机了，快点儿工作吧。",
+    "Nǐ dōu wánr le yí ge duō xiǎoshí de shǒujī le, kuàidiǎnr gōngzuò ba."
+   ],
+   [
+    "非常欢迎你来我们公司工作。",
+    "Fēicháng huānyíng nǐ lái wǒmen gōngsī gōngzuò."
+   ],
+   [
+    "我觉得你姐姐比你妹妹更漂亮。",
+    "Wǒ juéde nǐ jiějie bǐ nǐ mèimei gèng piàoliang."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 143,
+  "options": [
+   [
+    "新年",
+    "xīnnián"
+   ],
+   [
+    "更",
+    "gèng"
+   ],
+   [
+    "大家",
+    "dàjiā"
+   ],
+   [
+    "帮助",
+    "bāngzhù"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "阴",
+    "yīn"
+   ]
+  ],
+  "items": [
+   [
+    "天（　）了，可能要下雨了，我们快点儿回家吧。",
+    "Tiān (　) le, kěnéng yào xià yǔ le, wǒmen kuàidiǎnr huí jiā ba."
+   ],
+   [
+    "我喜欢吃苹果，但是我（　）喜欢吃西瓜。",
+    "Wǒ xǐhuan chī píngguǒ, dànshì wǒ (　) xǐhuan chī xīguā."
+   ],
+   [
+    "听说北京很漂亮，（　）都想去北京旅行。",
+    "Tīngshuō Běijīng hěn piàoliang, (　) dōu xiǎng qù Běijīng lǚxíng."
+   ],
+   [
+    "谢谢大家这一年对我的（　）。",
+    "Xièxie dàjiā zhè yì nián duì wǒ de (　)."
+   ],
+   [
+    "今天是12月28号了，（　）快要到了。",
+    "Jīntiān shì shí'èr yuè èrshíbā hào le, (　) kuài yào dào le."
+   ]
+  ]
+ },
+ "r3": {
+  "page": 144,
+  "items": [
+   [
+    "我看过那个电影，还不错，但是我更喜欢今天这个电影，太有意思了。",
+    "Wǒ kànguo nàge diànyǐng, hái búcuò, dànshì wǒ gèng xǐhuan jīntiān zhège diànyǐng, tài yǒu yìsi le.",
+    "今天的电影更好。",
+    "Jīntiān de diànyǐng gèng hǎo."
+   ],
+   [
+    "我弟弟在一家电脑公司找了个工作。今天是他第一天上班，他早上六点就起床了。",
+    "Wǒ dìdi zài yì jiā diànnǎo gōngsī zhǎole ge gōngzuò. Jīntiān shì tā dì yī tiān shàng bān, tā zǎoshang liù diǎn jiù qǐ chuáng le.",
+    "弟弟今天开始上班。",
+    "Dìdi jīntiān kāishǐ shàng bān."
+   ],
+   [
+    "我每天早上都出去跑步。昨天天气不太好，是阴天。等我跑回家时，天晴了。",
+    "Wǒ měi tiān zǎoshang dōu chūqu pǎo bù. Zuótiān tiānqì bú tài hǎo, shì yīntiān. Děng wǒ pǎo huí jiā shí, tiān qíng le.",
+    "昨天下雨了。",
+    "Zuótiān xià yǔ le."
+   ],
+   [
+    "火车站前面有个“一元店”，在那儿一块钱就可以买一件东西。我都去过很多次了。",
+    "Huǒchēzhàn qiánmian yǒu ge “Yì Yuán Diàn”, zài nàr yí kuài qián jiù kěyǐ mǎi yí jiàn dōngxi. Wǒ dōu qùguo hěn duō cì le.",
+    "“一元店”的东西很贵。",
+    "“Yì Yuán Diàn” de dōngxi hěn guì."
+   ],
+   [
+    "我来北京已经三个多月了，下个月我就要回国了。",
+    "Wǒ lái Běijīng yǐjīng sān ge duō yuè le, xià ge yuè wǒ jiù yào huí guó le.",
+    "他可能在北京住四个月。",
+    "Tā kěnéng zài Běijīng zhù sì ge yuè."
+   ]
+  ]
+ },
+ "r4": {
+  "page": 145,
+  "options": [
+   [
+    "我想新年的时候休息休息。你们自己去玩儿吧。",
+    "Wǒ xiǎng xīnnián de shíhou xiūxi xiūxi. Nǐmen zìjǐ qù wánr ba."
+   ],
+   [
+    "这件衣服的颜色我不喜欢。",
+    "Zhè jiàn yīfu de yánsè wǒ bù xǐhuan."
+   ],
+   [
+    "你的生日是几月几号？我们一起吃饭吧。",
+    "Nǐ de shēngrì shì jǐ yuè jǐ hào? Wǒmen yìqǐ chī fàn ba."
+   ],
+   [
+    "这是我第二次来北京。",
+    "Zhè shì wǒ dì èr cì lái Běijīng."
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "十分钟以后就要开始了。",
+    "Shí fēnzhōng yǐhòu jiù yào kāishǐ le."
+   ]
+  ],
+  "items": [
+   [
+    "希望这次你能在这儿多住几天。",
+    "Xīwàng zhè cì nǐ néng zài zhèr duō zhù jǐ tiān."
+   ],
+   [
+    "电影什么时候开始？",
+    "Diànyǐng shénme shíhou kāishǐ?"
+   ],
+   [
+    "我的生日快要到了。",
+    "Wǒ de shēngrì kuài yào dào le."
+   ],
+   [
+    "新年快要到了，你想和大家一起去旅游吗？",
+    "Xīnnián kuài yào dào le, nǐ xiǎng hé dàjiā yìqǐ qù lǚyóu ma?"
+   ],
+   [
+    "没关系，我们再去别的商店看看吧。",
+    "Méi guānxi, wǒmen zài qù biéde shāngdiàn kànkan ba."
+   ]
+  ]
+ },
+ "h1": {
+  "page": 147,
+  "radicals": [
+   "山",
+   "大"
+  ],
+  "chars": "岔头岭夸出崔太犬"
+ },
+ "h2": {
+  "page": 147,
+  "crop": [280, 1030, 980, 1640],
+  "words": [
+   "火车票",
+   "门票",
+   "飞机票",
+   "电影票"
+  ]
+ }
+}

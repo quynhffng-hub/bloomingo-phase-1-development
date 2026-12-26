@@ -1,0 +1,2887 @@
+{
+ "meta": {
+  "title": "Từ vựng Giáo trình chuẩn HSK 1",
+  "updatedAt": "2026-12-07",
+  "source": {
+   "id": "GTC-HSK1",
+   "title": "Giáo trình chuẩn HSK 1 (标准教程 HSK 1), Khương Lệ Bình chủ biên; bản dịch tiếng Việt: Nguyễn Thị Minh Hồng; NXB Tổng hợp TP. Hồ Chí Minh – Nhân Trí Việt, 2020",
+   "file": "references/06-hsk1/Giao_trinh_chuan_HSK1.pdf",
+   "pages": "Phụ lục 词语总表 tr. 132–137"
+  },
+  "review": {
+   "status": "verified-against-dictionaries",
+   "policy": "Chữ Hán, Pinyin, từ loại, nghĩa tiếng Việt và số bài chép từ bảng Từ vựng của giáo trình. Pinyin của mỗi mục được đối chiếu tự động với CC-CEDICT và đề cương HSK 3.1; mục nào cũng khớp ít nhất một nguồn từ điển. `pinyin` là dạng từ điển, `pinyinTextbook` là cách sách ghi (có thể có biến điệu hoặc thanh nhẹ). Không tự soạn câu ví dụ."
+  },
+  "sources": {
+   "GTC-HSK1": "Giáo trình chuẩn HSK 1 – bảng Từ vựng (tr. 132–137)",
+   "CC-CEDICT": "Từ điển CC-CEDICT (gói npm cc-cedict 1.1.1; dữ liệu CC BY-SA 4.0, mdbg.net)",
+   "HSK 3.1": "Đề cương từ vựng HSK 3.1 (gói npm hsk3.1-syllabus 0.1.0, MIT)"
+  },
+  "license": "Giáo trình có bản quyền (Nhân Trí Việt). Chỉ trích danh mục từ vựng để học cá nhân/phát triển; cần xin phép nhà xuất bản trước khi phát hành công khai.",
+  "lessons": [
+   {
+    "lesson": 1,
+    "titleZh": "你好！",
+    "titleVi": "Chào anh!"
+   },
+   {
+    "lesson": 2,
+    "titleZh": "谢谢你！",
+    "titleVi": "Cảm ơn anh!"
+   },
+   {
+    "lesson": 3,
+    "titleZh": "你叫什么名字？",
+    "titleVi": "Cô tên gì?"
+   },
+   {
+    "lesson": 4,
+    "titleZh": "她是我的汉语老师。",
+    "titleVi": "Cô ấy là cô giáo dạy tôi tiếng Trung Quốc."
+   },
+   {
+    "lesson": 5,
+    "titleZh": "她女儿今年二十岁。",
+    "titleVi": "Con gái của cô ấy năm nay 20 tuổi."
+   },
+   {
+    "lesson": 6,
+    "titleZh": "我会说汉语。",
+    "titleVi": "Tôi biết nói tiếng Trung Quốc."
+   },
+   {
+    "lesson": 7,
+    "titleZh": "今天几号？",
+    "titleVi": "Hôm nay là ngày mấy?"
+   },
+   {
+    "lesson": 8,
+    "titleZh": "我想喝茶。",
+    "titleVi": "Tôi muốn uống trà."
+   },
+   {
+    "lesson": 9,
+    "titleZh": "你儿子在哪儿工作？",
+    "titleVi": "Con trai anh làm việc ở đâu?"
+   },
+   {
+    "lesson": 10,
+    "titleZh": "我能坐这儿吗？",
+    "titleVi": "Tôi có thể ngồi ở đây được không?"
+   },
+   {
+    "lesson": 11,
+    "titleZh": "现在几点？",
+    "titleVi": "Bây giờ là mấy giờ?"
+   },
+   {
+    "lesson": 12,
+    "titleZh": "明天天气怎么样？",
+    "titleVi": "Ngày mai thời tiết thế nào?"
+   },
+   {
+    "lesson": 13,
+    "titleZh": "他在学做中国菜呢。",
+    "titleVi": "Anh ấy đang học nấu món ăn Trung Quốc."
+   },
+   {
+    "lesson": 14,
+    "titleZh": "她买了不少衣服。",
+    "titleVi": "Cô ấy đã mua nhiều quần áo."
+   },
+   {
+    "lesson": 15,
+    "titleZh": "我是坐飞机来的。",
+    "titleVi": "Tôi đáp máy bay đến đây."
+   }
+  ],
+  "excluded": "Tên nhân vật trong giáo trình (李月, 王方, 谢朋) không đưa vào thư viện từ vựng."
+ },
+ "items": [
+  {
+   "id": "hsk1-爱",
+   "hanzi": "爱",
+   "pinyin": "ài",
+   "pinyinTextbook": "ài",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "yêu, thích",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (ai4). Khớp HSK 3.1 (ài@1)."
+  },
+  {
+   "id": "hsk1-八",
+   "hanzi": "八",
+   "pinyin": "bā",
+   "pinyinTextbook": "bā",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 8",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (ba1). Khớp HSK 3.1 (bā@1)."
+  },
+  {
+   "id": "hsk1-爸爸",
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "pinyinTextbook": "bàba",
+   "partOfSpeech": "dt.",
+   "meaningVi": "bố, cha",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (ba4 ba5). Khớp HSK 3.1 (bàba@1)."
+  },
+  {
+   "id": "hsk1-杯子",
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "pinyinTextbook": "bēizi",
+   "partOfSpeech": "dt.",
+   "meaningVi": "ly, tách",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (bei1 zi5). Khớp HSK 3.1 (bēizi@1)."
+  },
+  {
+   "id": "hsk1-本",
+   "hanzi": "本",
+   "pinyin": "běn",
+   "pinyinTextbook": "běn",
+   "partOfSpeech": "lượng.",
+   "meaningVi": "quyển, cuốn",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (ben3). Khớp HSK 3.1 (běn@1 / běn@5)."
+  },
+  {
+   "id": "hsk1-不客气",
+   "hanzi": "不客气",
+   "pinyin": "bù kèqi",
+   "pinyinTextbook": "bú kèqi",
+   "partOfSpeech": null,
+   "meaningVi": "đừng khách sáo",
+   "lesson": 2,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "HSK 3.1",
+    "CC-CEDICT"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. CC-CEDICT: bu4 ke4 qi5. Khớp HSK 3.1 (bú kèqi@1). Sách ghi biến điệu “bú kèqi”; dạng từ điển CC-CEDICT bu4 ke4 qi5."
+  },
+  {
+   "id": "hsk1-不",
+   "hanzi": "不",
+   "pinyin": "bù",
+   "pinyinTextbook": "bù",
+   "partOfSpeech": "phó.",
+   "meaningVi": "không cần, không, đừng",
+   "lesson": 2,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (bu4). Khớp HSK 3.1 (bù@1)."
+  },
+  {
+   "id": "hsk1-菜",
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "pinyinTextbook": "cài",
+   "partOfSpeech": "dt.",
+   "meaningVi": "món ăn, thức ăn",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (cai4). Khớp HSK 3.1 (cài@1)."
+  },
+  {
+   "id": "hsk1-茶",
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "pinyinTextbook": "chá",
+   "partOfSpeech": "dt.",
+   "meaningVi": "trà",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (cha2). Khớp HSK 3.1 (chá@1)."
+  },
+  {
+   "id": "hsk1-吃",
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "pinyinTextbook": "chī",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "ăn",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (chi1). Khớp HSK 3.1 (chī@1)."
+  },
+  {
+   "id": "hsk1-出租车",
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "pinyinTextbook": "chūzūchē",
+   "partOfSpeech": "dt.",
+   "meaningVi": "taxi",
+   "lesson": 15,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (chu1 zu1 che1). Khớp HSK 3.1 (chūzūchē@1)."
+  },
+  {
+   "id": "hsk1-打电话",
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "pinyinTextbook": "dǎ diànhuà",
+   "partOfSpeech": null,
+   "meaningVi": "gọi điện thoại",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (da3 dian4 hua4). Khớp HSK 3.1 (dǎ diànhuà@1)."
+  },
+  {
+   "id": "hsk1-大",
+   "hanzi": "大",
+   "pinyin": "dà",
+   "pinyinTextbook": "dà",
+   "partOfSpeech": "tt.",
+   "meaningVi": "lớn",
+   "lesson": 5,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (da4 / dai4). Khớp HSK 3.1 (dà@1)."
+  },
+  {
+   "id": "hsk1-的",
+   "hanzi": "的",
+   "pinyin": "de",
+   "pinyinTextbook": "de",
+   "partOfSpeech": "trợ.",
+   "meaningVi": "được dùng sau định ngữ",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (de5 / di1 / di2 / di4). Khớp HSK 3.1 (de@1)."
+  },
+  {
+   "id": "hsk1-点",
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "pinyinTextbook": "diǎn",
+   "partOfSpeech": "lượng.",
+   "meaningVi": "giờ",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 132 của giáo trình. Pinyin khớp CC-CEDICT (dian3 / dian3 r5). Khớp HSK 3.1 (diǎn@1 / diǎn@3 / diǎn@2 / diǎn@4)."
+  },
+  {
+   "id": "hsk1-电脑",
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "pinyinTextbook": "diànnǎo",
+   "partOfSpeech": "dt.",
+   "meaningVi": "máy vi tính",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (dian4 nao3). Khớp HSK 3.1 (diànnǎo@1)."
+  },
+  {
+   "id": "hsk1-电视",
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "pinyinTextbook": "diànshì",
+   "partOfSpeech": "dt.",
+   "meaningVi": "tivi",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (dian4 shi4). Khớp HSK 3.1 (diànshì@1)."
+  },
+  {
+   "id": "hsk1-电影",
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "pinyinTextbook": "diànyǐng",
+   "partOfSpeech": "dt.",
+   "meaningVi": "phim",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (dian4 ying3). Khớp HSK 3.1 (diànyǐng@1)."
+  },
+  {
+   "id": "hsk1-东西",
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "pinyinTextbook": "dōngxi",
+   "partOfSpeech": "dt.",
+   "meaningVi": "đồ, đồ đạc",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (dong1 xi1 / dong1 xi5). Khớp HSK 3.1 (dōngxi@1)."
+  },
+  {
+   "id": "hsk1-都",
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "pinyinTextbook": "dōu",
+   "partOfSpeech": "phó.",
+   "meaningVi": "đều",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (du1 / dou1). Khớp HSK 3.1 (dōu@1)."
+  },
+  {
+   "id": "hsk1-读",
+   "hanzi": "读",
+   "pinyin": "dú",
+   "pinyinTextbook": "dú",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "đọc",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (dou4 / du2). Khớp HSK 3.1 (dú@1)."
+  },
+  {
+   "id": "hsk1-对不起",
+   "hanzi": "对不起",
+   "pinyin": "duìbuqǐ",
+   "pinyinTextbook": "duìbuqǐ",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "xin lỗi",
+   "lesson": 1,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (dui4 bu5 qi3). Khớp HSK 3.1 (duìbuqǐ@1)."
+  },
+  {
+   "id": "hsk1-多",
+   "hanzi": "多",
+   "pinyin": "duō",
+   "pinyinTextbook": "duō",
+   "partOfSpeech": "phó.",
+   "meaningVi": "chỉ mức độ",
+   "lesson": 5,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (duo1). Khớp HSK 3.1 (duō@1 / duō@2)."
+  },
+  {
+   "id": "hsk1-多少",
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "pinyinTextbook": "duōshao",
+   "partOfSpeech": "đt.",
+   "meaningVi": "bao nhiêu",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (duo1 shao3 / duo1 shao5). Khớp HSK 3.1 (duōshao@1)."
+  },
+  {
+   "id": "hsk1-儿子",
+   "hanzi": "儿子",
+   "pinyin": "érzi",
+   "pinyinTextbook": "érzi",
+   "partOfSpeech": "dt.",
+   "meaningVi": "con trai",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (er2 zi5). Khớp HSK 3.1 (érzi@1)."
+  },
+  {
+   "id": "hsk1-二",
+   "hanzi": "二",
+   "pinyin": "èr",
+   "pinyinTextbook": "èr",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 2",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (er4). Khớp HSK 3.1 (èr@1)."
+  },
+  {
+   "id": "hsk1-饭店",
+   "hanzi": "饭店",
+   "pinyin": "fàndiàn",
+   "pinyinTextbook": "fàndiàn",
+   "partOfSpeech": "dt.",
+   "meaningVi": "khách sạn, nhà hàng",
+   "lesson": 15,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (fan4 dian4). Khớp HSK 3.1 (fàndiàn@1)."
+  },
+  {
+   "id": "hsk1-飞机",
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "pinyinTextbook": "fēijī",
+   "partOfSpeech": "dt.",
+   "meaningVi": "máy bay",
+   "lesson": 15,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (fei1 ji1). Khớp HSK 3.1 (fēijī@1)."
+  },
+  {
+   "id": "hsk1-分钟",
+   "hanzi": "分钟",
+   "pinyin": "fēnzhōng",
+   "pinyinTextbook": "fēnzhōng",
+   "partOfSpeech": "dt.",
+   "meaningVi": "phút",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (fen1 zhong1). Khớp HSK 3.1 (fēnzhōng@1)."
+  },
+  {
+   "id": "hsk1-高兴",
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "pinyinTextbook": "gāoxìng",
+   "partOfSpeech": "tt.",
+   "meaningVi": "vui, phấn khởi",
+   "lesson": 15,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (gao1 xing4). Khớp HSK 3.1 (gāoxìng@1)."
+  },
+  {
+   "id": "hsk1-个",
+   "hanzi": "个",
+   "pinyin": "gè",
+   "pinyinTextbook": "gè",
+   "partOfSpeech": "lượng.",
+   "meaningVi": "cái",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (ge3 / ge4). Khớp HSK 3.1 (gè@1)."
+  },
+  {
+   "id": "hsk1-工作",
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "pinyinTextbook": "gōngzuò",
+   "partOfSpeech": "đgt./dt.",
+   "meaningVi": "làm việc; công việc",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (gong1 zuo4). Khớp HSK 3.1 (gōngzuò@1)."
+  },
+  {
+   "id": "hsk1-狗",
+   "hanzi": "狗",
+   "pinyin": "gǒu",
+   "pinyinTextbook": "gǒu",
+   "partOfSpeech": "dt.",
+   "meaningVi": "chó",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (gou3). Khớp HSK 3.1 (gǒu@1)."
+  },
+  {
+   "id": "hsk1-汉语",
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "pinyinTextbook": "Hànyǔ",
+   "partOfSpeech": "dt.",
+   "meaningVi": "tiếng Trung Quốc",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (han4 yu3). Khớp HSK 3.1 (Hànyǔ@1)."
+  },
+  {
+   "id": "hsk1-好",
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "pinyinTextbook": "hǎo",
+   "partOfSpeech": "tt.",
+   "meaningVi": "khỏe, tốt",
+   "lesson": 1,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (hao3 / hao4). Khớp HSK 3.1 (hǎo@1 / hǎo@2 / hǎo@4 / hào@5)."
+  },
+  {
+   "id": "hsk1-号",
+   "hanzi": "号",
+   "pinyin": "hào",
+   "pinyinTextbook": "hào",
+   "partOfSpeech": "dt.",
+   "meaningVi": "ngày",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (hao2 / hao4). Khớp HSK 3.1 (hào@1)."
+  },
+  {
+   "id": "hsk1-喝",
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "pinyinTextbook": "hē",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "uống",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (he1 / he4). Khớp HSK 3.1 (hē@1)."
+  },
+  {
+   "id": "hsk1-和",
+   "hanzi": "和",
+   "pinyin": "hé",
+   "pinyinTextbook": "hé",
+   "partOfSpeech": "liên.",
+   "meaningVi": "và",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (he2 / he4 / hu2 / huo2 / huo4). Khớp HSK 3.1 (hé@1 / hé@7-9)."
+  },
+  {
+   "id": "hsk1-很",
+   "hanzi": "很",
+   "pinyin": "hěn",
+   "pinyinTextbook": "hěn",
+   "partOfSpeech": "phó.",
+   "meaningVi": "rất",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (hen3). Khớp HSK 3.1 (hěn@1)."
+  },
+  {
+   "id": "hsk1-后面",
+   "hanzi": "后面",
+   "pinyin": "hòumiàn",
+   "pinyinTextbook": "hòumiàn",
+   "partOfSpeech": "dt.",
+   "meaningVi": "phía sau",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 2,
+   "sources": [
+    "GTC-HSK1",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. CC-CEDICT: hou4 mian5. Khớp HSK 3.1 (hòumiàn@2)."
+  },
+  {
+   "id": "hsk1-回",
+   "hanzi": "回",
+   "pinyin": "huí",
+   "pinyinTextbook": "huí",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "về, trở về",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (hui2). Khớp HSK 3.1 (huí@1 / huí@3)."
+  },
+  {
+   "id": "hsk1-会",
+   "hanzi": "会",
+   "pinyin": "huì",
+   "pinyinTextbook": "huì",
+   "partOfSpeech": "đtnn.",
+   "meaningVi": "biết",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (hui4 / kuai4). Khớp HSK 3.1 (huì@1 / huì@3)."
+  },
+  {
+   "id": "hsk1-几",
+   "hanzi": "几",
+   "pinyin": "jǐ",
+   "pinyinTextbook": "jǐ",
+   "partOfSpeech": "đt.",
+   "meaningVi": "mấy",
+   "lesson": 5,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (ji1 / ji3). Khớp HSK 3.1 (jǐ@1)."
+  },
+  {
+   "id": "hsk1-家",
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "pinyinTextbook": "jiā",
+   "partOfSpeech": "dt.",
+   "meaningVi": "nhà",
+   "lesson": 5,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (jia1). Khớp HSK 3.1 (jiā@1 / jiā@3)."
+  },
+  {
+   "id": "hsk1-叫",
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "pinyinTextbook": "jiào",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "tên (là)",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (jiao4). Khớp HSK 3.1 (jiào@1 / jiào@4)."
+  },
+  {
+   "id": "hsk1-今天",
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "pinyinTextbook": "jīntiān",
+   "partOfSpeech": "dt.",
+   "meaningVi": "hôm nay",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (jin1 tian1). Khớp HSK 3.1 (jīntiān@1)."
+  },
+  {
+   "id": "hsk1-九",
+   "hanzi": "九",
+   "pinyin": "jiǔ",
+   "pinyinTextbook": "jiǔ",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 9",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 133 của giáo trình. Pinyin khớp CC-CEDICT (jiu3). Khớp HSK 3.1 (jiǔ@1)."
+  },
+  {
+   "id": "hsk1-开",
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "pinyinTextbook": "kāi",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "lái",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (kai1). Khớp HSK 3.1 (kāi@1)."
+  },
+  {
+   "id": "hsk1-看",
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "pinyinTextbook": "kàn",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "nhìn, xem",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (kan1 / kan4). Khớp HSK 3.1 (kàn@1 / kān@5)."
+  },
+  {
+   "id": "hsk1-看见",
+   "hanzi": "看见",
+   "pinyin": "kàn jiàn",
+   "pinyinTextbook": "kàn jiàn",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "nhìn thấy",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (kan4 jian4). Khớp HSK 3.1 (kànjiàn@1)."
+  },
+  {
+   "id": "hsk1-块",
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "pinyinTextbook": "kuài",
+   "partOfSpeech": "lượng.",
+   "meaningVi": "đồng (đơn vị tiền tệ)",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (kuai4). Khớp HSK 3.1 (kuài@1)."
+  },
+  {
+   "id": "hsk1-来",
+   "hanzi": "来",
+   "pinyin": "lái",
+   "pinyinTextbook": "lái",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "đến, tới",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (lai2). Khớp HSK 3.1 (lái@1)."
+  },
+  {
+   "id": "hsk1-老师",
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "pinyinTextbook": "lǎoshī",
+   "partOfSpeech": "dt.",
+   "meaningVi": "thầy/cô giáo",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (lao3 shi1). Khớp HSK 3.1 (lǎoshī@1)."
+  },
+  {
+   "id": "hsk1-了",
+   "hanzi": "了",
+   "pinyin": "le",
+   "pinyinTextbook": "le",
+   "partOfSpeech": "trợ.",
+   "meaningVi": "được dùng ở giữa hay cuối câu để chỉ sự thay đổi hoặc tình huống mới",
+   "lesson": 5,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (le5 / liao3 / liao4). Khớp HSK 3.1 (le@1)."
+  },
+  {
+   "id": "hsk1-冷",
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "pinyinTextbook": "lěng",
+   "partOfSpeech": "tt.",
+   "meaningVi": "lạnh",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (leng3). Khớp HSK 3.1 (lěng@1)."
+  },
+  {
+   "id": "hsk1-里",
+   "hanzi": "里",
+   "pinyin": "lǐ",
+   "pinyinTextbook": "li",
+   "partOfSpeech": "dt.",
+   "meaningVi": "trong, bên trong",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. CC-CEDICT: li3. HSK 3.1: lǐ@1. Sách ghi thanh nhẹ “li” (dùng sau danh từ: 桌子里…); dạng từ điển lǐ (CC-CEDICT li3, HSK 3.1 lǐ)."
+  },
+  {
+   "id": "hsk1-六",
+   "hanzi": "六",
+   "pinyin": "liù",
+   "pinyinTextbook": "liù",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 6",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (liu4 / lu4). Khớp HSK 3.1 (liù@1)."
+  },
+  {
+   "id": "hsk1-妈妈",
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "pinyinTextbook": "māma",
+   "partOfSpeech": "dt.",
+   "meaningVi": "mẹ",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (ma1 ma5). Khớp HSK 3.1 (māma@1)."
+  },
+  {
+   "id": "hsk1-吗",
+   "hanzi": "吗",
+   "pinyin": "ma",
+   "pinyinTextbook": "ma",
+   "partOfSpeech": "trợ.",
+   "meaningVi": "được dùng ở cuối câu hỏi",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (ma2 / ma3 / ma5). Khớp HSK 3.1 (ma@1)."
+  },
+  {
+   "id": "hsk1-买",
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "pinyinTextbook": "mǎi",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "mua",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (mai3). Khớp HSK 3.1 (mǎi@1)."
+  },
+  {
+   "id": "hsk1-猫",
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "pinyinTextbook": "māo",
+   "partOfSpeech": "dt.",
+   "meaningVi": "mèo",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (mao1 / mao2). Khớp HSK 3.1 (māo@1)."
+  },
+  {
+   "id": "hsk1-没关系",
+   "hanzi": "没关系",
+   "pinyin": "méi guānxi",
+   "pinyinTextbook": "méi guānxi",
+   "partOfSpeech": null,
+   "meaningVi": "không sao đâu, không có vấn đề gì đâu",
+   "lesson": 1,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (mei2 guan1 xi5). Khớp HSK 3.1 (méi guānxi@1)."
+  },
+  {
+   "id": "hsk1-没有",
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "pinyinTextbook": "méiyǒu",
+   "partOfSpeech": "phó.",
+   "meaningVi": "không có",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (mei2 you3). Khớp HSK 3.1 (méiyǒu@1)."
+  },
+  {
+   "id": "hsk1-米饭",
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "pinyinTextbook": "mǐfàn",
+   "partOfSpeech": "dt.",
+   "meaningVi": "cơm",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (mi3 fan4). Khớp HSK 3.1 (mǐfàn@1)."
+  },
+  {
+   "id": "hsk1-名字",
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "pinyinTextbook": "míngzi",
+   "partOfSpeech": "dt.",
+   "meaningVi": "tên",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (ming2 zi5). Khớp HSK 3.1 (míngzi@1)."
+  },
+  {
+   "id": "hsk1-明天",
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "pinyinTextbook": "míngtiān",
+   "partOfSpeech": "dt.",
+   "meaningVi": "ngày mai",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (ming2 tian1). Khớp HSK 3.1 (míngtiān@1)."
+  },
+  {
+   "id": "hsk1-哪",
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "pinyinTextbook": "nǎ",
+   "partOfSpeech": "đt.",
+   "meaningVi": "nào",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (na3 / na5 / ne2 / nei3). Khớp HSK 3.1 (nǎ@1)."
+  },
+  {
+   "id": "hsk1-哪儿",
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "pinyinTextbook": "nǎr",
+   "partOfSpeech": "đt.",
+   "meaningVi": "đâu",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (na3 r5). Khớp HSK 3.1 (nǎr@1)."
+  },
+  {
+   "id": "hsk1-那",
+   "hanzi": "那",
+   "pinyin": "nà",
+   "pinyinTextbook": "nà",
+   "partOfSpeech": "đt.",
+   "meaningVi": "kia, đó",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (na1 / nuo2 / na3 / na4). Khớp HSK 3.1 (nà@1 / nà@2)."
+  },
+  {
+   "id": "hsk1-呢",
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "pinyinTextbook": "ne",
+   "partOfSpeech": "trợ.",
+   "meaningVi": "được dùng ở cuối câu hỏi",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (ne5 / ni2). Khớp HSK 3.1 (ne@1)."
+  },
+  {
+   "id": "hsk1-能",
+   "hanzi": "能",
+   "pinyin": "néng",
+   "pinyinTextbook": "néng",
+   "partOfSpeech": "đtnn.",
+   "meaningVi": "có thể",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (neng2). Khớp HSK 3.1 (néng@1)."
+  },
+  {
+   "id": "hsk1-你",
+   "hanzi": "你",
+   "pinyin": "nǐ",
+   "pinyinTextbook": "nǐ",
+   "partOfSpeech": "đt.",
+   "meaningVi": "(số ít) anh, chị, bạn...",
+   "lesson": 1,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (ni3). Khớp HSK 3.1 (nǐ@1)."
+  },
+  {
+   "id": "hsk1-年",
+   "hanzi": "年",
+   "pinyin": "nián",
+   "pinyinTextbook": "nián",
+   "partOfSpeech": "dt.",
+   "meaningVi": "năm",
+   "lesson": 15,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (nian2). Khớp HSK 3.1 (nián@1)."
+  },
+  {
+   "id": "hsk1-女儿",
+   "hanzi": "女儿",
+   "pinyin": "nǚ'ér",
+   "pinyinTextbook": "nǚ'ér",
+   "partOfSpeech": "dt.",
+   "meaningVi": "con gái",
+   "lesson": 5,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (nu:3 er2). Khớp HSK 3.1 (nǚ’ér@1)."
+  },
+  {
+   "id": "hsk1-朋友",
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "pinyinTextbook": "péngyou",
+   "partOfSpeech": "dt.",
+   "meaningVi": "bạn",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (peng2 you5). Khớp HSK 3.1 (péngyou@1)."
+  },
+  {
+   "id": "hsk1-漂亮",
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "pinyinTextbook": "piàoliang",
+   "partOfSpeech": "tt.",
+   "meaningVi": "đẹp",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (piao4 liang5). Khớp HSK 3.1 (piàoliang@1)."
+  },
+  {
+   "id": "hsk1-苹果",
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "pinyinTextbook": "píngguǒ",
+   "partOfSpeech": "dt.",
+   "meaningVi": "táo",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 134 của giáo trình. Pinyin khớp CC-CEDICT (ping2 guo3). Khớp HSK 3.1 (píngguǒ@1)."
+  },
+  {
+   "id": "hsk1-七",
+   "hanzi": "七",
+   "pinyin": "qī",
+   "pinyinTextbook": "qī",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 7",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (qi1). Khớp HSK 3.1 (qī@1)."
+  },
+  {
+   "id": "hsk1-前面",
+   "hanzi": "前面",
+   "pinyin": "qiánmiàn",
+   "pinyinTextbook": "qiánmiàn",
+   "partOfSpeech": "dt.",
+   "meaningVi": "phía trước",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 2,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (qian2 mian4). Khớp HSK 3.1 (qiánmiàn@2)."
+  },
+  {
+   "id": "hsk1-钱",
+   "hanzi": "钱",
+   "pinyin": "qián",
+   "pinyinTextbook": "qián",
+   "partOfSpeech": "dt.",
+   "meaningVi": "tiền",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (qian2). Khớp HSK 3.1 (qián@1)."
+  },
+  {
+   "id": "hsk1-请",
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "pinyinTextbook": "qǐng",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "(lịch sự) mời, xin",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (qing3). Khớp HSK 3.1 (qǐng@1)."
+  },
+  {
+   "id": "hsk1-去",
+   "hanzi": "去",
+   "pinyin": "qù",
+   "pinyinTextbook": "qù",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "đi, đi đến",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (qu4). Khớp HSK 3.1 (qù@1)."
+  },
+  {
+   "id": "hsk1-热",
+   "hanzi": "热",
+   "pinyin": "rè",
+   "pinyinTextbook": "rè",
+   "partOfSpeech": "tt.",
+   "meaningVi": "nóng",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (re4). Khớp HSK 3.1 (rè@1)."
+  },
+  {
+   "id": "hsk1-人",
+   "hanzi": "人",
+   "pinyin": "rén",
+   "pinyinTextbook": "rén",
+   "partOfSpeech": "dt.",
+   "meaningVi": "người",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (ren2). Khớp HSK 3.1 (rén@1)."
+  },
+  {
+   "id": "hsk1-认识",
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "pinyinTextbook": "rènshi",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "quen, biết",
+   "lesson": 15,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (ren4 shi5). Khớp HSK 3.1 (rènshi@1)."
+  },
+  {
+   "id": "hsk1-三",
+   "hanzi": "三",
+   "pinyin": "sān",
+   "pinyinTextbook": "sān",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 3",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (san1). Khớp HSK 3.1 (sān@1)."
+  },
+  {
+   "id": "hsk1-商店",
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "pinyinTextbook": "shāngdiàn",
+   "partOfSpeech": "dt.",
+   "meaningVi": "cửa hàng",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shang1 dian4). Khớp HSK 3.1 (shāngdiàn@1)."
+  },
+  {
+   "id": "hsk1-上",
+   "hanzi": "上",
+   "pinyin": "shàng",
+   "pinyinTextbook": "shang",
+   "partOfSpeech": "dt.",
+   "meaningVi": "trên, phía trên",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. CC-CEDICT: shang3 / shang4. HSK 3.1: shàng@1. Sách ghi thanh nhẹ “shang” (dùng sau danh từ: 桌子上…); dạng từ điển shàng (CC-CEDICT shang4, HSK 3.1 shàng)."
+  },
+  {
+   "id": "hsk1-上午",
+   "hanzi": "上午",
+   "pinyin": "shàngwǔ",
+   "pinyinTextbook": "shàngwǔ",
+   "partOfSpeech": "dt.",
+   "meaningVi": "buổi sáng",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shang4 wu3). Khớp HSK 3.1 (shàngwǔ@1)."
+  },
+  {
+   "id": "hsk1-少",
+   "hanzi": "少",
+   "pinyin": "shǎo",
+   "pinyinTextbook": "shǎo",
+   "partOfSpeech": "tt.",
+   "meaningVi": "ít",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shao3 / shao4). Khớp HSK 3.1 (shǎo@1)."
+  },
+  {
+   "id": "hsk1-谁",
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "pinyinTextbook": "shéi",
+   "partOfSpeech": "đt.",
+   "meaningVi": "ai",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shei2). HSK 3.1: shéi/shuí@1."
+  },
+  {
+   "id": "hsk1-什么",
+   "hanzi": "什么",
+   "pinyin": "shénme",
+   "pinyinTextbook": "shénme",
+   "partOfSpeech": "đt.",
+   "meaningVi": "gì, cái gì",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shen2 me5). Khớp HSK 3.1 (shénme@1)."
+  },
+  {
+   "id": "hsk1-十",
+   "hanzi": "十",
+   "pinyin": "shí",
+   "pinyinTextbook": "shí",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 10",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shi2). Khớp HSK 3.1 (shí@1)."
+  },
+  {
+   "id": "hsk1-时候",
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "pinyinTextbook": "shíhou",
+   "partOfSpeech": "dt.",
+   "meaningVi": "lúc, khi",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shi2 hou5). Khớp HSK 3.1 (shíhou@1)."
+  },
+  {
+   "id": "hsk1-是",
+   "hanzi": "是",
+   "pinyin": "shì",
+   "pinyinTextbook": "shì",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "là",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shi4). Khớp HSK 3.1 (shì@1)."
+  },
+  {
+   "id": "hsk1-书",
+   "hanzi": "书",
+   "pinyin": "shū",
+   "pinyinTextbook": "shū",
+   "partOfSpeech": "dt.",
+   "meaningVi": "sách",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shu1). Khớp HSK 3.1 (shū@1)."
+  },
+  {
+   "id": "hsk1-水",
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "pinyinTextbook": "shuǐ",
+   "partOfSpeech": "dt.",
+   "meaningVi": "nước",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shui3). Khớp HSK 3.1 (shuǐ@1)."
+  },
+  {
+   "id": "hsk1-水果",
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "pinyinTextbook": "shuǐguǒ",
+   "partOfSpeech": "dt.",
+   "meaningVi": "trái cây",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shui3 guo3). Khớp HSK 3.1 (shuǐguǒ@1)."
+  },
+  {
+   "id": "hsk1-睡觉",
+   "hanzi": "睡觉",
+   "pinyin": "shuì jiào",
+   "pinyinTextbook": "shuì jiào",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "ngủ",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shui4 jiao4). Khớp HSK 3.1 (shuìjiào@1)."
+  },
+  {
+   "id": "hsk1-说",
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "pinyinTextbook": "shuō",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "nói",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (shui4 / shuo1). Khớp HSK 3.1 (shuō@1)."
+  },
+  {
+   "id": "hsk1-四",
+   "hanzi": "四",
+   "pinyin": "sì",
+   "pinyinTextbook": "sì",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 4",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (si4). Khớp HSK 3.1 (sì@1)."
+  },
+  {
+   "id": "hsk1-岁",
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "pinyinTextbook": "suì",
+   "partOfSpeech": "lượng.",
+   "meaningVi": "tuổi",
+   "lesson": 5,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (sui4). Khớp HSK 3.1 (suì@1)."
+  },
+  {
+   "id": "hsk1-他",
+   "hanzi": "他",
+   "pinyin": "tā",
+   "pinyinTextbook": "tā",
+   "partOfSpeech": "đt.",
+   "meaningVi": "anh ấy, ông ấy...",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (ta1). Khớp HSK 3.1 (tā@1)."
+  },
+  {
+   "id": "hsk1-她",
+   "hanzi": "她",
+   "pinyin": "tā",
+   "pinyinTextbook": "tā",
+   "partOfSpeech": "đt.",
+   "meaningVi": "cô ấy, bà ấy...",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (ta1). Khớp HSK 3.1 (tā@1)."
+  },
+  {
+   "id": "hsk1-太",
+   "hanzi": "太",
+   "pinyin": "tài",
+   "pinyinTextbook": "tài",
+   "partOfSpeech": "phó.",
+   "meaningVi": "quá, lắm",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (tai4). Khớp HSK 3.1 (tài@1)."
+  },
+  {
+   "id": "hsk1-天气",
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "pinyinTextbook": "tiānqì",
+   "partOfSpeech": "dt.",
+   "meaningVi": "thời tiết",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (tian1 qi4). Khớp HSK 3.1 (tiānqì@1)."
+  },
+  {
+   "id": "hsk1-听",
+   "hanzi": "听",
+   "pinyin": "tīng",
+   "pinyinTextbook": "tīng",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "nghe",
+   "lesson": 15,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (ting1 / yin3). Khớp HSK 3.1 (tīng@1)."
+  },
+  {
+   "id": "hsk1-同学",
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "pinyinTextbook": "tóngxué",
+   "partOfSpeech": "dt.",
+   "meaningVi": "bạn cùng lớp",
+   "lesson": 4,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 135 của giáo trình. Pinyin khớp CC-CEDICT (tong2 xue2). Khớp HSK 3.1 (tóngxué@1)."
+  },
+  {
+   "id": "hsk1-喂",
+   "hanzi": "喂",
+   "pinyin": "wèi",
+   "pinyinTextbook": "wèi",
+   "partOfSpeech": "ct.",
+   "meaningVi": "a lô, này",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (wei2 / wei4). Khớp HSK 3.1 (wèi@1 / wèi@5)."
+  },
+  {
+   "id": "hsk1-我",
+   "hanzi": "我",
+   "pinyin": "wǒ",
+   "pinyinTextbook": "wǒ",
+   "partOfSpeech": "đt.",
+   "meaningVi": "tôi, ta, mình...",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (wo3). Khớp HSK 3.1 (wǒ@1)."
+  },
+  {
+   "id": "hsk1-我们",
+   "hanzi": "我们",
+   "pinyin": "wǒmen",
+   "pinyinTextbook": "wǒmen",
+   "partOfSpeech": "đt.",
+   "meaningVi": "chúng ta",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (wo3 men5). Khớp HSK 3.1 (wǒmen@1)."
+  },
+  {
+   "id": "hsk1-五",
+   "hanzi": "五",
+   "pinyin": "wǔ",
+   "pinyinTextbook": "wǔ",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 5",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (wu3). Khớp HSK 3.1 (wǔ@1)."
+  },
+  {
+   "id": "hsk1-喜欢",
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "pinyinTextbook": "xǐhuan",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "thích",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xi3 huan5). Khớp HSK 3.1 (xǐhuan@1)."
+  },
+  {
+   "id": "hsk1-下",
+   "hanzi": "下",
+   "pinyin": "xià",
+   "pinyinTextbook": "xià",
+   "partOfSpeech": "dt.",
+   "meaningVi": "bên dưới, phía dưới",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xia4). Khớp HSK 3.1 (xià@1)."
+  },
+  {
+   "id": "hsk1-下午",
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "pinyinTextbook": "xiàwǔ",
+   "partOfSpeech": "dt.",
+   "meaningVi": "buổi chiều",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xia4 wu3). Khớp HSK 3.1 (xiàwǔ@1)."
+  },
+  {
+   "id": "hsk1-下雨",
+   "hanzi": "下雨",
+   "pinyin": "xià yǔ",
+   "pinyinTextbook": "xià yǔ",
+   "partOfSpeech": null,
+   "meaningVi": "có mưa, đổ mưa",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xia4 yu3). Khớp HSK 3.1 (xià yǔ@1)."
+  },
+  {
+   "id": "hsk1-先生",
+   "hanzi": "先生",
+   "pinyin": "xiānsheng",
+   "pinyinTextbook": "xiānsheng",
+   "partOfSpeech": "dt.",
+   "meaningVi": "ông, ngài",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xian1 sheng5). Khớp HSK 3.1 (xiānsheng@1)."
+  },
+  {
+   "id": "hsk1-现在",
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "pinyinTextbook": "xiànzài",
+   "partOfSpeech": "dt.",
+   "meaningVi": "bây giờ, hiện tại",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xian4 zai4). Khớp HSK 3.1 (xiànzài@1)."
+  },
+  {
+   "id": "hsk1-想",
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "pinyinTextbook": "xiǎng",
+   "partOfSpeech": "đtnn.",
+   "meaningVi": "muốn",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xiang3). Khớp HSK 3.1 (xiǎng@1)."
+  },
+  {
+   "id": "hsk1-小",
+   "hanzi": "小",
+   "pinyin": "xiǎo",
+   "pinyinTextbook": "xiǎo",
+   "partOfSpeech": "tt.",
+   "meaningVi": "nhỏ, bé",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xiao3). Khớp HSK 3.1 (xiǎo@1)."
+  },
+  {
+   "id": "hsk1-小姐",
+   "hanzi": "小姐",
+   "pinyin": "xiǎojiě",
+   "pinyinTextbook": "xiǎojiě",
+   "partOfSpeech": "dt.",
+   "meaningVi": "cô",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 5,
+   "sources": [
+    "GTC-HSK1",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. CC-CEDICT: xiao3 jie5. Khớp HSK 3.1 (xiǎojiě@5)."
+  },
+  {
+   "id": "hsk1-些",
+   "hanzi": "些",
+   "pinyin": "xiē",
+   "pinyinTextbook": "xiē",
+   "partOfSpeech": "lượng.",
+   "meaningVi": "một ít, một vài",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xie1). Khớp HSK 3.1 (xiē@1)."
+  },
+  {
+   "id": "hsk1-写",
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "pinyinTextbook": "xiě",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "viết",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xie3 / xie4). Khớp HSK 3.1 (xiě@1)."
+  },
+  {
+   "id": "hsk1-谢谢",
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "pinyinTextbook": "xièxie",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "cảm ơn",
+   "lesson": 2,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xie4 xie5). Khớp HSK 3.1 (xièxie@1)."
+  },
+  {
+   "id": "hsk1-星期",
+   "hanzi": "星期",
+   "pinyin": "xīngqī",
+   "pinyinTextbook": "xīngqī",
+   "partOfSpeech": "dt.",
+   "meaningVi": "thứ, tuần",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xing1 qi1). Khớp HSK 3.1 (xīngqī@1)."
+  },
+  {
+   "id": "hsk1-学生",
+   "hanzi": "学生",
+   "pinyin": "xuésheng",
+   "pinyinTextbook": "xuésheng",
+   "partOfSpeech": "dt.",
+   "meaningVi": "học sinh",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xue2 sheng5). HSK 3.1: xuéshēng@1."
+  },
+  {
+   "id": "hsk1-学习",
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "pinyinTextbook": "xuéxí",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "học",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xue2 xi2). Khớp HSK 3.1 (xuéxí@1)."
+  },
+  {
+   "id": "hsk1-学校",
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "pinyinTextbook": "xuéxiào",
+   "partOfSpeech": "dt.",
+   "meaningVi": "trường",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (xue2 xiao4). Khớp HSK 3.1 (xuéxiào@1)."
+  },
+  {
+   "id": "hsk1-一",
+   "hanzi": "一",
+   "pinyin": "yī",
+   "pinyinTextbook": "yī",
+   "partOfSpeech": "số.",
+   "meaningVi": "số 1",
+   "lesson": 5,
+   "lessonNote": "chú thích",
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (yi1). Khớp HSK 3.1 (yī@1)."
+  },
+  {
+   "id": "hsk1-衣服",
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "pinyinTextbook": "yīfu",
+   "partOfSpeech": "dt.",
+   "meaningVi": "quần áo",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (yi1 fu5). Khớp HSK 3.1 (yīfu@1)."
+  },
+  {
+   "id": "hsk1-医生",
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "pinyinTextbook": "yīshēng",
+   "partOfSpeech": "dt.",
+   "meaningVi": "bác sĩ",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (yi1 sheng1). Khớp HSK 3.1 (yīshēng@1)."
+  },
+  {
+   "id": "hsk1-医院",
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "pinyinTextbook": "yīyuàn",
+   "partOfSpeech": "dt.",
+   "meaningVi": "bệnh viện",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (yi1 yuan4). Khớp HSK 3.1 (yīyuàn@1)."
+  },
+  {
+   "id": "hsk1-椅子",
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "pinyinTextbook": "yǐzi",
+   "partOfSpeech": "dt.",
+   "meaningVi": "ghế dựa",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (yi3 zi5). Khớp HSK 3.1 (yǐzi@1)."
+  },
+  {
+   "id": "hsk1-一点儿",
+   "hanzi": "一点儿",
+   "pinyin": "yīdiǎnr",
+   "pinyinTextbook": "yìdiǎnr",
+   "partOfSpeech": "sl.",
+   "meaningVi": "một ít, một chút",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "HSK 3.1",
+    "CC-CEDICT"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. CC-CEDICT: yi1 dian3 r5. Khớp HSK 3.1 (yìdiǎnr@1). Sách ghi biến điệu “yìdiǎnr”; dạng từ điển CC-CEDICT yi1 dian3 r5."
+  },
+  {
+   "id": "hsk1-有",
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "pinyinTextbook": "yǒu",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "có",
+   "lesson": 5,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (you3). Khớp HSK 3.1 (yǒu@1)."
+  },
+  {
+   "id": "hsk1-月",
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "pinyinTextbook": "yuè",
+   "partOfSpeech": "dt.",
+   "meaningVi": "tháng",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (yue4). Khớp HSK 3.1 (yuè@1)."
+  },
+  {
+   "id": "hsk1-再见",
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "pinyinTextbook": "zàijiàn",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "tạm biệt",
+   "lesson": 2,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (zai4 jian4). Khớp HSK 3.1 (zàijiàn@1)."
+  },
+  {
+   "id": "hsk1-在",
+   "hanzi": "在",
+   "pinyin": "zài",
+   "pinyinTextbook": "zài",
+   "partOfSpeech": "đgt./giới.",
+   "meaningVi": "ở; ở, vào",
+   "lesson": 9,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (zai4). Khớp HSK 3.1 (zài@1)."
+  },
+  {
+   "id": "hsk1-怎么",
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "pinyinTextbook": "zěnme",
+   "partOfSpeech": "đt.",
+   "meaningVi": "(chỉ tính chất, tình trạng, cách thức...) như thế nào",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (zen3 me5). Khớp HSK 3.1 (zěnme@1)."
+  },
+  {
+   "id": "hsk1-怎么样",
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "pinyinTextbook": "zěnmeyàng",
+   "partOfSpeech": "đt.",
+   "meaningVi": "(chỉ tính chất, tình trạng, cách thức...) như thế nào",
+   "lesson": 12,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 136 của giáo trình. Pinyin khớp CC-CEDICT (zen3 me5 yang4). Khớp HSK 3.1 (zěnmeyàng@1)."
+  },
+  {
+   "id": "hsk1-这",
+   "hanzi": "这",
+   "pinyin": "zhè",
+   "pinyinTextbook": "zhè",
+   "partOfSpeech": "đt.",
+   "meaningVi": "đây, này",
+   "lesson": 8,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zhe4 / zhei4). Khớp HSK 3.1 (zhè@1)."
+  },
+  {
+   "id": "hsk1-中午",
+   "hanzi": "中午",
+   "pinyin": "zhōngwǔ",
+   "pinyinTextbook": "zhōngwǔ",
+   "partOfSpeech": "dt.",
+   "meaningVi": "buổi trưa",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zhong1 wu3). Khớp HSK 3.1 (zhōngwǔ@1)."
+  },
+  {
+   "id": "hsk1-住",
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "pinyinTextbook": "zhù",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "ở",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zhu4). Khớp HSK 3.1 (zhù@1)."
+  },
+  {
+   "id": "hsk1-桌子",
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "pinyinTextbook": "zhuōzi",
+   "partOfSpeech": "dt.",
+   "meaningVi": "bàn",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zhuo1 zi5). Khớp HSK 3.1 (zhuōzi@1)."
+  },
+  {
+   "id": "hsk1-字",
+   "hanzi": "字",
+   "pinyin": "zì",
+   "pinyinTextbook": "zì",
+   "partOfSpeech": "dt.",
+   "meaningVi": "chữ",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zi4). Khớp HSK 3.1 (zì@1)."
+  },
+  {
+   "id": "hsk1-昨天",
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "pinyinTextbook": "zuótiān",
+   "partOfSpeech": "dt.",
+   "meaningVi": "hôm qua",
+   "lesson": 7,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zuo2 tian1). Khớp HSK 3.1 (zuótiān@1)."
+  },
+  {
+   "id": "hsk1-坐",
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "pinyinTextbook": "zuò",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "ngồi",
+   "lesson": 10,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zuo4). Khớp HSK 3.1 (zuò@1)."
+  },
+  {
+   "id": "hsk1-做",
+   "hanzi": "做",
+   "pinyin": "zuò",
+   "pinyinTextbook": "zuò",
+   "partOfSpeech": "đgt.",
+   "meaningVi": "làm, nấu",
+   "lesson": 6,
+   "lessonNote": null,
+   "kind": "core",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zuo4). Khớp HSK 3.1 (zuò@1)."
+  },
+  {
+   "id": "hsk1-啊",
+   "hanzi": "啊",
+   "pinyin": "a",
+   "pinyinTextbook": "a",
+   "partOfSpeech": "trợ.",
+   "meaningVi": "trợ từ ngữ khí (được dùng ở cuối câu để khẳng định hay biện hộ cho điều gì)",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "supplementary",
+   "hskLevel": 2,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (a1 / a2 / a3 / a4 / a5). Khớp HSK 3.1 (a@2 / ā@4).",
+   "textbookLevel": "三级"
+  },
+  {
+   "id": "hsk1-吧",
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "pinyinTextbook": "ba",
+   "partOfSpeech": "trợ.",
+   "meaningVi": "trợ từ ngữ khí được dùng ở cuối câu để diễn tả sự thương lượng, lời đề nghị, thỉnh cầu hay mệnh lệnh",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "supplementary",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (ba1 / ba5 / bia1). Khớp HSK 3.1 (ba@1).",
+   "textbookLevel": "二级"
+  },
+  {
+   "id": "hsk1-北京",
+   "hanzi": "北京",
+   "pinyin": "Běijīng",
+   "pinyinTextbook": "Běijīng",
+   "partOfSpeech": "dt. riêng",
+   "meaningVi": "Bắc Kinh (thủ đô của Trung Quốc)",
+   "lesson": 11,
+   "lessonNote": null,
+   "kind": "proper-noun",
+   "hskLevel": null,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (bei3 jing1). Không có trong HSK 3.1."
+  },
+  {
+   "id": "hsk1-大卫",
+   "hanzi": "大卫",
+   "pinyin": "Dàwèi",
+   "pinyinTextbook": "Dàwèi",
+   "partOfSpeech": "dt. riêng",
+   "meaningVi": "David",
+   "lesson": 13,
+   "lessonNote": null,
+   "kind": "proper-noun",
+   "hskLevel": null,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (da4 wei4). Không có trong HSK 3.1."
+  },
+  {
+   "id": "hsk1-美国",
+   "hanzi": "美国",
+   "pinyin": "Měiguó",
+   "pinyinTextbook": "Měiguó",
+   "partOfSpeech": "dt. riêng",
+   "meaningVi": "nước Mỹ",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "proper-noun",
+   "hskLevel": null,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (mei3 guo2). Không có trong HSK 3.1."
+  },
+  {
+   "id": "hsk1-张",
+   "hanzi": "张",
+   "pinyin": "Zhāng",
+   "pinyinTextbook": "Zhāng",
+   "partOfSpeech": "dt. riêng",
+   "meaningVi": "Trương (họ của người Trung Quốc)",
+   "lesson": 14,
+   "lessonNote": null,
+   "kind": "proper-noun",
+   "hskLevel": 3,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zhang1). Khớp HSK 3.1 (zhāng@3)."
+  },
+  {
+   "id": "hsk1-中国",
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "pinyinTextbook": "Zhōngguó",
+   "partOfSpeech": "dt. riêng",
+   "meaningVi": "Trung Quốc",
+   "lesson": 3,
+   "lessonNote": null,
+   "kind": "proper-noun",
+   "hskLevel": 1,
+   "sources": [
+    "GTC-HSK1",
+    "CC-CEDICT",
+    "HSK 3.1"
+   ],
+   "verification": "Chép từ bảng 词语总表 (Từ vựng) tr. 137 của giáo trình. Pinyin khớp CC-CEDICT (zhong1 guo2). Khớp HSK 3.1 (Zhōngguó@1)."
+  }
+ ]
+}

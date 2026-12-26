@@ -1,0 +1,2538 @@
+{
+  "meta": {
+    "title": "Bloomingo — Chữ Hán nền tảng: nét, thứ tự viết, bộ thủ cấp 1, cấu tạo chữ",
+    "version": 1,
+    "script": "simplified",
+    "review": {
+      "status": "source-reference",
+      "reviewedAt": "2026-12-01",
+      "policy": "Nguồn chính là tài liệu trong references/ (người dùng xác nhận tổng hợp chủ yếu từ PREP và CGE). Chỉ sửa lỗi đánh máy và định dạng; mục thiếu dữ liệu hoặc mâu thuẫn rõ ràng được gắn flags và không dùng trong bài học."
+    },
+    "sources": {
+      "REF-P": "references/01-pinyin/bảng thanh mẫu, vận mẫu.docx",
+      "REF-T": "references/02-tones/Thanh điệu.docx",
+      "REF-N": "references/03-numbers/numbers.docx",
+      "REF-H": "references/04-hanzi/nét cơ bản và bộ thủ.docx",
+      "PROJ": "data/*.json ban đầu (bộ tài liệu dự án, 29/11/2026)",
+      "UNIHAN 17.0": "Unicode Unihan 17.0.0 (Unihan_Readings.txt, 2025-07-24: kMandarin, kDefinition) — đối chiếu chéo với gói cjk-unihan 0.0.3 (kRSKangXi, kSimplifiedVariant)"
+    },
+    "radicalExampleNote": "Ví dụ bộ thủ là chữ CHỨA thành phần đó (theo thẻ bộ thủ của tài liệu); không khẳng định đó là bộ dùng để tra từ điển.",
+    "origin": "Tài liệu tổng hợp của dự án — theo người dùng, chủ yếu từ PREP và CGE.",
+    "citations": {
+      "REF-N": [
+        "https://tiengtrungcamxu.com/cach-hoc-va-phat-am-so-dem-tieng-trung-chuan-nhat.html",
+        "https://study4.com/posts/1348/cach-doc-so-dem-tieng-trung-tu-co-ban-den-nang-cao-sieu-don-gian/"
+      ],
+      "REF-H": [
+        "PREP (ảnh 8 nét cơ bản, 7 quy tắc bút thuận, quy tắc bổ sung — có watermark PREP)",
+        "https://cge.edu.vn/chu-han/cau-tao-chu-han.html",
+        "https://prepedu.com/vi/blog/cau-tao-chu-han",
+        "https://gioitiengtrung.vn/cau-tao-cua-chu-han"
+      ],
+      "REF-P": [],
+      "REF-T": []
+    }
+  },
+  "basicStrokes": [
+    {
+      "id": "stroke_ngang",
+      "nameVi": "Ngang",
+      "nameZh": "横",
+      "pinyin": "héng",
+      "howToWriteVi": "Kéo thẳng từ trái sang phải",
+      "examples": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "meaningVi": "một",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-N p.1"
+          ]
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "meaningVi": "hai",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-N p.1"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ]
+    },
+    {
+      "id": "stroke_so",
+      "nameVi": "Sổ",
+      "nameZh": "竖",
+      "pinyin": "shù",
+      "howToWriteVi": "Kéo thẳng từ trên xuống dưới",
+      "examples": [
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "meaningVi": "mười",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-N p.1"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ]
+    },
+    {
+      "id": "stroke_cham",
+      "nameVi": "Chấm",
+      "nameZh": "点",
+      "pinyin": "diǎn",
+      "howToWriteVi": "Chấm nhỏ từ trên xuống, nhấn bút",
+      "examples": [
+        {
+          "hanzi": "主",
+          "pinyin": "zhǔ",
+          "meaningVi": null,
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-H p.8"
+          ]
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "meaningVi": "sáu",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-N p.1"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ]
+    },
+    {
+      "id": "stroke_phay",
+      "nameVi": "Phẩy",
+      "nameZh": "撇",
+      "pinyin": "piě",
+      "howToWriteVi": "Cong từ trên xuống, xiên trái",
+      "examples": [
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaningVi": "người",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "meaningVi": "tám",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-N p.1"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ]
+    },
+    {
+      "id": "stroke_mac",
+      "nameVi": "Mác",
+      "nameZh": "捺",
+      "pinyin": "nà",
+      "howToWriteVi": "Từ trên xuống, xiên phải, chân to",
+      "examples": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaningVi": "to",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-N p.5"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ]
+    },
+    {
+      "id": "stroke_hat",
+      "nameVi": "Hất",
+      "nameZh": "提",
+      "pinyin": "tí",
+      "howToWriteVi": "Hất nhẹ từ dưới lên, xiên phải",
+      "examples": [
+        {
+          "hanzi": "冰",
+          "pinyin": "bīng",
+          "meaningVi": "băng",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-H p.13"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ]
+    },
+    {
+      "id": "stroke_moc",
+      "nameVi": "Móc",
+      "nameZh": "钩",
+      "pinyin": "gōu",
+      "howToWriteVi": "Móc lên ở cuối nét khác",
+      "examples": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaningVi": "nhỏ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-H p.8"
+          ]
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaningVi": "nước",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ]
+    },
+    {
+      "id": "stroke_gap",
+      "nameVi": "Gập",
+      "nameZh": "折",
+      "pinyin": "zhé",
+      "howToWriteVi": "Gập khúc giữa ngang và sổ",
+      "examples": [
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "meaningVi": "miệng",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "田",
+          "pinyin": "tián",
+          "meaningVi": "ruộng",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1",
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ]
+    }
+  ],
+  "compoundStrokes": [
+    {
+      "nameVi": "Nghiêng móc",
+      "nameZh": "斜钩",
+      "examples": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaningVi": "tôi",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1"
+          ]
+        },
+        {
+          "hanzi": "贱",
+          "pinyin": "jiàn",
+          "meaningVi": "rẻ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1"
+          ]
+        },
+        {
+          "hanzi": "伐",
+          "pinyin": "fá",
+          "meaningVi": "chặt, đánh",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1"
+          ]
+        },
+        {
+          "hanzi": "代",
+          "pinyin": "dài",
+          "meaningVi": "thay hộ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1"
+          ]
+        },
+        {
+          "hanzi": "或",
+          "pinyin": "huò",
+          "meaningVi": "có thể, có lẽ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.1"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.1"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang gập",
+      "nameZh": "横折",
+      "examples": [
+        {
+          "hanzi": "国",
+          "pinyin": "guó",
+          "meaningVi": "quốc gia",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "meaningVi": "miệng",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "见",
+          "pinyin": "jiàn",
+          "meaningVi": "gặp",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "目",
+          "pinyin": "mù",
+          "meaningVi": "mắt",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "皿",
+          "pinyin": "mǐn",
+          "meaningVi": "đồ đựng",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.2"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.2"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang phẩy",
+      "nameZh": "横撇",
+      "examples": [
+        {
+          "hanzi": "又",
+          "pinyin": "yòu",
+          "meaningVi": "vừa",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "友",
+          "pinyin": "yǒu",
+          "meaningVi": "bạn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "叉",
+          "pinyin": "chā",
+          "meaningVi": "nĩa",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "权",
+          "pinyin": "quán",
+          "meaningVi": "quả cân",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "麦",
+          "pinyin": "mài",
+          "meaningVi": "lúa mạch",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.2"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Phẩy chấm",
+      "nameZh": "撇点",
+      "examples": [
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "meaningVi": "con gái",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "巡",
+          "pinyin": "xún",
+          "meaningVi": "tuần tra",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "姜",
+          "pinyin": "jiāng",
+          "meaningVi": "cây gừng",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaningVi": "tốt",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "妈",
+          "pinyin": "mā",
+          "meaningVi": "mẹ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.2"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang gập gập phẩy",
+      "nameZh": "横折折撇",
+      "examples": [
+        {
+          "hanzi": "及",
+          "pinyin": "jí",
+          "meaningVi": "đạt đến, đạt tới",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2",
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "建",
+          "pinyin": "jiàn",
+          "meaningVi": "kiến trúc",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2",
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "极",
+          "pinyin": "jí",
+          "meaningVi": "đỉnh điểm",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        },
+        {
+          "hanzi": "级",
+          "pinyin": "jí",
+          "meaningVi": "cấp bậc",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.2, p.4"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang gập cong móc",
+      "nameZh": "横折弯钩",
+      "examples": [
+        {
+          "hanzi": "乙",
+          "pinyin": "yǐ",
+          "meaningVi": "họ Ất",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "亿",
+          "pinyin": "yì",
+          "meaningVi": "một trăm triệu",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "忆",
+          "pinyin": "yì",
+          "meaningVi": "hồi tưởng, nhớ lại",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "meaningVi": "số 9",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaningVi": "mấy",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.3"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Sổ cong móc",
+      "nameZh": "竖弯钩",
+      "examples": [
+        {
+          "hanzi": "乱",
+          "pinyin": "luàn",
+          "meaningVi": "lộn xộn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "扎",
+          "pinyin": "zhā",
+          "meaningVi": "châm chích",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "己",
+          "pinyin": "jǐ",
+          "meaningVi": "mình, chính mình",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.3"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Sổ gập gập móc",
+      "nameZh": "竖折折钩",
+      "examples": [
+        {
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "meaningVi": "ngựa",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "hào",
+          "meaningVi": "hiệu",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "丐",
+          "pinyin": "gài",
+          "meaningVi": "cầu xin",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "弓",
+          "pinyin": "gōng",
+          "meaningVi": "cái cung",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.3"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Cong móc",
+      "nameZh": "弯钩",
+      "examples": [
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaningVi": "nhà",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "狐",
+          "pinyin": "hú",
+          "meaningVi": "con cáo",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        },
+        {
+          "hanzi": "逐",
+          "pinyin": "zhú",
+          "meaningVi": "đuổi, theo đuổi",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.3"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.3"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang gập móc",
+      "nameZh": "横折钩",
+      "examples": [
+        {
+          "hanzi": "羽",
+          "pinyin": "yǔ",
+          "meaningVi": "lông chim",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "meaningVi": "gói, đùm, bọc",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "刀",
+          "pinyin": "dāo",
+          "meaningVi": "đao, dao",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "习",
+          "pinyin": "xí",
+          "meaningVi": "tập luyện",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.4"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang gập hất",
+      "nameZh": "横折提",
+      "examples": [
+        {
+          "hanzi": "计",
+          "pinyin": "jì",
+          "meaningVi": "tính toán",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "认",
+          "pinyin": "rèn",
+          "meaningVi": "nhận thức",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4",
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "识",
+          "pinyin": "shí",
+          "meaningVi": "nhận thức, biết",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.4"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang phẩy cong móc",
+      "nameZh": "横撇弯钩",
+      "examples": [
+        {
+          "hanzi": "邮",
+          "pinyin": "yóu",
+          "meaningVi": "gửi",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "队",
+          "pinyin": "duì",
+          "meaningVi": "hàng ngũ, đội ngũ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "邓",
+          "pinyin": "dèng",
+          "meaningVi": "họ Đặng",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        },
+        {
+          "hanzi": "郊",
+          "pinyin": "jiāo",
+          "meaningVi": "ngoại ô",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.4"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.4"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Phẩy gập",
+      "nameZh": "撇折",
+      "examples": [
+        {
+          "hanzi": "公",
+          "pinyin": "gōng",
+          "meaningVi": "của công",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        },
+        {
+          "hanzi": "弘",
+          "pinyin": "hóng",
+          "meaningVi": "to lớn, vĩ đại",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.5"
+          ]
+        },
+        {
+          "hanzi": "挨",
+          "pinyin": "āi",
+          "meaningVi": "lần lượt",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        },
+        {
+          "hanzi": "台",
+          "pinyin": "tái",
+          "meaningVi": "cái đài",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.5"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Sổ hất",
+      "nameZh": "竖提",
+      "examples": [
+        {
+          "hanzi": "民",
+          "pinyin": "mín",
+          "meaningVi": "nhân dân",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaningVi": "rất",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        },
+        {
+          "hanzi": "良",
+          "pinyin": "liáng",
+          "meaningVi": "tốt",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.5"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Sổ gập phẩy",
+      "nameZh": "竖折撇",
+      "examples": [
+        {
+          "hanzi": "专",
+          "pinyin": "zhuān",
+          "meaningVi": "chuyên môn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        },
+        {
+          "hanzi": "传",
+          "pinyin": "chuán",
+          "meaningVi": "truyền, giao",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        },
+        {
+          "hanzi": "转",
+          "pinyin": "zhuǎn",
+          "meaningVi": "xoay, xoay tròn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        },
+        {
+          "hanzi": "砖",
+          "pinyin": "zhuān",
+          "meaningVi": "gạch, viên, bánh",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.5"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.5"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Sổ gập gập",
+      "nameZh": "竖折折",
+      "examples": [
+        {
+          "hanzi": "鼎",
+          "pinyin": "dǐng",
+          "meaningVi": "cái đỉnh, cái vạc",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.5"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.5"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang gập gập",
+      "nameZh": "横折折",
+      "examples": [
+        {
+          "hanzi": "凹",
+          "pinyin": "āo",
+          "meaningVi": "lõm, chìm",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.6"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.6"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang gập gập gập",
+      "nameZh": "横折折折",
+      "examples": [
+        {
+          "hanzi": "凸",
+          "pinyin": "tū",
+          "meaningVi": "lồi, gồ",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.6"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.6"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang gập cong",
+      "nameZh": "横折弯",
+      "examples": [
+        {
+          "hanzi": "朵",
+          "pinyin": "duǒ",
+          "meaningVi": "đóa, đám",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.6"
+          ]
+        },
+        {
+          "hanzi": "投",
+          "pinyin": "tóu",
+          "meaningVi": "ném",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.6"
+          ]
+        },
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "meaningVi": "không",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.6"
+          ]
+        },
+        {
+          "hanzi": "剁",
+          "pinyin": "duò",
+          "meaningVi": "chặt, băm",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.6"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.6"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Nằm móc",
+      "nameZh": "卧钩",
+      "examples": [
+        {
+          "hanzi": "心",
+          "pinyin": "xīn",
+          "meaningVi": "tâm",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7"
+          ]
+        },
+        {
+          "hanzi": "必",
+          "pinyin": "bì",
+          "meaningVi": "tất nhiên, chắc chắn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7"
+          ]
+        },
+        {
+          "hanzi": "蕊",
+          "pinyin": "ruǐ",
+          "meaningVi": "nhụy hoa",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.7"
+          ]
+        },
+        {
+          "hanzi": "沁",
+          "pinyin": "qìn",
+          "meaningVi": "ngấm, thấm",
+          "level": "advanced",
+          "sources": [
+            "REF-H p.7"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.7"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Ngang nghiêng móc",
+      "nameZh": "横斜钩",
+      "examples": [
+        {
+          "hanzi": "飞",
+          "pinyin": "fēi",
+          "meaningVi": "bay",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7"
+          ]
+        },
+        {
+          "hanzi": "气",
+          "pinyin": "qì",
+          "meaningVi": "khí, hơi",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7"
+          ]
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "meaningVi": "gió",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.7"
+      ],
+      "flags": []
+    },
+    {
+      "nameVi": "Sổ cong",
+      "nameZh": "竖弯",
+      "examples": [
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "meaningVi": "bốn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7",
+            "REF-N p.1"
+          ]
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "meaningVi": "cần, muốn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7",
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "西",
+          "pinyin": "xī",
+          "meaningVi": null,
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7",
+            "UNIHAN 17.0 (Pinyin)"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.7"
+      ],
+      "flags": [
+        {
+          "type": "missing-data",
+          "flagId": "H-竖弯-missing",
+          "noteVi": "Pinyin đã bổ sung theo Unihan (西 xī; 了 le; 冗 rǒng); nguồn vẫn chưa có nghĩa tiếng Việt."
+        }
+      ]
+    },
+    {
+      "nameVi": "Ngang móc",
+      "nameZh": "横钩",
+      "examples": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaningVi": "bạn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7",
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaningVi": null,
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7",
+            "UNIHAN 17.0 (Pinyin)"
+          ]
+        },
+        {
+          "hanzi": "冗",
+          "pinyin": "rǒng",
+          "meaningVi": null,
+          "level": "beginner",
+          "sources": [
+            "REF-H p.7",
+            "UNIHAN 17.0 (Pinyin)"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.7"
+      ],
+      "flags": [
+        {
+          "type": "missing-data",
+          "flagId": "H-横钩-missing",
+          "noteVi": "Pinyin đã bổ sung theo Unihan (西 xī; 了 le; 冗 rǒng); nguồn vẫn chưa có nghĩa tiếng Việt."
+        }
+      ]
+    }
+  ],
+  "strokeOrderRules": [
+    {
+      "id": "order_1",
+      "ruleVi": "Ngang trước, sổ sau",
+      "example": {
+        "hanzi": "十",
+        "pinyin": "shí"
+      },
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "order_2",
+      "ruleVi": "Phẩy trước, mác sau",
+      "example": {
+        "hanzi": "人",
+        "pinyin": "rén"
+      },
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "order_3",
+      "ruleVi": "Trên trước, dưới sau",
+      "example": {
+        "hanzi": "三",
+        "pinyin": "sān"
+      },
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "order_4",
+      "ruleVi": "Trái trước, phải sau",
+      "example": {
+        "hanzi": "明",
+        "pinyin": "míng"
+      },
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "order_5",
+      "ruleVi": "Ngoài trước, trong sau",
+      "example": {
+        "hanzi": "用",
+        "pinyin": "yòng"
+      },
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "order_6",
+      "ruleVi": "Vào nhà trước, đóng cửa sau (khung ngoài → bên trong → nét đáy)",
+      "example": {
+        "hanzi": "国",
+        "pinyin": "guó"
+      },
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "order_7",
+      "ruleVi": "Giữa trước, hai bên sau (chữ đối xứng)",
+      "example": {
+        "hanzi": "小",
+        "pinyin": "xiǎo"
+      },
+      "sources": [
+        "REF-H p.8"
+      ]
+    }
+  ],
+  "supplementaryRules": [
+    {
+      "id": "supp_closed",
+      "ruleVi": "Khung bao kín: vào nhà trước, đóng cửa sau.",
+      "examples": [
+        {
+          "hanzi": "国",
+          "pinyin": "guó"
+        }
+      ],
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "supp_chuo",
+      "ruleVi": "Bộ 辶: viết phần bên trong trước, 辶 viết sau.",
+      "examples": [
+        {
+          "hanzi": "道",
+          "pinyin": "dào"
+        }
+      ],
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "supp_dot_first",
+      "ruleVi": "Chấm ở trên hoặc bên trái: viết đầu tiên.",
+      "examples": [
+        {
+          "hanzi": "主",
+          "pinyin": "zhǔ"
+        }
+      ],
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "supp_dot_last",
+      "ruleVi": "Chấm ở dưới, bên phải hoặc bên trong: viết sau cùng.",
+      "examples": [
+        {
+          "hanzi": "玉",
+          "pinyin": "yù"
+        }
+      ],
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "supp_center_last",
+      "ruleVi": "Nét sổ xuyên tâm: viết sau cùng.",
+      "examples": [
+        {
+          "hanzi": "中",
+          "pinyin": "zhōng"
+        }
+      ],
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "supp_bottom_last",
+      "ruleVi": "Nét ngang ở đáy: viết sau cùng.",
+      "examples": [
+        {
+          "hanzi": "王",
+          "pinyin": "wáng"
+        }
+      ],
+      "sources": [
+        "REF-H p.8"
+      ]
+    },
+    {
+      "id": "supp_yield",
+      "ruleVi": "Nhường nét: bộ bên trái thu gọn — nét mác thành nét chấm (木 → 林), nét ngang thành nét hất (土 → 地).",
+      "examples": [
+        {
+          "hanzi": "林",
+          "pinyin": null
+        },
+        {
+          "hanzi": "地",
+          "pinyin": "dì"
+        }
+      ],
+      "sources": [
+        "REF-H p.8"
+      ]
+    }
+  ],
+  "radicalsLevel1": [
+    {
+      "radical": "人",
+      "forms": [
+        "亻"
+      ],
+      "pinyin": "rén",
+      "meaningVi": "người",
+      "examples": [
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaningVi": "anh ấy",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaningVi": "bạn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.9"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "口",
+      "forms": [],
+      "pinyin": "kǒu",
+      "meaningVi": "miệng",
+      "examples": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaningVi": "ăn, uống",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.9"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "女",
+      "forms": [],
+      "pinyin": "nǚ",
+      "meaningVi": "con gái, nữ giới",
+      "examples": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaningVi": "tốt",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "妈",
+          "pinyin": "mā",
+          "meaningVi": "mẹ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.2"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.9"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "子",
+      "forms": [],
+      "pinyin": "zǐ",
+      "meaningVi": "đứa con",
+      "examples": [
+        {
+          "hanzi": "孩子",
+          "pinyin": "háizi",
+          "meaningVi": "con, trẻ con",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "meaningVi": "học tập",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.9"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "宀",
+      "forms": [],
+      "pinyin": "mián",
+      "meaningVi": "mái nhà",
+      "examples": [
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaningVi": "nhà",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "字典",
+          "pinyin": "zìdiǎn",
+          "meaningVi": "từ điển",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.9"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "日",
+      "forms": [],
+      "pinyin": "rì",
+      "meaningVi": "mặt trời",
+      "examples": [
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "meaningVi": "sáng sớm",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        },
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "meaningVi": "buổi tối",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        },
+        {
+          "hanzi": "春",
+          "pinyin": "chūn",
+          "meaningVi": "mùa xuân",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "月",
+      "forms": [],
+      "pinyin": "yuè",
+      "meaningVi": "mặt trăng",
+      "examples": [
+        {
+          "hanzi": "有限",
+          "pinyin": "yǒuxiàn",
+          "meaningVi": "giới hạn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "木",
+      "forms": [],
+      "pinyin": "mù",
+      "meaningVi": "cây, gỗ",
+      "examples": [
+        {
+          "hanzi": "树",
+          "pinyin": "shù",
+          "meaningVi": "cây",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        },
+        {
+          "hanzi": "果",
+          "pinyin": "guǒ",
+          "meaningVi": "quả, trái cây",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "水",
+      "forms": [
+        "氵"
+      ],
+      "pinyin": "shuǐ",
+      "meaningVi": "nước",
+      "examples": [
+        {
+          "hanzi": "河",
+          "pinyin": "hé",
+          "meaningVi": "sông",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.9"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "火",
+      "forms": [
+        "灬"
+      ],
+      "pinyin": "huǒ",
+      "meaningVi": "lửa",
+      "examples": [
+        {
+          "hanzi": "灯",
+          "pinyin": "dēng",
+          "meaningVi": "đèn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒchē",
+          "meaningVi": "tàu hỏa",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "土",
+      "forms": [],
+      "pinyin": "tǔ",
+      "meaningVi": "đất",
+      "examples": [
+        {
+          "hanzi": "地",
+          "pinyin": "dì",
+          "meaningVi": "mặt đất",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.12"
+          ]
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaningVi": "ở",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.12"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.12"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "心",
+      "forms": [
+        "忄"
+      ],
+      "pinyin": "xīn",
+      "meaningVi": "trái tim",
+      "examples": [
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "meaningVi": "ngài",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "性",
+          "pinyin": "xìng",
+          "meaningVi": "tính cách",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.9"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "手",
+      "forms": [
+        "扌"
+      ],
+      "pinyin": "shǒu",
+      "meaningVi": "bàn tay",
+      "examples": [
+        {
+          "hanzi": "打",
+          "pinyin": "dǎ",
+          "meaningVi": "đánh",
+          "level": "beginner",
+          "form": "扌",
+          "sources": [
+            "REF-H p.10"
+          ]
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "meaningVi": "tìm",
+          "level": "beginner",
+          "form": "扌",
+          "sources": [
+            "Người dùng chỉ định chữ ví dụ (01/12/2026)",
+            "Người dùng duyệt (01/12/2026)"
+          ]
+        },
+        {
+          "hanzi": "把",
+          "pinyin": "bǎ",
+          "meaningVi": "cầm, nắm",
+          "level": "beginner",
+          "form": "扌",
+          "sources": [
+            "Người dùng chỉ định chữ ví dụ (01/12/2026)",
+            "Người dùng duyệt (01/12/2026)"
+          ]
+        },
+        {
+          "hanzi": "推",
+          "pinyin": "tuī",
+          "meaningVi": "đẩy",
+          "level": "beginner",
+          "form": "扌",
+          "sources": [
+            "Người dùng chỉ định chữ ví dụ (01/12/2026)",
+            "Người dùng duyệt (01/12/2026)"
+          ]
+        },
+        {
+          "hanzi": "拉",
+          "pinyin": "lā",
+          "meaningVi": "kéo",
+          "level": "beginner",
+          "form": "扌",
+          "sources": [
+            "Người dùng chỉ định chữ ví dụ (01/12/2026)",
+            "Người dùng duyệt (01/12/2026)"
+          ]
+        },
+        {
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "meaningVi": "cầm, lấy",
+          "level": "beginner",
+          "form": "手",
+          "sources": [
+            "REF-H p.10"
+          ],
+          "noteVi": "Chứa 手 (dạng đầy đủ), không phải 扌."
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "meaningVi": "điện thoại di động",
+          "level": "beginner",
+          "form": "手",
+          "sources": [
+            "REF-H p.10"
+          ],
+          "noteVi": "Chứa 手 (dạng đầy đủ), không phải 扌."
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": [],
+      "usageVi": "Thường xuất hiện trong các chữ liên quan tới bàn tay và hoạt động bằng tay."
+    },
+    {
+      "radical": "言",
+      "forms": [
+        "讠"
+      ],
+      "pinyin": "yán",
+      "meaningVi": "nói, lời nói",
+      "examples": [
+        {
+          "hanzi": "词",
+          "pinyin": "cí",
+          "meaningVi": "từ, lời",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9"
+          ]
+        },
+        {
+          "hanzi": "认",
+          "pinyin": "rèn",
+          "meaningVi": "nhận thức",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.9",
+            "REF-H p.4"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.9"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "艹",
+      "forms": [],
+      "pinyin": null,
+      "meaningVi": "cỏ",
+      "examples": [
+        {
+          "hanzi": "花",
+          "pinyin": "huā",
+          "meaningVi": "hoa, bông hoa",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": [
+        {
+          "type": "suspected-error",
+          "flagId": "H-rad-cao",
+          "noteVi": "Thẻ bộ Thảo ghi Pinyin \"zǎo\"; chưa có nguồn khác để đối chiếu. Pinyin để trống."
+        }
+      ]
+    },
+    {
+      "radical": "辶",
+      "forms": [],
+      "pinyin": "chuò",
+      "meaningVi": "đi lại, di chuyển",
+      "examples": [
+        {
+          "hanzi": "道",
+          "pinyin": "dào",
+          "meaningVi": "đường, con đường",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "meaningVi": "tặng",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "糸",
+      "forms": [
+        "纟"
+      ],
+      "pinyin": "mì",
+      "meaningVi": "sợi tơ nhỏ",
+      "examples": [
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "meaningVi": "đỏ, màu đỏ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.11"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.11"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "金",
+      "forms": [
+        "钅"
+      ],
+      "pinyin": "jīn",
+      "meaningVi": "kim loại",
+      "examples": [
+        {
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "meaningVi": "tiền, đồng tiền",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "食",
+      "forms": [
+        "饣"
+      ],
+      "pinyin": "shí",
+      "meaningVi": "ăn",
+      "examples": [
+        {
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn",
+          "meaningVi": "quán ăn",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.10"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.10"
+      ],
+      "flags": []
+    },
+    {
+      "radical": "目",
+      "forms": [],
+      "pinyin": "mù",
+      "meaningVi": "mắt",
+      "examples": [
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningVi": "nhìn, xem, đọc",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.11"
+          ]
+        },
+        {
+          "hanzi": "睡",
+          "pinyin": "shuì",
+          "meaningVi": "ngủ",
+          "level": "beginner",
+          "sources": [
+            "REF-H p.11"
+          ]
+        }
+      ],
+      "sources": [
+        "REF-H p.11"
+      ],
+      "flags": []
+    }
+  ],
+  "structure": {
+    "levels": [
+      {
+        "id": "stroke",
+        "nameVi": "Nét chữ",
+        "descriptionVi": "Đơn vị nhỏ nhất tạo nên chữ (ngang, sổ, phẩy, mác, chấm, móc…)."
+      },
+      {
+        "id": "radical",
+        "nameVi": "Bộ thủ",
+        "descriptionVi": "Thành phần mang ý nghĩa gốc, giúp tra từ điển và đoán nghĩa; hệ truyền thống gồm 214 bộ."
+      },
+      {
+        "id": "layout",
+        "nameVi": "Bố cục chữ",
+        "descriptionVi": "Cách sắp xếp các bộ phận trong một ô vuông tưởng tượng."
+      }
+    ],
+    "layouts": [
+      {
+        "id": "left_right",
+        "nameVi": "Trái – phải",
+        "examples": [
+          {
+            "hanzi": "明",
+            "pinyin": null,
+            "meaningVi": null
+          },
+          {
+            "hanzi": "休",
+            "pinyin": null,
+            "meaningVi": "nghỉ"
+          }
+        ]
+      },
+      {
+        "id": "top_bottom",
+        "nameVi": "Trên – dưới",
+        "examples": [
+          {
+            "hanzi": "安",
+            "pinyin": null,
+            "meaningVi": null
+          },
+          {
+            "hanzi": "字",
+            "pinyin": null,
+            "meaningVi": null
+          }
+        ]
+      },
+      {
+        "id": "enclosure",
+        "nameVi": "Bao vây (bán bao vây hoặc bao kín)",
+        "examples": [
+          {
+            "hanzi": "国",
+            "pinyin": null,
+            "meaningVi": null
+          }
+        ]
+      },
+      {
+        "id": "single",
+        "nameVi": "Đơn thể",
+        "examples": [
+          {
+            "hanzi": "山",
+            "pinyin": null,
+            "meaningVi": "núi"
+          },
+          {
+            "hanzi": "木",
+            "pinyin": null,
+            "meaningVi": "cây"
+          }
+        ]
+      }
+    ],
+    "sixWritings": [
+      {
+        "id": "pictograph",
+        "nameVi": "Tượng hình",
+        "descriptionVi": "Vẽ mô phỏng hình dáng sự vật cụ thể.",
+        "examples": [
+          {
+            "hanzi": "山",
+            "pinyin": null,
+            "meaningVi": "núi"
+          },
+          {
+            "hanzi": "木",
+            "pinyin": null,
+            "meaningVi": "cây"
+          }
+        ],
+        "level": "beginner"
+      },
+      {
+        "id": "indicative",
+        "nameVi": "Chỉ sự",
+        "descriptionVi": "Dùng ký hiệu hoặc thêm dấu hiệu để biểu đạt khái niệm trừu tượng.",
+        "examples": [
+          {
+            "hanzi": "上",
+            "pinyin": null,
+            "meaningVi": "trên"
+          },
+          {
+            "hanzi": "下",
+            "pinyin": null,
+            "meaningVi": "dưới"
+          },
+          {
+            "hanzi": "本",
+            "pinyin": null,
+            "meaningVi": "gốc"
+          }
+        ],
+        "level": "beginner"
+      },
+      {
+        "id": "compound_ideograph",
+        "nameVi": "Hội ý",
+        "descriptionVi": "Ghép hai hoặc nhiều thành phần có nghĩa để tạo nghĩa mới.",
+        "examples": [
+          {
+            "hanzi": "休",
+            "pinyin": null,
+            "meaningVi": "nghỉ",
+            "parts": [
+              "人",
+              "木"
+            ]
+          },
+          {
+            "hanzi": "林",
+            "pinyin": null,
+            "meaningVi": "rừng",
+            "parts": [
+              "木",
+              "木"
+            ]
+          }
+        ],
+        "level": "beginner"
+      },
+      {
+        "id": "phono_semantic",
+        "nameVi": "Hình thanh",
+        "descriptionVi": "Ghép một phần biểu ý (gợi nghĩa) và một phần biểu âm (gợi cách đọc); chiếm đa số trong chữ Hán.",
+        "examples": [],
+        "level": "beginner"
+      },
+      {
+        "id": "derivative",
+        "nameVi": "Chuyển chú",
+        "descriptionVi": "Dùng chữ có nghĩa tương đồng hoặc gần gũi để giải thích, mở rộng nghĩa cho nhau.",
+        "examples": [],
+        "level": "advanced"
+      },
+      {
+        "id": "loan",
+        "nameVi": "Giả tá",
+        "descriptionVi": "Mượn chữ có âm đọc giống hoặc gần giống để ghi từ chưa có chữ viết riêng.",
+        "examples": [],
+        "level": "advanced"
+      }
+    ],
+    "sources": [
+      "REF-H p.13–14"
+    ]
+  },
+  "strokeOrderRulesNote": "Quy tắc bổ sung về 风 (\"hở trên/trái\") chưa dùng — xem flag H-rule-feng.",
+  "confusableSets": [
+    {
+      "id": "kou-wei",
+      "titleVi": "口 (Bộ Khẩu) và 囗 (Bộ Vi)",
+      "noteVi": "Bộ Vi khác Bộ Khẩu ở chỗ: Bộ Vi thường có chữ ở bên trong, còn Bộ Khẩu thì không.",
+      "noteSource": "REF-H p.9 (thẻ 7, Lưu ý)",
+      "basis": "source-contrast",
+      "items": [
+        {
+          "label": "口 — Bộ Khẩu (miệng)",
+          "radical": "口",
+          "pinyin": "kǒu",
+          "meaningVi": "miệng",
+          "examples": [
+            {
+              "hanzi": "吃",
+              "pinyin": "chī",
+              "meaningVi": "ăn, uống",
+              "sources": [
+                "REF-H p.9"
+              ]
+            },
+            {
+              "hanzi": "户口",
+              "pinyin": "hùkǒu",
+              "meaningVi": "hộ khẩu",
+              "sources": [
+                "REF-H p.9"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.9"
+          ]
+        },
+        {
+          "label": "囗 — Bộ Vi (vây quanh)",
+          "radical": "囗",
+          "pinyin": "wéi",
+          "meaningVi": "vây quanh",
+          "examples": [
+            {
+              "hanzi": "国",
+              "pinyin": "guó",
+              "meaningVi": "quốc gia",
+              "sources": [
+                "REF-H p.9"
+              ]
+            },
+            {
+              "hanzi": "园",
+              "pinyin": "yuán",
+              "meaningVi": "vườn, công viên",
+              "sources": [
+                "REF-H p.9"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mian-yan",
+      "titleVi": "宀 (Bộ Miên) và 广 (Bộ Nghiễm)",
+      "noteVi": "Bộ Miên cũng có nghĩa là mái nhà nhưng là nhà nhỏ hơn so với Bộ Nghiễm.",
+      "noteSource": "REF-H p.12 (thẻ 43, Lưu ý)",
+      "basis": "source-contrast",
+      "items": [
+        {
+          "label": "宀 — Bộ Miên (mái nhà)",
+          "radical": "宀",
+          "pinyin": "mián",
+          "meaningVi": "mái nhà",
+          "examples": [
+            {
+              "hanzi": "家",
+              "pinyin": "jiā",
+              "meaningVi": "nhà",
+              "sources": [
+                "REF-H p.9"
+              ]
+            },
+            {
+              "hanzi": "字典",
+              "pinyin": "zìdiǎn",
+              "meaningVi": "từ điển",
+              "sources": [
+                "REF-H p.9"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.9"
+          ]
+        },
+        {
+          "label": "广 — Bộ Nghiễm (mái nhà lớn)",
+          "radical": "广",
+          "pinyin": "yǎn / guǎng",
+          "meaningVi": "mái nhà (nhà to, cao tầng)",
+          "examples": [
+            {
+              "hanzi": "广场",
+              "pinyin": "guǎngchǎng",
+              "meaningVi": "quảng trường",
+              "sources": [
+                "REF-H p.12"
+              ]
+            },
+            {
+              "hanzi": "床",
+              "pinyin": "chuáng",
+              "meaningVi": "giường",
+              "sources": [
+                "REF-H p.12"
+              ]
+            },
+            {
+              "hanzi": "座",
+              "pinyin": "zuò",
+              "meaningVi": "chỗ ngồi",
+              "sources": [
+                "REF-H p.12"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fu-yi",
+      "titleVi": "阝 bên trái (Bộ Phụ) và 阝 bên phải (Bộ Ấp)",
+      "noteVi": "Cùng hình 阝: đứng bên trái là \"tai trái\" (Bộ Phụ 阜), đứng bên phải là \"tai phải\" (Bộ Ấp 邑).",
+      "noteSource": "REF-H p.11 (thẻ 34, 35)",
+      "basis": "source-contrast",
+      "items": [
+        {
+          "label": "阝 bên trái — Bộ Phụ 阜 (gò đất)",
+          "radical": "阝",
+          "pinyin": "fù",
+          "meaningVi": "gò đất",
+          "examples": [
+            {
+              "hanzi": "防",
+              "pinyin": "fáng",
+              "meaningVi": "bảo vệ",
+              "sources": [
+                "REF-H p.11"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.11"
+          ]
+        },
+        {
+          "label": "阝 bên phải — Bộ Ấp 邑 (vùng đất)",
+          "radical": "阝",
+          "pinyin": "yì",
+          "meaningVi": "vùng đất",
+          "examples": [
+            {
+              "hanzi": "邻",
+              "pinyin": "lín",
+              "meaningVi": "hàng xóm",
+              "sources": [
+                "REF-H p.11"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bing-shui",
+      "titleVi": "冫 (Bộ Băng) và 氵 (Bộ Thủy)",
+      "noteVi": "冫 liên quan tới băng, lạnh; 氵 liên quan tới nước, chất lỏng.",
+      "noteSource": "REF-H p.9, p.13 (thẻ 11, 54)",
+      "basis": "paired-from-cards",
+      "items": [
+        {
+          "label": "冫 — Bộ Băng (băng, lạnh)",
+          "radical": "冫",
+          "pinyin": "bīng",
+          "meaningVi": "băng tuyết",
+          "examples": [
+            {
+              "hanzi": "冷",
+              "pinyin": "lěng",
+              "meaningVi": "lạnh",
+              "sources": [
+                "REF-H p.13"
+              ]
+            },
+            {
+              "hanzi": "准",
+              "pinyin": "zhǔn",
+              "meaningVi": "chính xác",
+              "sources": [
+                "REF-H p.13"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.13"
+          ]
+        },
+        {
+          "label": "氵 — Bộ Thủy (nước)",
+          "radical": "氵",
+          "pinyin": "shuǐ",
+          "meaningVi": "nước",
+          "examples": [
+            {
+              "hanzi": "河",
+              "pinyin": "hé",
+              "meaningVi": "sông",
+              "sources": [
+                "REF-H p.9"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ri-mu",
+      "titleVi": "日 (Bộ Nhật) và 目 (Bộ Mục)",
+      "noteVi": "日 là mặt trời, ngày; 目 là mắt.",
+      "noteSource": "REF-H p.10, p.11 (thẻ 23, 26)",
+      "basis": "paired-from-cards",
+      "items": [
+        {
+          "label": "日 — Bộ Nhật (mặt trời)",
+          "radical": "日",
+          "pinyin": "rì",
+          "meaningVi": "mặt trời",
+          "examples": [
+            {
+              "hanzi": "早",
+              "pinyin": "zǎo",
+              "meaningVi": "sáng sớm",
+              "sources": [
+                "REF-H p.10"
+              ]
+            },
+            {
+              "hanzi": "晚",
+              "pinyin": "wǎn",
+              "meaningVi": "buổi tối",
+              "sources": [
+                "REF-H p.10"
+              ]
+            },
+            {
+              "hanzi": "春",
+              "pinyin": "chūn",
+              "meaningVi": "mùa xuân",
+              "sources": [
+                "REF-H p.10"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.10"
+          ]
+        },
+        {
+          "label": "目 — Bộ Mục (mắt)",
+          "radical": "目",
+          "pinyin": "mù",
+          "meaningVi": "mắt",
+          "examples": [
+            {
+              "hanzi": "看",
+              "pinyin": "kàn",
+              "meaningVi": "nhìn, xem, đọc",
+              "sources": [
+                "REF-H p.11"
+              ]
+            },
+            {
+              "hanzi": "睡",
+              "pinyin": "shuì",
+              "meaningVi": "ngủ",
+              "sources": [
+                "REF-H p.11"
+              ]
+            }
+          ],
+          "sources": [
+            "REF-H p.11"
+          ]
+        }
+      ]
+    }
+  ],
+  "confusableNote": "Nhóm \"source-contrast\": chính tài liệu nguồn so sánh hai bộ. Nhóm \"paired-from-cards\": hai thẻ bộ thủ của nguồn được đặt cạnh nhau để luyện nhận diện; ví dụ được chọn sao cho mỗi chữ chỉ chứa một trong hai bộ (vì vậy không dùng 冰, chữ chứa cả 冫 và 水)."
+}

@@ -1,0 +1,136 @@
+{
+ "lesson": 5,
+ "sections": [
+  {
+   "kind": "warmup",
+   "page": 47,
+   "titleZh": "给下面的词语选择对应的图片",
+   "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới",
+   "crop": [
+    275,
+    400,
+    970,
+    885
+   ],
+   "items": [
+    [
+     "鱼",
+     "yú",
+     null
+    ],
+    [
+     "咖啡",
+     "kāfēi",
+     null
+    ],
+    [
+     "考试",
+     "kǎo shì",
+     null
+    ],
+    [
+     "衣服",
+     "yīfu",
+     null
+    ],
+    [
+     "打球",
+     "dǎ qiú",
+     null
+    ],
+    [
+     "休息",
+     "xiūxi",
+     null
+    ]
+   ],
+   "tables": []
+  },
+  {
+   "kind": "warmup",
+   "page": 47,
+   "titleZh": "看下面的图片，说说他们在什么地方做什么",
+   "titleVi": "Xem các hình dưới đây và cho biết những người trong hình đang làm gì, ở đâu",
+   "crop": [
+    275,
+    1035,
+    985,
+    1360
+   ],
+   "items": [
+    [
+     "在（饭馆）吃饭",
+     "zài (fànguǎn) chī fàn",
+     null
+    ],
+    [
+     "在（咖啡馆）喝咖啡",
+     "zài (kāfēiguǎn) hē kāfēi",
+     null
+    ],
+    [
+     "在（学校）考试",
+     "zài (xuéxiào) kǎo shì",
+     null
+    ],
+    [
+     "在（商店）买衣服",
+     "zài (shāngdiàn) mǎi yīfu",
+     null
+    ]
+   ],
+   "tables": []
+  },
+  {
+   "kind": "exercise",
+   "page": 51,
+   "titleZh": "用本课所学的语言点和词语描述图片",
+   "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+   "crop": [
+    245,
+    530,
+    985,
+    1010
+   ],
+   "items": [
+    [
+     "这件衣服___不错，就是有点儿小。",
+     "Zhè jiàn yīfu ___ búcuò, jiùshì yǒudiǎnr xiǎo.",
+     null
+    ],
+    [
+     "今天___晚，我们明天再看吧。",
+     "Jīntiān ___ wǎn, wǒmen míngtiān zài kàn ba.",
+     null
+    ],
+    [
+     "这个咖啡馆的咖啡___，我每天都来喝一杯。",
+     "Zhège kāfēiguǎn de kāfēi ___, wǒ měi tiān dōu lái hē yì bēi.",
+     null
+    ],
+    [
+     "你们不去外面吃，我现在___准备晚饭。",
+     "Nǐmen bú qù wàimiàn chī, wǒ xiànzài ___ zhǔnbèi wǎnfàn.",
+     null
+    ]
+   ],
+   "tables": []
+  },
+  {
+   "kind": "culture",
+   "page": 54,
+   "titleZh": "中国人的餐桌礼仪",
+   "titleVi": "Phép lịch sự trên bàn ăn của người Trung Quốc",
+   "crop": [
+    60,
+    700,
+    1000,
+    1500
+   ],
+   "bodyZh": "中国人无论在家还是在饭馆，多人聚餐时一般会坐圆形餐桌，这样大家都可以面对面。在饭馆里入座的时候，主人的右手边是主客，左手边是次重要的客人。主人对面上菜的位置一般不能给客人坐。\n通过餐桌上的菜也可以分辨主客。如果有鱼，鱼头要对着最主要的客人，表示主人对客人的尊重。",
+   "bodyVi": "Người Trung Quốc thường ngồi bàn tròn khi ăn chung với nhau, dù ở nhà hay ở quán ăn, vì như vậy mọi người sẽ ngồi đối diện nhau. Trong nhà hàng, người chủ sẽ mời vị khách quan trọng nhất ngồi bên tay phải mình còn những vị khách không quan trọng bằng thì được mời ngồi bên tay trái. Chủ sẽ không mời khách ngồi ở vị trí đối diện – chỗ mà nhân viên phục vụ dọn thức ăn ra bàn.\nThức ăn trên bàn cũng có thể giúp ta xác định ai là khách mời quan trọng nhất. Nếu có món cá thì món này được dọn ra bàn sao cho đầu cá hướng về vị khách quan trọng nhất, điều này giúp người chủ thể hiện lòng tôn trọng đối với vị khách đó.",
+   "items": [],
+   "tables": []
+  }
+ ]
+}

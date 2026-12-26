@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Beginner Chinese numbers",
+    "language": "zh-CN",
+    "explanationLanguage": "vi"
+  },
+  "items": [
+    {
+      "number": 0,
+      "hanzi": "零",
+      "pinyin": "líng",
+      "meaningVi": "không"
+    },
+    {
+      "number": 1,
+      "hanzi": "一",
+      "pinyin": "yī",
+      "meaningVi": "một"
+    },
+    {
+      "number": 2,
+      "hanzi": "二",
+      "pinyin": "èr",
+      "meaningVi": "hai"
+    },
+    {
+      "number": 3,
+      "hanzi": "三",
+      "pinyin": "sān",
+      "meaningVi": "ba"
+    },
+    {
+      "number": 4,
+      "hanzi": "四",
+      "pinyin": "sì",
+      "meaningVi": "bốn"
+    },
+    {
+      "number": 5,
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "meaningVi": "năm"
+    },
+    {
+      "number": 6,
+      "hanzi": "六",
+      "pinyin": "liù",
+      "meaningVi": "sáu"
+    },
+    {
+      "number": 7,
+      "hanzi": "七",
+      "pinyin": "qī",
+      "meaningVi": "bảy"
+    },
+    {
+      "number": 8,
+      "hanzi": "八",
+      "pinyin": "bā",
+      "meaningVi": "tám"
+    },
+    {
+      "number": 9,
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "meaningVi": "chín"
+    },
+    {
+      "number": 10,
+      "hanzi": "十",
+      "pinyin": "shí",
+      "meaningVi": "mười"
+    },
+    {
+      "number": 11,
+      "hanzi": "十一",
+      "pinyin": "shí yī",
+      "meaningVi": "mười một"
+    },
+    {
+      "number": 12,
+      "hanzi": "十二",
+      "pinyin": "shí èr",
+      "meaningVi": "mười hai"
+    },
+    {
+      "number": 20,
+      "hanzi": "二十",
+      "pinyin": "èr shí",
+      "meaningVi": "hai mươi"
+    },
+    {
+      "number": 21,
+      "hanzi": "二十一",
+      "pinyin": "èr shí yī",
+      "meaningVi": "hai mươi mốt"
+    },
+    {
+      "number": 30,
+      "hanzi": "三十",
+      "pinyin": "sān shí",
+      "meaningVi": "ba mươi"
+    },
+    {
+      "number": 100,
+      "hanzi": "一百",
+      "pinyin": "yì bǎi",
+      "meaningVi": "một trăm"
+    }
+  ],
+  "teachingNotes": [
+    "Dạy số 0–10 trước, sau đó dạy quy tắc ghép số 11–99.",
+    "Giải thích 二 và 两 theo ngữ cảnh; không dạy như hai từ luôn thay thế được cho nhau.",
+    "Pinyin có thể thay đổi cách ghi thanh điệu trong một số tổ hợp phát âm; cần dùng nguồn phát âm chuẩn khi tạo audio."
+  ]
+}

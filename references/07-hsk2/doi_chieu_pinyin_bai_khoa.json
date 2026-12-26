@@ -1,0 +1,7673 @@
+[
+ {
+  "lesson": 1,
+  "where": "title",
+  "zh": "九月去北京旅游最好。",
+  "py": "Jiǔ yuè qù Běijīng lǚyóu zuì hǎo.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "九月:ok",
+   "去:ok",
+   "北京:ok",
+   "旅游:ok",
+   "最好:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text1",
+  "zh": "我要去北京旅游，你觉得什么时候去最好？",
+  "py": "Wǒ yào qù Běijīng lǚyóu, nǐ juéde shénme shíhou qù zuì hǎo?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "要:ok",
+   "去:ok",
+   "北京:ok",
+   "旅游:ok",
+   "你:ok",
+   "觉得:ok",
+   "什么时候:ok",
+   "去:ok",
+   "最好:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text1",
+  "zh": "九月去北京旅游最好。",
+  "py": "Jiǔ yuè qù Běijīng lǚyóu zuì hǎo.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "九月:ok",
+   "去:ok",
+   "北京:ok",
+   "旅游:ok",
+   "最好:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text1",
+  "zh": "为什么？",
+  "py": "Wèi shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "为什么:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text1",
+  "zh": "九月的北京天气不冷也不热。",
+  "py": "Jiǔ yuè de Běijīng tiānqì bù lěng yě bú rè.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "九月:ok",
+   "的:ok",
+   "北京:ok",
+   "天气:ok",
+   "不:ok",
+   "冷:ok",
+   "也:ok",
+   "不:sandhi",
+   "热:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "旅游",
+  "py": "lǚyóu",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "旅游:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "觉得",
+  "py": "juéde",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "觉得:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "最",
+  "py": "zuì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "最:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "为什么",
+  "py": "wèi shénme",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "为什么:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "也",
+  "py": "yě",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "也:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text2",
+  "zh": "你喜欢什么运动？",
+  "py": "Nǐ xǐhuan shénme yùndòng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "喜欢:ok",
+   "什么:ok",
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text2",
+  "zh": "我最喜欢踢足球。",
+  "py": "Wǒ zuì xǐhuan tī zúqiú.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "最:ok",
+   "喜欢:ok",
+   "踢:ok",
+   "足球:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text2",
+  "zh": "下午我们一起去踢足球吧。",
+  "py": "Xiàwǔ wǒmen yìqǐ qù tī zúqiú ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "下午:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "去:ok",
+   "踢:ok",
+   "足球:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text2",
+  "zh": "好啊！",
+  "py": "Hǎo a!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "啊:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "运动",
+  "py": "yùndòng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "踢足球",
+  "py": "tī zúqiú",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "踢:ok",
+   "足球:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "一起",
+  "py": "yìqǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "一起:sandhi"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text3",
+  "zh": "我们要不要买几个新的椅子？",
+  "py": "Wǒmen yào bu yào mǎi jǐ ge xīn de yǐzi?",
+  "status": "ok",
+  "neutral": [
+   "不要(bu4 yao4)"
+  ],
+  "path": [
+   "我们:ok",
+   "要:ok",
+   "不要:neutral",
+   "买:ok",
+   "几个:ok",
+   "新:ok",
+   "的:ok",
+   "椅子:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text3",
+  "zh": "好啊。什么时候去买？",
+  "py": "Hǎo a. Shénme shíhou qù mǎi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "啊:ok",
+   "什么时候:ok",
+   "去:ok",
+   "买:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text3",
+  "zh": "明天下午怎么样？你明天几点能回来？",
+  "py": "Míngtiān xiàwǔ zěnmeyàng? Nǐ míngtiān jǐ diǎn néng huílai?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "明天:ok",
+   "下午:ok",
+   "怎么样:ok",
+   "你:ok",
+   "明天:ok",
+   "几点:ok",
+   "能:ok",
+   "回来:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text3",
+  "zh": "三点多。",
+  "py": "Sān diǎn duō.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "三:ok",
+   "点:ok",
+   "多:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "要",
+  "py": "yào",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "要:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "新",
+  "py": "xīn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "新:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text4",
+  "zh": "桌子下面有个猫。",
+  "py": "Zhuōzi xiàmiàn yǒu ge māo.",
+  "status": "ok",
+  "neutral": [
+   "个(ge3)"
+  ],
+  "path": [
+   "桌子:ok",
+   "下面:ok",
+   "有:ok",
+   "个:neutral",
+   "猫:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text4",
+  "zh": "那是我的猫，它叫花花。",
+  "py": "Nà shì wǒ de māo, tā jiào Huāhua.",
+  "status": "ok",
+  "neutral": [
+   "花(hua1)"
+  ],
+  "path": [
+   "那:ok",
+   "是:ok",
+   "我:ok",
+   "的:ok",
+   "猫:ok",
+   "它:ok",
+   "叫:ok",
+   "花:ok",
+   "花:neutral"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text4",
+  "zh": "它很漂亮。",
+  "py": "Tā hěn piàoliang.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "它:ok",
+   "很:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text4",
+  "zh": "是啊，我觉得它的眼睛最漂亮。",
+  "py": "Shì a, wǒ juéde tā de yǎnjing zuì piàoliang.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "我:ok",
+   "觉得:ok",
+   "它:ok",
+   "的:ok",
+   "眼睛:ok",
+   "最:ok",
+   "漂亮:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text4",
+  "zh": "它多大了？",
+  "py": "Tā duō dà le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "它:ok",
+   "多大:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "text4",
+  "zh": "六个多月。",
+  "py": "Liù ge duō yuè.",
+  "status": "ok",
+  "neutral": [
+   "个(ge3)"
+  ],
+  "path": [
+   "六:ok",
+   "个:neutral",
+   "多:ok",
+   "月:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "它",
+  "py": "tā",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "它:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "word",
+  "zh": "眼睛",
+  "py": "yǎnjing",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "眼睛:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "proper",
+  "zh": "花花",
+  "py": "Huāhua",
+  "status": "ok",
+  "neutral": [
+   "花(hua1)"
+  ],
+  "path": [
+   "花:ok",
+   "花:neutral"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "question",
+  "zh": "什么时候去北京旅游最好？为什么？",
+  "py": "Shénme shíhou qù Běijīng lǚyóu zuì hǎo? Wèi shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "什么时候:ok",
+   "去:ok",
+   "北京:ok",
+   "旅游:ok",
+   "最好:ok",
+   "为什么:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "question",
+  "zh": "他们下午要做什么？",
+  "py": "Tāmen xiàwǔ yào zuò shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他们:ok",
+   "下午:ok",
+   "要:ok",
+   "做:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "question",
+  "zh": "他们想什么时候去买椅子？",
+  "py": "Tāmen xiǎng shénme shíhou qù mǎi yǐzi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他们:ok",
+   "想:ok",
+   "什么时候:ok",
+   "去:ok",
+   "买:ok",
+   "椅子:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "question",
+  "zh": "花花在哪儿？",
+  "py": "Huāhua zài nǎr?",
+  "status": "ok",
+  "neutral": [
+   "花(hua1)"
+  ],
+  "path": [
+   "花:ok",
+   "花:neutral",
+   "在:ok",
+   "哪儿:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "question",
+  "zh": "花花多大了？",
+  "py": "Huāhua duō dà le?",
+  "status": "ok",
+  "neutral": [
+   "花(hua1)"
+  ],
+  "path": [
+   "花:ok",
+   "花:neutral",
+   "多大:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "title",
+  "zh": "我每天六点起床。",
+  "py": "Wǒ měi tiān liù diǎn qǐ chuáng.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "六:ok",
+   "点:ok",
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text1",
+  "zh": "你很少生病，是不是喜欢运动？",
+  "py": "Nǐ hěn shǎo shēng bìng, shì bu shì xǐhuan yùndòng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "很:ok",
+   "少:ok",
+   "生病:ok",
+   "是:ok",
+   "不是:ok",
+   "喜欢:ok",
+   "运动:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text1",
+  "zh": "是啊，我每天早上都要出去跑步。",
+  "py": "Shì a, wǒ měi tiān zǎoshang dōu yào chūqu pǎo bù.",
+  "status": "ok",
+  "neutral": [
+   "出去(chu1 qu4)"
+  ],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "我:ok",
+   "每天:ok",
+   "早上:ok",
+   "都:ok",
+   "要:ok",
+   "出去:neutral",
+   "跑步:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text1",
+  "zh": "你每天几点起床？",
+  "py": "Nǐ měi tiān jǐ diǎn qǐ chuáng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "每天:ok",
+   "几点:ok",
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text1",
+  "zh": "我每天六点起床。",
+  "py": "Wǒ měi tiān liù diǎn qǐ chuáng.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "每天:ok",
+   "六:ok",
+   "点:ok",
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "生病",
+  "py": "shēng bìng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "生病:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "每",
+  "py": "měi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "每:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "早上",
+  "py": "zǎoshang",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "早上:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "跑步",
+  "py": "pǎo bù",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "跑步:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "起床",
+  "py": "qǐ chuáng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text2",
+  "zh": "吃药了吗？现在身体怎么样？",
+  "py": "Chī yào le ma? Xiànzài shēntǐ zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "吃药:ok",
+   "了:ok",
+   "吗:ok",
+   "现在:ok",
+   "身体:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text2",
+  "zh": "吃了。现在好多了。",
+  "py": "Chī le. Xiànzài hǎo duō le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "吃:ok",
+   "了:ok",
+   "现在:ok",
+   "好多:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text2",
+  "zh": "什么时候能出院？",
+  "py": "Shénme shíhou néng chū yuàn?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "什么时候:ok",
+   "能:ok",
+   "出院:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text2",
+  "zh": "医生说下个星期。",
+  "py": "Yīshēng shuō xià ge xīngqī.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "医生:ok",
+   "说:ok",
+   "下个:ok",
+   "星期:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "药",
+  "py": "yào",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "药:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "身体",
+  "py": "shēntǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "身体:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "出院",
+  "py": "chū yuàn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "出院:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "出",
+  "py": "chū",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "出:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text3",
+  "zh": "大卫今年多大？",
+  "py": "Dàwèi jīnnián duō dà?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "大卫:ok",
+   "今年:ok",
+   "多大:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text3",
+  "zh": "二十多岁。",
+  "py": "Èrshí duō suì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "二十多:ok",
+   "岁:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text3",
+  "zh": "他多高？",
+  "py": "Tā duō gāo?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "多:ok",
+   "高:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text3",
+  "zh": "一米八几。",
+  "py": "Yì mǐ bā jǐ.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "一:sandhi",
+   "米:ok",
+   "八:ok",
+   "几:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text3",
+  "zh": "你怎么知道这么多啊？",
+  "py": "Nǐ zěnme zhīdào zhème duō a?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "怎么:ok",
+   "知道:ok",
+   "这么:ok",
+   "多:ok",
+   "啊:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text3",
+  "zh": "他是我同学。",
+  "py": "Tā shì wǒ tóngxué.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "是:ok",
+   "我:ok",
+   "同学:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "高",
+  "py": "gāo",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "高:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "米",
+  "py": "mǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "米:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "知道",
+  "py": "zhīdào",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "知道:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text4",
+  "zh": "张老师星期六也不休息啊？",
+  "py": "Zhāng lǎoshī xīngqī liù yě bù xiūxi a?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "张:ok",
+   "老师:ok",
+   "星期六:ok",
+   "也:ok",
+   "不:ok",
+   "休息:ok",
+   "啊:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text4",
+  "zh": "是啊，他这几天很忙，没有时间休息。",
+  "py": "Shì a, tā zhè jǐ tiān hěn máng, méiyǒu shíjiān xiūxi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "他:ok",
+   "这几天:ok",
+   "很:ok",
+   "忙:ok",
+   "没有:ok",
+   "时间:ok",
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text4",
+  "zh": "那会很累吧？",
+  "py": "Nà huì hěn lèi ba?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那:ok",
+   "会:ok",
+   "很:ok",
+   "累:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "text4",
+  "zh": "他每天回来都很累。",
+  "py": "Tā měi tiān huílai dōu hěn lèi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "每天:ok",
+   "回来:ok",
+   "都:ok",
+   "很:ok",
+   "累:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "休息",
+  "py": "xiūxi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "忙",
+  "py": "máng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "忙:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "word",
+  "zh": "时间",
+  "py": "shíjiān",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "时间:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "question",
+  "zh": "他为什么很少生病？",
+  "py": "Tā wèi shénme hěn shǎo shēng bìng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "为什么:ok",
+   "很:ok",
+   "少:ok",
+   "生病:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "question",
+  "zh": "他每天几点起床？",
+  "py": "Tā měi tiān jǐ diǎn qǐ chuáng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "每天:ok",
+   "几点:ok",
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "question",
+  "zh": "她现在身体怎么样？",
+  "py": "Tā xiànzài shēntǐ zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "现在:ok",
+   "身体:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "question",
+  "zh": "大卫今年多高？多大？",
+  "py": "Dàwèi jīnnián duō gāo? Duō dà?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "大卫:ok",
+   "今年:ok",
+   "多:ok",
+   "高:ok",
+   "多大:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "question",
+  "zh": "张老师星期六休息吗？",
+  "py": "Zhāng lǎoshī xīngqī liù xiūxi ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "张:ok",
+   "老师:ok",
+   "星期六:ok",
+   "休息:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "title",
+  "zh": "左边那个红色的是我的。",
+  "py": "Zuǒbian nàge hóngsè de shì wǒ de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "左边:ok",
+   "那个:ok",
+   "红色:ok",
+   "的:ok",
+   "是:ok",
+   "我:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text1",
+  "zh": "这块手表是你的吗？",
+  "py": "Zhè kuài shǒubiǎo shì nǐ de ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "块:ok",
+   "手表:ok",
+   "是:ok",
+   "你:ok",
+   "的:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text1",
+  "zh": "不是我的。是我爸爸的。",
+  "py": "Bú shì wǒ de. Shì wǒ bàba de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不是:sandhi",
+   "我:ok",
+   "的:ok",
+   "是:ok",
+   "我:ok",
+   "爸爸:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text1",
+  "zh": "多少钱买的？",
+  "py": "Duōshao qián mǎi de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "多少:ok",
+   "钱:ok",
+   "买:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text1",
+  "zh": "三千多块。",
+  "py": "Sānqiān duō kuài.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "三:ok",
+   "千:ok",
+   "多:ok",
+   "块:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "手表",
+  "py": "shǒubiǎo",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "手表:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "千",
+  "py": "qiān",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "千:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text2",
+  "zh": "这是今天早上的报纸吗？",
+  "py": "Zhè shì jīntiān zǎoshang de bàozhǐ ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "是:ok",
+   "今天:ok",
+   "早上:ok",
+   "的:ok",
+   "报纸:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text2",
+  "zh": "不是，是昨天的。",
+  "py": "Bú shì, shì zuótiān de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不是:sandhi",
+   "是:ok",
+   "昨天:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text2",
+  "zh": "你听，是不是送报纸的来了？",
+  "py": "Nǐ tīng, shì bu shì sòng bàozhǐ de lái le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "听:ok",
+   "是:ok",
+   "不是:ok",
+   "送:ok",
+   "报纸:ok",
+   "的:ok",
+   "来:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text2",
+  "zh": "我看一下。不是，是送牛奶的。",
+  "py": "Wǒ kàn yíxià. Bú shì, shì sòng niúnǎi de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "看:ok",
+   "一下:sandhi",
+   "不是:sandhi",
+   "是:ok",
+   "送:ok",
+   "牛奶:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "报纸",
+  "py": "bàozhǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "报纸:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "送",
+  "py": "sòng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "送:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "一下",
+  "py": "yíxià",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "一下:sandhi"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "牛奶",
+  "py": "niúnǎi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "牛奶:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text3",
+  "zh": "这是谁的房间？",
+  "py": "Zhè shì shéi de fángjiān?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "是:ok",
+   "谁:ok",
+   "的:ok",
+   "房间:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text3",
+  "zh": "这是我和我丈夫的，旁边那个小的房间是我女儿的。",
+  "py": "Zhè shì wǒ hé wǒ zhàngfu de, pángbiān nàge xiǎo de fángjiān shì wǒ nǚ'ér de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "是:ok",
+   "我:ok",
+   "和:ok",
+   "我:ok",
+   "丈夫:ok",
+   "的:ok",
+   "旁边:ok",
+   "那个:ok",
+   "小的:ok",
+   "房间:ok",
+   "是:ok",
+   "我:ok",
+   "女儿:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text3",
+  "zh": "你女儿的房间真漂亮！都是粉色的。",
+  "py": "Nǐ nǚ'ér de fángjiān zhēn piàoliang! Dōu shì fěnsè de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "女儿:ok",
+   "的:ok",
+   "房间:ok",
+   "真:ok",
+   "漂亮:ok",
+   "都:ok",
+   "是:ok",
+   "粉色:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text3",
+  "zh": "是啊，粉色是我女儿最喜欢的颜色。",
+  "py": "Shì a, fěnsè shì wǒ nǚ'ér zuì xǐhuan de yánsè.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "粉色:ok",
+   "是:ok",
+   "我:ok",
+   "女儿:ok",
+   "最:ok",
+   "喜欢:ok",
+   "的:ok",
+   "颜色:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "房间",
+  "py": "fángjiān",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "房间:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "丈夫",
+  "py": "zhàngfu",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "丈夫:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "旁边",
+  "py": "pángbiān",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "旁边:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "真",
+  "py": "zhēn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "真:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "粉色",
+  "py": "fěnsè",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "粉色:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "粉",
+  "py": "fěn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "粉:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "颜色",
+  "py": "yánsè",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "颜色:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text4",
+  "zh": "你看见我的杯子了吗？",
+  "py": "Nǐ kànjiàn wǒ de bēizi le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "看见:ok",
+   "我:ok",
+   "的:ok",
+   "杯子:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text4",
+  "zh": "这里有几个杯子，哪个是你的？",
+  "py": "Zhèli yǒu jǐ ge bēizi, nǎge shì nǐ de?",
+  "status": "ok",
+  "neutral": [
+   "这里(zhe4 li3)"
+  ],
+  "path": [
+   "这里:neutral",
+   "有:ok",
+   "几个:ok",
+   "杯子:ok",
+   "哪个:ok",
+   "是:ok",
+   "你:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text4",
+  "zh": "左边那个红色的是我的。",
+  "py": "Zuǒbian nàge hóngsè de shì wǒ de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "左边:ok",
+   "那个:ok",
+   "红色:ok",
+   "的:ok",
+   "是:ok",
+   "我:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "text4",
+  "zh": "给你。",
+  "py": "Gěi nǐ.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "给:ok",
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "左边",
+  "py": "zuǒbian",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "左边:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "红色",
+  "py": "hóngsè",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "红色:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "word",
+  "zh": "红",
+  "py": "hóng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "红:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "question",
+  "zh": "爸爸的手表多少钱？",
+  "py": "Bàba de shǒubiǎo duōshao qián?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "爸爸:ok",
+   "的:ok",
+   "手表:ok",
+   "多少:ok",
+   "钱:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "question",
+  "zh": "送报纸的来了吗？",
+  "py": "Sòng bàozhǐ de lái le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "送:ok",
+   "报纸:ok",
+   "的:ok",
+   "来:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "question",
+  "zh": "旁边那个小的房间是谁的？",
+  "py": "Pángbiān nàge xiǎo de fángjiān shì shéi de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "旁边:ok",
+   "那个:ok",
+   "小的:ok",
+   "房间:ok",
+   "是:ok",
+   "谁:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "question",
+  "zh": "她女儿的房间怎么样？",
+  "py": "Tā nǚ'ér de fángjiān zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "女儿:ok",
+   "的:ok",
+   "房间:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "question",
+  "zh": "哪个杯子是她的？",
+  "py": "Nǎge bēizi shì tā de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "哪个:ok",
+   "杯子:ok",
+   "是:ok",
+   "她:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "title",
+  "zh": "这个工作是他帮我介绍的。",
+  "py": "Zhège gōngzuò shì tā bāng wǒ jièshào de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这个:ok",
+   "工作:ok",
+   "是:ok",
+   "他:ok",
+   "帮:ok",
+   "我:ok",
+   "介绍:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text1",
+  "zh": "生日快乐！这是送给你的！",
+  "py": "Shēngrì kuàilè! Zhè shì sòng gěi nǐ de!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "生日快乐:ok",
+   "这:ok",
+   "是:ok",
+   "送给:ok",
+   "你:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text1",
+  "zh": "是什么？是一本书吗？",
+  "py": "Shì shénme? Shì yì běn shū ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "什么:ok",
+   "是:ok",
+   "一:sandhi",
+   "本:ok",
+   "书:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text1",
+  "zh": "对，这本书是我写的。",
+  "py": "Duì, zhè běn shū shì wǒ xiě de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "对:ok",
+   "这:ok",
+   "本:ok",
+   "书:ok",
+   "是:ok",
+   "我:ok",
+   "写:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text1",
+  "zh": "太谢谢你了！",
+  "py": "Tài xièxie nǐ le!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "太:ok",
+   "谢谢:ok",
+   "你:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "生日",
+  "py": "shēngrì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "生日:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "快乐",
+  "py": "kuàilè",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "快乐:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "给",
+  "py": "gěi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "给:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text2",
+  "zh": "早上有你一个电话。",
+  "py": "Zǎoshang yǒu nǐ yí ge diànhuà.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "早上:ok",
+   "有:ok",
+   "你:ok",
+   "一个:sandhi",
+   "电话:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text2",
+  "zh": "电话是谁打的？",
+  "py": "Diànhuà shì shéi dǎ de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "电话:ok",
+   "是:ok",
+   "谁:ok",
+   "打:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text2",
+  "zh": "不知道，是儿子接的。",
+  "py": "Bù zhīdào, shì érzi jiē de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不:ok",
+   "知道:ok",
+   "是:ok",
+   "儿子:ok",
+   "接:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text2",
+  "zh": "好，晚上我问一下儿子。",
+  "py": "Hǎo, wǎnshang wǒ wèn yíxià érzi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "晚上:ok",
+   "我:ok",
+   "问:ok",
+   "一下:sandhi",
+   "儿子:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "接",
+  "py": "jiē",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "接:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "晚上",
+  "py": "wǎnshang",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "晚上:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "问",
+  "py": "wèn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "问:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text3",
+  "zh": "你喜欢踢足球吗？",
+  "py": "Nǐ xǐhuan tī zúqiú ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "喜欢:ok",
+   "踢:ok",
+   "足球:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text3",
+  "zh": "非常喜欢。",
+  "py": "Fēicháng xǐhuan.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "非常:ok",
+   "喜欢:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text3",
+  "zh": "你是什么时候开始踢足球的？",
+  "py": "Nǐ shì shénme shíhou kāishǐ tī zúqiú de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "是:ok",
+   "什么时候:ok",
+   "开始:ok",
+   "踢:ok",
+   "足球:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text3",
+  "zh": "我十一岁的时候开始踢足球，已经踢了十年了。",
+  "py": "Wǒ shíyī suì de shíhou kāishǐ tī zúqiú, yǐjīng tī le shí nián le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "十一:ok",
+   "岁:ok",
+   "的:ok",
+   "时候:ok",
+   "开始:ok",
+   "踢:ok",
+   "足球:ok",
+   "已经:ok",
+   "踢:ok",
+   "了:ok",
+   "十:ok",
+   "年:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "非常",
+  "py": "fēicháng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "非常:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "开始",
+  "py": "kāishǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "开始:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "已经",
+  "py": "yǐjīng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "已经:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text4",
+  "zh": "你在这儿工作多长时间了？",
+  "py": "Nǐ zài zhèr gōngzuò duō cháng shíjiān le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "在:ok",
+   "这儿:ok",
+   "工作:ok",
+   "多:ok",
+   "长:ok",
+   "时间:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text4",
+  "zh": "已经两年多了，我是2011年来的。",
+  "py": "Yǐjīng liǎng nián duō le, wǒ shì èr líng yī yī nián lái de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "已经:ok",
+   "两:ok",
+   "年:ok",
+   "多:ok",
+   "了:ok",
+   "我:ok",
+   "是:ok",
+   "2011:number",
+   "年来:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text4",
+  "zh": "你认识谢先生吗？",
+  "py": "Nǐ rènshi Xiè xiānsheng ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "认识:ok",
+   "谢:ok",
+   "先生:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "text4",
+  "zh": "认识，我们是大学同学，这个工作是他帮我介绍的。",
+  "py": "Rènshi, wǒmen shì dàxué tóngxué, zhège gōngzuò shì tā bāng wǒ jièshào de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "认识:ok",
+   "我们:ok",
+   "是:ok",
+   "大学:ok",
+   "同学:ok",
+   "这个:ok",
+   "工作:ok",
+   "是:ok",
+   "他:ok",
+   "帮:ok",
+   "我:ok",
+   "介绍:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "长",
+  "py": "cháng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "长:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "两",
+  "py": "liǎng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "两:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "帮",
+  "py": "bāng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "帮:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "word",
+  "zh": "介绍",
+  "py": "jièshào",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "介绍:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "question",
+  "zh": "这本书是谁写的？",
+  "py": "Zhè běn shū shì shéi xiě de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "本:ok",
+   "书:ok",
+   "是:ok",
+   "谁:ok",
+   "写:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "question",
+  "zh": "早上的电话是谁接的？",
+  "py": "Zǎoshang de diànhuà shì shéi jiē de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "早上:ok",
+   "的:ok",
+   "电话:ok",
+   "是:ok",
+   "谁:ok",
+   "接:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "question",
+  "zh": "他是什么时候开始踢足球的？",
+  "py": "Tā shì shénme shíhou kāishǐ tī zúqiú de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "是:ok",
+   "什么时候:ok",
+   "开始:ok",
+   "踢:ok",
+   "足球:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "question",
+  "zh": "他在那儿工作多长时间了？",
+  "py": "Tā zài nàr gōngzuò duō cháng shíjiān le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "在:ok",
+   "那儿:ok",
+   "工作:ok",
+   "多:ok",
+   "长:ok",
+   "时间:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "question",
+  "zh": "工作是谁帮他介绍的？",
+  "py": "Gōngzuò shì shéi bāng tā jièshào de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "工作:ok",
+   "是:ok",
+   "谁:ok",
+   "帮:ok",
+   "他:ok",
+   "介绍:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "title",
+  "zh": "就买这件吧。",
+  "py": "Jiù mǎi zhè jiàn ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "就:ok",
+   "买:ok",
+   "这:ok",
+   "件:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text1",
+  "zh": "晚上我们去饭馆吃饭，怎么样？",
+  "py": "Wǎnshang wǒmen qù fànguǎn chī fàn, zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "晚上:ok",
+   "我们:ok",
+   "去:ok",
+   "饭馆:ok",
+   "吃饭:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text1",
+  "zh": "我不想去外面吃，我想在家吃。",
+  "py": "Wǒ bù xiǎng qù wàimiàn chī, wǒ xiǎng zài jiā chī.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "不想:ok",
+   "去:ok",
+   "外面:ok",
+   "吃:ok",
+   "我:ok",
+   "想:ok",
+   "在家:ok",
+   "吃:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text1",
+  "zh": "那你准备做什么呢？",
+  "py": "Nà nǐ zhǔnbèi zuò shénme ne?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那:ok",
+   "你:ok",
+   "准备:ok",
+   "做:ok",
+   "什么:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text1",
+  "zh": "就做你爱吃的鱼吧。",
+  "py": "Jiù zuò nǐ ài chī de yú ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "就:ok",
+   "做:ok",
+   "你:ok",
+   "爱:ok",
+   "吃的:ok",
+   "鱼:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "外面",
+  "py": "wàimiàn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "外面:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "准备",
+  "py": "zhǔnbèi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "准备:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "就",
+  "py": "jiù",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "就:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "鱼",
+  "py": "yú",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "鱼:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "吧",
+  "py": "ba",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text2",
+  "zh": "帮我看一下这件衣服怎么样。",
+  "py": "Bāng wǒ kàn yíxià zhè jiàn yīfu zěnmeyàng.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "帮:ok",
+   "我:ok",
+   "看:ok",
+   "一下:sandhi",
+   "这:ok",
+   "件:ok",
+   "衣服:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text2",
+  "zh": "颜色还可以，就是有点儿大。",
+  "py": "Yánsè hái kěyǐ, jiùshì yǒudiǎnr dà.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "颜色:ok",
+   "还:ok",
+   "可以:ok",
+   "就是:ok",
+   "有点儿:ok",
+   "大:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text2",
+  "zh": "这件小的怎么样？",
+  "py": "Zhè jiàn xiǎo de zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "件:ok",
+   "小的:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text2",
+  "zh": "这件不错，就买这件吧。",
+  "py": "Zhè jiàn búcuò, jiù mǎi zhè jiàn ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "件:ok",
+   "不错:sandhi",
+   "就:ok",
+   "买:ok",
+   "这:ok",
+   "件:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "件",
+  "py": "jiàn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "件:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "还",
+  "py": "hái",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "还:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "可以",
+  "py": "kěyǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "可以:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "不错",
+  "py": "búcuò",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不错:sandhi"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text3",
+  "zh": "今天去不去打球？",
+  "py": "Jīntiān qù bu qù dǎ qiú?",
+  "status": "ok",
+  "neutral": [
+   "不(bu4)"
+  ],
+  "path": [
+   "今天:ok",
+   "去:ok",
+   "不:neutral",
+   "去:ok",
+   "打球:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text3",
+  "zh": "这两天有点儿累，不去打球了。",
+  "py": "Zhè liǎng tiān yǒudiǎnr lèi, bú qù dǎ qiú le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "两:ok",
+   "天:ok",
+   "有点儿:ok",
+   "累:ok",
+   "不:sandhi",
+   "去:ok",
+   "打球:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text3",
+  "zh": "你在做什么呢？是在想昨天的考试吗？",
+  "py": "Nǐ zài zuò shénme ne? Shì zài xiǎng zuótiān de kǎoshì ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "在:ok",
+   "做:ok",
+   "什么:ok",
+   "呢:ok",
+   "是:ok",
+   "在:ok",
+   "想:ok",
+   "昨天:ok",
+   "的:ok",
+   "考试:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text3",
+  "zh": "是啊，我觉得听和说还可以，读和写不好，很多字我都不知道是什么意思。",
+  "py": "Shì a, wǒ juéde tīng hé shuō hái kěyǐ, dú hé xiě bù hǎo, hěn duō zì wǒ dōu bù zhīdào shì shénme yìsi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "我:ok",
+   "觉得:ok",
+   "听:ok",
+   "和:ok",
+   "说:ok",
+   "还:ok",
+   "可以:ok",
+   "读:ok",
+   "和:ok",
+   "写:ok",
+   "不好:ok",
+   "很:ok",
+   "多:ok",
+   "字:ok",
+   "我:ok",
+   "都:ok",
+   "不:ok",
+   "知道:ok",
+   "是:ok",
+   "什么:ok",
+   "意思:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "考试",
+  "py": "kǎoshì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "考试:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "意思",
+  "py": "yìsi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "意思:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text4",
+  "zh": "休息一下吧，喝咖啡吗？",
+  "py": "Xiūxi yíxià ba, hē kāfēi ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "休息:ok",
+   "一下:sandhi",
+   "吧:ok",
+   "喝:ok",
+   "咖啡:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text4",
+  "zh": "不喝了，我已经喝两杯了。",
+  "py": "Bù hē le, wǒ yǐjīng hē liǎng bēi le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不:ok",
+   "喝:ok",
+   "了:ok",
+   "我:ok",
+   "已经:ok",
+   "喝:ok",
+   "两:ok",
+   "杯:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text4",
+  "zh": "是啊，咖啡喝多了对身体不好。",
+  "py": "Shì a, kāfēi hē duō le duì shēntǐ bù hǎo.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "咖啡:ok",
+   "喝:ok",
+   "多:ok",
+   "了:ok",
+   "对:ok",
+   "身体:ok",
+   "不好:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "text4",
+  "zh": "以后我少喝一点儿，每天喝一杯。",
+  "py": "Yǐhòu wǒ shǎo hē yìdiǎnr, měi tiān hē yì bēi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "以后:ok",
+   "我:ok",
+   "少:ok",
+   "喝:ok",
+   "一点儿:sandhi",
+   "每天:ok",
+   "喝:ok",
+   "一:sandhi",
+   "杯:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "咖啡",
+  "py": "kāfēi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "咖啡:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "对",
+  "py": "duì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "对:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "word",
+  "zh": "以后",
+  "py": "yǐhòu",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "以后:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "question",
+  "zh": "今天晚上他们在哪儿吃饭？",
+  "py": "Jīntiān wǎnshang tāmen zài nǎr chī fàn?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "晚上:ok",
+   "他们:ok",
+   "在:ok",
+   "哪儿:ok",
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "question",
+  "zh": "她觉得那件衣服怎么样？",
+  "py": "Tā juéde nà jiàn yīfu zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "觉得:ok",
+   "那:ok",
+   "件:ok",
+   "衣服:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "question",
+  "zh": "她今天为什么不去打球了？",
+  "py": "Tā jīntiān wèi shénme bú qù dǎ qiú le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "今天:ok",
+   "为什么:ok",
+   "不:sandhi",
+   "去:ok",
+   "打球:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "question",
+  "zh": "她觉得昨天的考试怎么样？",
+  "py": "Tā juéde zuótiān de kǎoshì zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "觉得:ok",
+   "昨天:ok",
+   "的:ok",
+   "考试:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "question",
+  "zh": "他为什么以后每天就喝一杯咖啡？",
+  "py": "Tā wèi shénme yǐhòu měi tiān jiù hē yì bēi kāfēi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "为什么:ok",
+   "以后:ok",
+   "每天:ok",
+   "就:ok",
+   "喝:ok",
+   "一:sandhi",
+   "杯:ok",
+   "咖啡:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "title",
+  "zh": "你怎么不吃了？",
+  "py": "Nǐ zěnme bù chī le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "怎么:ok",
+   "不:ok",
+   "吃:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text1",
+  "zh": "你知道小王今天什么时候来学校吗？",
+  "py": "Nǐ zhīdào Xiǎo Wáng jīntiān shénme shíhou lái xuéxiào ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "知道:ok",
+   "小:ok",
+   "王:ok",
+   "今天:ok",
+   "什么时候:ok",
+   "来:ok",
+   "学校:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text1",
+  "zh": "他已经来了。",
+  "py": "Tā yǐjīng lái le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "已经:ok",
+   "来:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text1",
+  "zh": "你怎么知道他来了？",
+  "py": "Nǐ zěnme zhīdào tā lái le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "怎么:ok",
+   "知道:ok",
+   "他:ok",
+   "来:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text1",
+  "zh": "我在门外看见他的自行车了。",
+  "py": "Wǒ zài mén wài kànjiàn tā de zìxíngchē le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "在:ok",
+   "门外:ok",
+   "看见:ok",
+   "他:ok",
+   "的:ok",
+   "自行车:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "门",
+  "py": "mén",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "门:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "外",
+  "py": "wài",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "外:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "自行车",
+  "py": "zìxíngchē",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "自行车:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text2",
+  "zh": "今天的羊肉很好吃，你怎么不吃了？",
+  "py": "Jīntiān de yángròu hěn hǎochī, nǐ zěnme bù chī le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "羊肉:ok",
+   "很:ok",
+   "好吃:ok",
+   "你:ok",
+   "怎么:ok",
+   "不:ok",
+   "吃:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text2",
+  "zh": "这个星期天天都吃羊肉，不想吃了。",
+  "py": "Zhège xīngqī tiāntiān dōu chī yángròu, bù xiǎng chī le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这个:ok",
+   "星期:ok",
+   "天天:ok",
+   "都:ok",
+   "吃:ok",
+   "羊肉:ok",
+   "不想:ok",
+   "吃:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text2",
+  "zh": "那你还想吃什么？",
+  "py": "Nà nǐ hái xiǎng chī shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那:ok",
+   "你:ok",
+   "还:ok",
+   "想:ok",
+   "吃:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text2",
+  "zh": "来一点儿面条吧。",
+  "py": "Lái yìdiǎnr miàntiáo ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "来:ok",
+   "一点儿:sandhi",
+   "面条:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "羊肉",
+  "py": "yángròu",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "羊肉:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "好吃",
+  "py": "hǎochī",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好吃:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "面条",
+  "py": "miàntiáo",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "面条:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text3",
+  "zh": "昨天你们怎么都没去打篮球？",
+  "py": "Zuótiān nǐmen zěnme dōu méi qù dǎ lánqiú?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "昨天:ok",
+   "你们:ok",
+   "怎么:ok",
+   "都:ok",
+   "没:ok",
+   "去:ok",
+   "打:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text3",
+  "zh": "因为昨天下雨，所以我们都没去。我去游泳了。",
+  "py": "Yīnwèi zuótiān xià yǔ, suǒyǐ wǒmen dōu méi qù. Wǒ qù yóu yǒng le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "因为:ok",
+   "昨天:ok",
+   "下雨:ok",
+   "所以:ok",
+   "我们:ok",
+   "都:ok",
+   "没:ok",
+   "去:ok",
+   "我去:ok",
+   "游泳:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text3",
+  "zh": "你经常游泳吗？",
+  "py": "Nǐ jīngcháng yóu yǒng ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "经常:ok",
+   "游泳:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text3",
+  "zh": "这个月我天天游泳，我现在七十公斤了。",
+  "py": "Zhège yuè wǒ tiāntiān yóu yǒng, wǒ xiànzài qīshí gōngjīn le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这个:ok",
+   "月:ok",
+   "我:ok",
+   "天天:ok",
+   "游泳:ok",
+   "我:ok",
+   "现在:ok",
+   "七十:ok",
+   "公斤:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "打篮球",
+  "py": "dǎ lánqiú",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "打:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "因为",
+  "py": "yīnwèi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "因为:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "所以",
+  "py": "suǒyǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "所以:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "游泳",
+  "py": "yóu yǒng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "游泳:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "经常",
+  "py": "jīngcháng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "经常:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "公斤",
+  "py": "gōngjīn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "公斤:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text4",
+  "zh": "这两天怎么没看见小张？",
+  "py": "Zhè liǎng tiān zěnme méi kànjiàn Xiǎo Zhāng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "两:ok",
+   "天:ok",
+   "怎么:ok",
+   "没:ok",
+   "看见:ok",
+   "小:ok",
+   "张:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text4",
+  "zh": "他去北京了。",
+  "py": "Tā qù Běijīng le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "去:ok",
+   "北京:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text4",
+  "zh": "去北京了？是去旅游吗？",
+  "py": "Qù Běijīng le? Shì qù lǚyóu ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "去:ok",
+   "北京:ok",
+   "了:ok",
+   "是:ok",
+   "去:ok",
+   "旅游:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "text4",
+  "zh": "不是，听说是去看他姐姐。",
+  "py": "Bú shì, tīngshuō shì qù kàn tā jiějie.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不是:sandhi",
+   "听说:ok",
+   "是:ok",
+   "去:ok",
+   "看:ok",
+   "他:ok",
+   "姐姐:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "word",
+  "zh": "姐姐",
+  "py": "jiějie",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "姐姐:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "question",
+  "zh": "小王今天来学校了吗？",
+  "py": "Xiǎo Wáng jīntiān lái xuéxiào le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "小:ok",
+   "王:ok",
+   "今天:ok",
+   "来:ok",
+   "学校:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "question",
+  "zh": "他看见小王了没有？",
+  "py": "Tā kànjiàn Xiǎo Wáng le méiyǒu?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "看见:ok",
+   "小:ok",
+   "王:ok",
+   "了:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "question",
+  "zh": "为什么他今天不想吃羊肉？",
+  "py": "Wèi shénme tā jīntiān bù xiǎng chī yángròu?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "为什么:ok",
+   "他:ok",
+   "今天:ok",
+   "不想:ok",
+   "吃:ok",
+   "羊肉:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "question",
+  "zh": "为什么昨天他们都没去打篮球？",
+  "py": "Wèi shénme zuótiān tāmen dōu méi qù dǎ lánqiú?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "为什么:ok",
+   "昨天:ok",
+   "他们:ok",
+   "都:ok",
+   "没:ok",
+   "去:ok",
+   "打:ok",
+   "篮球:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "question",
+  "zh": "小张为什么去北京？",
+  "py": "Xiǎo Zhāng wèi shénme qù Běijīng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "小:ok",
+   "张:ok",
+   "为什么:ok",
+   "去:ok",
+   "北京:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "title",
+  "zh": "你家离公司远吗？",
+  "py": "Nǐ jiā lí gōngsī yuǎn ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "家:ok",
+   "离:ok",
+   "公司:ok",
+   "远:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text1",
+  "zh": "大卫回来了吗？",
+  "py": "Dàwèi huílai le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "大卫:ok",
+   "回来:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text1",
+  "zh": "没有，他还在教室学习呢。",
+  "py": "Méiyǒu, tā hái zài jiàoshì xuéxí ne.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "没有:ok",
+   "他:ok",
+   "还:ok",
+   "在:ok",
+   "教室:ok",
+   "学习:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text1",
+  "zh": "已经9点多了，他怎么还在学习？",
+  "py": "Yǐjīng jiǔ diǎn duō le, tā zěnme hái zài xuéxí?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "已经:ok",
+   "9:number",
+   "点:ok",
+   "多:ok",
+   "了:ok",
+   "他:ok",
+   "怎么:ok",
+   "还:ok",
+   "在:ok",
+   "学习:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text1",
+  "zh": "明天有考试，他说今天要好好准备。",
+  "py": "Míngtiān yǒu kǎoshì, tā shuō jīntiān yào hǎohāo zhǔnbèi.",
+  "status": "MISMATCH",
+  "neutral": [],
+  "path": [
+   "明天:ok",
+   "有:ok",
+   "考试:ok",
+   "他:ok",
+   "说:ok",
+   "今天:ok",
+   "要:ok",
+   "好好:MISMATCH",
+   "准备:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "教室",
+  "py": "jiàoshì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "教室:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text2",
+  "zh": "你现在在哪儿呢？",
+  "py": "Nǐ xiànzài zài nǎr ne?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "现在:ok",
+   "在:ok",
+   "哪儿:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text2",
+  "zh": "在去机场的路上。你已经到了吗？",
+  "py": "Zài qù jīchǎng de lùshang. Nǐ yǐjīng dào le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "在:ok",
+   "去:ok",
+   "机场:ok",
+   "的:ok",
+   "路上:ok",
+   "你:ok",
+   "已经:ok",
+   "到:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text2",
+  "zh": "我下飞机了。你还有多长时间能到这儿？",
+  "py": "Wǒ xià fēijī le. Nǐ hái yǒu duō cháng shíjiān néng dào zhèr?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "下飞机:ok",
+   "了:ok",
+   "你:ok",
+   "还有:ok",
+   "多:ok",
+   "长:ok",
+   "时间:ok",
+   "能:ok",
+   "到:ok",
+   "这儿:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text2",
+  "zh": "二十分钟就到。",
+  "py": "Èrshí fēnzhōng jiù dào.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "二十:ok",
+   "分钟:ok",
+   "就:ok",
+   "到:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "机场",
+  "py": "jīchǎng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "机场:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "路",
+  "py": "lù",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "路:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text3",
+  "zh": "你家离公司远吗？",
+  "py": "Nǐ jiā lí gōngsī yuǎn ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "家:ok",
+   "离:ok",
+   "公司:ok",
+   "远:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text3",
+  "zh": "很远，坐公共汽车要一个多小时呢！",
+  "py": "Hěn yuǎn, zuò gōnggòng qìchē yào yí ge duō xiǎoshí ne!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "很:ok",
+   "远:ok",
+   "坐:ok",
+   "公共汽车:ok",
+   "要:ok",
+   "一个:sandhi",
+   "多:ok",
+   "小时:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text3",
+  "zh": "坐公共汽车太慢了，你怎么不开车？",
+  "py": "Zuò gōnggòng qìchē tài màn le, nǐ zěnme bù kāi chē?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "坐:ok",
+   "公共汽车:ok",
+   "太:ok",
+   "慢:ok",
+   "了:ok",
+   "你:ok",
+   "怎么:ok",
+   "不:ok",
+   "开车:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text3",
+  "zh": "开车也不快，路上车太多了！",
+  "py": "Kāi chē yě bú kuài, lùshang chē tài duō le!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "开车:ok",
+   "也:ok",
+   "不快:sandhi",
+   "路上:ok",
+   "车:ok",
+   "太:ok",
+   "多:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "离",
+  "py": "lí",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "离:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "公司",
+  "py": "gōngsī",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "公司:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "远",
+  "py": "yuǎn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "远:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "公共汽车",
+  "py": "gōnggòng qìchē",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "公共汽车:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "小时",
+  "py": "xiǎoshí",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "小时:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "慢",
+  "py": "màn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "慢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "快",
+  "py": "kuài",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "快:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text4",
+  "zh": "今天晚上我们一起吃饭吧，给你过生日。",
+  "py": "Jīntiān wǎnshang wǒmen yìqǐ chī fàn ba, gěi nǐ guò shēngrì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "晚上:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "吃饭:ok",
+   "吧:ok",
+   "给:ok",
+   "你:ok",
+   "过生日:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text4",
+  "zh": "今天？离我的生日还有一个多星期呢！",
+  "py": "Jīntiān? Lí wǒ de shēngrì hái yǒu yí ge duō xīngqī ne!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "离:ok",
+   "我:ok",
+   "的:ok",
+   "生日:ok",
+   "还有:ok",
+   "一个:sandhi",
+   "多:ok",
+   "星期:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text4",
+  "zh": "下个星期我要去北京，今天过吧。",
+  "py": "Xià ge xīngqī wǒ yào qù Běijīng, jīntiān guò ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "下个:ok",
+   "星期:ok",
+   "我:ok",
+   "要:ok",
+   "去:ok",
+   "北京:ok",
+   "今天:ok",
+   "过:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "text4",
+  "zh": "好吧，离这儿不远有一个中国饭馆，走几分钟就到了。",
+  "py": "Hǎo ba, lí zhèr bù yuǎn yǒu yí ge Zhōngguó fànguǎn, zǒu jǐ fēnzhōng jiù dào le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "吧:ok",
+   "离:ok",
+   "这儿:ok",
+   "不:ok",
+   "远:ok",
+   "有:ok",
+   "一个:sandhi",
+   "中国:ok",
+   "饭馆:ok",
+   "走:ok",
+   "几:ok",
+   "分钟:ok",
+   "就:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "过",
+  "py": "guò",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "过:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "走",
+  "py": "zǒu",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "走:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "word",
+  "zh": "到",
+  "py": "dào",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "到:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "question",
+  "zh": "大卫在哪儿学习呢？",
+  "py": "Dàwèi zài nǎr xuéxí ne?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "大卫:ok",
+   "在:ok",
+   "哪儿:ok",
+   "学习:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "question",
+  "zh": "九点多了，大卫为什么还不休息？",
+  "py": "Jiǔ diǎn duō le, Dàwèi wèi shénme hái bù xiūxi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "九:ok",
+   "点:ok",
+   "多:ok",
+   "了:ok",
+   "大卫:ok",
+   "为什么:ok",
+   "还:ok",
+   "不:ok",
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "question",
+  "zh": "坐公共汽车一个小时能到公司吗？",
+  "py": "Zuò gōnggòng qìchē yí ge xiǎoshí néng dào gōngsī ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "坐:ok",
+   "公共汽车:ok",
+   "一个:sandhi",
+   "小时:ok",
+   "能:ok",
+   "到:ok",
+   "公司:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "question",
+  "zh": "公司离家很远，她为什么不开车？",
+  "py": "Gōngsī lí jiā hěn yuǎn, tā wèi shénme bù kāi chē?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "公司:ok",
+   "离:ok",
+   "家:ok",
+   "很:ok",
+   "远:ok",
+   "她:ok",
+   "为什么:ok",
+   "不:ok",
+   "开车:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "question",
+  "zh": "今天不是她的生日，为什么她朋友要今天给她过生日？",
+  "py": "Jīntiān bú shì tā de shēngrì, wèi shénme tā péngyou yào jīntiān gěi tā guò shēngrì?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "不是:sandhi",
+   "她:ok",
+   "的:ok",
+   "生日:ok",
+   "为什么:ok",
+   "她:ok",
+   "朋友:ok",
+   "要:ok",
+   "今天:ok",
+   "给:ok",
+   "她:ok",
+   "过生日:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "title",
+  "zh": "让我想想再告诉你。",
+  "py": "Ràng wǒ xiǎngxiang zài gàosu nǐ.",
+  "status": "ok",
+  "neutral": [
+   "想(xiang3)"
+  ],
+  "path": [
+   "让:ok",
+   "我:ok",
+   "想:ok",
+   "想:neutral",
+   "再:ok",
+   "告诉:ok",
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text1",
+  "zh": "我们下午去看电影，好吗？",
+  "py": "Wǒmen xiàwǔ qù kàn diànyǐng, hǎo ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我们:ok",
+   "下午:ok",
+   "去:ok",
+   "看:ok",
+   "电影:ok",
+   "好:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text1",
+  "zh": "今天下午我没有时间，明天下午再去吧。",
+  "py": "Jīntiān xiàwǔ wǒ méiyǒu shíjiān, míngtiān xiàwǔ zài qù ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "下午:ok",
+   "我:ok",
+   "没有:ok",
+   "时间:ok",
+   "明天:ok",
+   "下午:ok",
+   "再:ok",
+   "去:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text1",
+  "zh": "你想看什么电影？",
+  "py": "Nǐ xiǎng kàn shénme diànyǐng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "想:ok",
+   "看:ok",
+   "什么:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text1",
+  "zh": "让我想想再告诉你。",
+  "py": "Ràng wǒ xiǎngxiang zài gàosu nǐ.",
+  "status": "ok",
+  "neutral": [
+   "想(xiang3)"
+  ],
+  "path": [
+   "让:ok",
+   "我:ok",
+   "想:ok",
+   "想:neutral",
+   "再:ok",
+   "告诉:ok",
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "再",
+  "py": "zài",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "再:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "让",
+  "py": "ràng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "让:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "告诉",
+  "py": "gàosu",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "告诉:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text2",
+  "zh": "外边天气很好，我们出去运动运动吧！",
+  "py": "Wàibian tiānqì hěn hǎo, wǒmen chūqu yùndòng yùndòng ba!",
+  "status": "ok",
+  "neutral": [
+   "出去(chu1 qu4)"
+  ],
+  "path": [
+   "外边:ok",
+   "天气:ok",
+   "很:ok",
+   "好:ok",
+   "我们:ok",
+   "出去:neutral",
+   "运动:ok",
+   "运动:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text2",
+  "zh": "你等等我，好吗？王老师让我给大卫打个电话。",
+  "py": "Nǐ děngdeng wǒ, hǎo ma? Wáng lǎoshī ràng wǒ gěi Dàwèi dǎ ge diànhuà.",
+  "status": "ok",
+  "neutral": [
+   "等等(deng3 deng3)",
+   "个(ge3)"
+  ],
+  "path": [
+   "你:ok",
+   "等等:neutral",
+   "我:ok",
+   "好:ok",
+   "吗:ok",
+   "王:ok",
+   "老师:ok",
+   "让:ok",
+   "我:ok",
+   "给:ok",
+   "大卫:ok",
+   "打:ok",
+   "个:neutral",
+   "电话:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text2",
+  "zh": "回来再打吧。找大卫有什么事情吗？",
+  "py": "Huílai zài dǎ ba. Zhǎo Dàwèi yǒu shénme shìqing ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "回来:ok",
+   "再:ok",
+   "打:ok",
+   "吧:ok",
+   "找:ok",
+   "大卫:ok",
+   "有:ok",
+   "什么:ok",
+   "事情:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text2",
+  "zh": "听说大卫病了，我想找时间去看看他。",
+  "py": "Tīngshuō Dàwèi bìng le, wǒ xiǎng zhǎo shíjiān qù kànkan tā.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "听说:ok",
+   "大卫:ok",
+   "病:ok",
+   "了:ok",
+   "我:ok",
+   "想:ok",
+   "找:ok",
+   "时间:ok",
+   "去:ok",
+   "看看:ok",
+   "他:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "等",
+  "py": "děng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "等:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "找",
+  "py": "zhǎo",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "找:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "事情",
+  "py": "shìqing",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "事情:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text3",
+  "zh": "服务员，我房间的门打不开了。",
+  "py": "Fúwùyuán, wǒ fángjiān de mén dǎ bu kāi le.",
+  "status": "ok",
+  "neutral": [
+   "不(bu4)"
+  ],
+  "path": [
+   "服务员:ok",
+   "我:ok",
+   "房间:ok",
+   "的:ok",
+   "门:ok",
+   "打:ok",
+   "不:neutral",
+   "开:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text3",
+  "zh": "您住哪个房间？",
+  "py": "Nín zhù nǎge fángjiān?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "您:ok",
+   "住:ok",
+   "哪个:ok",
+   "房间:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text3",
+  "zh": "好的，我叫人去看看。",
+  "py": "Hǎo de, wǒ jiào rén qù kànkan.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "的:ok",
+   "我:ok",
+   "叫:ok",
+   "人:ok",
+   "去:ok",
+   "看看:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "服务员",
+  "py": "fúwùyuán",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "服务员:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text4",
+  "zh": "你看看这几件衣服怎么样。",
+  "py": "Nǐ kànkan zhè jǐ jiàn yīfu zěnmeyàng.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "看看:ok",
+   "这:ok",
+   "几:ok",
+   "件:ok",
+   "衣服:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text4",
+  "zh": "这件白的有点儿长，那件黑的有点儿贵。",
+  "py": "Zhè jiàn bái de yǒudiǎnr cháng, nà jiàn hēi de yǒudiǎnr guì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "件:ok",
+   "白:ok",
+   "的:ok",
+   "有点儿:ok",
+   "长:ok",
+   "那:ok",
+   "件:ok",
+   "黑:ok",
+   "的:ok",
+   "有点儿:ok",
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text4",
+  "zh": "这件红的呢？这是今天新来的。",
+  "py": "Zhè jiàn hóng de ne? Zhè shì jīntiān xīn lái de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "件:ok",
+   "红:ok",
+   "的:ok",
+   "呢:ok",
+   "这:ok",
+   "是:ok",
+   "今天:ok",
+   "新:ok",
+   "来:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "text4",
+  "zh": "让我再看看。",
+  "py": "Ràng wǒ zài kànkan.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "让:ok",
+   "我:ok",
+   "再:ok",
+   "看看:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "白",
+  "py": "bái",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "白:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "黑",
+  "py": "hēi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "黑:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "word",
+  "zh": "贵",
+  "py": "guì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "question",
+  "zh": "他们为什么今天下午不去看电影？",
+  "py": "Tāmen wèi shénme jīntiān xiàwǔ bú qù kàn diànyǐng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他们:ok",
+   "为什么:ok",
+   "今天:ok",
+   "下午:ok",
+   "不:sandhi",
+   "去:ok",
+   "看:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "question",
+  "zh": "王老师为什么让他给大卫打电话？",
+  "py": "Wáng lǎoshī wèi shénme ràng tā gěi Dàwèi dǎ diànhuà?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "为什么:ok",
+   "让:ok",
+   "他:ok",
+   "给:ok",
+   "大卫:ok",
+   "打电话:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "question",
+  "zh": "大卫怎么了？",
+  "py": "Dàwèi zěnme le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "大卫:ok",
+   "怎么了:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "question",
+  "zh": "她为什么去找服务员？",
+  "py": "Tā wèi shénme qù zhǎo fúwùyuán?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "为什么:ok",
+   "去:ok",
+   "找:ok",
+   "服务员:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "question",
+  "zh": "她为什么不喜欢那件黑的？",
+  "py": "Tā wèi shénme bù xǐhuan nà jiàn hēi de?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "为什么:ok",
+   "不:ok",
+   "喜欢:ok",
+   "那:ok",
+   "件:ok",
+   "黑:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "title",
+  "zh": "题太多，我没做完。",
+  "py": "Tí tài duō, wǒ méi zuòwán.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "题:ok",
+   "太:ok",
+   "多:ok",
+   "我:ok",
+   "没:ok",
+   "做完:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text1",
+  "zh": "你好！请问张欢在吗？",
+  "py": "Nǐ hǎo! Qǐngwèn Zhāng Huān zài ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你好:ok",
+   "请问:ok",
+   "张:ok",
+   "欢:ok",
+   "在:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text1",
+  "zh": "你打错了，我们这儿没有叫张欢的。",
+  "py": "Nǐ dǎcuò le, wǒmen zhèr méiyǒu jiào Zhāng Huān de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "打错:ok",
+   "了:ok",
+   "我们:ok",
+   "这儿:ok",
+   "没有:ok",
+   "叫:ok",
+   "张:ok",
+   "欢:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text1",
+  "zh": "对不起。",
+  "py": "Duìbuqǐ.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "对不起:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "错",
+  "py": "cuò",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "错:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text2",
+  "zh": "您从几岁开始学习跳舞？",
+  "py": "Nín cóng jǐ suì kāishǐ xuéxí tiào wǔ?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "您:ok",
+   "从:ok",
+   "几岁:ok",
+   "开始:ok",
+   "学习:ok",
+   "跳舞:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text2",
+  "zh": "我第一次跳舞是在七岁的时候。",
+  "py": "Wǒ dì yī cì tiào wǔ shì zài qī suì de shíhou.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "第一次:ok",
+   "跳舞:ok",
+   "是:ok",
+   "在:ok",
+   "七:ok",
+   "岁:ok",
+   "的:ok",
+   "时候:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text2",
+  "zh": "我女儿今年也七岁了。我希望她能跟您学跳舞，可以吗？",
+  "py": "Wǒ nǚ'ér jīnnián yě qī suì le. Wǒ xīwàng tā néng gēn nín xué tiào wǔ, kěyǐ ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "女儿:ok",
+   "今年:ok",
+   "也:ok",
+   "七:ok",
+   "岁:ok",
+   "了:ok",
+   "我:ok",
+   "希望:ok",
+   "她:ok",
+   "能:ok",
+   "跟:ok",
+   "您:ok",
+   "学:ok",
+   "跳舞:ok",
+   "可以:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text2",
+  "zh": "没问题，非常欢迎。",
+  "py": "Méi wèntí, fēicháng huānyíng.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "没问题:ok",
+   "非常:ok",
+   "欢迎:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "从",
+  "py": "cóng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "从:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "跳舞",
+  "py": "tiào wǔ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "跳舞:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "第一",
+  "py": "dì yī",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "第一:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "希望",
+  "py": "xīwàng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "希望:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "问题",
+  "py": "wèntí",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "问题:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "欢迎",
+  "py": "huānyíng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "欢迎:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text3",
+  "zh": "你知道吗？大卫找到工作了。",
+  "py": "Nǐ zhīdào ma? Dàwèi zhǎodào gōngzuò le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "知道:ok",
+   "吗:ok",
+   "大卫:ok",
+   "找到:ok",
+   "工作:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text3",
+  "zh": "太好了！他从什么时候开始上班？",
+  "py": "Tài hǎo le! Tā cóng shénme shíhou kāishǐ shàng bān?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "太好了:ok",
+   "他:ok",
+   "从:ok",
+   "什么时候:ok",
+   "开始:ok",
+   "上班:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text3",
+  "zh": "从下个星期一开始。",
+  "py": "Cóng xià ge xīngqī yī kāishǐ.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "从:ok",
+   "下个:ok",
+   "星期一:ok",
+   "开始:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text3",
+  "zh": "这是他的第一个工作，希望他能喜欢。",
+  "py": "Zhè shì tā de dì yī ge gōngzuò, xīwàng tā néng xǐhuan.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "是:ok",
+   "他:ok",
+   "的:ok",
+   "第:ok",
+   "一个:ok",
+   "工作:ok",
+   "希望:ok",
+   "他:ok",
+   "能:ok",
+   "喜欢:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "上班",
+  "py": "shàng bān",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "上班:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text4",
+  "zh": "昨天的考试怎么样？你都听懂了吗？",
+  "py": "Zuótiān de kǎoshì zěnmeyàng? Nǐ dōu tīngdǒng le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "昨天:ok",
+   "的:ok",
+   "考试:ok",
+   "怎么样:ok",
+   "你:ok",
+   "都:ok",
+   "听懂:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text4",
+  "zh": "听懂了。",
+  "py": "Tīngdǒng le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "听懂:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text4",
+  "zh": "你都做完了没有？",
+  "py": "Nǐ dōu zuòwán le méiyǒu?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "都:ok",
+   "做:ok",
+   "完了:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "text4",
+  "zh": "题太多，我没做完。",
+  "py": "Tí tài duō, wǒ méi zuòwán.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "题:ok",
+   "太:ok",
+   "多:ok",
+   "我:ok",
+   "没:ok",
+   "做完:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "懂",
+  "py": "dǒng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "懂:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "完",
+  "py": "wán",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "完:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "word",
+  "zh": "题",
+  "py": "tí",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "题:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "question",
+  "zh": "老师从几岁开始学跳舞？",
+  "py": "Lǎoshī cóng jǐ suì kāishǐ xué tiào wǔ?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "老:ok",
+   "师从:ok",
+   "几岁:ok",
+   "开始:ok",
+   "学:ok",
+   "跳舞:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "question",
+  "zh": "老师想教她的女儿跳舞吗？",
+  "py": "Lǎoshī xiǎng jiāo tā de nǚ'ér tiào wǔ ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "老师:ok",
+   "想:ok",
+   "教:ok",
+   "她:ok",
+   "的:ok",
+   "女儿:ok",
+   "跳舞:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "question",
+  "zh": "大卫什么时候去工作？",
+  "py": "Dàwèi shénme shíhou qù gōngzuò?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "大卫:ok",
+   "什么时候:ok",
+   "去:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "question",
+  "zh": "这次考试她都听懂了吗？",
+  "py": "Zhè cì kǎoshì tā dōu tīngdǒng le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "这:ok",
+   "次:ok",
+   "考试:ok",
+   "她:ok",
+   "都:ok",
+   "听懂:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "question",
+  "zh": "她考试为什么没做完？",
+  "py": "Tā kǎoshì wèi shénme méi zuòwán?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "考试:ok",
+   "为什么:ok",
+   "没:ok",
+   "做完:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "title",
+  "zh": "别找了，手机在桌子上呢。",
+  "py": "Bié zhǎo le, shǒujī zài zhuōzi shang ne.",
+  "status": "ok",
+  "neutral": [
+   "上(shang3)"
+  ],
+  "path": [
+   "别:ok",
+   "找:ok",
+   "了:ok",
+   "手机:ok",
+   "在:ok",
+   "桌子:ok",
+   "上:neutral",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text1",
+  "zh": "不要看电视了，明天上午还有汉语课呢。",
+  "py": "Búyào kàn diànshì le, míngtiān shàngwǔ hái yǒu Hànyǔ kè ne.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不:sandhi",
+   "要看:ok",
+   "电视:ok",
+   "了:ok",
+   "明天:ok",
+   "上午:ok",
+   "还有:ok",
+   "汉语:ok",
+   "课:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text1",
+  "zh": "看电视对学汉语有帮助。",
+  "py": "Kàn diànshì duì xué Hànyǔ yǒu bāngzhù.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "看:ok",
+   "电视:ok",
+   "对:ok",
+   "学:ok",
+   "汉语:ok",
+   "有帮助:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text1",
+  "zh": "明天的课你都准备好了吗？",
+  "py": "Míngtiān de kè nǐ dōu zhǔnbèi hǎo le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "明天:ok",
+   "的:ok",
+   "课:ok",
+   "你:ok",
+   "都:ok",
+   "准备好了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text1",
+  "zh": "都准备好了。",
+  "py": "Dōu zhǔnbèi hǎo le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "都:ok",
+   "准备好了:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "课",
+  "py": "kè",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "课:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "帮助",
+  "py": "bāngzhù",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "帮助:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text2",
+  "zh": "别看报纸了，医生说你要多休息。",
+  "py": "Bié kàn bàozhǐ le, yīshēng shuō nǐ yào duō xiūxi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "别看:ok",
+   "报纸:ok",
+   "了:ok",
+   "医生:ok",
+   "说:ok",
+   "你:ok",
+   "要:ok",
+   "多:ok",
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text2",
+  "zh": "好，不看了。给我一杯茶吧。",
+  "py": "Hǎo, bú kàn le. Gěi wǒ yì bēi chá ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "不:sandhi",
+   "看:ok",
+   "了:ok",
+   "给:ok",
+   "我:ok",
+   "一:sandhi",
+   "杯:ok",
+   "茶:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text2",
+  "zh": "医生说吃药后两个小时不要喝茶。",
+  "py": "Yīshēng shuō chī yào hòu liǎng ge xiǎoshí búyào hē chá.",
+  "status": "ok",
+  "neutral": [
+   "个(ge3)"
+  ],
+  "path": [
+   "医生:ok",
+   "说:ok",
+   "吃药:ok",
+   "后:ok",
+   "两:ok",
+   "个:neutral",
+   "小时:ok",
+   "不要:sandhi",
+   "喝茶:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text2",
+  "zh": "医生还说什么了？",
+  "py": "Yīshēng hái shuō shénme le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "医生:ok",
+   "还:ok",
+   "说:ok",
+   "什么:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text2",
+  "zh": "医生让你听我的。",
+  "py": "Yīshēng ràng nǐ tīng wǒ de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "医生:ok",
+   "让:ok",
+   "你:ok",
+   "听:ok",
+   "我:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "别",
+  "py": "bié",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "别:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text3",
+  "zh": "你怎么买了这么多东西啊？",
+  "py": "Nǐ zěnme mǎile zhème duō dōngxi a?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "怎么:ok",
+   "买:ok",
+   "了:ok",
+   "这么:ok",
+   "多:ok",
+   "东西:ok",
+   "啊:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text3",
+  "zh": "哥哥今天中午回来吃饭。",
+  "py": "Gēge jīntiān zhōngwǔ huílai chī fàn.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "哥哥:ok",
+   "今天:ok",
+   "中午:ok",
+   "回来:ok",
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text3",
+  "zh": "我看看买什么了。羊肉、鸡蛋、面条、西瓜……真不少！妈妈呢？",
+  "py": "Wǒ kànkan mǎi shénme le. Yángròu, jīdàn, miàntiáo, xīguā…… zhēn bù shǎo! Māma ne?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "看看:ok",
+   "买:ok",
+   "什么:ok",
+   "了:ok",
+   "羊肉:ok",
+   "鸡蛋:ok",
+   "面条:ok",
+   "西瓜:ok",
+   "真:ok",
+   "不少:ok",
+   "妈妈:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text3",
+  "zh": "正在准备午饭呢！",
+  "py": "Zhèngzài zhǔnbèi wǔfàn ne!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "正在:ok",
+   "准备:ok",
+   "午饭:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "哥哥",
+  "py": "gēge",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "哥哥:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "鸡蛋",
+  "py": "jīdàn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "鸡蛋:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "西瓜",
+  "py": "xīguā",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "西瓜:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "正在",
+  "py": "zhèngzài",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "正在:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text4",
+  "zh": "你在找什么？",
+  "py": "Nǐ zài zhǎo shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "在:ok",
+   "找:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text4",
+  "zh": "你看见我的手机了吗？白色的。",
+  "py": "Nǐ kànjiàn wǒ de shǒujī le ma? Báisè de.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "看见:ok",
+   "我:ok",
+   "的:ok",
+   "手机:ok",
+   "了:ok",
+   "吗:ok",
+   "白色:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text4",
+  "zh": "别找了，手机在桌子上呢，电脑旁边。",
+  "py": "Bié zhǎo le, shǒujī zài zhuōzi shang ne, diànnǎo pángbiān.",
+  "status": "ok",
+  "neutral": [
+   "上(shang3)"
+  ],
+  "path": [
+   "别:ok",
+   "找:ok",
+   "了:ok",
+   "手机:ok",
+   "在:ok",
+   "桌子:ok",
+   "上:neutral",
+   "呢:ok",
+   "电脑:ok",
+   "旁边:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text4",
+  "zh": "你看见我的衣服了吗？红色的那件。",
+  "py": "Nǐ kànjiàn wǒ de yīfu le ma? Hóngsè de nà jiàn.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "看见:ok",
+   "我:ok",
+   "的:ok",
+   "衣服:ok",
+   "了:ok",
+   "吗:ok",
+   "红色:ok",
+   "的:ok",
+   "那:ok",
+   "件:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "text4",
+  "zh": "那件衣服我帮你洗了，在外边呢。",
+  "py": "Nà jiàn yīfu wǒ bāng nǐ xǐ le, zài wàibian ne.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那:ok",
+   "件:ok",
+   "衣服:ok",
+   "我:ok",
+   "帮:ok",
+   "你:ok",
+   "洗:ok",
+   "了:ok",
+   "在:ok",
+   "外边:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "手机",
+  "py": "shǒujī",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "手机:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "word",
+  "zh": "洗",
+  "py": "xǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "洗:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "question",
+  "zh": "孩子们正在做什么？",
+  "py": "Háizimen zhèngzài zuò shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "孩子们:ok",
+   "正在:ok",
+   "做:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "question",
+  "zh": "妈妈为什么不让他们看电视了？",
+  "py": "Māma wèi shénme bú ràng tāmen kàn diànshì le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "妈妈:ok",
+   "为什么:ok",
+   "不:sandhi",
+   "让:ok",
+   "他们:ok",
+   "看:ok",
+   "电视:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "question",
+  "zh": "吃药以后可以喝茶吗？",
+  "py": "Chī yào yǐhòu kěyǐ hē chá ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "吃药:ok",
+   "以后:ok",
+   "可以:ok",
+   "喝茶:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "question",
+  "zh": "他今天都买了什么东西？为什么要买这么多？",
+  "py": "Tā jīntiān dōu mǎile shénme dōngxi? Wèi shénme yào mǎi zhème duō?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "今天:ok",
+   "都:ok",
+   "买:ok",
+   "了:ok",
+   "什么:ok",
+   "东西:ok",
+   "为什么:ok",
+   "要:ok",
+   "买:ok",
+   "这么:ok",
+   "多:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "question",
+  "zh": "你知道男的正在找什么吗？",
+  "py": "Nǐ zhīdào nán de zhèngzài zhǎo shénme ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "知道:ok",
+   "男的:ok",
+   "正在:ok",
+   "找:ok",
+   "什么:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "title",
+  "zh": "他比我大三岁。",
+  "py": "Tā bǐ wǒ dà sān suì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "比:ok",
+   "我:ok",
+   "大三:ok",
+   "岁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text1",
+  "zh": "王方，昨天和你一起唱歌的人是谁？",
+  "py": "Wáng Fāng, zuótiān hé nǐ yìqǐ chàng gē de rén shì shéi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "王:ok",
+   "方:ok",
+   "昨天:ok",
+   "和:ok",
+   "你:ok",
+   "一起:sandhi",
+   "唱歌:ok",
+   "的:ok",
+   "人:ok",
+   "是:ok",
+   "谁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text1",
+  "zh": "一个朋友。",
+  "py": "Yí ge péngyou.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "一个:sandhi",
+   "朋友:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text1",
+  "zh": "什么朋友？是不是男朋友？",
+  "py": "Shénme péngyou? Shì bu shì nánpéngyou?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "什么:ok",
+   "朋友:ok",
+   "是:ok",
+   "不是:ok",
+   "男朋友:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text1",
+  "zh": "不是不是，我同学介绍的，昨天第一次见。",
+  "py": "Bú shì bú shì, wǒ tóngxué jièshào de, zuótiān dì yī cì jiàn.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不是:sandhi",
+   "不是:sandhi",
+   "我:ok",
+   "同学:ok",
+   "介绍:ok",
+   "的:ok",
+   "昨天:ok",
+   "第一次:ok",
+   "见:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "唱歌",
+  "py": "chàng gē",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "唱歌:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "男",
+  "py": "nán",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "男:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text2",
+  "zh": "左边这个看报纸的女孩子是你姐姐吗？",
+  "py": "Zuǒbian zhège kàn bàozhǐ de nǚ háizi shì nǐ jiějie ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "左边:ok",
+   "这个:ok",
+   "看:ok",
+   "报纸:ok",
+   "的:ok",
+   "女孩子:ok",
+   "是:ok",
+   "你:ok",
+   "姐姐:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text2",
+  "zh": "是，右边写字的那个人是我哥哥。",
+  "py": "Shì, yòubian xiě zì de nàge rén shì wǒ gēge.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "右边:ok",
+   "写字:ok",
+   "的:ok",
+   "那个:ok",
+   "人:ok",
+   "是:ok",
+   "我:ok",
+   "哥哥:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text2",
+  "zh": "你哥哥多大？",
+  "py": "Nǐ gēge duō dà?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "哥哥:ok",
+   "多大:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text2",
+  "zh": "25岁，他比我大三岁。",
+  "py": "Èrshíwǔ suì, tā bǐ wǒ dà sān suì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "25:number",
+   "岁:ok",
+   "他:ok",
+   "比:ok",
+   "我:ok",
+   "大三:ok",
+   "岁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "女",
+  "py": "nǚ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "女:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "孩子",
+  "py": "háizi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "孩子:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "右边",
+  "py": "yòubian",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "右边:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "比",
+  "py": "bǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "比:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text3",
+  "zh": "今天的西瓜怎么卖？",
+  "py": "Jīntiān de xīguā zěnme mài?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "的:ok",
+   "西瓜:ok",
+   "怎么:ok",
+   "卖:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text3",
+  "zh": "三块五一斤。",
+  "py": "Sān kuài wǔ yì jīn.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "三:ok",
+   "块:ok",
+   "五:ok",
+   "一:sandhi",
+   "斤:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text3",
+  "zh": "比昨天便宜。",
+  "py": "Bǐ zuótiān piányi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "比:ok",
+   "昨天:ok",
+   "便宜:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text3",
+  "zh": "是，苹果也比昨天便宜一些。您来点儿吧。",
+  "py": "Shì, píngguǒ yě bǐ zuótiān piányi yìxiē. Nín lái diǎnr ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "苹果:ok",
+   "也:ok",
+   "比:ok",
+   "昨天:ok",
+   "便宜:ok",
+   "一些:sandhi",
+   "您:ok",
+   "来:ok",
+   "点儿:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "便宜",
+  "py": "piányi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "便宜:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text4",
+  "zh": "前边说话的那个人就是我的汉语老师。你可能不认识她。",
+  "py": "Qiánbian shuō huà de nàge rén jiù shì wǒ de Hànyǔ lǎoshī. Nǐ kěnéng bú rènshi tā.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "前边:ok",
+   "说话:ok",
+   "的:ok",
+   "那个:ok",
+   "人:ok",
+   "就是:ok",
+   "我:ok",
+   "的:ok",
+   "汉语:ok",
+   "老师:ok",
+   "你:ok",
+   "可能:ok",
+   "不:sandhi",
+   "认识:ok",
+   "她:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text4",
+  "zh": "是新来的汉语老师吗？",
+  "py": "Shì xīn lái de Hànyǔ lǎoshī ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "新:ok",
+   "来:ok",
+   "的:ok",
+   "汉语:ok",
+   "老师:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text4",
+  "zh": "是去年来的，她姓王，28岁。",
+  "py": "Shì qùnián lái de, tā xìng Wáng, èrshíbā suì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "去:ok",
+   "年来:ok",
+   "的:ok",
+   "她:ok",
+   "姓:ok",
+   "王:ok",
+   "28:number",
+   "岁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "text4",
+  "zh": "她比我们老师小两岁。",
+  "py": "Tā bǐ wǒmen lǎoshī xiǎo liǎng suì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "比:ok",
+   "我们:ok",
+   "老师:ok",
+   "小:ok",
+   "两:ok",
+   "岁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "说话",
+  "py": "shuō huà",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "说话:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "可能",
+  "py": "kěnéng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "可能:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "去年",
+  "py": "qùnián",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "去年:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "word",
+  "zh": "姓",
+  "py": "xìng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "姓:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "question",
+  "zh": "昨天和王方一起唱歌的人是谁？",
+  "py": "Zuótiān hé Wáng Fāng yìqǐ chàng gē de rén shì shéi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "昨天:ok",
+   "和:ok",
+   "王:ok",
+   "方:ok",
+   "一起:sandhi",
+   "唱歌:ok",
+   "的:ok",
+   "人:ok",
+   "是:ok",
+   "谁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "question",
+  "zh": "左边看报纸的女孩子是谁？",
+  "py": "Zuǒbian kàn bàozhǐ de nǚ háizi shì shéi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "左边:ok",
+   "看:ok",
+   "报纸:ok",
+   "的:ok",
+   "女孩子:ok",
+   "是:ok",
+   "谁:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "question",
+  "zh": "她的哥哥25岁了，她多大了？",
+  "py": "Tā de gēge èrshíwǔ suì le, tā duō dà le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "的:ok",
+   "哥哥:ok",
+   "25:number",
+   "岁:ok",
+   "了:ok",
+   "她:ok",
+   "多大:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "question",
+  "zh": "昨天的西瓜可能卖多少钱？",
+  "py": "Zuótiān de xīguā kěnéng mài duōshao qián?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "昨天:ok",
+   "的:ok",
+   "西瓜:ok",
+   "可能:ok",
+   "卖:ok",
+   "多少:ok",
+   "钱:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "question",
+  "zh": "王老师是新老师吗？",
+  "py": "Wáng lǎoshī shì xīn lǎoshī ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "是:ok",
+   "新:ok",
+   "老师:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "title",
+  "zh": "你穿得太少了。",
+  "py": "Nǐ chuān de tài shǎo le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "穿:ok",
+   "得:ok",
+   "太:ok",
+   "少:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text1",
+  "zh": "你每天早上几点起床？",
+  "py": "Nǐ měi tiān zǎoshang jǐ diǎn qǐ chuáng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "每天:ok",
+   "早上:ok",
+   "几点:ok",
+   "起床:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text1",
+  "zh": "六点多。",
+  "py": "Liù diǎn duō.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "六:ok",
+   "点:ok",
+   "多:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text1",
+  "zh": "你比我早起一个小时。",
+  "py": "Nǐ bǐ wǒ zǎo qǐ yí ge xiǎoshí.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "比:ok",
+   "我:ok",
+   "早起:ok",
+   "一个:sandhi",
+   "小时:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text1",
+  "zh": "我睡得也早，我每天晚上十点就睡觉。早睡早起身体好。",
+  "py": "Wǒ shuì de yě zǎo, wǒ měi tiān wǎnshang shí diǎn jiù shuì jiào. Zǎo shuì zǎo qǐ shēntǐ hǎo.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "睡:ok",
+   "得:ok",
+   "也:ok",
+   "早:ok",
+   "我:ok",
+   "每天:ok",
+   "晚上:ok",
+   "十:ok",
+   "点:ok",
+   "就:ok",
+   "睡觉:ok",
+   "早睡早起:ok",
+   "身体:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "得",
+  "py": "de",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "得:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text2",
+  "zh": "再来点儿米饭吧，你吃得太少了。",
+  "py": "Zài lái diǎnr mǐfàn ba, nǐ chī de tài shǎo le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "再:ok",
+   "来:ok",
+   "点儿:ok",
+   "米饭:ok",
+   "吧:ok",
+   "你:ok",
+   "吃:ok",
+   "得:ok",
+   "太:ok",
+   "少:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text2",
+  "zh": "不少了，今天吃得很好，太谢谢你了。",
+  "py": "Bù shǎo le, jīntiān chī de hěn hǎo, tài xièxie nǐ le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不少:ok",
+   "了:ok",
+   "今天:ok",
+   "吃:ok",
+   "得很:ok",
+   "好:ok",
+   "太:ok",
+   "谢谢:ok",
+   "你:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text2",
+  "zh": "你做饭做得怎么样？",
+  "py": "Nǐ zuò fàn zuò de zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "做饭:ok",
+   "做:ok",
+   "得:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text2",
+  "zh": "不怎么样，我妻子比我做得好。",
+  "py": "Bù zěnmeyàng, wǒ qīzi bǐ wǒ zuò de hǎo.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不怎么样:ok",
+   "我:ok",
+   "妻子:ok",
+   "比:ok",
+   "我:ok",
+   "做:ok",
+   "得:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "妻子",
+  "py": "qīzi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "妻子:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text3",
+  "zh": "下雪了，今天真冷。",
+  "py": "Xià xuě le, jīntiān zhēn lěng.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "下雪:ok",
+   "了:ok",
+   "今:ok",
+   "天真:ok",
+   "冷:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text3",
+  "zh": "有零下10度吧？",
+  "py": "Yǒu líng xià shí dù ba?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "有:ok",
+   "零下:ok",
+   "10:number",
+   "度:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text3",
+  "zh": "是啊，你穿得太少了，我们进房间吧。",
+  "py": "Shì a, nǐ chuān de tài shǎo le, wǒmen jìn fángjiān ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "你:ok",
+   "穿:ok",
+   "得:ok",
+   "太:ok",
+   "少:ok",
+   "了:ok",
+   "我们:ok",
+   "进:ok",
+   "房间:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text3",
+  "zh": "好吧。",
+  "py": "Hǎo ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "雪",
+  "py": "xuě",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "雪:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "零",
+  "py": "líng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "零:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "度",
+  "py": "dù",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "度:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "穿",
+  "py": "chuān",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "穿:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "进",
+  "py": "jìn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "进:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text4",
+  "zh": "你在忙什么呢？",
+  "py": "Nǐ zài máng shénme ne?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "在:ok",
+   "忙:ok",
+   "什么:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text4",
+  "zh": "我弟弟让我帮他找个房子，现在他家离公司有点儿远。",
+  "py": "Wǒ dìdi ràng wǒ bāng tā zhǎo ge fángzi, xiànzài tā jiā lí gōngsī yǒudiǎnr yuǎn.",
+  "status": "ok",
+  "neutral": [
+   "个(ge3)"
+  ],
+  "path": [
+   "我:ok",
+   "弟弟:ok",
+   "让:ok",
+   "我:ok",
+   "帮:ok",
+   "他:ok",
+   "找:ok",
+   "个:neutral",
+   "房子:ok",
+   "现在:ok",
+   "他:ok",
+   "家:ok",
+   "离:ok",
+   "公司:ok",
+   "有点儿:ok",
+   "远:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text4",
+  "zh": "住得远真的很累！",
+  "py": "Zhù de yuǎn zhēn de hěn lèi!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "住:ok",
+   "得:ok",
+   "远:ok",
+   "真的:ok",
+   "很:ok",
+   "累:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "text4",
+  "zh": "是啊，他也希望能住得近一点儿。",
+  "py": "Shì a, tā yě xīwàng néng zhù de jìn yìdiǎnr.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "他:ok",
+   "也:ok",
+   "希望:ok",
+   "能:ok",
+   "住:ok",
+   "得:ok",
+   "近:ok",
+   "一点儿:sandhi"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "弟弟",
+  "py": "dìdi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "弟弟:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "word",
+  "zh": "近",
+  "py": "jìn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "近:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "question",
+  "zh": "她为什么每天晚上十点就睡觉？",
+  "py": "Tā wèi shénme měi tiān wǎnshang shí diǎn jiù shuì jiào?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "为什么:ok",
+   "每天:ok",
+   "晚上:ok",
+   "十:ok",
+   "点:ok",
+   "就:ok",
+   "睡觉:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "question",
+  "zh": "他们家谁做饭做得好？",
+  "py": "Tāmen jiā shéi zuò fàn zuò de hǎo?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他们:ok",
+   "家:ok",
+   "谁:ok",
+   "做饭:ok",
+   "做:ok",
+   "得:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "question",
+  "zh": "今天天气怎么样？",
+  "py": "Jīntiān tiānqì zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "天气:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "question",
+  "zh": "她这两天在忙什么呢？",
+  "py": "Tā zhè liǎng tiān zài máng shénme ne?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "这:ok",
+   "两:ok",
+   "天:ok",
+   "在:ok",
+   "忙:ok",
+   "什么:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "question",
+  "zh": "她弟弟为什么要找新的房子？",
+  "py": "Tā dìdi wèi shénme yào zhǎo xīn de fángzi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "弟弟:ok",
+   "为什么:ok",
+   "要:ok",
+   "找:ok",
+   "新:ok",
+   "的:ok",
+   "房子:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "title",
+  "zh": "门开着呢。",
+  "py": "Mén kāi zhe ne.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "门:ok",
+   "开:ok",
+   "着呢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text1",
+  "zh": "门开着呢，请进。",
+  "py": "Mén kāi zhe ne, qǐng jìn.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "门:ok",
+   "开:ok",
+   "着呢:ok",
+   "请进:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text1",
+  "zh": "请问，张先生在吗？",
+  "py": "Qǐngwèn, Zhāng xiānsheng zài ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "请问:ok",
+   "张:ok",
+   "先生:ok",
+   "在:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text1",
+  "zh": "他出去了。你下午再来吧。",
+  "py": "Tā chūqu le. Nǐ xiàwǔ zài lái ba.",
+  "status": "ok",
+  "neutral": [
+   "出去(chu1 qu4)"
+  ],
+  "path": [
+   "他:ok",
+   "出去:neutral",
+   "了:ok",
+   "你:ok",
+   "下午:ok",
+   "再:ok",
+   "来:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text1",
+  "zh": "好的，谢谢！",
+  "py": "Hǎo de, xièxie!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "的:ok",
+   "谢谢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "着",
+  "py": "zhe",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "着:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text2",
+  "zh": "那个正在说话的女孩儿是谁？",
+  "py": "Nàge zhèngzài shuōhuà de nǚháir shì shéi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那个:ok",
+   "正在:ok",
+   "说话:ok",
+   "的:ok",
+   "女孩儿:ok",
+   "是:ok",
+   "谁:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text2",
+  "zh": "我知道她的名字，她姓杨，叫杨笑笑，她姐姐是我同学。",
+  "py": "Wǒ zhīdào tā de míngzi, tā xìng Yáng, jiào Yáng Xiàoxiao, tā jiějie shì wǒ tóngxué.",
+  "status": "ok",
+  "neutral": [
+   "笑(xiao4)"
+  ],
+  "path": [
+   "我:ok",
+   "知道:ok",
+   "她:ok",
+   "的:ok",
+   "名字:ok",
+   "她:ok",
+   "姓:ok",
+   "杨:ok",
+   "叫:ok",
+   "杨:ok",
+   "笑:ok",
+   "笑:neutral",
+   "她:ok",
+   "姐姐:ok",
+   "是:ok",
+   "我:ok",
+   "同学:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text2",
+  "zh": "那个手里拿着铅笔的呢？",
+  "py": "Nàge shǒu li názhe qiānbǐ de ne?",
+  "status": "ok",
+  "neutral": [
+   "手里(shou3 li3)"
+  ],
+  "path": [
+   "那个:ok",
+   "手里:neutral",
+   "拿:ok",
+   "着:ok",
+   "铅笔:ok",
+   "的:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text2",
+  "zh": "我不认识。",
+  "py": "Wǒ bú rènshi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "不:sandhi",
+   "认识:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "手",
+  "py": "shǒu",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "手:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "拿",
+  "py": "ná",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "拿:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "铅笔",
+  "py": "qiānbǐ",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "铅笔:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "proper",
+  "zh": "杨笑笑",
+  "py": "Yáng Xiàoxiao",
+  "status": "ok",
+  "neutral": [
+   "笑(xiao4)"
+  ],
+  "path": [
+   "杨:ok",
+   "笑:ok",
+   "笑:neutral"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text3",
+  "zh": "听说你有女朋友了？我认识她吗？",
+  "py": "Tīngshuō nǐ yǒu nǚpéngyou le? Wǒ rènshi tā ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "听说:ok",
+   "你:ok",
+   "有:ok",
+   "女朋友:ok",
+   "了:ok",
+   "我:ok",
+   "认识:ok",
+   "她:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text3",
+  "zh": "就是我们班那个长着两个大眼睛，非常爱笑的女孩儿。",
+  "py": "Jiù shì wǒmen bān nàge zhǎngzhe liǎng ge dà yǎnjing, fēicháng ài xiào de nǚháir.",
+  "status": "ok",
+  "neutral": [
+   "个(ge3)"
+  ],
+  "path": [
+   "就是:ok",
+   "我们:ok",
+   "班:ok",
+   "那个:ok",
+   "长:ok",
+   "着:ok",
+   "两:ok",
+   "个:neutral",
+   "大:ok",
+   "眼睛:ok",
+   "非常:ok",
+   "爱:ok",
+   "笑:ok",
+   "的:ok",
+   "女孩儿:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text3",
+  "zh": "她不是有男朋友吗？",
+  "py": "Tā bú shì yǒu nánpéngyou ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "不是:sandhi",
+   "有:ok",
+   "男朋友:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text3",
+  "zh": "那个已经是她的前男友了。",
+  "py": "Nàge yǐjīng shì tā de qián nányǒu le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那个:ok",
+   "已经:ok",
+   "是:ok",
+   "她:ok",
+   "的:ok",
+   "前男友:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "班",
+  "py": "bān",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "班:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "长",
+  "py": "zhǎng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "长:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "笑",
+  "py": "xiào",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "笑:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text4",
+  "zh": "请问，这儿离新京宾馆远吗？",
+  "py": "Qǐngwèn, zhèr lí Xīnjīng Bīnguǎn yuǎn ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "请问:ok",
+   "这儿:ok",
+   "离:ok",
+   "新:ok",
+   "京:ok",
+   "宾馆:ok",
+   "远:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text4",
+  "zh": "不远，走路二十分钟就到。",
+  "py": "Bù yuǎn, zǒu lù èrshí fēnzhōng jiù dào.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "不:ok",
+   "远:ok",
+   "走路:ok",
+   "二十:ok",
+   "分钟:ok",
+   "就:ok",
+   "到:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text4",
+  "zh": "你能告诉我怎么走吗？",
+  "py": "Nǐ néng gàosu wǒ zěnme zǒu ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "能:ok",
+   "告诉:ok",
+   "我:ok",
+   "怎么:ok",
+   "走:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "text4",
+  "zh": "从这儿一直往前走，到了前面的路口再往右走。",
+  "py": "Cóng zhèr yìzhí wǎng qián zǒu, dàole qiánmiàn de lùkǒu zài wǎng yòu zǒu.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "从:ok",
+   "这儿:ok",
+   "一直:sandhi",
+   "往前:ok",
+   "走:ok",
+   "到:ok",
+   "了:ok",
+   "前面:ok",
+   "的:ok",
+   "路口:ok",
+   "再:ok",
+   "往:ok",
+   "右:ok",
+   "走:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "宾馆",
+  "py": "bīnguǎn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "宾馆:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "一直",
+  "py": "yìzhí",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "一直:sandhi"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "往",
+  "py": "wǎng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "往:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "word",
+  "zh": "路口",
+  "py": "lùkǒu",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "路口:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "question",
+  "zh": "张先生去哪儿了？",
+  "py": "Zhāng xiānsheng qù nǎr le?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "张:ok",
+   "先生:ok",
+   "去:ok",
+   "哪儿:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "question",
+  "zh": "杨笑笑是谁？",
+  "py": "Yáng Xiàoxiao shì shéi?",
+  "status": "ok",
+  "neutral": [
+   "笑(xiao4)"
+  ],
+  "path": [
+   "杨:ok",
+   "笑:ok",
+   "笑:neutral",
+   "是:ok",
+   "谁:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "question",
+  "zh": "他的女朋友是谁？",
+  "py": "Tā de nǚpéngyou shì shéi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他:ok",
+   "的:ok",
+   "女朋友:ok",
+   "是:ok",
+   "谁:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "question",
+  "zh": "“前男友”是什么意思？",
+  "py": "“Qián nányǒu” shì shénme yìsi?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "前男友:ok",
+   "是:ok",
+   "什么:ok",
+   "意思:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "question",
+  "zh": "去新京宾馆怎么走？",
+  "py": "Qù Xīnjīng Bīnguǎn zěnme zǒu?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "去:ok",
+   "新:ok",
+   "京:ok",
+   "宾馆:ok",
+   "怎么:ok",
+   "走:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "title",
+  "zh": "你看过那个电影吗？",
+  "py": "Nǐ kànguo nàge diànyǐng ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "看:ok",
+   "过:ok",
+   "那个:ok",
+   "电影:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text1",
+  "zh": "你看过那个电影没有？",
+  "py": "Nǐ kànguo nàge diànyǐng méiyǒu?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "看:ok",
+   "过:ok",
+   "那个:ok",
+   "电影:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text1",
+  "zh": "没看过，听说很有意思。",
+  "py": "Méi kànguo, tīngshuō hěn yǒu yìsi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "没:ok",
+   "看:ok",
+   "过:ok",
+   "听说:ok",
+   "很:ok",
+   "有意思:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text1",
+  "zh": "那我们下个星期一起去看吧？",
+  "py": "Nà wǒmen xià ge xīngqī yìqǐ qù kàn ba?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那:ok",
+   "我们:ok",
+   "下个:ok",
+   "星期:ok",
+   "一起:sandhi",
+   "去:ok",
+   "看:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text1",
+  "zh": "可以，但是我女朋友也想去。",
+  "py": "Kěyǐ, dànshì wǒ nǚpéngyou yě xiǎng qù.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "可以:ok",
+   "但是:ok",
+   "我:ok",
+   "女朋友:ok",
+   "也:ok",
+   "想:ok",
+   "去:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "word",
+  "zh": "有意思",
+  "py": "yǒu yìsi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "有意思:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "word",
+  "zh": "但是",
+  "py": "dànshì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "但是:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text2",
+  "zh": "听说你去过中国，还想去吗？",
+  "py": "Tīngshuō nǐ qùguo Zhōngguó, hái xiǎng qù ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "听说:ok",
+   "你:ok",
+   "去:ok",
+   "过:ok",
+   "中国:ok",
+   "还:ok",
+   "想:ok",
+   "去:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text2",
+  "zh": "我虽然去过好几次，但是还想再去玩儿玩儿。",
+  "py": "Wǒ suīrán qùguo hǎojǐ cì, dànshì hái xiǎng zài qù wánrwanr.",
+  "status": "ok",
+  "neutral": [
+   "玩儿(wan2 r5)"
+  ],
+  "path": [
+   "我:ok",
+   "虽然:ok",
+   "去:ok",
+   "过:ok",
+   "好:ok",
+   "几次:ok",
+   "但是:ok",
+   "还:ok",
+   "想:ok",
+   "再:ok",
+   "去:ok",
+   "玩儿:ok",
+   "玩儿:neutral"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text2",
+  "zh": "那我们一起去吧。",
+  "py": "Nà wǒmen yìqǐ qù ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那:ok",
+   "我们:ok",
+   "一起:sandhi",
+   "去:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text2",
+  "zh": "好啊，到时候我给你打电话。",
+  "py": "Hǎo a, dào shíhou wǒ gěi nǐ dǎ diànhuà.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "啊:ok",
+   "到:ok",
+   "时候:ok",
+   "我:ok",
+   "给:ok",
+   "你:ok",
+   "打电话:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "word",
+  "zh": "虽然",
+  "py": "suīrán",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "虽然:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "word",
+  "zh": "次",
+  "py": "cì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "次:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "word",
+  "zh": "玩儿",
+  "py": "wánr",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "玩儿:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text3",
+  "zh": "明天天气怎么样？",
+  "py": "Míngtiān tiānqì zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "明天:ok",
+   "天气:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text3",
+  "zh": "虽然是晴天，但是很冷。",
+  "py": "Suīrán shì qíngtiān, dànshì hěn lěng.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "虽然:ok",
+   "是:ok",
+   "晴天:ok",
+   "但是:ok",
+   "很:ok",
+   "冷:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text3",
+  "zh": "那还能去跑步吗？",
+  "py": "Nà hái néng qù pǎo bù ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "那:ok",
+   "还:ok",
+   "能:ok",
+   "去:ok",
+   "跑步:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text3",
+  "zh": "可以，但是你自己去吧，我还有很多事情要做。",
+  "py": "Kěyǐ, dànshì nǐ zìjǐ qù ba, wǒ hái yǒu hěn duō shìqing yào zuò.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "可以:ok",
+   "但是:ok",
+   "你:ok",
+   "自己:ok",
+   "去:ok",
+   "吧:ok",
+   "我:ok",
+   "还有:ok",
+   "很:ok",
+   "多:ok",
+   "事情:ok",
+   "要:ok",
+   "做:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "word",
+  "zh": "晴",
+  "py": "qíng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "晴:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text4",
+  "zh": "你在这个商店买过东西没有？",
+  "py": "Nǐ zài zhège shāngdiàn mǎiguo dōngxi méiyǒu?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "在:ok",
+   "这个:ok",
+   "商店:ok",
+   "买:ok",
+   "过:ok",
+   "东西:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text4",
+  "zh": "买过一次，这儿的东西还可以，就是不便宜。",
+  "py": "Mǎiguo yí cì, zhèr de dōngxi hái kěyǐ, jiùshì bù piányi.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "买:ok",
+   "过:ok",
+   "一次:sandhi",
+   "这儿:ok",
+   "的:ok",
+   "东西:ok",
+   "还:ok",
+   "可以:ok",
+   "就是:ok",
+   "不:ok",
+   "便宜:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text4",
+  "zh": "我喜欢这件衣服，但是觉得有点儿贵。",
+  "py": "Wǒ xǐhuan zhè jiàn yīfu, dànshì juéde yǒudiǎnr guì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "喜欢:ok",
+   "这:ok",
+   "件:ok",
+   "衣服:ok",
+   "但是:ok",
+   "觉得:ok",
+   "有点儿:ok",
+   "贵:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "text4",
+  "zh": "两百块还可以，喜欢就买吧。",
+  "py": "Liǎngbǎi kuài hái kěyǐ, xǐhuan jiù mǎi ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "两:ok",
+   "百:ok",
+   "块:ok",
+   "还:ok",
+   "可以:ok",
+   "喜欢:ok",
+   "就:ok",
+   "买:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "word",
+  "zh": "百",
+  "py": "bǎi",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "百:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "question",
+  "zh": "他们看过那个电影吗？",
+  "py": "Tāmen kànguo nàge diànyǐng ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他们:ok",
+   "看:ok",
+   "过:ok",
+   "那个:ok",
+   "电影:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "question",
+  "zh": "他们想几个人去看电影？",
+  "py": "Tāmen xiǎng jǐ ge rén qù kàn diànyǐng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他们:ok",
+   "想:ok",
+   "几个:ok",
+   "人:ok",
+   "去:ok",
+   "看:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "question",
+  "zh": "他们想来中国做什么？",
+  "py": "Tāmen xiǎng lái Zhōngguó zuò shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他们:ok",
+   "想来:ok",
+   "中国:ok",
+   "做:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "question",
+  "zh": "为什么她明天不能去跑步？",
+  "py": "Wèi shénme tā míngtiān bù néng qù pǎo bù?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "为什么:ok",
+   "她:ok",
+   "明天:ok",
+   "不能:ok",
+   "去:ok",
+   "跑步:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "question",
+  "zh": "女的觉得这个商店的东西怎么样？",
+  "py": "Nǚde juéde zhège shāngdiàn de dōngxi zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "女的:ok",
+   "觉得:ok",
+   "这个:ok",
+   "商店:ok",
+   "的:ok",
+   "东西:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "title",
+  "zh": "新年就要到了。",
+  "py": "Xīnnián jiù yào dào le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "新年:ok",
+   "就要:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text1",
+  "zh": "今天是12月20日，新年就要到了。",
+  "py": "Jīntiān shì shí'èr yuè èrshí rì, xīnnián jiù yào dào le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "今天:ok",
+   "是:ok",
+   "12:number",
+   "月:ok",
+   "20:number",
+   "日:ok",
+   "新年:ok",
+   "就要:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text1",
+  "zh": "新年你准备做什么？",
+  "py": "Xīnnián nǐ zhǔnbèi zuò shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "新年:ok",
+   "你:ok",
+   "准备:ok",
+   "做:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text1",
+  "zh": "我想去北京旅游，北京很不错，我去过一次。",
+  "py": "Wǒ xiǎng qù Běijīng lǚyóu, Běijīng hěn búcuò, wǒ qùguo yí cì.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我:ok",
+   "想:ok",
+   "去:ok",
+   "北京:ok",
+   "旅游:ok",
+   "北京:ok",
+   "很:ok",
+   "不错:sandhi",
+   "我去:ok",
+   "过:ok",
+   "一次:sandhi"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text1",
+  "zh": "你买票了吗？",
+  "py": "Nǐ mǎi piào le ma?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "买票:ok",
+   "了:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text1",
+  "zh": "还没有呢，明天就去火车站买票。",
+  "py": "Hái méiyǒu ne, míngtiān jiù qù huǒchēzhàn mǎi piào.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "还:ok",
+   "没有:ok",
+   "呢:ok",
+   "明天:ok",
+   "就:ok",
+   "去:ok",
+   "火车站:ok",
+   "买票:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "word",
+  "zh": "日",
+  "py": "rì",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "日:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "word",
+  "zh": "新年",
+  "py": "xīnnián",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "新年:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "word",
+  "zh": "票",
+  "py": "piào",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "票:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "word",
+  "zh": "火车站",
+  "py": "huǒchēzhàn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "火车站:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text2",
+  "zh": "时间过得真快，新的一年快要到了！",
+  "py": "Shíjiān guò de zhēn kuài, xīn de yì nián kuàiyào dào le!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "时间:ok",
+   "过:ok",
+   "得:ok",
+   "真:ok",
+   "快:ok",
+   "新:ok",
+   "的:ok",
+   "一:sandhi",
+   "年:ok",
+   "快要:ok",
+   "到:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text2",
+  "zh": "是啊，谢谢大家这一年对我的帮助！",
+  "py": "Shì a, xièxie dàjiā zhè yì nián duì wǒ de bāngzhù!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "是:ok",
+   "啊:ok",
+   "谢谢:ok",
+   "大家:ok",
+   "这:ok",
+   "一:sandhi",
+   "年:ok",
+   "对:ok",
+   "我:ok",
+   "的:ok",
+   "帮助:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text2",
+  "zh": "希望我们的公司明年更好！",
+  "py": "Xīwàng wǒmen de gōngsī míngnián gèng hǎo!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "希望:ok",
+   "我们:ok",
+   "的:ok",
+   "公司:ok",
+   "明年:ok",
+   "更:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "word",
+  "zh": "大家",
+  "py": "dàjiā",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "大家:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "word",
+  "zh": "更",
+  "py": "gèng",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "更:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text3",
+  "zh": "你妹妹怎么还没来？都八点四十了！",
+  "py": "Nǐ mèimei zěnme hái méi lái? Dōu bā diǎn sìshí le!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "你:ok",
+   "妹妹:ok",
+   "怎么:ok",
+   "还:ok",
+   "没:ok",
+   "来:ok",
+   "都:ok",
+   "八:ok",
+   "点:ok",
+   "四十:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text3",
+  "zh": "我们再等她几分钟吧。",
+  "py": "Wǒmen zài děng tā jǐ fēnzhōng ba.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "我们:ok",
+   "再:ok",
+   "等:ok",
+   "她:ok",
+   "几:ok",
+   "分钟:ok",
+   "吧:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text3",
+  "zh": "都等她半个小时了！",
+  "py": "Dōu děng tā bàn ge xiǎoshí le!",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "都:ok",
+   "等:ok",
+   "她:ok",
+   "半个:ok",
+   "小时:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text3",
+  "zh": "她来了，我听见她说话了。",
+  "py": "Tā lái le, wǒ tīngjiàn tā shuō huà le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "她:ok",
+   "来:ok",
+   "了:ok",
+   "我:ok",
+   "听见:ok",
+   "她:ok",
+   "说话:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "word",
+  "zh": "妹妹",
+  "py": "mèimei",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "妹妹:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text4",
+  "zh": "天阴了，我要回去了。",
+  "py": "Tiān yīn le, wǒ yào huíqu le.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "天:ok",
+   "阴:ok",
+   "了:ok",
+   "我:ok",
+   "要:ok",
+   "回去:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text4",
+  "zh": "好的。快要下雨了，你路上慢点儿。",
+  "py": "Hǎo de. Kuàiyào xià yǔ le, nǐ lùshang màn diǎnr.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "的:ok",
+   "快要:ok",
+   "下雨:ok",
+   "了:ok",
+   "你:ok",
+   "路上:ok",
+   "慢:ok",
+   "点儿:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text4",
+  "zh": "没关系，我坐公共汽车。",
+  "py": "Méi guānxi, wǒ zuò gōnggòng qìchē.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "没关系:ok",
+   "我:ok",
+   "坐:ok",
+   "公共汽车:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "text4",
+  "zh": "好的。再见。",
+  "py": "Hǎo de. Zàijiàn.",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "好:ok",
+   "的:ok",
+   "再见:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "word",
+  "zh": "阴",
+  "py": "yīn",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "阴:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "question",
+  "zh": "新年的时候他准备做什么？",
+  "py": "Xīnnián de shíhou tā zhǔnbèi zuò shénme?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "新年:ok",
+   "的:ok",
+   "时候:ok",
+   "他:ok",
+   "准备:ok",
+   "做:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "question",
+  "zh": "明天他有什么事要做？",
+  "py": "Míngtiān tā yǒu shénme shì yào zuò?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "明天:ok",
+   "他:ok",
+   "有:ok",
+   "什么事:ok",
+   "要:ok",
+   "做:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "question",
+  "zh": "他们两个人在等谁呢？",
+  "py": "Tāmen liǎng ge rén zài děng shéi ne?",
+  "status": "ok",
+  "neutral": [
+   "个人(ge4 ren2)"
+  ],
+  "path": [
+   "他们:ok",
+   "两:ok",
+   "个人:neutral",
+   "在:ok",
+   "等:ok",
+   "谁:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "question",
+  "zh": "他们等的人来了没有？",
+  "py": "Tāmen děng de rén láile méiyǒu?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "他们:ok",
+   "等:ok",
+   "的:ok",
+   "人:ok",
+   "来:ok",
+   "了:ok",
+   "没有:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "question",
+  "zh": "外面的天气怎么样？",
+  "py": "Wàimiàn de tiānqì zěnmeyàng?",
+  "status": "ok",
+  "neutral": [],
+  "path": [
+   "外面:ok",
+   "的:ok",
+   "天气:ok",
+   "怎么样:ok"
+  ]
+ }
+]

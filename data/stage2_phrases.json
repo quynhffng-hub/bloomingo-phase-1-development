@@ -1,0 +1,10053 @@
+{
+ "meta": {
+  "title": "Chặng 2 — câu giao tiếp trình độ HSK 2 (chọn lọc)",
+  "updatedAt": "2026-12-09",
+  "source": "references/05-giao-tiep/ONBU-3000-CAU-GIAO-TIEP-TIENG-TRUNG-THUONG-NGAY.pdf — \"3000 câu giao tiếp tiếng Trung thường ngày\" (Ôn Ngọc BeU), do người dùng cung cấp",
+  "selection": "Chỉ câu có Pinyin khớp CC-CEDICT theo từng từ (cho phép biến điệu 不/一 và thanh nhẹ), không nằm trong danh sách cần rà soát, dài 3–16 chữ Hán, mọi từ thuộc HSK 3.1 cấp 1–2. Ưu tiên cặp hỏi–đáp liền nhau trong sách (tối đa 6 cặp/đơn vị), rồi câu có từ cấp 2 (ngắn trước), tối đa 26 câu/đơn vị; đơn vị thiếu câu được bổ sung câu cấp 1.",
+  "grouping": "Đơn vị gán tự động theo từ khoá tiếng Trung (thứ tự ưu tiên cố định). Đây là cách nhóm của app, không phải phân loại của sách; sách không có bài khóa hay giải thích ngữ pháp.",
+  "translationNote": "Bản dịch tiếng Việt lấy nguyên văn từ tài liệu, chưa được hiệu đính.",
+  "levels": "level = cấp HSK 3.1 cao nhất của các từ trong câu.",
+  "pending": "Bài khóa, từ mới và ngữ pháp của Giáo trình chuẩn HSK 2 đã có ở data/hsk2_textbook.json (đơn vị s2-u1…u15); các câu ở đây dùng cho đơn vị luyện câu giao tiếp s2-u16…u25."
+ },
+ "units": [
+  {
+   "id": "s2-u16",
+   "order": 16,
+   "key": "routine",
+   "titleVi": "Sinh hoạt hằng ngày",
+   "description": "Giờ giấc, thói quen và việc thường làm mỗi ngày.",
+   "keywords": [
+    "起床",
+    "睡觉",
+    "每天",
+    "常常",
+    "早上",
+    "晚上",
+    "上班",
+    "下班",
+    "洗",
+    "休息",
+    "点",
+    "多长时间",
+    "小时",
+    "上网",
+    "电视"
+   ],
+   "words": [
+    {
+     "hanzi": "从",
+     "pinyin": "cóng",
+     "example": "onbu-645"
+    },
+    {
+     "hanzi": "次",
+     "pinyin": "cì",
+     "example": "onbu-704"
+    },
+    {
+     "hanzi": "上网",
+     "pinyin": "shàngwǎng",
+     "example": "onbu-869"
+    },
+    {
+     "hanzi": "长",
+     "pinyin": "cháng",
+     "example": "onbu-1208"
+    },
+    {
+     "hanzi": "啊",
+     "pinyin": "a",
+     "example": "onbu-1531"
+    }
+   ]
+  },
+  {
+   "id": "s2-u17",
+   "order": 17,
+   "key": "school",
+   "titleVi": "Học tập",
+   "description": "Lớp học, bài tập, thi cử và việc học tiếng Trung.",
+   "keywords": [
+    "学习",
+    "汉语",
+    "课",
+    "考试",
+    "作业",
+    "老师",
+    "同学",
+    "学校",
+    "图书馆",
+    "生词",
+    "复习",
+    "练习",
+    "懂",
+    "问题",
+    "汉字",
+    "词"
+   ],
+   "words": [
+    {
+     "hanzi": "班",
+     "pinyin": "bān",
+     "example": "onbu-210"
+    },
+    {
+     "hanzi": "教室",
+     "pinyin": "jiàoshì",
+     "example": "onbu-608"
+    },
+    {
+     "hanzi": "词",
+     "pinyin": "cí",
+     "example": "onbu-680"
+    },
+    {
+     "hanzi": "意思",
+     "pinyin": "yìsi",
+     "example": "onbu-680"
+    },
+    {
+     "hanzi": "从",
+     "pinyin": "cóng",
+     "example": "onbu-703"
+    },
+    {
+     "hanzi": "因为",
+     "pinyin": "yīnwèi",
+     "example": "onbu-897"
+    },
+    {
+     "hanzi": "所以",
+     "pinyin": "suǒyǐ",
+     "example": "onbu-897"
+    },
+    {
+     "hanzi": "让",
+     "pinyin": "ràng",
+     "example": "onbu-1168"
+    },
+    {
+     "hanzi": "教",
+     "pinyin": "jiāo",
+     "example": "onbu-1216"
+    },
+    {
+     "hanzi": "长",
+     "pinyin": "cháng",
+     "example": "onbu-1304"
+    },
+    {
+     "hanzi": "就",
+     "pinyin": "jiù",
+     "example": "onbu-1381"
+    },
+    {
+     "hanzi": "旁边",
+     "pinyin": "pángbiān",
+     "example": "onbu-1381"
+    },
+    {
+     "hanzi": "进",
+     "pinyin": "jìn",
+     "example": "onbu-1733"
+    },
+    {
+     "hanzi": "懂",
+     "pinyin": "dǒng",
+     "example": "onbu-2849"
+    }
+   ]
+  },
+  {
+   "id": "s2-u18",
+   "order": 18,
+   "key": "food",
+   "titleVi": "Ăn uống và mua sắm",
+   "description": "Gọi món, hỏi giá và mua đồ.",
+   "keywords": [
+    "吃",
+    "喝",
+    "菜",
+    "饭",
+    "买",
+    "卖",
+    "钱",
+    "贵",
+    "便宜",
+    "商店",
+    "衣服",
+    "水果",
+    "包子",
+    "饺子",
+    "面条"
+   ],
+   "words": [
+    {
+     "hanzi": "酒店",
+     "pinyin": "jiǔdiàn",
+     "example": "onbu-299"
+    },
+    {
+     "hanzi": "咖啡",
+     "pinyin": "kāfēi",
+     "example": "onbu-566"
+    },
+    {
+     "hanzi": "就",
+     "pinyin": "jiù",
+     "example": "onbu-882"
+    },
+    {
+     "hanzi": "回来",
+     "pinyin": "huílái",
+     "example": "onbu-1008"
+    },
+    {
+     "hanzi": "票",
+     "pinyin": "piào",
+     "example": "onbu-1440"
+    },
+    {
+     "hanzi": "忘",
+     "pinyin": "wàng",
+     "example": "onbu-1450"
+    },
+    {
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "example": "onbu-1568"
+    },
+    {
+     "hanzi": "从",
+     "pinyin": "cóng",
+     "example": "onbu-2047"
+    },
+    {
+     "hanzi": "这么",
+     "pinyin": "zhème",
+     "example": "onbu-2275"
+    }
+   ]
+  },
+  {
+   "id": "s2-u19",
+   "order": 19,
+   "key": "travel",
+   "titleVi": "Đi lại và hỏi đường",
+   "description": "Phương tiện, địa điểm, xa gần.",
+   "keywords": [
+    "坐",
+    "车",
+    "飞机",
+    "机场",
+    "路",
+    "走",
+    "远",
+    "近",
+    "离",
+    "在哪儿",
+    "火车站",
+    "住",
+    "楼",
+    "房间",
+    "书店",
+    "右边",
+    "左边"
+   ],
+   "words": [
+    {
+     "hanzi": "楼",
+     "pinyin": "lóu",
+     "example": "onbu-54"
+    },
+    {
+     "hanzi": "颜色",
+     "pinyin": "yánsè",
+     "example": "onbu-240"
+    },
+    {
+     "hanzi": "黑色",
+     "pinyin": "hēisè",
+     "example": "onbu-241"
+    },
+    {
+     "hanzi": "就",
+     "pinyin": "jiù",
+     "example": "onbu-457"
+    },
+    {
+     "hanzi": "右",
+     "pinyin": "yòu",
+     "example": "onbu-604"
+    },
+    {
+     "hanzi": "从",
+     "pinyin": "cóng",
+     "example": "onbu-1358"
+    },
+    {
+     "hanzi": "往",
+     "pinyin": "wǎng",
+     "example": "onbu-1358"
+    },
+    {
+     "hanzi": "走",
+     "pinyin": "zǒu",
+     "example": "onbu-1358"
+    },
+    {
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "example": "onbu-1459"
+    },
+    {
+     "hanzi": "酒店",
+     "pinyin": "jiǔdiàn",
+     "example": "onbu-1459"
+    },
+    {
+     "hanzi": "机场",
+     "pinyin": "jīchǎng",
+     "example": "onbu-1548"
+    },
+    {
+     "hanzi": "上去",
+     "pinyin": "shàngqù",
+     "example": "onbu-1594"
+    },
+    {
+     "hanzi": "让",
+     "pinyin": "ràng",
+     "example": "onbu-2171"
+    },
+    {
+     "hanzi": "路",
+     "pinyin": "lù",
+     "example": "onbu-2315"
+    },
+    {
+     "hanzi": "出",
+     "pinyin": "chū",
+     "example": "onbu-2358"
+    },
+    {
+     "hanzi": "门",
+     "pinyin": "mén",
+     "example": "onbu-2358"
+    },
+    {
+     "hanzi": "动",
+     "pinyin": "dòng",
+     "example": "onbu-2459"
+    }
+   ]
+  },
+  {
+   "id": "s2-u20",
+   "order": 20,
+   "key": "hobby",
+   "titleVi": "Sở thích, giải trí và thời tiết",
+   "description": "Thể thao, phim ảnh, âm nhạc, thời tiết.",
+   "keywords": [
+    "喜欢",
+    "爱好",
+    "运动",
+    "球",
+    "游泳",
+    "唱",
+    "跳舞",
+    "电影",
+    "音乐",
+    "跑步",
+    "玩",
+    "旅游",
+    "天气",
+    "下雨",
+    "雪",
+    "冷",
+    "热",
+    "晴",
+    "风",
+    "春天",
+    "夏天",
+    "秋天",
+    "冬天",
+    "踢",
+    "游了"
+   ],
+   "words": [
+    {
+     "hanzi": "跟",
+     "pinyin": "gēn",
+     "example": "onbu-296"
+    },
+    {
+     "hanzi": "爱好",
+     "pinyin": "àihào",
+     "example": "onbu-504"
+    },
+    {
+     "hanzi": "出国",
+     "pinyin": "chūguó",
+     "example": "onbu-661"
+    },
+    {
+     "hanzi": "旅游",
+     "pinyin": "lǚyóu",
+     "example": "onbu-661"
+    },
+    {
+     "hanzi": "就",
+     "pinyin": "jiù",
+     "example": "onbu-883"
+    },
+    {
+     "hanzi": "跳舞",
+     "pinyin": "tiàowǔ",
+     "example": "onbu-883"
+    },
+    {
+     "hanzi": "游泳",
+     "pinyin": "yóuyǒng",
+     "example": "onbu-1180"
+    },
+    {
+     "hanzi": "游",
+     "pinyin": "yóu",
+     "example": "onbu-1180"
+    },
+    {
+     "hanzi": "踢",
+     "pinyin": "tī",
+     "example": "onbu-1233"
+    },
+    {
+     "hanzi": "长",
+     "pinyin": "cháng",
+     "example": "onbu-1240"
+    },
+    {
+     "hanzi": "打",
+     "pinyin": "dǎ",
+     "example": "onbu-1252"
+    },
+    {
+     "hanzi": "篮球",
+     "pinyin": "lánqiú",
+     "example": "onbu-1252"
+    },
+    {
+     "hanzi": "足球",
+     "pinyin": "zúqiú",
+     "example": "onbu-1258"
+    },
+    {
+     "hanzi": "啊",
+     "pinyin": "a",
+     "example": "onbu-1552"
+    },
+    {
+     "hanzi": "可能",
+     "pinyin": "kěnéng",
+     "example": "onbu-1780"
+    }
+   ]
+  },
+  {
+   "id": "s2-u21",
+   "order": 21,
+   "key": "people",
+   "titleVi": "Sức khỏe, gia đình và bạn bè",
+   "description": "Hỏi thăm sức khỏe, người thân, sinh nhật.",
+   "keywords": [
+    "身体",
+    "病",
+    "医院",
+    "医生",
+    "药",
+    "疼",
+    "累",
+    "舒服",
+    "感冒",
+    "爸爸",
+    "妈妈",
+    "哥哥",
+    "姐姐",
+    "弟弟",
+    "妹妹",
+    "孩子",
+    "朋友",
+    "生日",
+    "姓",
+    "名字",
+    "家"
+   ],
+   "words": [
+    {
+     "hanzi": "身体",
+     "pinyin": "shēntǐ",
+     "example": "onbu-3"
+    },
+    {
+     "hanzi": "姓",
+     "pinyin": "xìng",
+     "example": "onbu-124"
+    },
+    {
+     "hanzi": "名",
+     "pinyin": "míng",
+     "example": "onbu-125"
+    },
+    {
+     "hanzi": "累",
+     "pinyin": "lèi",
+     "example": "onbu-139"
+    },
+    {
+     "hanzi": "生日",
+     "pinyin": "shēngrì",
+     "example": "onbu-179"
+    },
+    {
+     "hanzi": "啊",
+     "pinyin": "a",
+     "example": "onbu-182"
+    },
+    {
+     "hanzi": "药",
+     "pinyin": "yào",
+     "example": "onbu-224"
+    },
+    {
+     "hanzi": "路上",
+     "pinyin": "lùshang",
+     "example": "onbu-849"
+    },
+    {
+     "hanzi": "就",
+     "pinyin": "jiù",
+     "example": "onbu-925"
+    },
+    {
+     "hanzi": "长",
+     "pinyin": "cháng",
+     "example": "onbu-1244"
+    },
+    {
+     "hanzi": "从",
+     "pinyin": "cóng",
+     "example": "onbu-1456"
+    },
+    {
+     "hanzi": "远",
+     "pinyin": "yuǎn",
+     "example": "onbu-1456"
+    },
+    {
+     "hanzi": "让",
+     "pinyin": "ràng",
+     "example": "onbu-1768"
+    },
+    {
+     "hanzi": "告诉",
+     "pinyin": "gàosu",
+     "example": "onbu-1768"
+    },
+    {
+     "hanzi": "走",
+     "pinyin": "zǒu",
+     "example": "onbu-2425"
+    },
+    {
+     "hanzi": "动",
+     "pinyin": "dòng",
+     "example": "onbu-2425"
+    },
+    {
+     "hanzi": "因为",
+     "pinyin": "yīnwèi",
+     "example": "onbu-2793"
+    },
+    {
+     "hanzi": "所以",
+     "pinyin": "suǒyǐ",
+     "example": "onbu-2793"
+    }
+   ]
+  },
+  {
+   "id": "s2-u22",
+   "order": 22,
+   "key": "plans",
+   "titleVi": "Lời mời và kế hoạch",
+   "description": "Rủ rê, hẹn gặp, dự định.",
+   "keywords": [
+    "一起",
+    "请",
+    "打算",
+    "准备",
+    "周末",
+    "有空",
+    "想",
+    "要",
+    "吧"
+   ],
+   "words": [
+    {
+     "hanzi": "打",
+     "pinyin": "dǎ",
+     "example": "onbu-374"
+    },
+    {
+     "hanzi": "包",
+     "pinyin": "bāo",
+     "example": "onbu-622"
+    },
+    {
+     "hanzi": "就",
+     "pinyin": "jiù",
+     "example": "onbu-982"
+    },
+    {
+     "hanzi": "打开",
+     "pinyin": "dǎkāi",
+     "example": "onbu-1138"
+    },
+    {
+     "hanzi": "往",
+     "pinyin": "wǎng",
+     "example": "onbu-1359"
+    },
+    {
+     "hanzi": "别",
+     "pinyin": "bié",
+     "example": "onbu-1385"
+    },
+    {
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "example": "onbu-1567"
+    },
+    {
+     "hanzi": "出去",
+     "pinyin": "chūqù",
+     "example": "onbu-1590"
+    },
+    {
+     "hanzi": "等",
+     "pinyin": "děng",
+     "example": "onbu-1591"
+    },
+    {
+     "hanzi": "可能",
+     "pinyin": "kěnéng",
+     "example": "onbu-1751"
+    },
+    {
+     "hanzi": "跟",
+     "pinyin": "gēn",
+     "example": "onbu-2674"
+    }
+   ]
+  },
+  {
+   "id": "s2-u23",
+   "order": 23,
+   "key": "compare",
+   "titleVi": "So sánh và mức độ",
+   "description": "Câu có 比, 一样, 更, 最, 没有… và các từ chỉ mức độ.",
+   "keywords": [
+    "比",
+    "一样",
+    "更",
+    "最",
+    "还是",
+    "有点儿",
+    "有一点儿",
+    "太",
+    "多高",
+    "没有我",
+    "没有你",
+    "有你"
+   ],
+   "words": [
+    {
+     "hanzi": "咖啡",
+     "pinyin": "kāfēi",
+     "example": "onbu-238"
+    },
+    {
+     "hanzi": "高",
+     "pinyin": "gāo",
+     "example": "onbu-595"
+    },
+    {
+     "hanzi": "楼",
+     "pinyin": "lóu",
+     "example": "onbu-1394"
+    },
+    {
+     "hanzi": "比",
+     "pinyin": "bǐ",
+     "example": "onbu-1806"
+    },
+    {
+     "hanzi": "得",
+     "pinyin": "de",
+     "example": "onbu-1806"
+    },
+    {
+     "hanzi": "教室",
+     "pinyin": "jiàoshì",
+     "example": "onbu-1807"
+    },
+    {
+     "hanzi": "考",
+     "pinyin": "kǎo",
+     "example": "onbu-1815"
+    },
+    {
+     "hanzi": "跑",
+     "pinyin": "pǎo",
+     "example": "onbu-1822"
+    },
+    {
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "example": "onbu-1822"
+    },
+    {
+     "hanzi": "有意思",
+     "pinyin": "yǒu yìsi",
+     "example": "onbu-2064"
+    },
+    {
+     "hanzi": "拿",
+     "pinyin": "ná",
+     "example": "onbu-2325"
+    },
+    {
+     "hanzi": "那么",
+     "pinyin": "nàme",
+     "example": "onbu-2330"
+    },
+    {
+     "hanzi": "过去",
+     "pinyin": "guòqù",
+     "example": "onbu-2417"
+    }
+   ]
+  },
+  {
+   "id": "s2-u24",
+   "order": 24,
+   "key": "done",
+   "titleVi": "Việc đã làm và trải nghiệm",
+   "description": "Câu có 已经, 过, 正在, 完, 了 chỉ việc đã xảy ra.",
+   "keywords": [
+    "已经",
+    "过",
+    "正在",
+    "完",
+    "了没有",
+    "回来了"
+   ],
+   "words": [
+    {
+     "hanzi": "已经",
+     "pinyin": "yǐjīng",
+     "example": "onbu-772"
+    },
+    {
+     "hanzi": "别",
+     "pinyin": "bié",
+     "example": "onbu-772"
+    },
+    {
+     "hanzi": "走",
+     "pinyin": "zǒu",
+     "example": "onbu-785"
+    },
+    {
+     "hanzi": "回来",
+     "pinyin": "huílái",
+     "example": "onbu-800"
+    },
+    {
+     "hanzi": "完",
+     "pinyin": "wán",
+     "example": "onbu-1113"
+    },
+    {
+     "hanzi": "洗",
+     "pinyin": "xǐ",
+     "example": "onbu-1135"
+    },
+    {
+     "hanzi": "票",
+     "pinyin": "piào",
+     "example": "onbu-1437"
+    },
+    {
+     "hanzi": "过",
+     "pinyin": "guò",
+     "example": "onbu-1496"
+    },
+    {
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "example": "onbu-1762"
+    },
+    {
+     "hanzi": "跑",
+     "pinyin": "pǎo",
+     "example": "onbu-2429"
+    },
+    {
+     "hanzi": "长",
+     "pinyin": "cháng",
+     "example": "onbu-2429"
+    },
+    {
+     "hanzi": "动",
+     "pinyin": "dòng",
+     "example": "onbu-2429"
+    }
+   ]
+  },
+  {
+   "id": "s2-u25",
+   "order": 25,
+   "key": "complement",
+   "titleVi": "Câu có bổ ngữ",
+   "description": "Câu có 得, 对/错, 出来, 下来, 得了/不了… sau động từ.",
+   "keywords": [
+    "得",
+    "错",
+    "对了",
+    "出来",
+    "下来",
+    "下去",
+    "着"
+   ],
+   "words": [
+    {
+     "hanzi": "得",
+     "pinyin": "de",
+     "example": "onbu-710"
+    },
+    {
+     "hanzi": "错",
+     "pinyin": "cuò",
+     "example": "onbu-711"
+    },
+    {
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "example": "onbu-737"
+    },
+    {
+     "hanzi": "但是",
+     "pinyin": "dànshì",
+     "example": "onbu-738"
+    },
+    {
+     "hanzi": "题",
+     "pinyin": "tí",
+     "example": "onbu-1089"
+    },
+    {
+     "hanzi": "门",
+     "pinyin": "mén",
+     "example": "onbu-1431"
+    },
+    {
+     "hanzi": "着",
+     "pinyin": "zhe",
+     "example": "onbu-1431"
+    },
+    {
+     "hanzi": "懂",
+     "pinyin": "dǒng",
+     "example": "onbu-2261"
+    },
+    {
+     "hanzi": "记得",
+     "pinyin": "jìde",
+     "example": "onbu-2403"
+    },
+    {
+     "hanzi": "拿",
+     "pinyin": "ná",
+     "example": "onbu-2421"
+    },
+    {
+     "hanzi": "走",
+     "pinyin": "zǒu",
+     "example": "onbu-2424"
+    },
+    {
+     "hanzi": "动",
+     "pinyin": "dòng",
+     "example": "onbu-2424"
+    },
+    {
+     "hanzi": "跑",
+     "pinyin": "pǎo",
+     "example": "onbu-2428"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "onbu-478",
+   "no": 478,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Hàng ngày 6:30 tôi thức dậy.",
+   "zh": "我每天六点半起床。",
+   "pinyin": "Wǒ měitiān liù diǎn bàn qǐchuáng.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "每天",
+     "pinyin": "měitiān"
+    },
+    {
+     "zh": "六",
+     "pinyin": "liù"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "半",
+     "pinyin": "bàn"
+    },
+    {
+     "zh": "起床",
+     "pinyin": "qǐchuáng"
+    }
+   ],
+   "page": 30,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-498",
+   "no": 498,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Hàng ngày mấy giờ bạn đi làm?",
+   "zh": "每天你几点上班?",
+   "pinyin": "Měitiān nǐ jǐ diǎn shàngbān?",
+   "tokens": [
+    {
+     "zh": "每天",
+     "pinyin": "Měitiān"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "几点",
+     "pinyin": "jǐ diǎn"
+    },
+    {
+     "zh": "上班",
+     "pinyin": "shàngbān"
+    }
+   ],
+   "page": 32,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-645",
+   "no": 645,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Chúng tôi đi làm từ 8:00 sáng đến 5:00 chiều.",
+   "zh": "我们上班从上午八点到下午五点。",
+   "pinyin": "Wǒmen shàngbān cóng shàngwǔ bā diǎn dào xiàwǔ wǔ diǎn.",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "上班",
+     "pinyin": "shàngbān"
+    },
+    {
+     "zh": "从",
+     "pinyin": "cóng"
+    },
+    {
+     "zh": "上午",
+     "pinyin": "shàngwǔ"
+    },
+    {
+     "zh": "八",
+     "pinyin": "bā"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    },
+    {
+     "zh": "下午",
+     "pinyin": "xiàwǔ"
+    },
+    {
+     "zh": "五",
+     "pinyin": "wǔ"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    }
+   ],
+   "page": 42,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-704",
+   "no": 704,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Từ tối 6:30 đến 8:00, mỗi lần một tiếng rưỡi.",
+   "zh": "从晚上六点半到八点，一次一个半小时。",
+   "pinyin": "Cóng wǎnshang liù diǎn bàn dào bā diǎn, yí cì yí ge bàn xiǎoshí.",
+   "tokens": [
+    {
+     "zh": "从",
+     "pinyin": "Cóng"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang"
+    },
+    {
+     "zh": "六",
+     "pinyin": "liù"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "半",
+     "pinyin": "bàn"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    },
+    {
+     "zh": "八",
+     "pinyin": "bā"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "次",
+     "pinyin": "cì"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "半小时",
+     "pinyin": "bàn xiǎoshí"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-869",
+   "no": 869,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Máy tính của tôi không lên mạng được.",
+   "zh": "我的电脑不能上网了。",
+   "pinyin": "Wǒ de diànnǎo bù néng shàngwǎng le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "电脑",
+     "pinyin": "diànnǎo"
+    },
+    {
+     "zh": "不能",
+     "pinyin": "bù néng"
+    },
+    {
+     "zh": "上网",
+     "pinyin": "shàngwǎng"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 56,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-988",
+   "no": 988,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Tôi đã tan làm từ lâu rồi.",
+   "zh": "我早就下班了。",
+   "pinyin": "Wǒ zǎo jiù xiàbān le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "早就",
+     "pinyin": "zǎo jiù"
+    },
+    {
+     "zh": "下班",
+     "pinyin": "xiàbān"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 63,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1208",
+   "no": 1208,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Cô ta ngủ bao lâu rồi?",
+   "zh": "她睡了多长时间？",
+   "pinyin": "Tā shuì le duō cháng shíjiān?",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "睡",
+     "pinyin": "shuì"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "长",
+     "pinyin": "cháng"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān"
+    }
+   ],
+   "page": 78,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1209",
+   "no": 1209,
+   "unit": "s2-u16",
+   "level": 1,
+   "vi": "Cô ta đã ngủ hai tiếng rồi.",
+   "zh": "她睡了两个小时。",
+   "pinyin": "Tā shuì le liǎng ge xiǎoshí.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "睡",
+     "pinyin": "shuì"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "两",
+     "pinyin": "liǎng"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "小时",
+     "pinyin": "xiǎoshí"
+    }
+   ],
+   "page": 78,
+   "check": "pinyin-matches-cedict-neutral-tone",
+   "replyTo": "onbu-1208"
+  },
+  {
+   "id": "onbu-1248",
+   "no": 1248,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Bạn đã lên mạng bao lâu?",
+   "zh": "你上网上了多长时间？",
+   "pinyin": "Nǐ shàngwǎng shàng le duō cháng shíjiān?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "上网",
+     "pinyin": "shàngwǎng"
+    },
+    {
+     "zh": "上",
+     "pinyin": "shàng"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "长",
+     "pinyin": "cháng"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1249",
+   "no": 1249,
+   "unit": "s2-u16",
+   "level": 1,
+   "vi": "Tôi đã lên một tiếng đồng hồ.",
+   "zh": "我上了一个小时。",
+   "pinyin": "Wǒ shàng le yí ge xiǎoshí.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "上",
+     "pinyin": "shàng"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "小时",
+     "pinyin": "xiǎoshí"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict-neutral-tone",
+   "replyTo": "onbu-1248"
+  },
+  {
+   "id": "onbu-1250",
+   "no": 1250,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Bạn đã xem tivi bao lâu?",
+   "zh": "你看电视看了多长时间？",
+   "pinyin": "Nǐ kàn diànshì kàn le duō cháng shíjiān?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "电视",
+     "pinyin": "diànshì"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "长",
+     "pinyin": "cháng"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1251",
+   "no": 1251,
+   "unit": "s2-u16",
+   "level": 1,
+   "vi": "Tôi đã xem cả một buổi tối.",
+   "zh": "我看了一个晚上。",
+   "pinyin": "Wǒ kàn le yí ge wǎnshang.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict-neutral-tone",
+   "replyTo": "onbu-1250"
+  },
+  {
+   "id": "onbu-1265",
+   "no": 1265,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Đâu có, tôi chỉ làm có một tiếng rưỡi.",
+   "zh": "没有，我只做了一个半小时。",
+   "pinyin": "Méiyǒu, wǒ zhǐ zuò le yí ge bàn xiǎoshí.",
+   "tokens": [
+    {
+     "zh": "没有",
+     "pinyin": "Méiyǒu"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "只",
+     "pinyin": "zhǐ"
+    },
+    {
+     "zh": "做",
+     "pinyin": "zuò"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "半小时",
+     "pinyin": "bàn xiǎoshí"
+    }
+   ],
+   "page": 82,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-1294",
+   "no": 1294,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Hàng ngày bạn đều lên mạng phải không?",
+   "zh": "每天你都上网吗？",
+   "pinyin": "Měitiān nǐ dōu shàngwǎng ma?",
+   "tokens": [
+    {
+     "zh": "每天",
+     "pinyin": "Měitiān"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "都",
+     "pinyin": "dōu"
+    },
+    {
+     "zh": "上网",
+     "pinyin": "shàngwǎng"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 84,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1295",
+   "no": 1295,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Hàng ngày tôi đều lên mạng.",
+   "zh": "每天我都上网。",
+   "pinyin": "Měitiān wǒ dōu shàngwǎng.",
+   "tokens": [
+    {
+     "zh": "每天",
+     "pinyin": "Měitiān"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "都",
+     "pinyin": "dōu"
+    },
+    {
+     "zh": "上网",
+     "pinyin": "shàngwǎng"
+    }
+   ],
+   "page": 84,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-1294"
+  },
+  {
+   "id": "onbu-1455",
+   "no": 1455,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Hàng ngày bạn đi làm từ mấy giờ tới mấy giờ?",
+   "zh": "你每天上班从几点到几点？",
+   "pinyin": "Nǐ měitiān shàngbān cóng jǐ diǎn dào jǐ diǎn?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "每天",
+     "pinyin": "měitiān"
+    },
+    {
+     "zh": "上班",
+     "pinyin": "shàngbān"
+    },
+    {
+     "zh": "从",
+     "pinyin": "cóng"
+    },
+    {
+     "zh": "几点",
+     "pinyin": "jǐ diǎn"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    },
+    {
+     "zh": "几点",
+     "pinyin": "jǐ diǎn"
+    }
+   ],
+   "page": 96,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1531",
+   "no": 1531,
+   "unit": "s2-u16",
+   "level": 2,
+   "vi": "Được thôi, tối nay tôi đợi bạn.",
+   "zh": "可以啊，今天晚上我等你。",
+   "pinyin": "Kěyǐ a, jīntiān wǎnshang wǒ děng nǐ.",
+   "tokens": [
+    {
+     "zh": "可以",
+     "pinyin": "Kěyǐ"
+    },
+    {
+     "zh": "啊",
+     "pinyin": "a"
+    },
+    {
+     "zh": "今天",
+     "pinyin": "jīntiān"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang"
+    },
+    {
+     "zh": "我等",
+     "pinyin": "wǒ děng"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    }
+   ],
+   "page": 101,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-210",
+   "no": 210,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Các bạn học Tiếng Trung ở lớp nào?",
+   "zh": "你们在哪个班学习汉语？",
+   "pinyin": "Nǐmen zài Nǎ ge bān xuéxí hànyǔ?",
+   "tokens": [
+    {
+     "zh": "你们",
+     "pinyin": "Nǐmen"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "哪个",
+     "pinyin": "Nǎ ge"
+    },
+    {
+     "zh": "班",
+     "pinyin": "bān"
+    },
+    {
+     "zh": "学习",
+     "pinyin": "xuéxí"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    }
+   ],
+   "page": 12,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-211",
+   "no": 211,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Chúng tôi học Tiếng Trung ở lớp 999.",
+   "zh": "我们在九九九班学习汉语。",
+   "pinyin": "Wǒmen zài jiǔjiǔjiǔ bān xuéxí hànyǔ.",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "九",
+     "pinyin": "jiǔ"
+    },
+    {
+     "zh": "九",
+     "pinyin": "jiǔ"
+    },
+    {
+     "zh": "九",
+     "pinyin": "jiǔ"
+    },
+    {
+     "zh": "班",
+     "pinyin": "bān"
+    },
+    {
+     "zh": "学习",
+     "pinyin": "xuéxí"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    }
+   ],
+   "page": 12,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-210"
+  },
+  {
+   "id": "onbu-473",
+   "no": 473,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Hàng ngày mấy giờ bạn vào học?",
+   "zh": "你每天几点上课？",
+   "pinyin": "Nǐ měitiān jǐ diǎn shàngkè?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "每天",
+     "pinyin": "měitiān"
+    },
+    {
+     "zh": "几点",
+     "pinyin": "jǐ diǎn"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    }
+   ],
+   "page": 30,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-474",
+   "no": 474,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Hàng ngày 8h tôi vào học.",
+   "zh": "我每天八点上课。",
+   "pinyin": "Wǒ měitiān bā diǎn shàngkè.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "每天",
+     "pinyin": "měitiān"
+    },
+    {
+     "zh": "八",
+     "pinyin": "bā"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    }
+   ],
+   "page": 30,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-473"
+  },
+  {
+   "id": "onbu-608",
+   "no": 608,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Chúng ta học ở phòng học bên ngoài.",
+   "zh": "我们在外边的教室上课。",
+   "pinyin": "Wǒmen zài wàibiān de jiàoshì shàngkè.",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "在外",
+     "pinyin": "zài wài"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "教室",
+     "pinyin": "jiàoshì"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    }
+   ],
+   "page": 39,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-680",
+   "no": 680,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Từ này có nghĩa là gì?",
+   "zh": "这个词是什么意思？",
+   "pinyin": "Zhè ge cí shì shénme yìsi?",
+   "tokens": [
+    {
+     "zh": "这个",
+     "pinyin": "Zhè ge"
+    },
+    {
+     "zh": "词",
+     "pinyin": "cí"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "意思",
+     "pinyin": "yìsi"
+    }
+   ],
+   "page": 44,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-690",
+   "no": 690,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Tôi hỏi cô giáo có phải là chiều nào cũng đi học không.",
+   "zh": "我问老师是不是每天下午都上课。",
+   "pinyin": "Wǒ wèn lǎoshī shì bú shì měitiān xiàwǔ dōu shàngkè.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "问",
+     "pinyin": "wèn"
+    },
+    {
+     "zh": "老师",
+     "pinyin": "lǎoshī"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "每天",
+     "pinyin": "měitiān"
+    },
+    {
+     "zh": "下午",
+     "pinyin": "xiàwǔ"
+    },
+    {
+     "zh": "都",
+     "pinyin": "dōu"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    }
+   ],
+   "page": 45,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-691",
+   "no": 691,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Cô ta nói không phải hàng ngày buổi chiều, chỉ học vào Thứ 2 – 4 – 6.",
+   "zh": "她说不是每天下午，只一三五上课。",
+   "pinyin": "Tā shuō bú shì měitiān xiàwǔ, zhǐ yī sān wǔ shàngkè.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "每天",
+     "pinyin": "měitiān"
+    },
+    {
+     "zh": "下午",
+     "pinyin": "xiàwǔ"
+    },
+    {
+     "zh": "只",
+     "pinyin": "zhǐ"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yī"
+    },
+    {
+     "zh": "三五",
+     "pinyin": "sān wǔ"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    }
+   ],
+   "page": 45,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-703",
+   "no": 703,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Học từ mấy giờ đến mấy giờ?",
+   "zh": "上课从几点到几点？",
+   "pinyin": "Shàngkè cóng jǐ diǎn dào jǐ diǎn?",
+   "tokens": [
+    {
+     "zh": "上课",
+     "pinyin": "Shàngkè"
+    },
+    {
+     "zh": "从",
+     "pinyin": "cóng"
+    },
+    {
+     "zh": "几点",
+     "pinyin": "jǐ diǎn"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    },
+    {
+     "zh": "几点",
+     "pinyin": "jǐ diǎn"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-897",
+   "no": 897,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Bởi vì cô ta phải đến Trung Quốc làm việc nên học Tiếng Trung.",
+   "zh": "因为她要去中国工作，所以学习汉语。",
+   "pinyin": "Yīnwèi tā yào qù zhōngguó gōngzuò, suǒyǐ xuéxí hànyǔ.",
+   "tokens": [
+    {
+     "zh": "因为",
+     "pinyin": "Yīnwèi"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "中国",
+     "pinyin": "zhōngguó"
+    },
+    {
+     "zh": "工作",
+     "pinyin": "gōngzuò"
+    },
+    {
+     "zh": "所以",
+     "pinyin": "suǒyǐ"
+    },
+    {
+     "zh": "学习",
+     "pinyin": "xuéxí"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    }
+   ],
+   "page": 57,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1168",
+   "no": 1168,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Có thể cho tôi xem chút sách Tiếng Trung của bạn không?",
+   "zh": "可以让我看看你的汉语书吗？",
+   "pinyin": "Kěyǐ ràng wǒ kànkan nǐ de hànyǔ shū ma?",
+   "tokens": [
+    {
+     "zh": "可以",
+     "pinyin": "Kěyǐ"
+    },
+    {
+     "zh": "让",
+     "pinyin": "ràng"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "看看",
+     "pinyin": "kànkan"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 76,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1216",
+   "no": 1216,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Bạn đã dạy mấy năm Tiếng Trung rồi?",
+   "zh": "你教了几年汉语了？",
+   "pinyin": "Nǐ jiāo le jǐ nián hànyǔ le?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "教",
+     "pinyin": "jiāo"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "几年",
+     "pinyin": "jǐ nián"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 79,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1217",
+   "no": 1217,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Tôi đã dạy chín năm nay rồi.",
+   "zh": "我教了九年了。",
+   "pinyin": "Wǒ jiāo le jiǔ nián le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "教",
+     "pinyin": "jiāo"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "九",
+     "pinyin": "jiǔ"
+    },
+    {
+     "zh": "年",
+     "pinyin": "nián"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 79,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-1216"
+  },
+  {
+   "id": "onbu-1304",
+   "no": 1304,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Bạn đã học Tiếng Trung bao lâu rồi?",
+   "zh": "你学了多长时间汉语了？",
+   "pinyin": "Nǐ xué le duō cháng shíjiān hànyǔ le?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "学",
+     "pinyin": "xué"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "长",
+     "pinyin": "cháng"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 84,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1371",
+   "no": 1371,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Hàng ngày bạn tới trường như thế nào?",
+   "zh": "你每天怎么来学校？",
+   "pinyin": "Nǐ měitiān zěnme lái xuéxiào?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "每天",
+     "pinyin": "měitiān"
+    },
+    {
+     "zh": "怎么",
+     "pinyin": "zěnme"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "学校",
+     "pinyin": "xuéxiào"
+    }
+   ],
+   "page": 90,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1381",
+   "no": 1381,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Trường của bạn ở ngay bên cạnh trường tôi.",
+   "zh": "你的学校就在我学校旁边。",
+   "pinyin": "Nǐ de xuéxiào jiù zài wǒ xuéxiào pángbiān.",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "学校",
+     "pinyin": "xuéxiào"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "学校",
+     "pinyin": "xuéxiào"
+    },
+    {
+     "zh": "旁边",
+     "pinyin": "pángbiān"
+    }
+   ],
+   "page": 91,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1533",
+   "no": 1533,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Đã vào học rồi, các bạn mau vào đi.",
+   "zh": "都上课了，你们快进来吧。",
+   "pinyin": "Dōu shàng kè le, nǐmen kuài jìnlái ba.",
+   "tokens": [
+    {
+     "zh": "都",
+     "pinyin": "Dōu"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàng kè"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "你们",
+     "pinyin": "nǐmen"
+    },
+    {
+     "zh": "快进",
+     "pinyin": "kuài jìn"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 101,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1600",
+   "no": 1600,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Sáng từ 8:00 đến 10:00 chúng ta học Tiếng Trung.",
+   "zh": "上午从八点到十点我们上汉语课。",
+   "pinyin": "Shàngwǔ cóng bā diǎn dào shí diǎn wǒmen shàng hànyǔ kè.",
+   "tokens": [
+    {
+     "zh": "上午",
+     "pinyin": "Shàngwǔ"
+    },
+    {
+     "zh": "从",
+     "pinyin": "cóng"
+    },
+    {
+     "zh": "八",
+     "pinyin": "bā"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    },
+    {
+     "zh": "十",
+     "pinyin": "shí"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "上",
+     "pinyin": "shàng"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "课",
+     "pinyin": "kè"
+    }
+   ],
+   "page": 105,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1728",
+   "no": 1728,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "8:00 vào học, 7:00 là cô ta đã đến rồi.",
+   "zh": "八点上课，她七点就来了。",
+   "pinyin": "Bā diǎn shàngkè, tā qī diǎn jiù lái le.",
+   "tokens": [
+    {
+     "zh": "八",
+     "pinyin": "Bā"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "七",
+     "pinyin": "qī"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 114,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1733",
+   "no": 1733,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Vào học rồi, cô giáo vào lớp học rồi.",
+   "zh": "上课了，老师进教室来了。",
+   "pinyin": "Shàngkè le, lǎoshī jìn jiàoshì lái le.",
+   "tokens": [
+    {
+     "zh": "上课",
+     "pinyin": "Shàngkè"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "老师",
+     "pinyin": "lǎoshī"
+    },
+    {
+     "zh": "进",
+     "pinyin": "jìn"
+    },
+    {
+     "zh": "教室",
+     "pinyin": "jiàoshì"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 114,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1761",
+   "no": 1761,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Cô giáo đến rồi, chúng ta mau vào lớp học đi.",
+   "zh": "老师来了，我们快进教室去吧。",
+   "pinyin": "Lǎoshī lái le, wǒmen kuài jìn jiàoshì qù ba.",
+   "tokens": [
+    {
+     "zh": "老师",
+     "pinyin": "Lǎoshī"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "快进",
+     "pinyin": "kuài jìn"
+    },
+    {
+     "zh": "教室",
+     "pinyin": "jiàoshì"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 116,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2849",
+   "no": 2849,
+   "unit": "s2-u17",
+   "level": 2,
+   "vi": "Ai bảo là tôi không hiểu?",
+   "zh": "谁说我不懂？",
+   "pinyin": "Shuí shuō wǒ bù dǒng?",
+   "tokens": [
+    {
+     "zh": "谁",
+     "pinyin": "Shuí"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bù"
+    },
+    {
+     "zh": "懂",
+     "pinyin": "dǒng"
+    }
+   ],
+   "page": 194,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-120",
+   "no": 120,
+   "unit": "s2-u18",
+   "level": 1,
+   "vi": "Những cái này là gì?",
+   "zh": "这些是什么？",
+   "pinyin": "zhè xiē shì shénme?",
+   "tokens": [
+    {
+     "zh": "这些",
+     "pinyin": "zhè xiē"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 7,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-121",
+   "no": 121,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Những cái này là bánh bao, xùi cảo và mỳ sợi.",
+   "zh": "这些是包子、饺子和面条。",
+   "pinyin": "zhè xiē shì bāozi, jiǎozi hé miàntiáo.",
+   "tokens": [
+    {
+     "zh": "这些",
+     "pinyin": "zhè xiē"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "包子",
+     "pinyin": "bāozi"
+    },
+    {
+     "zh": "饺子",
+     "pinyin": "jiǎozi"
+    },
+    {
+     "zh": "和",
+     "pinyin": "hé"
+    },
+    {
+     "zh": "面条",
+     "pinyin": "miàntiáo"
+    }
+   ],
+   "page": 7,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-120"
+  },
+  {
+   "id": "onbu-299",
+   "no": 299,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Chúng ta đến khách sạn ăn cơm đi.",
+   "zh": "我们去酒店吃饭吧。",
+   "pinyin": "Wǒmen qù jiǔdiàn chīfàn ba.",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "酒店",
+     "pinyin": "jiǔdiàn"
+    },
+    {
+     "zh": "吃饭",
+     "pinyin": "chīfàn"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 18,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-566",
+   "no": 566,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Cô ta mời tôi uống café.",
+   "zh": "她请我喝咖啡。",
+   "pinyin": "Tā qǐng wǒ hē kāfēi.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "请",
+     "pinyin": "qǐng"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "喝",
+     "pinyin": "hē"
+    },
+    {
+     "zh": "咖啡",
+     "pinyin": "kāfēi"
+    }
+   ],
+   "page": 37,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-579",
+   "no": 579,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Hôm nay cô ta mời tôi đến khách sạn ăn cơm.",
+   "zh": "今天她请我去酒店吃饭。",
+   "pinyin": "Jīntiān tā qǐng wǒ qù jiǔdiàn chīfàn.",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "请",
+     "pinyin": "qǐng"
+    },
+    {
+     "zh": "我去",
+     "pinyin": "wǒ qù"
+    },
+    {
+     "zh": "酒店",
+     "pinyin": "jiǔdiàn"
+    },
+    {
+     "zh": "吃饭",
+     "pinyin": "chīfàn"
+    }
+   ],
+   "page": 38,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-882",
+   "no": 882,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Hôm qua tôi mua sách xong là về trường học.",
+   "zh": "昨天我买了书就回学校了。",
+   "pinyin": "Zuótiān wǒ mǎile shū jiù huí xuéxiàole.",
+   "tokens": [
+    {
+     "zh": "昨天",
+     "pinyin": "Zuótiān"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "买",
+     "pinyin": "mǎi"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "回",
+     "pinyin": "huí"
+    },
+    {
+     "zh": "学校",
+     "pinyin": "xuéxiào"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 56,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-907",
+   "no": 907,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Tôi ăn cơm xong sẽ đi.",
+   "zh": "我吃了饭就去。",
+   "pinyin": "Wǒ chī le fàn jiù qù.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "饭",
+     "pinyin": "fàn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    }
+   ],
+   "page": 58,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-921",
+   "no": 921,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Ngày mai ăn cơm xong tôi sẽ đi tìm cô ta.",
+   "zh": "明天我吃了早饭就去找她。",
+   "pinyin": "Míngtiān wǒ chīle zǎofàn jiù qù zhǎo tā.",
+   "tokens": [
+    {
+     "zh": "明天",
+     "pinyin": "Míngtiān"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "早饭",
+     "pinyin": "zǎofàn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "找",
+     "pinyin": "zhǎo"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    }
+   ],
+   "page": 59,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-938",
+   "no": 938,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Trưa hôm nay tan học xong chúng tôi muốn đến khách sạn ăn cơm.",
+   "zh": "今天中午下了课我们要去酒店吃饭。",
+   "pinyin": "Jīntiān zhōngwǔ xiàle kè wǒmen yào qù jiǔdiàn chīfàn.",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "中午",
+     "pinyin": "zhōngwǔ"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "课",
+     "pinyin": "kè"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "酒店",
+     "pinyin": "jiǔdiàn"
+    },
+    {
+     "zh": "吃饭",
+     "pinyin": "chīfàn"
+    }
+   ],
+   "page": 60,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-939",
+   "no": 939,
+   "unit": "s2-u18",
+   "level": 1,
+   "vi": "Tối nay ăn cơm xong bạn đã làm gì rồi?",
+   "zh": "今天晚上你吃了饭做什么了？",
+   "pinyin": "Jīntiān wǎnshang nǐ chī le fàn zuò shénme le?",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "饭",
+     "pinyin": "fàn"
+    },
+    {
+     "zh": "做",
+     "pinyin": "zuò"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 60,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-940",
+   "no": 940,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Tối nay ăn cơm xong là tôi xem tivi.",
+   "zh": "今天晚上我吃了饭就看电视了。",
+   "pinyin": "Jīntiān wǎnshang wǒ chī le fàn jiù kàn diànshì le.",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "饭",
+     "pinyin": "fàn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "电视",
+     "pinyin": "diànshì"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 60,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-939"
+  },
+  {
+   "id": "onbu-1000",
+   "no": 1000,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Ngày mai ăn cơm tối xong tôi sẽ đi gặp bạn.",
+   "zh": "明天我吃了晚饭就去找你。",
+   "pinyin": "Míngtiān wǒ chī le wǎnfàn jiù qù zhǎo nǐ.",
+   "tokens": [
+    {
+     "zh": "明天",
+     "pinyin": "Míngtiān"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "晚饭",
+     "pinyin": "wǎnfàn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "找",
+     "pinyin": "zhǎo"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    }
+   ],
+   "page": 64,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1008",
+   "no": 1008,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Mua đồ xong tôi sẽ trở về.",
+   "zh": "我买了东西就回来。",
+   "pinyin": "Wǒ mǎi le dōngxi jiù huílai.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "买",
+     "pinyin": "mǎi"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "东西",
+     "pinyin": "dōngxi"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "回来",
+     "pinyin": "huílai"
+    }
+   ],
+   "page": 65,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1038",
+   "no": 1038,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Buổi sáng sớm hàng ngày bạn ăn sáng xong làm gì?",
+   "zh": "每天早上你吃了早饭做什么？",
+   "pinyin": "Měitiān zǎoshang nǐ chī le zǎofàn zuò shénme?",
+   "tokens": [
+    {
+     "zh": "每天",
+     "pinyin": "Měitiān"
+    },
+    {
+     "zh": "早上",
+     "pinyin": "zǎoshang"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "早饭",
+     "pinyin": "zǎofàn"
+    },
+    {
+     "zh": "做",
+     "pinyin": "zuò"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 67,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1440",
+   "no": 1440,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Bạn muốn mua vé ngày nào.",
+   "zh": "你要买哪天的票？",
+   "pinyin": "Nǐ yào mǎi nǎ tiān de piào?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "买",
+     "pinyin": "mǎi"
+    },
+    {
+     "zh": "哪",
+     "pinyin": "nǎ"
+    },
+    {
+     "zh": "天",
+     "pinyin": "tiān"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "票",
+     "pinyin": "piào"
+    }
+   ],
+   "page": 95,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1450",
+   "no": 1450,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Thưa thầy, ví tiền của thầy để quên chỗ em rồi.",
+   "zh": "老师，你的钱包忘在我这儿了。",
+   "pinyin": "Lǎoshī, nǐ de qiánbāo wàng zài wǒ zhèr le.",
+   "tokens": [
+    {
+     "zh": "老师",
+     "pinyin": "Lǎoshī"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "钱包",
+     "pinyin": "qiánbāo"
+    },
+    {
+     "zh": "忘",
+     "pinyin": "wàng"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "这儿",
+     "pinyin": "zhèr"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 95,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1568",
+   "no": 1568,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Cơm sắp làm xong rồi, các bạn đợi thêm chút xíu đi.",
+   "zh": "饭很快就做好，你们在等等吧。",
+   "pinyin": "Fàn hěn kuài jiù zuò hǎo, nǐmen zài děngdeng ba.",
+   "tokens": [
+    {
+     "zh": "饭",
+     "pinyin": "Fàn"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "做",
+     "pinyin": "zuò"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    },
+    {
+     "zh": "你们",
+     "pinyin": "nǐmen"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "等等",
+     "pinyin": "děngdeng"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 103,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-2047",
+   "no": 2047,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Tôi mua về một bộ quần áo từ cửa hàng.",
+   "zh": "我从商店买回来一件衣服。",
+   "pinyin": "Wǒ cóng shāngdiàn mǎi huílái yí jiàn yīfu.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "从",
+     "pinyin": "cóng"
+    },
+    {
+     "zh": "商店",
+     "pinyin": "shāngdiàn"
+    },
+    {
+     "zh": "买回",
+     "pinyin": "mǎi huí"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "件",
+     "pinyin": "jiàn"
+    },
+    {
+     "zh": "衣服",
+     "pinyin": "yīfu"
+    }
+   ],
+   "page": 136,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2275",
+   "no": 2275,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Tôi không ăn hết được nhiều món như vậy.",
+   "zh": "我吃不了这么多菜。",
+   "pinyin": "Wǒ chī bùliǎo zhème duō cài.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "不了",
+     "pinyin": "bùliǎo"
+    },
+    {
+     "zh": "这么",
+     "pinyin": "zhème"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "菜",
+     "pinyin": "cài"
+    }
+   ],
+   "page": 151,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2636",
+   "no": 2636,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Cái gì ngon thì ăn cái đó.",
+   "zh": "什么好吃就吃什么。",
+   "pinyin": "Shénme hǎochī jiù chī shénme.",
+   "tokens": [
+    {
+     "zh": "什么",
+     "pinyin": "Shénme"
+    },
+    {
+     "zh": "好吃",
+     "pinyin": "hǎochī"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 177,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2678",
+   "no": 2678,
+   "unit": "s2-u18",
+   "level": 1,
+   "vi": "Bạn muốn ăn gì?",
+   "zh": "你想吃什么？",
+   "pinyin": "Nǐ xiǎng chī shénme?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "想",
+     "pinyin": "xiǎng"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 180,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2679",
+   "no": 2679,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Cái gì ngon thì tôi ăn cái đó.",
+   "zh": "什么好吃我就吃什么。",
+   "pinyin": "Shénme hǎo chī wǒ jiù chī shénme.",
+   "tokens": [
+    {
+     "zh": "什么",
+     "pinyin": "Shénme"
+    },
+    {
+     "zh": "好吃",
+     "pinyin": "hǎo chī"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 180,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-2678"
+  },
+  {
+   "id": "onbu-2680",
+   "no": 2680,
+   "unit": "s2-u18",
+   "level": 1,
+   "vi": "Bạn muốn uống gì?",
+   "zh": "你想喝什么？",
+   "pinyin": "Nǐ xiǎng hē shénme?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "想",
+     "pinyin": "xiǎng"
+    },
+    {
+     "zh": "喝",
+     "pinyin": "hē"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 180,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2681",
+   "no": 2681,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Cái gì ngon thì tôi uống cái đó.",
+   "zh": "什么好喝我就喝什么。",
+   "pinyin": "Shénme hǎo hē wǒ jiù hē shénme.",
+   "tokens": [
+    {
+     "zh": "什么",
+     "pinyin": "Shénme"
+    },
+    {
+     "zh": "好喝",
+     "pinyin": "hǎo hē"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "喝",
+     "pinyin": "hē"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 180,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-2680"
+  },
+  {
+   "id": "onbu-2733",
+   "no": 2733,
+   "unit": "s2-u18",
+   "level": 1,
+   "vi": "Ở chỗ này các bạn có món gì ngon?",
+   "zh": "你们这儿有什么好吃的菜？",
+   "pinyin": "Nǐmen zhèr yǒu shénme hǎochī de cài?",
+   "tokens": [
+    {
+     "zh": "你们",
+     "pinyin": "Nǐmen"
+    },
+    {
+     "zh": "这儿",
+     "pinyin": "zhèr"
+    },
+    {
+     "zh": "有",
+     "pinyin": "yǒu"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "好吃",
+     "pinyin": "hǎochī"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "菜",
+     "pinyin": "cài"
+    }
+   ],
+   "page": 185,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2734",
+   "no": 2734,
+   "unit": "s2-u18",
+   "level": 2,
+   "vi": "Quán cơm các bạn có món gì ngon chúng tôi sẽ ăn món đó.",
+   "zh": "你们饭店有什么好吃我们就吃什么。",
+   "pinyin": "Nǐmen fàndiàn yǒu shénme hǎochī wǒmen jiù chī shénme.",
+   "tokens": [
+    {
+     "zh": "你们",
+     "pinyin": "Nǐmen"
+    },
+    {
+     "zh": "饭店",
+     "pinyin": "fàndiàn"
+    },
+    {
+     "zh": "有",
+     "pinyin": "yǒu"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "好吃",
+     "pinyin": "hǎochī"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 185,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-2733"
+  },
+  {
+   "id": "onbu-54",
+   "no": 54,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Tôi sống ở tòa nhà này.",
+   "zh": "我住在这个楼。",
+   "pinyin": "Wǒ zhù zài zhè ge lóu.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "住",
+     "pinyin": "zhù"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "这个",
+     "pinyin": "zhè ge"
+    },
+    {
+     "zh": "楼",
+     "pinyin": "lóu"
+    }
+   ],
+   "page": 3,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-148",
+   "no": 148,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Cô giáo bạn sống ở tòa nhà này phải không?",
+   "zh": "你的女老师住在这个楼吗？",
+   "pinyin": "Nǐ de nǚ lǎoshī zhù zài zhè ge lóu ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "女",
+     "pinyin": "nǚ"
+    },
+    {
+     "zh": "老师",
+     "pinyin": "lǎoshī"
+    },
+    {
+     "zh": "住",
+     "pinyin": "zhù"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "这个",
+     "pinyin": "zhè ge"
+    },
+    {
+     "zh": "楼",
+     "pinyin": "lóu"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 8,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-149",
+   "no": 149,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Cô giáo tôi sống ở tòa nhà kia.",
+   "zh": "我的女老师住在那个楼。",
+   "pinyin": "Wǒ de nǚ lǎoshī zhù zài nàge lóu.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "女",
+     "pinyin": "nǚ"
+    },
+    {
+     "zh": "老师",
+     "pinyin": "lǎoshī"
+    },
+    {
+     "zh": "住",
+     "pinyin": "zhù"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "那个",
+     "pinyin": "nàge"
+    },
+    {
+     "zh": "楼",
+     "pinyin": "lóu"
+    }
+   ],
+   "page": 8,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-148"
+  },
+  {
+   "id": "onbu-162",
+   "no": 162,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Bạn sống ở tòa nhà này phải không?",
+   "zh": "你住在这个楼吗？",
+   "pinyin": "Nǐ zhù zài zhè ge lóu ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "住",
+     "pinyin": "zhù"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "这个",
+     "pinyin": "zhè ge"
+    },
+    {
+     "zh": "楼",
+     "pinyin": "lóu"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 9,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-240",
+   "no": 240,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Xe của bạn mầu gì?",
+   "zh": "你的车是什么颜色的？",
+   "pinyin": "Nǐ de chē shì shénme yánsè de?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "车",
+     "pinyin": "chē"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "颜色",
+     "pinyin": "yánsè"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    }
+   ],
+   "page": 14,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-241",
+   "no": 241,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Xe của tôi mầu đen.",
+   "zh": "我的车是黑色的。",
+   "pinyin": "Wǒ de chē shì hēisè de.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "车",
+     "pinyin": "chē"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "黑色",
+     "pinyin": "hēisè"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    }
+   ],
+   "page": 14,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-240"
+  },
+  {
+   "id": "onbu-457",
+   "no": 457,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Ở ngay phòng của tôi.",
+   "zh": "就在我的房间。",
+   "pinyin": "Jiù zài wǒ de fángjiān.",
+   "tokens": [
+    {
+     "zh": "就",
+     "pinyin": "Jiù"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "房间",
+     "pinyin": "fángjiān"
+    }
+   ],
+   "page": 29,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-604",
+   "no": 604,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Chiếc ghế bên phải là của tôi.",
+   "zh": "右边的椅子是我的。",
+   "pinyin": "Yòubiān de yǐzi shì wǒ de.",
+   "tokens": [
+    {
+     "zh": "右",
+     "pinyin": "Yòu"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "椅子",
+     "pinyin": "yǐzi"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    }
+   ],
+   "page": 39,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1358",
+   "no": 1358,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Từ đây đi về hướng đó.",
+   "zh": "从这儿往那边走。",
+   "pinyin": "Cóng zhèr wǎng nà biān zǒu.",
+   "tokens": [
+    {
+     "zh": "从",
+     "pinyin": "Cóng"
+    },
+    {
+     "zh": "这儿",
+     "pinyin": "zhèr"
+    },
+    {
+     "zh": "往",
+     "pinyin": "wǎng"
+    },
+    {
+     "zh": "那",
+     "pinyin": "nà"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    }
+   ],
+   "page": 89,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1459",
+   "no": 1459,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Bạn mau tìm khách sạn đi.",
+   "zh": "你快去找住的酒店吧。",
+   "pinyin": "Nǐ kuài qù zhǎo zhù de jiǔdiàn ba.",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "找",
+     "pinyin": "zhǎo"
+    },
+    {
+     "zh": "住",
+     "pinyin": "zhù"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "酒店",
+     "pinyin": "jiǔdiàn"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 96,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1486",
+   "no": 1486,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Chúng tôi có thể đi được chưa?",
+   "zh": "我们可以走了吗？",
+   "pinyin": "Wǒmen kěyǐ zǒu le ma?",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "可以",
+     "pinyin": "kěyǐ"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 98,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1487",
+   "no": 1487,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Các bạn có thể đi được rồi.",
+   "zh": "你们可以走了。",
+   "pinyin": "Nǐmen kěyǐ zǒu le.",
+   "tokens": [
+    {
+     "zh": "你们",
+     "pinyin": "Nǐmen"
+    },
+    {
+     "zh": "可以",
+     "pinyin": "kěyǐ"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 98,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-1486"
+  },
+  {
+   "id": "onbu-1548",
+   "no": 1548,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Chúng ta đến sân bay thế nào?",
+   "zh": "我们怎么去机场呢？",
+   "pinyin": "Wǒmen zěnme qù jīchǎng ne?",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "怎么",
+     "pinyin": "zěnme"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "机场",
+     "pinyin": "jīchǎng"
+    },
+    {
+     "zh": "呢",
+     "pinyin": "ne"
+    }
+   ],
+   "page": 102,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1566",
+   "no": 1566,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Sắp vào học rồi, chúng ta mau đi thôi.",
+   "zh": "快上课了，我们快走吧。",
+   "pinyin": "Kuài shàngkè le, wǒmen kuàizǒu ba.",
+   "tokens": [
+    {
+     "zh": "快",
+     "pinyin": "Kuài"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 103,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1594",
+   "no": 1594,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Tầu hỏa sắp chuyển bánh rồi, chúng ta lên thôi.",
+   "zh": "火车要开了，我们上去吧。",
+   "pinyin": "Huǒchē yào kāi le, wǒmen shàngqù ba.",
+   "tokens": [
+    {
+     "zh": "火车",
+     "pinyin": "Huǒchē"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "开",
+     "pinyin": "kāi"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "上去",
+     "pinyin": "shàngqù"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 105,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1595",
+   "no": 1595,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Tôi đi từ đây đến hiệu sách.",
+   "zh": "我从这儿去书店。",
+   "pinyin": "Wǒ cóng zhèr qù shūdiàn.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "从",
+     "pinyin": "cóng"
+    },
+    {
+     "zh": "这儿",
+     "pinyin": "zhèr"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "书店",
+     "pinyin": "shūdiàn"
+    }
+   ],
+   "page": 105,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1732",
+   "no": 1732,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Bạn mau xuống nhà đi.",
+   "zh": "你快下楼来吧。",
+   "pinyin": "Nǐ kuài xià lóu lái ba.",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "下楼",
+     "pinyin": "xià lóu"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 114,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1846",
+   "no": 1846,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Tầu hỏa không nhanh bằng máy bay.",
+   "zh": "火车没有飞机快。",
+   "pinyin": "Huǒchē méiyǒu fēijī kuài.",
+   "tokens": [
+    {
+     "zh": "火车",
+     "pinyin": "Huǒchē"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "飞机",
+     "pinyin": "fēijī"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    }
+   ],
+   "page": 121,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2171",
+   "no": 2171,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Sách Tiếng Trung của tôi bị cô ta lấy đi rồi.",
+   "zh": "我的汉语书让她拿走了。",
+   "pinyin": "Wǒ de hànyǔ shū ràng tā ná zǒu le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū"
+    },
+    {
+     "zh": "让",
+     "pinyin": "ràng"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "拿走",
+     "pinyin": "ná zǒu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 144,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2173",
+   "no": 2173,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Xe của tôi không bị cô ta lái đi.",
+   "zh": "我的车没有让她开走。",
+   "pinyin": "Wǒ de chē méiyǒu ràng tā kāi zǒu.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "车",
+     "pinyin": "chē"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "让",
+     "pinyin": "ràng"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "开走",
+     "pinyin": "kāi zǒu"
+    }
+   ],
+   "page": 144,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2315",
+   "no": 2315,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Phía trước không có đường, chúng ta không xuống được.",
+   "zh": "前边没有路，我们下不去。",
+   "pinyin": "Qiánbiān méiyǒu lù, wǒmen xià bú qù.",
+   "tokens": [
+    {
+     "zh": "前",
+     "pinyin": "Qián"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "路",
+     "pinyin": "lù"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    }
+   ],
+   "page": 154,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2358",
+   "no": 2358,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Từ đây không ra ngoài được, chúng ta đi cửa kia đi.",
+   "zh": "从这儿出不去，我们走那个门吧。",
+   "pinyin": "Cóng zhèr chū bú qù, wǒmen zǒu nà ge mén ba.",
+   "tokens": [
+    {
+     "zh": "从",
+     "pinyin": "Cóng"
+    },
+    {
+     "zh": "这儿",
+     "pinyin": "zhèr"
+    },
+    {
+     "zh": "出",
+     "pinyin": "chū"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    },
+    {
+     "zh": "那个",
+     "pinyin": "nà ge"
+    },
+    {
+     "zh": "门",
+     "pinyin": "mén"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 157,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2459",
+   "no": 2459,
+   "unit": "s2-u19",
+   "level": 2,
+   "vi": "Chúng ta nghỉ ngơi chút đi, tôi không đi được nữa rồi.",
+   "zh": "我们休息一下吧，我走不动了。",
+   "pinyin": "Wǒmen xiūxi yí xià ba, wǒ zǒu bú dòng le.",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "休息",
+     "pinyin": "xiūxi"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "动",
+     "pinyin": "dòng"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 165,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-296",
+   "no": 296,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tối nay tôi muốn đi xem phim, bạn đi với tôi nhé.",
+   "zh": "今天晚上我要去看电影，你跟我去吧。",
+   "pinyin": "Jīntiān wǎnshang wǒ yào qù kàn diànyǐng, nǐ gēn wǒ qù ba.",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "电影",
+     "pinyin": "diànyǐng"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "跟",
+     "pinyin": "gēn"
+    },
+    {
+     "zh": "我去",
+     "pinyin": "wǒ qù"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 17,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-504",
+   "no": 504,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Bạn có sở thích gì?",
+   "zh": "你有什么爱好？",
+   "pinyin": "Nǐ yǒu shénme àihào?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "有",
+     "pinyin": "yǒu"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "爱好",
+     "pinyin": "àihào"
+    }
+   ],
+   "page": 33,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-505",
+   "no": 505,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Sở thích của tôi là xem phim.",
+   "zh": "我的爱好是看电影。",
+   "pinyin": "Wǒ de àihào shì kàn diànyǐng.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "爱好",
+     "pinyin": "àihào"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "电影",
+     "pinyin": "diànyǐng"
+    }
+   ],
+   "page": 33,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-504"
+  },
+  {
+   "id": "onbu-568",
+   "no": 568,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Bạn có sở thích gì không?",
+   "zh": "你有什么爱好吗？",
+   "pinyin": "Nǐ yǒu shénme àihào ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "有",
+     "pinyin": "yǒu"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "爱好",
+     "pinyin": "àihào"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 37,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-661",
+   "no": 661,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tôi muốn đi du lịch Nước ngoài.",
+   "zh": "我要出国旅游。",
+   "pinyin": "Wǒ yào chūguó lǚyóu.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "出国",
+     "pinyin": "chūguó"
+    },
+    {
+     "zh": "旅游",
+     "pinyin": "lǚyóu"
+    }
+   ],
+   "page": 43,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-883",
+   "no": 883,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tối nay chúng ta ăn cơm xong là đi nhảy.",
+   "zh": "今天晚上我们吃了饭就去跳舞了。",
+   "pinyin": "Jīntiān wǎnshang wǒmen chī le fàn jiù qù tiàowǔ le.",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "饭",
+     "pinyin": "fàn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "跳舞",
+     "pinyin": "tiàowǔ"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 56,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-918",
+   "no": 918,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tối mai chúng ta ăn cơm tối xong sẽ đi xem phim.",
+   "zh": "明天晚上我们吃了晚饭就去看电影。",
+   "pinyin": "Míngtiān wǎnshang wǒmen chī le wǎnfàn jiù qù kàn diànyǐng.",
+   "tokens": [
+    {
+     "zh": "明天",
+     "pinyin": "Míngtiān"
+    },
+    {
+     "zh": "晚上",
+     "pinyin": "wǎnshang"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "晚饭",
+     "pinyin": "wǎnfàn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "电影",
+     "pinyin": "diànyǐng"
+    }
+   ],
+   "page": 58,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1011",
+   "no": 1011,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tan học xong tôi sẽ đi nhảy.",
+   "zh": "我下了课就去跳舞。",
+   "pinyin": "Wǒ xià le kè jiù qù tiàowǔ.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "课",
+     "pinyin": "kè"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "跳舞",
+     "pinyin": "tiàowǔ"
+    }
+   ],
+   "page": 65,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1180",
+   "no": 1180,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tôi bơi lội bơi cả một buổi sáng.",
+   "zh": "我游泳游了一个上午。",
+   "pinyin": "Wǒ yóuyǒng yóu le yí ge shàngwǔ.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "游泳",
+     "pinyin": "yóuyǒng"
+    },
+    {
+     "zh": "游",
+     "pinyin": "yóu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "上午",
+     "pinyin": "shàngwǔ"
+    }
+   ],
+   "page": 77,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-1233",
+   "no": 1233,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tôi đá cả một buổi chiều.",
+   "zh": "我踢了一个下午。",
+   "pinyin": "Wǒ tī le yí ge xiàwǔ.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "踢",
+     "pinyin": "tī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "下午",
+     "pinyin": "xiàwǔ"
+    }
+   ],
+   "page": 80,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-1237",
+   "no": 1237,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tôi đã bơi một tiếng đồng hồ.",
+   "zh": "我游了一个小时。",
+   "pinyin": "Wǒ yóu le yí ge xiǎoshí.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "游",
+     "pinyin": "yóu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "小时",
+     "pinyin": "xiǎoshí"
+    }
+   ],
+   "page": 80,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-1240",
+   "no": 1240,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Bạn đã bơi được bao lâu?",
+   "zh": "你游泳游了多长时间？",
+   "pinyin": "Nǐ yóuyǒng yóu le duō cháng shíjiān?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "游泳",
+     "pinyin": "yóuyǒng"
+    },
+    {
+     "zh": "游",
+     "pinyin": "yóu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "长",
+     "pinyin": "cháng"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān"
+    }
+   ],
+   "page": 80,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1252",
+   "no": 1252,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Bạn đã chơi bóng rổ bao lâu?",
+   "zh": "你打篮球打了多长时间？",
+   "pinyin": "Nǐ dǎ lánqiú dǎ le duō cháng shíjiān?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "打",
+     "pinyin": "dǎ"
+    },
+    {
+     "zh": "篮球",
+     "pinyin": "lánqiú"
+    },
+    {
+     "zh": "打",
+     "pinyin": "dǎ"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "长",
+     "pinyin": "cháng"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1253",
+   "no": 1253,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tôi đã chơi cả một buổi chiều.",
+   "zh": "我打了一个下午。",
+   "pinyin": "Wǒ dǎ le yí ge xiàwǔ.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "打",
+     "pinyin": "dǎ"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "下午",
+     "pinyin": "xiàwǔ"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict-neutral-tone",
+   "replyTo": "onbu-1252"
+  },
+  {
+   "id": "onbu-1258",
+   "no": 1258,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Bạn đã đá bóng cả một buổi chiều đúng không?",
+   "zh": "你踢了一个下午足球吗？",
+   "pinyin": "Nǐ tī le yí ge xiàwǔ zúqiú ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "踢",
+     "pinyin": "tī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "下午",
+     "pinyin": "xiàwǔ"
+    },
+    {
+     "zh": "足球",
+     "pinyin": "zúqiú"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-1259",
+   "no": 1259,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Đâu có, tôi chỉ đá có một tiếng đồng hồ.",
+   "zh": "没有，我只踢了一个小时。",
+   "pinyin": "Méiyǒu, wǒ zhǐ tī le yí ge xiǎoshí.",
+   "tokens": [
+    {
+     "zh": "没有",
+     "pinyin": "Méiyǒu"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "只",
+     "pinyin": "zhǐ"
+    },
+    {
+     "zh": "踢",
+     "pinyin": "tī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "小时",
+     "pinyin": "xiǎoshí"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict-neutral-tone",
+   "replyTo": "onbu-1258"
+  },
+  {
+   "id": "onbu-1263",
+   "no": 1263,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Đâu có, tôi chỉ bơi có hai mươi phút.",
+   "zh": "没有，我只游了二十分钟。",
+   "pinyin": "Méiyǒu, wǒ zhǐ yóu le èrshí fēnzhōng.",
+   "tokens": [
+    {
+     "zh": "没有",
+     "pinyin": "Méiyǒu"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "只",
+     "pinyin": "zhǐ"
+    },
+    {
+     "zh": "游",
+     "pinyin": "yóu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "二十",
+     "pinyin": "èrshí"
+    },
+    {
+     "zh": "分钟",
+     "pinyin": "fēnzhōng"
+    }
+   ],
+   "page": 81,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1552",
+   "no": 1552,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Hôm nay thời tiết đẹp quá!",
+   "zh": "今天天气多好啊！",
+   "pinyin": "Jīntiān tiānqì duō hǎo a!",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "天气",
+     "pinyin": "tiānqì"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    },
+    {
+     "zh": "啊",
+     "pinyin": "a"
+    }
+   ],
+   "page": 102,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1780",
+   "no": 1780,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Tôi nghĩ có khả năng là do thời tiết xấu.",
+   "zh": "我想可能是天气不好。",
+   "pinyin": "Wǒ xiǎng kěnéng shì tiānqì bù hǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "想",
+     "pinyin": "xiǎng"
+    },
+    {
+     "zh": "可能",
+     "pinyin": "kěnéng"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "天气",
+     "pinyin": "tiānqì"
+    },
+    {
+     "zh": "不好",
+     "pinyin": "bù hǎo"
+    }
+   ],
+   "page": 117,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2634",
+   "no": 2634,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Chỗ nào hay thì đến đó chơi.",
+   "zh": "哪儿好玩儿就去哪儿。",
+   "pinyin": "Nǎr hǎowánr jiù qù nǎr.",
+   "tokens": [
+    {
+     "zh": "哪儿",
+     "pinyin": "Nǎr"
+    },
+    {
+     "zh": "好玩儿",
+     "pinyin": "hǎowánr"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "哪儿",
+     "pinyin": "nǎr"
+    }
+   ],
+   "page": 177,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2685",
+   "no": 2685,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Chỗ nào hay thì tôi đến đó chơi.",
+   "zh": "哪儿好玩儿我就去哪儿。",
+   "pinyin": "Nǎr hǎowánr wǒ jiù qù nǎr.",
+   "tokens": [
+    {
+     "zh": "哪儿",
+     "pinyin": "Nǎr"
+    },
+    {
+     "zh": "好玩儿",
+     "pinyin": "hǎowánr"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "哪儿",
+     "pinyin": "nǎr"
+    }
+   ],
+   "page": 180,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2689",
+   "no": 2689,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Cô ta vừa nhảy múa vừa hát hò.",
+   "zh": "她一边跳舞，一边唱歌。",
+   "pinyin": "Tā yì biān tiàowǔ, yì biān chànggē.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yì"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān"
+    },
+    {
+     "zh": "跳舞",
+     "pinyin": "tiàowǔ"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yì"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān"
+    },
+    {
+     "zh": "唱歌",
+     "pinyin": "chànggē"
+    }
+   ],
+   "page": 181,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2932",
+   "no": 2932,
+   "unit": "s2-u20",
+   "level": 1,
+   "vi": "Hôm qua bạn đi đâu thế?",
+   "zh": "昨天你去哪儿了？",
+   "pinyin": "Zuótiān nǐ qù nǎr le?",
+   "tokens": [
+    {
+     "zh": "昨天",
+     "pinyin": "Zuótiān"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "哪儿",
+     "pinyin": "nǎr"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 200,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2933",
+   "no": 2933,
+   "unit": "s2-u20",
+   "level": 2,
+   "vi": "Hôm qua tôi đi xem phim với cô ta.",
+   "zh": "昨天我跟她去看电影了。",
+   "pinyin": "Zuótiān wǒ gēn tā qù kàn diànyǐng le.",
+   "tokens": [
+    {
+     "zh": "昨天",
+     "pinyin": "Zuótiān"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "跟",
+     "pinyin": "gēn"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "电影",
+     "pinyin": "diànyǐng"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 200,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-2932"
+  },
+  {
+   "id": "onbu-3",
+   "no": 3,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Sức khỏe bố mẹ bạn tốt không?",
+   "zh": "你爸爸妈妈身体好吗？",
+   "pinyin": "Nǐ bàba māma shēntǐ hǎo ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "爸爸",
+     "pinyin": "bàba"
+    },
+    {
+     "zh": "妈妈",
+     "pinyin": "māma"
+    },
+    {
+     "zh": "身体",
+     "pinyin": "shēntǐ"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 1,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-4",
+   "no": 4,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Sức khỏe bố mẹ tôi đều rất tốt.",
+   "zh": "我爸爸妈妈身体都很好。",
+   "pinyin": "Wǒ bàba māma shēntǐ dōu hěn hǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "爸爸",
+     "pinyin": "bàba"
+    },
+    {
+     "zh": "妈妈",
+     "pinyin": "māma"
+    },
+    {
+     "zh": "身体",
+     "pinyin": "shēntǐ"
+    },
+    {
+     "zh": "都",
+     "pinyin": "dōu"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 1,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-3"
+  },
+  {
+   "id": "onbu-124",
+   "no": 124,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Bạn họ gì?",
+   "zh": "你姓什么？",
+   "pinyin": "Nǐ xìng shénme?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "姓",
+     "pinyin": "xìng"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    }
+   ],
+   "page": 7,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-125",
+   "no": 125,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Bạn tên là gì?",
+   "zh": "你叫什么名字?",
+   "pinyin": "Nǐ jiào shénme míngzì?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "叫",
+     "pinyin": "jiào"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "名",
+     "pinyin": "míng"
+    },
+    {
+     "zh": "字",
+     "pinyin": "zì"
+    }
+   ],
+   "page": 7,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-139",
+   "no": 139,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Hôm nay chúng tôi đều rất mệt.",
+   "zh": "今天我们都很累。",
+   "pinyin": "Jīntiān wǒmen dōu hěn lèi.",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "都",
+     "pinyin": "dōu"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "累",
+     "pinyin": "lèi"
+    }
+   ],
+   "page": 8,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-179",
+   "no": 179,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Ngày mai là sinh nhật của chị gái bạn phải không?",
+   "zh": "明天是你的姐姐的生日吗？",
+   "pinyin": "Míngtiān shì nǐ de jiějie de shēngrì ma?",
+   "tokens": [
+    {
+     "zh": "明天",
+     "pinyin": "Míngtiān"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "姐姐",
+     "pinyin": "jiějie"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "生日",
+     "pinyin": "shēngrì"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 10,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-180",
+   "no": 180,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Ngày mai không phải là sinh nhật của chị gái tôi.",
+   "zh": "明天不是我的姐姐的生日。",
+   "pinyin": "Míngtiān bú shì wǒ de jiějie de shēngrì.",
+   "tokens": [
+    {
+     "zh": "明天",
+     "pinyin": "Míngtiān"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "姐姐",
+     "pinyin": "jiějie"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "生日",
+     "pinyin": "shēngrì"
+    }
+   ],
+   "page": 10,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-179"
+  },
+  {
+   "id": "onbu-182",
+   "no": 182,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Đúng rồi, ngày mai bạn tới nhà tôi nhé.",
+   "zh": "对啊，明天你来我家吧。",
+   "pinyin": "Duì ā, míngtiān nǐ lái wǒjiā ba.",
+   "tokens": [
+    {
+     "zh": "对",
+     "pinyin": "Duì"
+    },
+    {
+     "zh": "啊",
+     "pinyin": "ā"
+    },
+    {
+     "zh": "明天",
+     "pinyin": "míngtiān"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "家",
+     "pinyin": "jiā"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 10,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-224",
+   "no": 224,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Bạn muốn uống thuốc gì?",
+   "zh": "你要吃什么药?",
+   "pinyin": "Nǐ yào chī shénme yào?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "药",
+     "pinyin": "yào"
+    }
+   ],
+   "page": 13,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-707",
+   "no": 707,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Sức khỏe bố mẹ cô ta vẫn tốt.",
+   "zh": "她爸爸妈妈身体还好。",
+   "pinyin": "Tā bàba māma shēntǐ hái hǎo.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "爸爸",
+     "pinyin": "bàba"
+    },
+    {
+     "zh": "妈妈",
+     "pinyin": "māma"
+    },
+    {
+     "zh": "身体",
+     "pinyin": "shēntǐ"
+    },
+    {
+     "zh": "还好",
+     "pinyin": "hái hǎo"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-849",
+   "no": 849,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Trên đường về nhà, tôi rất nhớ cô ta.",
+   "zh": "回家的路上，我很想她。",
+   "pinyin": "Huí jiā de lù shang, wǒ hěn xiǎng tā.",
+   "tokens": [
+    {
+     "zh": "回家",
+     "pinyin": "Huí jiā"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "路上",
+     "pinyin": "lù shang"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "想",
+     "pinyin": "xiǎng"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    }
+   ],
+   "page": 54,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-893",
+   "no": 893,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Tôi chưa uống thuốc.",
+   "zh": "我没有吃药。",
+   "pinyin": "Wǒ méiyǒu chī yào.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "吃药",
+     "pinyin": "chī yào"
+    }
+   ],
+   "page": 57,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-925",
+   "no": 925,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Cô ta uống xong thuốc thì đi ngủ.",
+   "zh": "她吃了药就睡觉了。",
+   "pinyin": "Tā chīle yào jiù shuìjiàole.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "药",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "睡觉",
+     "pinyin": "shuìjiào"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 59,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-932",
+   "no": 932,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Hôm nay tan học xong là cô ta về nhà nấu cơm cho tôi.",
+   "zh": "今天她下了课就回家给我做饭了。",
+   "pinyin": "Jīntiān tā xiàle kè jiù huí jiā jǐ wǒ zuò fànle.",
+   "tokens": [
+    {
+     "zh": "今天",
+     "pinyin": "Jīntiān"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "课",
+     "pinyin": "kè"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "回家",
+     "pinyin": "huí jiā"
+    },
+    {
+     "zh": "给",
+     "pinyin": "jǐ"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "做饭",
+     "pinyin": "zuò fàn"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 59,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-936",
+   "no": 936,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Ăn sáng xong là tôi đến nhà cô giáo học Trung.",
+   "zh": "我吃了早饭就去老师家学习汉语了。",
+   "pinyin": "Wǒ chī le zǎofàn jiù qù lǎoshī jiā xuéxí hànyǔle.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "早饭",
+     "pinyin": "zǎofàn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "老师",
+     "pinyin": "lǎoshī"
+    },
+    {
+     "zh": "家",
+     "pinyin": "jiā"
+    },
+    {
+     "zh": "学习",
+     "pinyin": "xuéxí"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 60,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1005",
+   "no": 1005,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Ăn sáng xong là tôi đến bệnh viện khám bệnh.",
+   "zh": "我吃了早饭就去医院看病了。",
+   "pinyin": "Wǒ chī le zǎofàn jiù qù yīyuàn kànbìng le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "早饭",
+     "pinyin": "zǎofàn"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "医院",
+     "pinyin": "yīyuàn"
+    },
+    {
+     "zh": "看病",
+     "pinyin": "kànbìng"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 64,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1036",
+   "no": 1036,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Buổi sáng tan học xong là đến bệnh viện.",
+   "zh": "她上午下了课就去医院了。",
+   "pinyin": "Tā shàngwǔ xià le kè jiù qù yīyuàn le.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "上午",
+     "pinyin": "shàngwǔ"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "课",
+     "pinyin": "kè"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "医院",
+     "pinyin": "yīyuàn"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 66,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1048",
+   "no": 1048,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Ba ngày sau, tôi đến nhà cô ta ở.",
+   "zh": "三天后，我就去她家住了。",
+   "pinyin": "Sān tiān hòu, wǒ jiù qù tā jiāzhù le.",
+   "tokens": [
+    {
+     "zh": "三",
+     "pinyin": "Sān"
+    },
+    {
+     "zh": "天后",
+     "pinyin": "tiān hòu"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "家",
+     "pinyin": "jiā"
+    },
+    {
+     "zh": "住",
+     "pinyin": "zhù"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 68,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1095",
+   "no": 1095,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Hãy viết tên của bạn vào đây.",
+   "zh": "请在这儿写上你的名字。",
+   "pinyin": "Qǐng zài zhèr xiě shàng nǐ de míngzì.",
+   "tokens": [
+    {
+     "zh": "请",
+     "pinyin": "Qǐng"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "这儿",
+     "pinyin": "zhèr"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "上",
+     "pinyin": "shàng"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "名",
+     "pinyin": "míng"
+    },
+    {
+     "zh": "字",
+     "pinyin": "zì"
+    }
+   ],
+   "page": 71,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1244",
+   "no": 1244,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Bạn đã khám bệnh mất bao lâu?",
+   "zh": "你看病看了多长时间？",
+   "pinyin": "Nǐ kànbìng kàn le duō cháng shíjiān?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "看病",
+     "pinyin": "kànbìng"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "长",
+     "pinyin": "cháng"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān"
+    }
+   ],
+   "page": 80,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1245",
+   "no": 1245,
+   "unit": "s2-u21",
+   "level": 1,
+   "vi": "Tôi đã khám cả một buổi sáng.",
+   "zh": "我看了一个上午。",
+   "pinyin": "Wǒ kàn le yí ge shàngwǔ.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "上午",
+     "pinyin": "shàngwǔ"
+    }
+   ],
+   "page": 80,
+   "check": "pinyin-matches-cedict-neutral-tone",
+   "replyTo": "onbu-1244"
+  },
+  {
+   "id": "onbu-1456",
+   "no": 1456,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Từ nhà tôi tới nhà bạn xa không?",
+   "zh": "从我家到你家远不远？",
+   "pinyin": "Cóng wǒjiā dào nǐ jiā yuǎn bù yuǎn?",
+   "tokens": [
+    {
+     "zh": "从",
+     "pinyin": "Cóng"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "家",
+     "pinyin": "jiā"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "家",
+     "pinyin": "jiā"
+    },
+    {
+     "zh": "远",
+     "pinyin": "yuǎn"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bù"
+    },
+    {
+     "zh": "远",
+     "pinyin": "yuǎn"
+    }
+   ],
+   "page": 96,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1768",
+   "no": 1768,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Cô ta bảo tôi nói cho bạn là ngày mai đến nhà cô giáo.",
+   "zh": "她让我告诉你，明天去老师家。",
+   "pinyin": "Tā ràng wǒ gàosu nǐ, míngtiān qù lǎoshī jiā.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "让",
+     "pinyin": "ràng"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "告诉",
+     "pinyin": "gàosu"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "明天",
+     "pinyin": "míngtiān"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "老师",
+     "pinyin": "lǎoshī"
+    },
+    {
+     "zh": "家",
+     "pinyin": "jiā"
+    }
+   ],
+   "page": 116,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2170",
+   "no": 2170,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Xe của tôi bị chị gái lái đi rồi.",
+   "zh": "我的车让姐姐开走了。",
+   "pinyin": "Wǒ de chē ràng jiějie kāi zǒu le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "车",
+     "pinyin": "chē"
+    },
+    {
+     "zh": "让",
+     "pinyin": "ràng"
+    },
+    {
+     "zh": "姐姐",
+     "pinyin": "jiějie"
+    },
+    {
+     "zh": "开走",
+     "pinyin": "kāi zǒu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 144,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2425",
+   "no": 2425,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Tôi rất mệt, không đi được nữa rồi.",
+   "zh": "我很累，走不动了。",
+   "pinyin": "Wǒ hěn lèi, zǒu bú dòng le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "累",
+     "pinyin": "lèi"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "动",
+     "pinyin": "dòng"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 162,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2793",
+   "no": 2793,
+   "unit": "s2-u21",
+   "level": 2,
+   "vi": "Bởi vì người tôi không được khỏe nên không thể đến lớp học.",
+   "zh": "因为我身体不好，所以不能上课。",
+   "pinyin": "Yīnwèi wǒ shēntǐ bù hǎo, suǒyǐ bùnéng shàngkè.",
+   "tokens": [
+    {
+     "zh": "因为",
+     "pinyin": "Yīnwèi"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "身体",
+     "pinyin": "shēntǐ"
+    },
+    {
+     "zh": "不好",
+     "pinyin": "bù hǎo"
+    },
+    {
+     "zh": "所以",
+     "pinyin": "suǒyǐ"
+    },
+    {
+     "zh": "不能",
+     "pinyin": "bùnéng"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    }
+   ],
+   "page": 189,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-374",
+   "no": 374,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Chúng ta bắt taxi đi đi.",
+   "zh": "我们打的去吧。",
+   "pinyin": "Wǒmen dǎ dí qù ba.",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "打",
+     "pinyin": "dǎ"
+    },
+    {
+     "zh": "的",
+     "pinyin": "dí"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 23,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-622",
+   "no": 622,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Xin hỏi, trong cái túi này có đồ đạc gì?",
+   "zh": "请问，这个包里有什么东西？",
+   "pinyin": "Qǐngwèn, zhè ge bāo lǐ yǒu shénme dōngxi?",
+   "tokens": [
+    {
+     "zh": "请问",
+     "pinyin": "Qǐngwèn"
+    },
+    {
+     "zh": "这个",
+     "pinyin": "zhè ge"
+    },
+    {
+     "zh": "包",
+     "pinyin": "bāo"
+    },
+    {
+     "zh": "里",
+     "pinyin": "lǐ"
+    },
+    {
+     "zh": "有",
+     "pinyin": "yǒu"
+    },
+    {
+     "zh": "什么",
+     "pinyin": "shénme"
+    },
+    {
+     "zh": "东西",
+     "pinyin": "dōngxi"
+    }
+   ],
+   "page": 40,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-851",
+   "no": 851,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Bạn gọi vào di động cô ta đi.",
+   "zh": "你打她的手机吧。",
+   "pinyin": "Nǐ dǎ tā de shǒujī ba.",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "打",
+     "pinyin": "dǎ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "手机",
+     "pinyin": "shǒujī"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 54,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-982",
+   "no": 982,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Bạn đợi chút đi, cô ta sẽ tới.",
+   "zh": "你等一下吧，她就来。",
+   "pinyin": "Nǐ děng yí xià ba, tā jiù lái.",
+   "tokens": [
+    {
+     "zh": "你等",
+     "pinyin": "Nǐ děng"
+    },
+    {
+     "zh": "一",
+     "pinyin": "yí"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    }
+   ],
+   "page": 63,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1138",
+   "no": 1138,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Bật máy tính lên đi.",
+   "zh": "打开电脑吧。",
+   "pinyin": "Dǎkāi diànnǎo ba.",
+   "tokens": [
+    {
+     "zh": "打开",
+     "pinyin": "Dǎkāi"
+    },
+    {
+     "zh": "电脑",
+     "pinyin": "diànnǎo"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 74,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1143",
+   "no": 1143,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Mở sách ra đi.",
+   "zh": "打开书吧。",
+   "pinyin": "Dǎkāi shū ba.",
+   "tokens": [
+    {
+     "zh": "打开",
+     "pinyin": "Dǎkāi"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 74,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1359",
+   "no": 1359,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Tôi muốn đi về hướng đó.",
+   "zh": "我要往那边去。",
+   "pinyin": "Wǒ yào wǎng nà biān qù.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "往",
+     "pinyin": "wǎng"
+    },
+    {
+     "zh": "那",
+     "pinyin": "nà"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    }
+   ],
+   "page": 89,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1385",
+   "no": 1385,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Bây giờ tôi đang rất bận, bạn hỏi người khác đi.",
+   "zh": "我现在很忙，你问别人吧。",
+   "pinyin": "Wǒ xiànzài hěn máng, nǐ wèn bié rén ba.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "现在",
+     "pinyin": "xiànzài"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "忙",
+     "pinyin": "máng"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "问",
+     "pinyin": "wèn"
+    },
+    {
+     "zh": "别",
+     "pinyin": "bié"
+    },
+    {
+     "zh": "人",
+     "pinyin": "rén"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 91,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1556",
+   "no": 1556,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Cô ta sắp tới rồi.",
+   "zh": "她就要来了。",
+   "pinyin": "Tā jiù yào lái le.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "就要",
+     "pinyin": "jiù yào"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 102,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1567",
+   "no": 1567,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Bạn đợi thêm chút xíu đi, cô ta sẽ tới ngay thôi.",
+   "zh": "你再等等吧，她很快就来了。",
+   "pinyin": "Nǐ zài děngdeng ba, tā hěn kuài jiù lái le.",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "再",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "等等",
+     "pinyin": "děngdeng"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 103,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-1590",
+   "no": 1590,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Chúng ta ra ngoài thôi.",
+   "zh": "我们出去吧。",
+   "pinyin": "Wǒmen chūqù ba.",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "出去",
+     "pinyin": "chūqù"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 105,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1591",
+   "no": 1591,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Chúng ta đợi cô ta ở đây nhé.",
+   "zh": "我们在这儿等她吧。",
+   "pinyin": "Wǒmen zài zhèr děng tā ba.",
+   "tokens": [
+    {
+     "zh": "我们",
+     "pinyin": "Wǒmen"
+    },
+    {
+     "zh": "在",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "这儿",
+     "pinyin": "zhèr"
+    },
+    {
+     "zh": "等",
+     "pinyin": "děng"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 105,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1751",
+   "no": 1751,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Tôi nghĩ có khả năng là bạn không đến nữa.",
+   "zh": "我想你可能不来了。",
+   "pinyin": "Wǒ xiǎng nǐ kěnéng bù lái le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "想",
+     "pinyin": "xiǎng"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "可能",
+     "pinyin": "kěnéng"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bù"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 115,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2654",
+   "no": 2654,
+   "unit": "s2-u22",
+   "level": 1,
+   "vi": "Bây giờ chúng ta đi đâu đây?",
+   "zh": "现在我们去哪儿呢？",
+   "pinyin": "Xiànzài wǒmen qù nǎr ne?",
+   "tokens": [
+    {
+     "zh": "现在",
+     "pinyin": "Xiànzài"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "哪儿",
+     "pinyin": "nǎr"
+    },
+    {
+     "zh": "呢",
+     "pinyin": "ne"
+    }
+   ],
+   "page": 179,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2655",
+   "no": 2655,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Bạn muốn đi đâu thì chúng ta đi đó.",
+   "zh": "你想去哪儿我们就去哪儿。",
+   "pinyin": "Nǐ xiǎng qù nǎr wǒmen jiù qù nǎr.",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "想",
+     "pinyin": "xiǎng"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "哪儿",
+     "pinyin": "nǎr"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "就",
+     "pinyin": "jiù"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "哪儿",
+     "pinyin": "nǎr"
+    }
+   ],
+   "page": 179,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-2654"
+  },
+  {
+   "id": "onbu-2674",
+   "no": 2674,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Bạn muốn đi với ai?",
+   "zh": "你想跟谁去？",
+   "pinyin": "Nǐ xiǎng gēn shuí qù?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "想",
+     "pinyin": "xiǎng"
+    },
+    {
+     "zh": "跟",
+     "pinyin": "gēn"
+    },
+    {
+     "zh": "谁",
+     "pinyin": "shuí"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    }
+   ],
+   "page": 180,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2675",
+   "no": 2675,
+   "unit": "s2-u22",
+   "level": 2,
+   "vi": "Đi với ai đều được.",
+   "zh": "跟谁去都可以。",
+   "pinyin": "Gēn shuí qù dōu kěyǐ.",
+   "tokens": [
+    {
+     "zh": "跟",
+     "pinyin": "Gēn"
+    },
+    {
+     "zh": "谁",
+     "pinyin": "shuí"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "都",
+     "pinyin": "dōu"
+    },
+    {
+     "zh": "可以",
+     "pinyin": "kěyǐ"
+    }
+   ],
+   "page": 180,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-2674"
+  },
+  {
+   "id": "onbu-238",
+   "no": 238,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Bạn muốn uống trà hay là café?",
+   "zh": "你要喝咖啡还是喝茶？",
+   "pinyin": "Nǐ yào hē kāfēi háishì hē chá?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "喝",
+     "pinyin": "hē"
+    },
+    {
+     "zh": "咖啡",
+     "pinyin": "kāfēi"
+    },
+    {
+     "zh": "还",
+     "pinyin": "hái"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "喝茶",
+     "pinyin": "hē chá"
+    }
+   ],
+   "page": 14,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-477",
+   "no": 477,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Hàng ngày 6:30 bạn thức dậy hay là 7h?",
+   "zh": "你每天六点半起床还是七点起床？",
+   "pinyin": "Nǐ měitiān liù diǎn bàn qǐchuáng háishì qī diǎn qǐchuáng?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "每天",
+     "pinyin": "měitiān"
+    },
+    {
+     "zh": "六",
+     "pinyin": "liù"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "半",
+     "pinyin": "bàn"
+    },
+    {
+     "zh": "起床",
+     "pinyin": "qǐchuáng"
+    },
+    {
+     "zh": "还",
+     "pinyin": "hái"
+    },
+    {
+     "zh": "是",
+     "pinyin": "shì"
+    },
+    {
+     "zh": "七",
+     "pinyin": "qī"
+    },
+    {
+     "zh": "点",
+     "pinyin": "diǎn"
+    },
+    {
+     "zh": "起床",
+     "pinyin": "qǐchuáng"
+    }
+   ],
+   "page": 30,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-595",
+   "no": 595,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Bạn cao bao nhiêu?",
+   "zh": "你多高？",
+   "pinyin": "Nǐ duō gāo?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "高",
+     "pinyin": "gāo"
+    }
+   ],
+   "page": 39,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1394",
+   "no": 1394,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tòa nhà kia cao bao nhiêu?",
+   "zh": "那个楼有多高？",
+   "pinyin": "Nà ge lóu yǒu duō gāo?",
+   "tokens": [
+    {
+     "zh": "那个",
+     "pinyin": "Nà ge"
+    },
+    {
+     "zh": "楼",
+     "pinyin": "lóu"
+    },
+    {
+     "zh": "有",
+     "pinyin": "yǒu"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "高",
+     "pinyin": "gāo"
+    }
+   ],
+   "page": 92,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1806",
+   "no": 1806,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi cảm thấy bộ quần áo này đắt hơn nhiều so với bộ kia.",
+   "zh": "我觉得这件衣服比那件贵得多。",
+   "pinyin": "Wǒ juéde zhè jiàn yīfu bǐ nà jiàn guì de duō.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "觉得",
+     "pinyin": "juéde"
+    },
+    {
+     "zh": "这",
+     "pinyin": "zhè"
+    },
+    {
+     "zh": "件",
+     "pinyin": "jiàn"
+    },
+    {
+     "zh": "衣服",
+     "pinyin": "yīfu"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "那",
+     "pinyin": "nà"
+    },
+    {
+     "zh": "件",
+     "pinyin": "jiàn"
+    },
+    {
+     "zh": "贵",
+     "pinyin": "guì"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    }
+   ],
+   "page": 119,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1807",
+   "no": 1807,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Phòng học này to hơn nhiều so với phòng học kia.",
+   "zh": "这个教室比那个大得多。",
+   "pinyin": "zhè ge jiàoshì bǐ nàge dà de duō.",
+   "tokens": [
+    {
+     "zh": "这个",
+     "pinyin": "zhè ge"
+    },
+    {
+     "zh": "教室",
+     "pinyin": "jiàoshì"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "那个",
+     "pinyin": "nàge"
+    },
+    {
+     "zh": "大",
+     "pinyin": "dà"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    }
+   ],
+   "page": 119,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1812",
+   "no": 1812,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi cao hơn cô ta.",
+   "zh": "我比她高。",
+   "pinyin": "Wǒ bǐ tā gāo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "高",
+     "pinyin": "gāo"
+    }
+   ],
+   "page": 119,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1815",
+   "no": 1815,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi thi tốt hơn cô ta.",
+   "zh": "我比她考得好。",
+   "pinyin": "Wǒ bǐ tā kǎo de hǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "考",
+     "pinyin": "kǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 119,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1816",
+   "no": 1816,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi thi tốt hơn cô ta.",
+   "zh": "我考得比她好。",
+   "pinyin": "Wǒ kǎo de bǐ tā hǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "考",
+     "pinyin": "kǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 119,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1822",
+   "no": 1822,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi chạy nhanh hơn cô ta nhiều.",
+   "zh": "我跑得比她快得多。",
+   "pinyin": "Wǒ pǎo de bǐ tā kuài de duō.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "跑",
+     "pinyin": "pǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    }
+   ],
+   "page": 120,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1824",
+   "no": 1824,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi chạy nhanh hơn cô ta 5 phút.",
+   "zh": "我跑得比她快五分钟。",
+   "pinyin": "Wǒ pǎo de bǐ tā kuài wǔ fēnzhōng.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "跑",
+     "pinyin": "pǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "五",
+     "pinyin": "wǔ"
+    },
+    {
+     "zh": "分钟",
+     "pinyin": "fēnzhōng"
+    }
+   ],
+   "page": 120,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1825",
+   "no": 1825,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi chạy nhanh hơn cô ta 5 phút.",
+   "zh": "我比她跑得快五分钟。",
+   "pinyin": "Wǒ bǐ tā pǎo de kuài wǔ fēnzhōng.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "跑",
+     "pinyin": "pǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "五",
+     "pinyin": "wǔ"
+    },
+    {
+     "zh": "分钟",
+     "pinyin": "fēnzhōng"
+    }
+   ],
+   "page": 120,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1827",
+   "no": 1827,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Cô ta chạy không nhanh bằng tôi.",
+   "zh": "她没有我跑得快。",
+   "pinyin": "Tā méiyǒu wǒ pǎo de kuài.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "跑",
+     "pinyin": "pǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    }
+   ],
+   "page": 120,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1832",
+   "no": 1832,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi cảm thấy quyển sách này hay hơn so với quyển kia.",
+   "zh": "我觉得这本书比那本好看。",
+   "pinyin": "Wǒ juéde zhè běn shū bǐ nà běn hǎokàn.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "觉得",
+     "pinyin": "juéde"
+    },
+    {
+     "zh": "这",
+     "pinyin": "zhè"
+    },
+    {
+     "zh": "本",
+     "pinyin": "běn"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "那",
+     "pinyin": "nà"
+    },
+    {
+     "zh": "本",
+     "pinyin": "běn"
+    },
+    {
+     "zh": "好看",
+     "pinyin": "hǎokàn"
+    }
+   ],
+   "page": 120,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1837",
+   "no": 1837,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi viết chữ Hán đẹp hơn cô ta.",
+   "zh": "我写的汉字比她写的漂亮。",
+   "pinyin": "Wǒ xiě de hànzì bǐ tā xiě de piàoliang.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "汉字",
+     "pinyin": "hànzì"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "漂亮",
+     "pinyin": "piàoliang"
+    }
+   ],
+   "page": 121,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1838",
+   "no": 1838,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi viết chữ Hán tốt hơn cô ta.",
+   "zh": "我写汉字写得比她好。",
+   "pinyin": "Wǒ xiě hànzì xiě de bǐ tā hǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "汉字",
+     "pinyin": "hànzì"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 121,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1839",
+   "no": 1839,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Cô ta viết không đẹp bằng tôi.",
+   "zh": "她没有我写得漂亮。",
+   "pinyin": "Tā méiyǒu wǒ xiě de piàoliang.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "漂亮",
+     "pinyin": "piàoliang"
+    }
+   ],
+   "page": 121,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1840",
+   "no": 1840,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi hát hay hơn cô ta.",
+   "zh": "我唱歌唱得比她好。",
+   "pinyin": "Wǒ chàng gē chàng de bǐ tā hǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "唱歌",
+     "pinyin": "chàng gē"
+    },
+    {
+     "zh": "唱",
+     "pinyin": "chàng"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 121,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1841",
+   "no": 1841,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Cô ta hát không hay bằng tôi.",
+   "zh": "她没有我唱得好。",
+   "pinyin": "Tā méiyǒu wǒ chàng de hǎo.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "唱",
+     "pinyin": "chàng"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 121,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1860",
+   "no": 1860,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Tôi thi không tốt bằng bạn.",
+   "zh": "我没有你考得好。",
+   "pinyin": "Wǒ méiyǒu nǐ kǎo de hǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "考",
+     "pinyin": "kǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 122,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1875",
+   "no": 1875,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Chiếc điện thoại di động này đắt hơn nhiều so với chiếc kia.",
+   "zh": "这个手机比那个贵得多。",
+   "pinyin": "zhè ge shǒujī bǐ nàge guì de duō.",
+   "tokens": [
+    {
+     "zh": "这个",
+     "pinyin": "zhè ge"
+    },
+    {
+     "zh": "手机",
+     "pinyin": "shǒujī"
+    },
+    {
+     "zh": "比",
+     "pinyin": "bǐ"
+    },
+    {
+     "zh": "那个",
+     "pinyin": "nàge"
+    },
+    {
+     "zh": "贵",
+     "pinyin": "guì"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    }
+   ],
+   "page": 123,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2064",
+   "no": 2064,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Trò này thú vị quá.",
+   "zh": "这太有意思了。",
+   "pinyin": "Zhè tài yǒu yìsi le.",
+   "tokens": [
+    {
+     "zh": "这",
+     "pinyin": "Zhè"
+    },
+    {
+     "zh": "太",
+     "pinyin": "tài"
+    },
+    {
+     "zh": "有意思",
+     "pinyin": "yǒu yìsi"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 138,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2277",
+   "no": 2277,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Phòng học này quá bé, không ngồi hết được.",
+   "zh": "这个教室太小，坐不下。",
+   "pinyin": "Zhè ge jiàoshì tài xiǎo, zuò bú xià.",
+   "tokens": [
+    {
+     "zh": "这个",
+     "pinyin": "Zhè ge"
+    },
+    {
+     "zh": "教室",
+     "pinyin": "jiàoshì"
+    },
+    {
+     "zh": "太",
+     "pinyin": "tài"
+    },
+    {
+     "zh": "小",
+     "pinyin": "xiǎo"
+    },
+    {
+     "zh": "坐",
+     "pinyin": "zuò"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    }
+   ],
+   "page": 152,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2325",
+   "no": 2325,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Nhiều đồ quá, một mình tôi không cầm hết được.",
+   "zh": "东西太多了，我一个人拿不了。",
+   "pinyin": "Dōngxi tài duō le, wǒ yí ge rén ná bù liǎo.",
+   "tokens": [
+    {
+     "zh": "东西",
+     "pinyin": "Dōngxi"
+    },
+    {
+     "zh": "太",
+     "pinyin": "tài"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "一个人",
+     "pinyin": "yí ge rén"
+    },
+    {
+     "zh": "拿",
+     "pinyin": "ná"
+    },
+    {
+     "zh": "不了",
+     "pinyin": "bù liǎo"
+    }
+   ],
+   "page": 155,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-2330",
+   "no": 2330,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Phòng học này quá bé, không ngồi hết tưng đó người được.",
+   "zh": "这个教室太小，坐不下那么多人。",
+   "pinyin": "Zhè ge jiàoshì tài xiǎo, zuò bú xià nàme duō rén.",
+   "tokens": [
+    {
+     "zh": "这个",
+     "pinyin": "Zhè ge"
+    },
+    {
+     "zh": "教室",
+     "pinyin": "jiàoshì"
+    },
+    {
+     "zh": "太",
+     "pinyin": "tài"
+    },
+    {
+     "zh": "小",
+     "pinyin": "xiǎo"
+    },
+    {
+     "zh": "坐",
+     "pinyin": "zuò"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "那么",
+     "pinyin": "nàme"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "人",
+     "pinyin": "rén"
+    }
+   ],
+   "page": 155,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2417",
+   "no": 2417,
+   "unit": "s2-u23",
+   "level": 2,
+   "vi": "Phía trước người đông quá, tôi không lái xe vào tiếp được.",
+   "zh": "前边的人太多了，我开不过去。",
+   "pinyin": "Qiánbiān de rén tài duō le, wǒ kāi bú guòqù.",
+   "tokens": [
+    {
+     "zh": "前",
+     "pinyin": "Qián"
+    },
+    {
+     "zh": "边",
+     "pinyin": "biān"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "人",
+     "pinyin": "rén"
+    },
+    {
+     "zh": "太",
+     "pinyin": "tài"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "开",
+     "pinyin": "kāi"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "过去",
+     "pinyin": "guòqù"
+    }
+   ],
+   "page": 162,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-772",
+   "no": 772,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Cô ta đã ngủ rồi, bạn đừng gọi cô ta nữa.",
+   "zh": "她已经睡了，你别叫她了。",
+   "pinyin": "Tā yǐjīng shuì le, nǐ bié jiào tā le.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "已经",
+     "pinyin": "yǐjīng"
+    },
+    {
+     "zh": "睡",
+     "pinyin": "shuì"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "别",
+     "pinyin": "bié"
+    },
+    {
+     "zh": "叫",
+     "pinyin": "jiào"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 50,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-785",
+   "no": 785,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Cô ta đã đi chưa?",
+   "zh": "她走了没有？",
+   "pinyin": "Tā zǒu le méiyǒu?",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 50,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-800",
+   "no": 800,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Cô ta đã về chưa?",
+   "zh": "她回来了没有？",
+   "pinyin": "Tā huílai le méiyǒu?",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "回来",
+     "pinyin": "huílai"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 51,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-833",
+   "no": 833,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Hôm qua tôi đã đi rồi, hôm nay không muốn đi lại nữa.",
+   "zh": "昨天我已经去了，今天不想再去了。",
+   "pinyin": "Zuótiān wǒ yǐjīng qù le, jīntiān bùxiǎng zài qù le.",
+   "tokens": [
+    {
+     "zh": "昨天",
+     "pinyin": "Zuótiān"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "已经",
+     "pinyin": "yǐjīng"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "今天",
+     "pinyin": "jīntiān"
+    },
+    {
+     "zh": "不想",
+     "pinyin": "bùxiǎng"
+    },
+    {
+     "zh": "再",
+     "pinyin": "zài"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 53,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-886",
+   "no": 886,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Bạn đã uống thuốc chưa?",
+   "zh": "你吃药了没有？",
+   "pinyin": "Nǐ chī yào le méiyǒu?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "吃药",
+     "pinyin": "chī yào"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 56,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1109",
+   "no": 1109,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Bạn xem xong chưa?",
+   "zh": "你看完了没有？",
+   "pinyin": "Nǐ kàn wán le méiyǒu?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "完了",
+     "pinyin": "wán le"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 72,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1110",
+   "no": 1110,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Bạn làm xong chưa?",
+   "zh": "你做完了没有？",
+   "pinyin": "Nǐ zuò wán le méiyǒu?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "做完",
+     "pinyin": "zuò wán"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 72,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1113",
+   "no": 1113,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Tôi chưa xem xong.",
+   "zh": "我没有看完。",
+   "pinyin": "Wǒ méiyǒu kàn wán.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "完",
+     "pinyin": "wán"
+    }
+   ],
+   "page": 72,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1114",
+   "no": 1114,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Tôi chưa làm xong.",
+   "zh": "我没有做完。",
+   "pinyin": "Wǒ méiyǒu zuò wán.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "做完",
+     "pinyin": "zuò wán"
+    }
+   ],
+   "page": 72,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1135",
+   "no": 1135,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Những quần áo này bạn đã giặt xong chưa?",
+   "zh": "这些衣服你洗完了没有?",
+   "pinyin": "Zhè xiē yīfu nǐ xǐ wán le méiyǒu?",
+   "tokens": [
+    {
+     "zh": "这些",
+     "pinyin": "Zhè xiē"
+    },
+    {
+     "zh": "衣服",
+     "pinyin": "yīfu"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "洗",
+     "pinyin": "xǐ"
+    },
+    {
+     "zh": "完了",
+     "pinyin": "wán le"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 74,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1201",
+   "no": 1201,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Tôi đến Trung Quốc đã hơn hai tháng rồi.",
+   "zh": "我来中国已经两个多月了。",
+   "pinyin": "Wǒ lái zhōngguó yǐjīng liǎng ge duō yuè le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "中国",
+     "pinyin": "zhōngguó"
+    },
+    {
+     "zh": "已经",
+     "pinyin": "yǐjīng"
+    },
+    {
+     "zh": "两",
+     "pinyin": "liǎng"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "月",
+     "pinyin": "yuè"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 78,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-1282",
+   "no": 1282,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Tôi học Tiếng Trung đã học được mấy năm rồi.",
+   "zh": "我学汉语已经学了好几年了。",
+   "pinyin": "Wǒ xué hànyǔ yǐjīng xué le hǎo jǐ nián le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "学",
+     "pinyin": "xué"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "已经",
+     "pinyin": "yǐjīng"
+    },
+    {
+     "zh": "学",
+     "pinyin": "xué"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "好几年",
+     "pinyin": "hǎo jǐ nián"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 83,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1437",
+   "no": 1437,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Bạn đã mua được vé chưa?",
+   "zh": "你买到票了没有？",
+   "pinyin": "Nǐ mǎi dào piào le méiyǒu?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "买",
+     "pinyin": "mǎi"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    },
+    {
+     "zh": "票",
+     "pinyin": "piào"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 95,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1442",
+   "no": 1442,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Vé ngày mai đã bán hết rồi.",
+   "zh": "明天的票卖完了。",
+   "pinyin": "Míngtiān de piào mài wán le.",
+   "tokens": [
+    {
+     "zh": "明天",
+     "pinyin": "Míngtiān"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "票",
+     "pinyin": "piào"
+    },
+    {
+     "zh": "卖完",
+     "pinyin": "mài wán"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 95,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1496",
+   "no": 1496,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Tôi đã từng học Trung.",
+   "zh": "我学过汉语。",
+   "pinyin": "Wǒ xué guò hànyǔ.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "学",
+     "pinyin": "xué"
+    },
+    {
+     "zh": "过",
+     "pinyin": "guò"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    }
+   ],
+   "page": 99,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1499",
+   "no": 1499,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Bạn đã từng xem phim này chưa?",
+   "zh": "你看过这个电影没有？",
+   "pinyin": "Nǐ kàn guò zhè ge diànyǐng méiyǒu?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "过",
+     "pinyin": "guò"
+    },
+    {
+     "zh": "这个",
+     "pinyin": "zhè ge"
+    },
+    {
+     "zh": "电影",
+     "pinyin": "diànyǐng"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 99,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1500",
+   "no": 1500,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Tôi từng đến quán cơm đó ăn cơm.",
+   "zh": "我去那个饭店吃过饭。",
+   "pinyin": "Wǒ qù nàge fàndiàn chī guò fàn.",
+   "tokens": [
+    {
+     "zh": "我去",
+     "pinyin": "Wǒ qù"
+    },
+    {
+     "zh": "那个",
+     "pinyin": "nàge"
+    },
+    {
+     "zh": "饭店",
+     "pinyin": "fàndiàn"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "过",
+     "pinyin": "guò"
+    },
+    {
+     "zh": "饭",
+     "pinyin": "fàn"
+    }
+   ],
+   "page": 99,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1762",
+   "no": 1762,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Đã rất muộn rồi, chúng ta mau về nhà đi.",
+   "zh": "已经很晚了，我们快回家去吧。",
+   "pinyin": "Yǐjīng hěn wǎn le, wǒmen kuài huí jiā qù ba.",
+   "tokens": [
+    {
+     "zh": "已经",
+     "pinyin": "Yǐjīng"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "晚",
+     "pinyin": "wǎn"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "我们",
+     "pinyin": "wǒmen"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "回家",
+     "pinyin": "huí jiā"
+    },
+    {
+     "zh": "去",
+     "pinyin": "qù"
+    },
+    {
+     "zh": "吧",
+     "pinyin": "ba"
+    }
+   ],
+   "page": 116,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1771",
+   "no": 1771,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Các bạn đều đã từng xem phim này rồi, đúng không?",
+   "zh": "这个电影你们都看过了，是不是？",
+   "pinyin": "Zhè ge diànyǐng nǐmen dōu kàn guò le, shì bùshì?",
+   "tokens": [
+    {
+     "zh": "这个",
+     "pinyin": "Zhè ge"
+    },
+    {
+     "zh": "电影",
+     "pinyin": "diànyǐng"
+    },
+    {
+     "zh": "你们",
+     "pinyin": "nǐmen"
+    },
+    {
+     "zh": "都",
+     "pinyin": "dōu"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "过",
+     "pinyin": "guò"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "是不是",
+     "pinyin": "shì bùshì"
+    }
+   ],
+   "page": 117,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1954",
+   "no": 1954,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Tôi đã học Tiếng Trung hơn hai tháng rồi.",
+   "zh": "我已经学了两个多月汉语了。",
+   "pinyin": "Wǒ yǐjīng xué le liǎng ge duō yuè hànyǔ le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "已经",
+     "pinyin": "yǐjīng"
+    },
+    {
+     "zh": "学",
+     "pinyin": "xué"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "两",
+     "pinyin": "liǎng"
+    },
+    {
+     "zh": "个",
+     "pinyin": "ge"
+    },
+    {
+     "zh": "多",
+     "pinyin": "duō"
+    },
+    {
+     "zh": "月",
+     "pinyin": "yuè"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 129,
+   "check": "pinyin-matches-cedict-neutral-tone"
+  },
+  {
+   "id": "onbu-2224",
+   "no": 2224,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Đã mấy hôm tôi không thấy cô ta đi học.",
+   "zh": "已经好几天我没有看见她来上课了。",
+   "pinyin": "Yǐjīng hǎo jǐ tiān wǒ méiyǒu kànjiàn tā lái shàngkè le.",
+   "tokens": [
+    {
+     "zh": "已经",
+     "pinyin": "Yǐjīng"
+    },
+    {
+     "zh": "好几",
+     "pinyin": "hǎo jǐ"
+    },
+    {
+     "zh": "天",
+     "pinyin": "tiān"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "看见",
+     "pinyin": "kànjiàn"
+    },
+    {
+     "zh": "她",
+     "pinyin": "tā"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    },
+    {
+     "zh": "上课",
+     "pinyin": "shàngkè"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 148,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2429",
+   "no": 2429,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Tôi đã chạy rất lâu rồi, tôi không chạy được nữa rồi.",
+   "zh": "我已经跑了很长时间了，我跑不动了。",
+   "pinyin": "Wǒ yǐjīng pǎo le hěn cháng shíjiān le, wǒ pǎo bú dòng le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "已经",
+     "pinyin": "yǐjīng"
+    },
+    {
+     "zh": "跑",
+     "pinyin": "pǎo"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "很",
+     "pinyin": "hěn"
+    },
+    {
+     "zh": "长",
+     "pinyin": "cháng"
+    },
+    {
+     "zh": "时间",
+     "pinyin": "shíjiān"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    },
+    {
+     "zh": "我",
+     "pinyin": "wǒ"
+    },
+    {
+     "zh": "跑",
+     "pinyin": "pǎo"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "动",
+     "pinyin": "dòng"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 162,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2834",
+   "no": 2834,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Bạn đã từng xem cuốn sách này chưa?",
+   "zh": "你看过这本书吗？",
+   "pinyin": "Nǐ kàn guò zhè běn shū ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "过",
+     "pinyin": "guò"
+    },
+    {
+     "zh": "这",
+     "pinyin": "zhè"
+    },
+    {
+     "zh": "本",
+     "pinyin": "běn"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 193,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2899",
+   "no": 2899,
+   "unit": "s2-u24",
+   "level": 2,
+   "vi": "Những cuốn sách này bạn đã xem hết mấy quyển?",
+   "zh": "这些书你看完几本了？",
+   "pinyin": "Zhè xiē shū nǐ kàn wán jǐ běn le?",
+   "tokens": [
+    {
+     "zh": "这些",
+     "pinyin": "Zhè xiē"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū"
+    },
+    {
+     "zh": "你",
+     "pinyin": "nǐ"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "完",
+     "pinyin": "wán"
+    },
+    {
+     "zh": "几",
+     "pinyin": "jǐ"
+    },
+    {
+     "zh": "本",
+     "pinyin": "běn"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 197,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-710",
+   "no": 710,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cô ta nói Tiếng Trung thế nào?",
+   "zh": "她汉语说得怎么样？",
+   "pinyin": "Tā hànyǔ shuō de zěnme yàng?",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "怎么样",
+     "pinyin": "zěnme yàng"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-711",
+   "no": 711,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cô ta nói Tiếng Trung rất tốt.",
+   "zh": "她汉语说得很不错。",
+   "pinyin": "Tā hànyǔ shuō de hěn bú cuò.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "得很",
+     "pinyin": "de hěn"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "错",
+     "pinyin": "cuò"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-710"
+  },
+  {
+   "id": "onbu-712",
+   "no": 712,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cô ta nói Tiếng Trung tốt không?",
+   "zh": "她说汉语说得好吗？",
+   "pinyin": "Tā shuō hànyǔ shuō de hǎo ma?",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-713",
+   "no": 713,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cô ta nói Tiếng Trung nói rất tốt.",
+   "zh": "她说汉语说得很好。",
+   "pinyin": "Tā shuō hànyǔ shuō de hěn hǎo.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "得很",
+     "pinyin": "de hěn"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-712"
+  },
+  {
+   "id": "onbu-716",
+   "no": 716,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Bạn nói Tiếng Trung thế nào?",
+   "zh": "你汉语说得怎么样？",
+   "pinyin": "Nǐ hànyǔ shuō de zěnme yàng?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "怎么样",
+     "pinyin": "zěnme yàng"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-717",
+   "no": 717,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Tôi nói Tiếng Trung không tốt.",
+   "zh": "我汉语说得不好。",
+   "pinyin": "Wǒ hànyǔ shuō de bù hǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "说",
+     "pinyin": "shuō"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "不好",
+     "pinyin": "bù hǎo"
+    }
+   ],
+   "page": 46,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-716"
+  },
+  {
+   "id": "onbu-726",
+   "no": 726,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cô ta học Tiếng Trung thế nào?",
+   "zh": "她汉语学得怎么样？",
+   "pinyin": "Tā hànyǔ xué de zěnme yàng?",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "学",
+     "pinyin": "xué"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "怎么样",
+     "pinyin": "zěnme yàng"
+    }
+   ],
+   "page": 47,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-727",
+   "no": 727,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cô ta học Tiếng Trung học rất tốt.",
+   "zh": "她学汉语学得很好。",
+   "pinyin": "Tā xué hànyǔ xué de hěn hǎo.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "学",
+     "pinyin": "xué"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "学",
+     "pinyin": "xué"
+    },
+    {
+     "zh": "得很",
+     "pinyin": "de hěn"
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo"
+    }
+   ],
+   "page": 47,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-726"
+  },
+  {
+   "id": "onbu-737",
+   "no": 737,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cô ta viết chữ Hán nhanh hay không?",
+   "zh": "她写汉字写得快不快？",
+   "pinyin": "Tā xiě hànzì xiě de kuài bú kuài?",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "汉字",
+     "pinyin": "hànzì"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    }
+   ],
+   "page": 47,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-738",
+   "no": 738,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cô ta viết chữ Hán viết rất nhanh, nhưng mà không đẹp.",
+   "zh": "她写汉字写得很快，但是不好看。",
+   "pinyin": "Tā xiě hànzì xiě de hěn kuài, dànshì bù hǎokàn.",
+   "tokens": [
+    {
+     "zh": "她",
+     "pinyin": "Tā"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "汉字",
+     "pinyin": "hànzì"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "得很",
+     "pinyin": "de hěn"
+    },
+    {
+     "zh": "快",
+     "pinyin": "kuài"
+    },
+    {
+     "zh": "但是",
+     "pinyin": "dànshì"
+    },
+    {
+     "zh": "不好",
+     "pinyin": "bù hǎo"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    }
+   ],
+   "page": 47,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-737"
+  },
+  {
+   "id": "onbu-1089",
+   "no": 1089,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Tôi nhìn nhầm đề rồi.",
+   "zh": "我看错题了。",
+   "pinyin": "Wǒ kàn cuò tí le.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "看错",
+     "pinyin": "kàn cuò"
+    },
+    {
+     "zh": "题",
+     "pinyin": "tí"
+    },
+    {
+     "zh": "了",
+     "pinyin": "le"
+    }
+   ],
+   "page": 71,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1116",
+   "no": 1116,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Tôi không viết sai.",
+   "zh": "我没有写错。",
+   "pinyin": "Wǒ méiyǒu xiě cuò.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    },
+    {
+     "zh": "写",
+     "pinyin": "xiě"
+    },
+    {
+     "zh": "错",
+     "pinyin": "cuò"
+    }
+   ],
+   "page": 73,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-1431",
+   "no": 1431,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Cửa đã mở chưa?",
+   "zh": "门开着没有？",
+   "pinyin": "Mén kāizhe méiyǒu?",
+   "tokens": [
+    {
+     "zh": "门",
+     "pinyin": "Mén"
+    },
+    {
+     "zh": "开",
+     "pinyin": "kāi"
+    },
+    {
+     "zh": "着",
+     "pinyin": "zhe"
+    },
+    {
+     "zh": "没有",
+     "pinyin": "méiyǒu"
+    }
+   ],
+   "page": 94,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2251",
+   "no": 2251,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Về được.",
+   "zh": "回得来。",
+   "pinyin": "Huí de lái.",
+   "tokens": [
+    {
+     "zh": "回",
+     "pinyin": "Huí"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    }
+   ],
+   "page": 150,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2261",
+   "no": 2261,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Tôi xem hiểu.",
+   "zh": "我看得懂。",
+   "pinyin": "Wǒ kàn de dǒng.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "看",
+     "pinyin": "kàn"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "懂",
+     "pinyin": "dǒng"
+    }
+   ],
+   "page": 151,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2266",
+   "no": 2266,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Tôi nghe hiểu.",
+   "zh": "我听得懂。",
+   "pinyin": "Wǒ tīng de dǒng.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "听得懂",
+     "pinyin": "tīng de dǒng"
+    }
+   ],
+   "page": 151,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2274",
+   "no": 2274,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Tôi ăn được hết.",
+   "zh": "我吃得了。",
+   "pinyin": "Wǒ chī de liǎo.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "吃",
+     "pinyin": "chī"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "了",
+     "pinyin": "liǎo"
+    }
+   ],
+   "page": 151,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2304",
+   "no": 2304,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Mua được.",
+   "zh": "买得到。",
+   "pinyin": "Mǎi de dào.",
+   "tokens": [
+    {
+     "zh": "买",
+     "pinyin": "Mǎi"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    }
+   ],
+   "page": 153,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2308",
+   "no": 2308,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Mời được.",
+   "zh": "请得到。",
+   "pinyin": "Qǐng de dào.",
+   "tokens": [
+    {
+     "zh": "请",
+     "pinyin": "Qǐng"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    }
+   ],
+   "page": 153,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2309",
+   "no": 2309,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Sách tôi cần có tìm được hay không?",
+   "zh": "我要的汉语书找得到找不到？",
+   "pinyin": "Wǒ yào de hànyǔ shū zhǎo de dào zhǎo bú dào?",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "要",
+     "pinyin": "yào"
+    },
+    {
+     "zh": "的",
+     "pinyin": "de"
+    },
+    {
+     "zh": "汉语",
+     "pinyin": "hànyǔ"
+    },
+    {
+     "zh": "书",
+     "pinyin": "shū"
+    },
+    {
+     "zh": "找",
+     "pinyin": "zhǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    },
+    {
+     "zh": "找",
+     "pinyin": "zhǎo"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    }
+   ],
+   "page": 154,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2310",
+   "no": 2310,
+   "unit": "s2-u25",
+   "level": 1,
+   "vi": "Không tìm được.",
+   "zh": "找不到。",
+   "pinyin": "Zhǎo bú dào.",
+   "tokens": [
+    {
+     "zh": "找",
+     "pinyin": "Zhǎo"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "到",
+     "pinyin": "dào"
+    }
+   ],
+   "page": 154,
+   "check": "pinyin-matches-cedict",
+   "replyTo": "onbu-2309"
+  },
+  {
+   "id": "onbu-2403",
+   "no": 2403,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Nhớ được.",
+   "zh": "记得住。",
+   "pinyin": "Jì de zhù.",
+   "tokens": [
+    {
+     "zh": "记得",
+     "pinyin": "Jì de"
+    },
+    {
+     "zh": "住",
+     "pinyin": "zhù"
+    }
+   ],
+   "page": 161,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2421",
+   "no": 2421,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Tôi không cầm xuống được.",
+   "zh": "我拿不下来。",
+   "pinyin": "Wǒ ná bú xiàlái.",
+   "tokens": [
+    {
+     "zh": "我",
+     "pinyin": "Wǒ"
+    },
+    {
+     "zh": "拿",
+     "pinyin": "ná"
+    },
+    {
+     "zh": "不",
+     "pinyin": "bú"
+    },
+    {
+     "zh": "下",
+     "pinyin": "xià"
+    },
+    {
+     "zh": "来",
+     "pinyin": "lái"
+    }
+   ],
+   "page": 162,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2424",
+   "no": 2424,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Bạn có đi được không?",
+   "zh": "你走得动吗？",
+   "pinyin": "Nǐ zǒu de dòng ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "走",
+     "pinyin": "zǒu"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "动",
+     "pinyin": "dòng"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 162,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2428",
+   "no": 2428,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Bạn có chạy được nữa không?",
+   "zh": "你跑得动吗？",
+   "pinyin": "Nǐ pǎo de dòng ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "跑",
+     "pinyin": "pǎo"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "动",
+     "pinyin": "dòng"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 162,
+   "check": "pinyin-matches-cedict"
+  },
+  {
+   "id": "onbu-2432",
+   "no": 2432,
+   "unit": "s2-u25",
+   "level": 2,
+   "vi": "Bạn lái xe có chạy được không?",
+   "zh": "你开得动吗？",
+   "pinyin": "Nǐ kāi de dòng ma?",
+   "tokens": [
+    {
+     "zh": "你",
+     "pinyin": "Nǐ"
+    },
+    {
+     "zh": "开",
+     "pinyin": "kāi"
+    },
+    {
+     "zh": "得",
+     "pinyin": "de"
+    },
+    {
+     "zh": "动",
+     "pinyin": "dòng"
+    },
+    {
+     "zh": "吗",
+     "pinyin": "ma"
+    }
+   ],
+   "page": 163,
+   "check": "pinyin-matches-cedict"
+  }
+ ]
+}

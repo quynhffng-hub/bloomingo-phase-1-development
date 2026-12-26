@@ -1,0 +1,190 @@
+{
+ "lesson": 14,
+ "start": 130,
+ "r1": {
+  "page": 133,
+  "crop": null,
+  "items": [
+   [
+    "长城很漂亮，我已经去过三次了。",
+    "Chángchéng hěn piàoliang, wǒ yǐjīng qùguo sān cì le."
+   ],
+   [
+    "来中国以后，我已经得过两次病了。",
+    "Lái Zhōngguó yǐhòu, wǒ yǐjīng déguo liǎng cì bìng le."
+   ],
+   [
+    "虽然是晴天，但是很冷。",
+    "Suīrán shì qíngtiān, dànshì hěn lěng."
+   ],
+   [
+    "不下雨了，天晴了。",
+    "Bú xià yǔ le, tiān qíng le."
+   ],
+   [
+    "我们已经学过这个汉字了。",
+    "Wǒmen yǐjīng xuéguo zhège Hànzì le."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 134,
+  "options": [
+   [
+    "有意思",
+    "yǒu yìsi"
+   ],
+   [
+    "但是",
+    "dànshì"
+   ],
+   [
+    "意思",
+    "yìsi"
+   ],
+   [
+    "过",
+    "guò"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "听说",
+    "tīngshuō"
+   ]
+  ],
+  "items": [
+   [
+    "老师的话是什么（　），我没听懂。",
+    "Lǎoshī de huà shì shénme (　), wǒ méi tīngdǒng."
+   ],
+   [
+    "我（　）这本书非常好看，但是我还没看过。",
+    "Wǒ (　) zhè běn shū fēicháng hǎokàn, dànshì wǒ hái méi kànguo."
+   ],
+   [
+    "那个电影太（　）了，我已经看过两次了。",
+    "Nàge diànyǐng tài (　) le, wǒ yǐjīng kànguo liǎng cì le."
+   ],
+   [
+    "虽然工作很忙，（　）我每个星期都要运动。",
+    "Suīrán gōngzuò hěn máng, (　) wǒ měi ge xīngqī dōu yào yùndòng."
+   ],
+   [
+    "我已经去（　）北京好几次了，但是还想再去玩儿玩儿。",
+    "Wǒ yǐjīng qù (　) Běijīng hǎo jǐ cì le, dànshì hái xiǎng zài qù wánrwanr."
+   ]
+  ]
+ },
+ "r3": {
+  "page": 135,
+  "items": [
+   [
+    "昨天和朋友们在外面玩儿了一个晚上，很累，但是非常高兴。",
+    "Zuótiān hé péngyoumen zài wàimian wánr le yí ge wǎnshang, hěn lèi, dànshì fēicháng gāoxìng.",
+    "昨天玩儿得不好。",
+    "Zuótiān wánr de bù hǎo."
+   ],
+   [
+    "他做的菜比我做的好吃，但是因为工作忙，他很少做。",
+    "Tā zuò de cài bǐ wǒ zuò de hǎochī, dànshì yīnwèi gōngzuò máng, tā hěn shǎo zuò.",
+    "他不会做菜。",
+    "Tā bú huì zuò cài."
+   ],
+   [
+    "我和朋友们去过这家商店，还在这儿买过两次东西。",
+    "Wǒ hé péngyoumen qùguo zhè jiā shāngdiàn, hái zài zhèr mǎiguo liǎng cì dōngxi.",
+    "这个商店他去过两次。",
+    "Zhège shāngdiàn tā qùguo liǎng cì."
+   ],
+   [
+    "从学校到机场，坐出租车要一个小时，我们10点的飞机，8点从学校走可以吗？",
+    "Cóng xuéxiào dào jīchǎng, zuò chūzūchē yào yí ge xiǎoshí, wǒmen shí diǎn de fēijī, bā diǎn cóng xuéxiào zǒu kěyǐ ma?",
+    "他们要坐8点的飞机。",
+    "Tāmen yào zuò bā diǎn de fēijī."
+   ],
+   [
+    "小李说这个电影很有意思，但是我没看过。",
+    "Xiǎo Lǐ shuō zhège diànyǐng hěn yǒu yìsi, dànshì wǒ méi kànguo.",
+    "小李看过这个电影。",
+    "Xiǎo Lǐ kànguo zhège diànyǐng."
+   ]
+  ]
+ },
+ "r4": {
+  "page": 136,
+  "options": [
+   [
+    "你出去的时候多穿些衣服。",
+    "Nǐ chūqu de shíhou duō chuān xiē yīfu."
+   ],
+   [
+    "你在那个商店买过东西没有？",
+    "Nǐ zài nàge shāngdiàn mǎiguo dōngxi méiyǒu?"
+   ],
+   [
+    "妈妈告诉过我很多次，长时间玩儿电脑和手机对眼睛不好。",
+    "Māma gàosu guo wǒ hěn duō cì, cháng shíjiān wánr diànnǎo hé shǒujī duì yǎnjing bù hǎo."
+   ],
+   [
+    "没学过，听说很难，但是很有意思。",
+    "Méi xuéguo, tīngshuō hěn nán, dànshì hěn yǒu yìsi."
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "没关系，喜欢就买吧。",
+    "Méi guānxi, xǐhuan jiù mǎi ba."
+   ]
+  ],
+  "items": [
+   [
+    "你学过汉语吗？",
+    "Nǐ xuéguo Hànyǔ ma?"
+   ],
+   [
+    "今天真冷，第一次到了零下10度。",
+    "Jīntiān zhēn lěng, dì yī cì dàole língxià shí dù."
+   ],
+   [
+    "所以我现在很少玩儿电脑和手机了。",
+    "Suǒyǐ wǒ xiànzài hěn shǎo wánr diànnǎo hé shǒujī le."
+   ],
+   [
+    "我很喜欢这件衣服，但是觉得有点儿贵。",
+    "Wǒ hěn xǐhuan zhè jiàn yīfu, dànshì juéde yǒudiǎnr guì."
+   ],
+   [
+    "东西还可以，而且很便宜。",
+    "Dōngxi hái kěyǐ, érqiě hěn piányi."
+   ]
+  ]
+ },
+ "h1": {
+  "page": 138,
+  "radicals": [
+   "雨",
+   "贝"
+  ],
+  "chars": "雪赔雷员货霜零账"
+ },
+ "h2": {
+  "page": 138,
+  "crop": [
+   310,
+   1160,
+   950,
+   1640
+  ],
+  "words": [
+   "商品",
+   "商人",
+   "商店",
+   "顾客"
+  ]
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "lesson": 8,
+ "start": 76,
+ "r1": {
+  "page": 79,
+  "crop": null,
+  "items": [
+   [
+    "我今天很忙，没时间看电影。",
+    "Wǒ jīntiān hěn máng, méi shíjiān kàn diànyǐng."
+   ],
+   [
+    "外面天气很好，我们一起去运动运动吧。",
+    "Wàimian tiānqì hěn hǎo, wǒmen yìqǐ qù yùndòng yùndòng ba."
+   ],
+   [
+    "王老师让我给张朋打个电话。",
+    "Wáng lǎoshī ràng wǒ gěi Zhāng Péng dǎ ge diànhuà."
+   ],
+   [
+    "妈妈生病了，我们去医院看看她吧。",
+    "Māma shēng bìng le, wǒmen qù yīyuàn kànkan tā ba."
+   ],
+   [
+    "小王告诉我，这个商店的东西有点儿贵。",
+    "Xiǎo Wáng gàosu wǒ, zhège shāngdiàn de dōngxi yǒudiǎnr guì."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 80,
+  "options": [
+   [
+    "等",
+    "děng"
+   ],
+   [
+    "让",
+    "ràng"
+   ],
+   [
+    "再",
+    "zài"
+   ],
+   [
+    "事情",
+    "shìqing"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "找",
+    "zhǎo"
+   ]
+  ],
+  "items": [
+   [
+    "我这个星期太忙了，下个星期再（　）时间一起去看电影吧。",
+    "Wǒ zhège xīngqī tài máng le, xià ge xīngqī zài (　) shíjiān yìqǐ qù kàn diànyǐng ba."
+   ],
+   [
+    "张老师在上课呢，他让你（　）一会儿。",
+    "Zhāng lǎoshī zài shàng kè ne, tā ràng nǐ (　) yíhuìr."
+   ],
+   [
+    "王老师（　）我告诉你，明天他有事，不能来上课了。",
+    "Wáng lǎoshī (　) wǒ gàosu nǐ, míngtiān tā yǒu shì, bù néng lái shàng kè le."
+   ],
+   [
+    "大卫今天不在家，你明天（　）给他打电话吧。",
+    "Dàwèi jīntiān bú zài jiā, nǐ míngtiān (　) gěi tā dǎ diànhuà ba."
+   ],
+   [
+    "请问，你找服务员有什么（　）？",
+    "Qǐngwèn, nǐ zhǎo fúwùyuán yǒu shénme (　)?"
+   ]
+  ]
+ },
+ "r3": {
+  "page": 81,
+  "items": [
+   [
+    "王老师让我给大卫打个电话。",
+    "Wáng lǎoshī ràng wǒ gěi Dàwèi dǎ ge diànhuà.",
+    "王老师给大卫打电话。",
+    "Wáng lǎoshī gěi Dàwèi dǎ diànhuà."
+   ],
+   [
+    "今天下午我没时间，明天再去看电影吧。",
+    "Jīntiān xiàwǔ wǒ méi shíjiān, míngtiān zài qù kàn diànyǐng ba.",
+    "今天不能去看电影。",
+    "Jīntiān bù néng qù kàn diànyǐng."
+   ],
+   [
+    "这件白的有点儿长，那件黑的有点儿贵。",
+    "Zhè jiàn bái de yǒudiǎnr cháng, nà jiàn hēi de yǒudiǎnr guì.",
+    "两件衣服，我都不喜欢。",
+    "Liǎng jiàn yīfu, wǒ dōu bù xǐhuan."
+   ],
+   [
+    "今天天气不太好，等天气好的时候再去给你买自行车吧。",
+    "Jīntiān tiānqì bú tài hǎo, děng tiānqì hǎo de shíhou zài qù gěi nǐ mǎi zìxíngchē ba.",
+    "外面正在下雨。",
+    "Wàimian zhèngzài xià yǔ."
+   ],
+   [
+    "你看，这是我们家的猫，眼睛漂亮吧？是我姐姐送给我的。",
+    "Nǐ kàn, zhè shì wǒmen jiā de māo, yǎnjing piàoliang ba? Shì wǒ jiějie sòng gěi wǒ de.",
+    "猫不是我家的。",
+    "Māo bú shì wǒ jiā de."
+   ]
+  ]
+ },
+ "r4": {
+  "page": 82,
+  "options": [
+   [
+    "这件白的有点儿长，这件黑的我也不太喜欢，我再看看吧。",
+    "Zhè jiàn bái de yǒudiǎnr cháng, zhè jiàn hēi de wǒ yě bú tài xǐhuan, wǒ zài kànkan ba."
+   ],
+   [
+    "服务员，我想要点儿热水。",
+    "Fúwùyuán, wǒ xiǎng yào diǎnr rèshuǐ."
+   ],
+   [
+    "明天要考试，考试后再去看吧。",
+    "Míngtiān yào kǎoshì, kǎoshì hòu zài qù kàn ba."
+   ],
+   [
+    "让我想想再告诉你。",
+    "Ràng wǒ xiǎngxiang zài gàosu nǐ."
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "听说他生病了，我想去医院看看他。",
+    "Tīngshuō tā shēng bìng le, wǒ xiǎng qù yīyuàn kànkan tā."
+   ]
+  ],
+  "items": [
+   [
+    "你想看什么电影？",
+    "Nǐ xiǎng kàn shénme diànyǐng?"
+   ],
+   [
+    "你找大卫有什么事情吗？",
+    "Nǐ zhǎo Dàwèi yǒu shénme shìqing ma?"
+   ],
+   [
+    "这些都是今天新来的衣服。",
+    "Zhèxiē dōu shì jīntiān xīn lái de yīfu."
+   ],
+   [
+    "好的，请问您住哪个房间？",
+    "Hǎo de, qǐngwèn nín zhù nǎ ge fángjiān?"
+   ],
+   [
+    "晚上去看电影，好吗？",
+    "Wǎnshang qù kàn diànyǐng, hǎo ma?"
+   ]
+  ]
+ },
+ "h1": {
+  "page": 84,
+  "radicals": [
+   "又",
+   "巾"
+  ],
+  "chars": "对帐圣帮欢帘帽取"
+ },
+ "h2": {
+  "page": 84,
+  "crop": [
+   300,
+   1160,
+   960,
+   1645
+  ],
+  "words": [
+   "驾驶员",
+   "售货员",
+   "服务员",
+   "飞行员"
+  ]
+ }
+}

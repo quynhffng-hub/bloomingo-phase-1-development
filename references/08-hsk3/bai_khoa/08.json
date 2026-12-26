@@ -1,0 +1,40 @@
+{"lesson":8,"titleZh":"你去哪儿我就去哪儿。","titlePinyin":"Nǐ qù nǎr wǒ jiù qù nǎr.","titleVi":"Em đi đâu thì anh đi đến đó.","page":80,
+"texts":[
+{"n":1,"sceneZh":"在休息室","sceneVi":"Trong phòng giải lao","page":81,"lines":[
+{"s":"同事","zh":"听说你最近打算买房子？","py":"Tīngshuō nǐ zuìjìn dǎsuàn mǎi fángzi?"},
+{"s":"小丽","zh":"是，昨天去看了看，今天又去看了看，明天还要再去看看。","py":"Shì, zuótiān qù kànle kàn, jīntiān yòu qù kànle kàn, míngtiān hái yào zài qù kànkan."},
+{"s":"同事","zh":"都不满意吗？","py":"Dōu bù mǎnyì ma?"},
+{"s":"小丽","zh":"一个没有电梯，不方便。一个有电梯，但是在二十层。","py":"Yí ge méiyǒu diàntī, bù fāngbiàn. Yí ge yǒu diàntī, dànshì zài èrshí céng."},
+{"s":"同事","zh":"二十层怎么了？","py":"Èrshí céng zěnme le?"},
+{"s":"小丽","zh":"太高了，往下看多害怕啊！","py":"Tài gāo le, wǎng xià kàn duō hàipà a!"}],
+"words":[["又","yòu","phó.","lại"],["满意","mǎnyì","đgt.","hài lòng, vừa ý"],["电梯","diàntī","dt.","thang máy"],["层","céng","lượng.","tầng"],["害怕","hài pà","đgt.","sợ"]]},
+{"n":2,"sceneZh":"在学校","sceneVi":"Ở trường","page":81,"lines":[
+{"s":"小明","zh":"听说你下个星期就要回国了？","py":"Tīngshuō nǐ xià ge xīngqī jiù yào huí guó le?"},
+{"s":"马可","zh":"是啊，真不想离开北京。","py":"Shì a, zhēn bù xiǎng líkāi Běijīng."},
+{"s":"小明","zh":"我下星期不在北京，不能去机场送你了。","py":"Wǒ xià xīngqī bú zài Běijīng, bù néng qù jīchǎng sòng nǐ le."},
+{"s":"马可","zh":"没关系，你忙吧。","py":"Méi guānxi, nǐ máng ba."},
+{"s":"小明","zh":"这个小熊猫送给你，欢迎你以后再到中国来。","py":"Zhège xiǎo xióngmāo sòng gěi nǐ, huānyíng nǐ yǐhòu zài dào Zhōngguó lái."},
+{"s":"马可","zh":"谢谢。希望以后能再见面。","py":"Xièxie. Xīwàng yǐhòu néng zài jiàn miàn."}],
+"words":[["熊猫","xióngmāo","dt.","gấu trúc, panda"],["见面","jiàn miàn","đgt.","gặp, gặp nhau"]]},
+{"n":3,"sceneZh":"在咖啡厅","sceneVi":"Ở quán cà phê","page":81,"lines":[
+{"s":"小丽","zh":"小刚，我们坐哪儿？","py":"Xiǎogāng, wǒmen zuò nǎr?"},
+{"s":"小刚","zh":"你坐哪儿我就坐哪儿。","py":"Nǐ zuò nǎr wǒ jiù zuò nǎr."},
+{"s":"小丽","zh":"坐这儿吧，这儿安静。你想喝什么饮料？","py":"Zuò zhèr ba, zhèr ānjìng. Nǐ xiǎng hē shénme yǐnliào?"},
+{"s":"小刚","zh":"你喝什么我就喝什么。","py":"Nǐ hē shénme wǒ jiù hē shénme."},
+{"s":"小丽","zh":"喝可乐吧。你等我一会儿，我马上回来。","py":"Hē kělè ba. Nǐ děng wǒ yíhuìr, wǒ mǎshàng huílai."},
+{"s":"小刚","zh":"小丽，你去哪儿？你去哪儿我就去哪儿。","py":"Xiǎolì, nǐ qù nǎr? Nǐ qù nǎr wǒ jiù qù nǎr."},
+{"s":"小丽","zh":"我去洗手间。","py":"Wǒ qù xǐshǒujiān."}],
+"words":[["安静","ānjìng","tt.","yên tĩnh"],["*可乐","kělè","dt.","coca-cola"],["一会儿","yíhuìr","dt.","chốc lát, một lát"],["马上","mǎshàng","phó.","liền, ngay lập tức"],["洗手间","xǐshǒujiān","dt.","nhà vệ sinh"]]},
+{"n":4,"sceneZh":"在周明家","sceneVi":"Tại nhà Châu Minh","page":82,"lines":[
+{"s":"老同学","zh":"快五年了，你几乎没变化。","py":"Kuài wǔ nián le, nǐ jīhū méi biànhuà."},
+{"s":"周太太","zh":"谁说的？我胖了，以前的衣服都不能穿了。","py":"Shéi shuō de? Wǒ pàng le, yǐqián de yīfu dōu bù néng chuān le."},
+{"s":"老同学","zh":"健康最重要，胖瘦没关系。","py":"Jiànkāng zuì zhòngyào, pàng shòu méi guānxi."},
+{"s":"周太太","zh":"是呀，想吃什么就吃什么。","py":"Shì a, xiǎng chī shénme jiù chī shénme."},
+{"s":"老同学","zh":"你做饭还是周明做饭？","py":"Nǐ zuò fàn háishi Zhōu Míng zuò fàn?"},
+{"s":"周太太","zh":"我做，我想吃什么就做什么，想吃多少就做多少。","py":"Wǒ zuò, wǒ xiǎng chī shénme jiù zuò shénme, xiǎng chī duōshao jiù zuò duōshao."}],
+"words":[["老","lǎo","tt.","già, cũ"],["几乎","jīhū","phó.","hầu như, gần như"],["变化","biànhuà","đgt.","thay đổi"],["健康","jiànkāng","tt.","khỏe mạnh"],["重要","zhòngyào","tt.","quan trọng"]]}],
+"notes":[
+{"titleZh":"“又”和“再”","titleVi":"又 và 再","page":83,"vi":"Cả hai phó từ 又 và 再 đều có thể được dùng trước động từ để chỉ một hành động/tình huống được lặp lại. “又 + động từ” thường cho biết hành động/tình huống đó đã xảy ra còn “再 + động từ” cho biết hành động/tình huống đó vẫn chưa xảy ra. Ví dụ (1)–(4) có 又, ví dụ (5)–(8) có 再.","examples":[{"zh":"上个星期我买了一条裤子，昨天又买了一条。"},{"zh":"你上午已经喝了一杯咖啡，下午怎么又喝了一杯？"},{"zh":"小刚，你前天迟到，昨天迟到，今天怎么又迟到了？"},{"zh":"我昨天看了一个电影，今天又看了一个。"},{"zh":"你只吃了一点儿饭，再吃一点儿吧。"},{"zh":"家里只有一个面包了，我们再买一些吧。"},{"zh":"那个饭馆我昨天去了一次，明天还想再去一次。"},{"zh":"昨天去看了看，今天又去看了看，明天还要再去看看。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["我上个星期去了那个中国饭馆，明天想____去一次。","你怎么____买了一条裤子？不是已经有一条了吗？","刚才我去找他，他没在办公室，我一会儿____去。"]}},
+{"titleZh":"疑问代词活用1","titleVi":"Đại từ nghi vấn được sử dụng linh hoạt (1)","page":83,"vi":"就 có thể được dùng ở giữa hai đại từ nghi vấn giống nhau. Trong trường hợp này, hai đại từ nghi vấn không diễn tả sự nghi vấn mà chỉ đối tượng giống nhau (người, sự vật hay cách thức không xác định). Khi hai mệnh đề có cùng chủ ngữ thì ta có thể lược bỏ chủ ngữ trong mệnh đề sau, khi hai mệnh đề có chủ ngữ khác nhau thì ta phải đặt chủ ngữ thứ hai trước 就.","examples":[{"zh":"什么东西便宜我就买什么。"},{"zh":"你哪天有时间就哪天来我家吧。"},{"zh":"谁喜欢他他就喜欢谁。"},{"zh":"你坐哪儿我就坐哪儿。"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：你想喝点儿什么？B：____。","A：我们什么时候去爬山？B：____。","A：你想跟谁一起去旅游？B：____。"]}}]}

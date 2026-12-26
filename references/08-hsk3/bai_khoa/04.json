@@ -1,0 +1,42 @@
+{"lesson":4,"titleZh":"她总是笑着跟客人说话。","titlePinyin":"Tā zǒngshì xiàozhe gēn kèrén shuō huà.","titleVi":"Cô ấy luôn cười khi nói chuyện với khách hàng.","page":45,
+"texts":[
+{"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","page":46,"lines":[
+{"s":"小明","zh":"这是你们比赛的照片吗？","py":"Zhè shì nǐmen bǐsài de zhàopiàn ma?"},
+{"s":"马可","zh":"是，这是我们比赛后照的。","py":"Shì, zhè shì wǒmen bǐsài hòu zhào de."},
+{"s":"小明","zh":"照得不错，你们都是一个年级的吗？","py":"Zhào de búcuò, nǐmen dōu shì yí ge niánjí de ma?"},
+{"s":"马可","zh":"不是。那个又高又漂亮的女孩儿是二年级的。","py":"Bú shì. Nàge yòu gāo yòu piàoliang de nǚháir shì èr niánjí de."},
+{"s":"小明","zh":"旁边那个拿着书笑的人是谁？","py":"Pángbiān nàge názhe shū xiào de rén shì shéi?"},
+{"s":"马可","zh":"那是我！","py":"Nà shì wǒ!"}],
+"words":[["比赛","bǐsài","dt.","cuộc thi đấu"],["照片","zhàopiàn","dt.","bức ảnh"],["年级","niánjí","dt.","lớp"],["又","yòu","phó.","vừa"]],
+"proper":[["小明","Xiǎomíng","bạn Minh (tên người)"],["马可","Mǎkě","Marco"]]},
+{"n":2,"sceneZh":"在教室","sceneVi":"Trong lớp học","page":46,"lines":[
+{"s":"小丽","zh":"你觉得小红怎么样？","py":"Nǐ juéde Xiǎohóng zěnmeyàng?"},
+{"s":"同学","zh":"她又聪明又热情，也很努力。","py":"Tā yòu cōngming yòu rèqíng, yě hěn nǔlì."},
+{"s":"小丽","zh":"我看她总是笑着回答老师的问题。","py":"Wǒ kàn tā zǒngshì xiàozhe huídá lǎoshī de wèntí."},
+{"s":"同学","zh":"她对每个人都笑，也常常对我笑。","py":"Tā duì měi ge rén dōu xiào, yě chángcháng duì wǒ xiào."},
+{"s":"小丽","zh":"你是不是喜欢她啊？","py":"Nǐ shì bu shì xǐhuan tā a?"},
+{"s":"同学","zh":"喜欢她的人太多了，你看那些拿着鲜花站在门口的，都是等她的。","py":"Xǐhuan tā de rén tài duō le, nǐ kàn nàxiē názhe xiānhuā zhàn zài ménkǒu de, dōu shì děng tā de."}],
+"words":[["聪明","cōngming","tt.","thông minh"],["热情","rèqíng","tt.","nhiệt tình"],["努力","nǔlì","tt.","hăng hái, tích cực làm việc"],["总是","zǒngshì","phó.","luôn luôn"],["回答","huídá","đgt.","trả lời"],["站","zhàn","đgt.","đứng"]]},
+{"n":3,"sceneZh":"在超市门口","sceneVi":"Ở trước cửa siêu thị","page":46,"lines":[
+{"s":"小刚","zh":"我有点儿饿了，我们进超市买点儿东西吧。","py":"Wǒ yǒudiǎnr è le, wǒmen jìn chāoshì mǎi diǎnr dōngxi ba."},
+{"s":"小丽","zh":"好啊，这家超市的蛋糕又便宜又好吃，一块只要2.99元。","py":"Hǎo a, zhè jiā chāoshì de dàngāo yòu piányi yòu hǎochī, yí kuài zhǐ yào èr diǎn jiǔ jiǔ yuán."},
+{"s":"小刚","zh":"我们买两块儿，回家吃着蛋糕看电视，怎么样？","py":"Wǒmen mǎi liǎng kuàir, huí jiā chīzhe dàngāo kàn diànshì, zěnmeyàng?"},
+{"s":"小丽","zh":"好啊，我再去买一些喝的。","py":"Hǎo a, wǒ zài qù mǎi yìxiē hē de."},
+{"s":"小刚","zh":"喝着咖啡吃蛋糕，太好了！","py":"Hēzhe kāfēi chī dàngāo, tài hǎo le!"}],
+"words":[["饿","è","tt.","đói"],["超市","chāoshì","dt.","siêu thị"],["蛋糕","dàngāo","dt.","bánh kem"]],
+"footnote":"2.99元可以写成“2元9角(jiǎo)9分(fēn)”，1角=0.1元，1分=0.01元。"},
+{"n":4,"sceneZh":"在饭馆儿","sceneVi":"Ở quán ăn","page":47,"lines":[
+{"s":"经理","zh":"您好！您找谁？","py":"Nín hǎo! Nín zhǎo shéi?"},
+{"s":"客人","zh":"你们这儿是不是有一个又年轻又漂亮的服务员？","py":"Nǐmen zhèr shì bu shì yǒu yí ge yòu niánqīng yòu piàoliang de fúwùyuán?"},
+{"s":"经理","zh":"我们这儿年轻、漂亮的服务员有很多。","py":"Wǒmen zhèr niánqīng, piàoliang de fúwùyuán yǒu hěn duō."},
+{"s":"客人","zh":"她工作又认真又热情。","py":"Tā gōngzuò yòu rènzhēn yòu rèqíng."},
+{"s":"经理","zh":"您能再说说吗？","py":"Nín néng zài shuōshuo ma?"},
+{"s":"客人","zh":"她总是笑着跟客人说话。","py":"Tā zǒngshì xiàozhe gēn kèrén shuō huà."},
+{"s":"经理","zh":"啊，我知道了，你说的是李小美吧？","py":"À, wǒ zhīdào le, nǐ shuō de shì Lǐ Xiǎoměi ba?"}],
+"words":[["年轻","niánqīng","tt.","trẻ tuổi"],["认真","rènzhēn","tt.","nghiêm túc, chăm chỉ"],["客人","kèrén","dt.","khách, khách hàng"]],
+"proper":[["李小美","Lǐ Xiǎoměi","Lý Tiểu Mỹ (tên người)"]]}],
+"notes":[
+{"titleZh":"又……又……","titleVi":"Cấu trúc: 又……又……","page":48,"vi":"Cấu trúc “又 + tính từ 1 + 又 + tính từ 2” được dùng để nói về hai đặc điểm cùng tồn tại ở một người hay sự vật, chẳng hạn 又高又漂亮 diễn tả rằng người nào đó cao và rất đẹp.","examples":[{"zh":"这个西瓜又大又甜。"},{"zh":"外边又黑又冷。"},{"zh":"服务员又年轻又漂亮。"},{"zh":"她工作又认真又热情。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["这家超市的东西____。","他做饭做得____。","我喜欢____的衣服。"]}},
+{"titleZh":"动作的伴随：动词₁着(宾语₁)+动词₂(宾语₂)","titleVi":"Cấu trúc: Động từ 1 + 着 (+ tân ngữ 1) + động từ 2 (+ tân ngữ 2)","page":48,"vi":"Cấu trúc “động từ 1 + 着 (+ tân ngữ 1) + động từ 2 (+ tân ngữ 2)” được dùng để diễn tả hai hành động xảy ra cùng lúc, trong đó hành động thứ nhất là hành động đi kèm hoặc cho biết phương thức thực hiện hành động thứ hai. Chẳng hạn, câu 他们站着聊天儿 có nghĩa là họ đang nói chuyện phiếm trong lúc đứng chứ không phải ngồi.","examples":[{"zh":"弟弟吃着苹果写作业。"},{"zh":"周先生和周太太坐着看电视。"},{"zh":"很多人拿着鲜花站在门口。"},{"zh":"她总是笑着跟客人说话。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["我喜欢听着歌____。","我们不能____开车。","我们的老师____上课。"]}}]}

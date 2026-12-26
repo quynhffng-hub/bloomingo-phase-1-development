@@ -1,0 +1,190 @@
+{
+ "lesson": 7,
+ "start": 67,
+ "r1": {
+  "page": 70,
+  "crop": null,
+  "items": [
+   [
+    "今天的午饭太好吃了，我还想再来点儿呢。",
+    "Jīntiān de wǔfàn tài hǎochī le, wǒ hái xiǎng zài lái diǎnr ne."
+   ],
+   [
+    "因为下雨，他不能踢足球了，所以有点儿不高兴。",
+    "Yīnwèi xià yǔ, tā bù néng tī zúqiú le, suǒyǐ yǒudiǎnr bù gāoxìng."
+   ],
+   [
+    "我已经到了，你还有多长时间能到这儿？",
+    "Wǒ yǐjīng dào le, nǐ hái yǒu duō cháng shíjiān néng dào zhèr?"
+   ],
+   [
+    "我最喜欢的运动是跑步。",
+    "Wǒ zuì xǐhuan de yùndòng shì pǎo bù."
+   ],
+   [
+    "公司离我家很远，我每天坐出租车去公司。",
+    "Gōngsī lí wǒ jiā hěn yuǎn, wǒ měi tiān zuò chūzūchē qù gōngsī."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 71,
+  "options": [
+   [
+    "离",
+    "lí"
+   ],
+   [
+    "教室",
+    "jiàoshì"
+   ],
+   [
+    "就",
+    "jiù"
+   ],
+   [
+    "过",
+    "guò"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "公司",
+    "gōngsī"
+   ]
+  ],
+  "items": [
+   [
+    "我家（　）学校不太远。",
+    "Wǒ jiā (　) xuéxiào bú tài yuǎn."
+   ],
+   [
+    "北京到上海坐飞机一个多小时（　）到了。",
+    "Běijīng dào Shànghǎi zuò fēijī yí ge duō xiǎoshí (　) dào le."
+   ],
+   [
+    "晚上十点多了，爸爸还在（　）工作呢。",
+    "Wǎnshang shí diǎn duō le, bàba hái zài (　) gōngzuò ne."
+   ],
+   [
+    "明天有考试，大卫还在（　）学习呢。",
+    "Míngtiān yǒu kǎoshì, Dàwèi hái zài (　) xuéxí ne."
+   ],
+   [
+    "今天是你的生日，你想怎么（　）？",
+    "Jīntiān shì nǐ de shēngrì, nǐ xiǎng zěnme (　)?"
+   ]
+  ]
+ },
+ "r3": {
+  "page": 72,
+  "items": [
+   [
+    "大卫明天有考试，所以还在教室学习呢。",
+    "Dàwèi míngtiān yǒu kǎoshì, suǒyǐ hái zài jiàoshì xuéxí ne.",
+    "大卫不在家。",
+    "Dàwèi bú zài jiā."
+   ],
+   [
+    "我在去机场的路上呢，还有十分钟就到了。",
+    "Wǒ zài qù jīchǎng de lùshang ne, háiyǒu shí fēnzhōng jiù dào le.",
+    "我到机场十分钟了。",
+    "Wǒ dào jīchǎng shí fēnzhōng le."
+   ],
+   [
+    "离我家不远有一个饭馆，走几分钟就到了。",
+    "Lí wǒ jiā bù yuǎn yǒu yí ge fànguǎn, zǒu jǐ fēnzhōng jiù dào le.",
+    "饭馆离我家不远。",
+    "Fànguǎn lí wǒ jiā bù yuǎn."
+   ],
+   [
+    "坐公共汽车太慢了，我们还是坐出租车吧。",
+    "Zuò gōnggòngqìchē tài màn le, wǒmen háishi zuò chūzūchē ba.",
+    "坐出租车也很慢。",
+    "Zuò chūzūchē yě hěn màn."
+   ],
+   [
+    "从学校到机场，坐出租车要一个小时，我们八点走，可以吗？",
+    "Cóng xuéxiào dào jīchǎng, zuò chūzūchē yào yí ge xiǎoshí, wǒmen bā diǎn zǒu, kěyǐ ma?",
+    "他们要坐八点的飞机。",
+    "Tāmen yào zuò bā diǎn de fēijī."
+   ]
+  ]
+ },
+ "r4": {
+  "page": 73,
+  "options": [
+   [
+    "还没有呢。",
+    "Hái méiyǒu ne."
+   ],
+   [
+    "坐公共汽车太慢了。",
+    "Zuò gōnggòngqìchē tài màn le."
+   ],
+   [
+    "不远，我每天走路去学校。",
+    "Bù yuǎn, wǒ měi tiān zǒu lù qù xuéxiào."
+   ],
+   [
+    "我们家前面有一个小饭馆，走几分钟就到了，去那儿吃吧。",
+    "Wǒmen jiā qiánmian yǒu yí ge xiǎo fànguǎn, zǒu jǐ fēnzhōng jiù dào le, qù nàr chī ba."
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "我在去机场的路上。",
+    "Wǒ zài qù jīchǎng de lùshang."
+   ]
+  ],
+  "items": [
+   [
+    "大卫回来了吗？",
+    "Dàwèi huílai le ma?"
+   ],
+   [
+    "你现在在哪儿呢？",
+    "Nǐ xiànzài zài nǎr ne?"
+   ],
+   [
+    "你为什么不坐公共汽车去公司？",
+    "Nǐ wèi shénme bú zuò gōnggòngqìchē qù gōngsī?"
+   ],
+   [
+    "我今天很累，不想做饭了，我们出去吃吧。",
+    "Wǒ jīntiān hěn lèi, bù xiǎng zuò fàn le, wǒmen chūqu chī ba."
+   ],
+   [
+    "你家离学校远不远？",
+    "Nǐ jiā lí xuéxiào yuǎn bu yuǎn?"
+   ]
+  ]
+ },
+ "h1": {
+  "page": 75,
+  "radicals": [
+   "彳",
+   "攵"
+  ],
+  "chars": "放行故做往彷敌待"
+ },
+ "h2": {
+  "page": 75,
+  "crop": [
+   300,
+   1150,
+   930,
+   1650
+  ],
+  "words": [
+   "机场",
+   "商场",
+   "停车场",
+   "运动场"
+  ]
+ }
+}

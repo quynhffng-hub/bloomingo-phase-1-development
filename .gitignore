@@ -1,0 +1,29 @@
+# Dependencies & build
+node_modules
+dist
+*.tsbuildinfo
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Backups (keep locally, not in Git)
+*.zip
+
+# Original textbook/source files (large, copyrighted; kept locally and in the zip backup)
+references/**/*.pdf
+references/**/*.docx
+
+# Python cache
+__pycache__/
+*.pyc

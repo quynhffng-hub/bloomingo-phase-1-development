@@ -1,0 +1,115 @@
+{
+ "lesson": 15,
+ "sections": [
+  {
+   "kind": "warmup",
+   "page": 127,
+   "titleZh": "给下面的词语选择对应的图片",
+   "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới",
+   "crop": [
+    272,
+    400,
+    985,
+    890
+   ],
+   "items": [
+    [
+     "新年",
+     "xīnnián",
+     null
+    ],
+    [
+     "票",
+     "piào",
+     null
+    ],
+    [
+     "旅游",
+     "lǚyóu",
+     null
+    ],
+    [
+     "帮助",
+     "bāngzhù",
+     null
+    ],
+    [
+     "阴",
+     "yīn",
+     null
+    ],
+    [
+     "火车站",
+     "huǒchēzhàn",
+     null
+    ]
+   ],
+   "tables": []
+  },
+  {
+   "kind": "warmup",
+   "page": 127,
+   "titleZh": "看下面的图片，用汉语说出它们的名字",
+   "titleVi": "Xem các hình dưới đây và cho biết tên của các vật trong hình bằng tiếng Trung Quốc",
+   "crop": [
+    275,
+    1070,
+    945,
+    1410
+   ],
+   "items": [],
+   "tables": []
+  },
+  {
+   "kind": "exercise",
+   "page": 131,
+   "titleZh": "用本课新学的语言点和词语描述图片",
+   "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+   "crop": [
+    240,
+    728,
+    980,
+    1165
+   ],
+   "items": [
+    [
+     "姐姐___就要回国了。",
+     "Jiějie ___ jiù yào huí guó le.",
+     null
+    ],
+    [
+     "7点50分了，我们___。",
+     "Qī diǎn wǔshí fēn le, wǒmen ___.",
+     null
+    ],
+    [
+     "弟弟都___了，可以自己吃饭了。",
+     "Dìdi dōu ___ le, kěyǐ zìjǐ chī fàn le.",
+     null
+    ],
+    [
+     "都十二点了，商店___了。",
+     "Dōu shí'èr diǎn le, shāngdiàn ___ le.",
+     null
+    ]
+   ],
+   "tables": []
+  },
+  {
+   "kind": "culture",
+   "page": 134,
+   "titleZh": "中国的“新年”——春节",
+   "titleVi": "Năm mới của Trung Quốc – Tết âm lịch",
+   "crop": [
+    40,
+    110,
+    1040,
+    880
+   ],
+   "bodyZh": "春节是中国人的“新年”，是中国最重要的传统节日。春节是个欢乐祥和的节日，也是亲人团聚的日子。每年春节的时候，离家在外的人们都会赶回家中，和亲人一起过春节。大家一起贴对联、放鞭炮、吃饺子、看春节联欢晚会，高高兴兴地过年。孩子们最喜欢过春节了，因为他们可以从长辈那里得到压岁钱。节日的热烈气氛不仅洋溢在各家各户，也充满大街小巷。一些地方还会有舞狮子、耍龙灯、逛庙会等文化活动。",
+   "bodyVi": "Tết âm lịch là năm mới của người Trung Quốc, là ngày lễ truyền thống quan trọng nhất của Trung Quốc. Đó là ngày lễ vui tươi, mang đến may mắn và cũng là ngày đoàn tụ với người thân. Mỗi năm, cứ vào dịp này, những người xa nhà đều trở về để ăn Tết cùng gia đình. Họ cùng dán câu đối, đốt pháo, ăn sủi cảo và xem chương trình Đêm hội liên hoan Tết âm lịch với tâm trạng vui vẻ. Trẻ em thích Tết âm lịch nhất vì được nhận tiền mừng tuổi từ người lớn. Bầu không khí sôi động của ngày Tết tràn ngập trong từng ngôi nhà và cả trên những ngõ hẻm, đường phố. Một số nơi còn có các hoạt động văn hóa như múa lân, múa rồng, đi lễ hội đền chùa...",
+   "items": [],
+   "tables": []
+  }
+ ]
+}

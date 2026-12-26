@@ -1,0 +1,1881 @@
+{
+ "meta": {
+  "title": "Giáo trình chuẩn HSK 2 — phụ lục: từ vựng, chữ Hán, bộ",
+  "updatedAt": "2026-12-14",
+  "source": {
+   "id": "GTC-HSK2",
+   "pages": "135–143",
+   "file": "references/07-hsk2/Giao_trinh_chuan_HSK2.pdf"
+  },
+  "usage": "Dùng cá nhân, phi thương mại, theo quyết định của chủ dự án (2026-12-07).",
+  "review": {
+   "status": "transcribed-and-cross-checked",
+   "note": "Chép tay từ trang scan. Từ mới, danh từ riêng, từ vựng bổ sung và từ liên quan đã đối chiếu với từ mới trong từng bài (data/hsk2_textbook.json): cùng chữ, cùng bài. Chỗ phụ lục in khác bài học được giữ như phụ lục in (告诉 gàosù; nghĩa của 可以, 颜色, 羊肉, 再, 准备; từ loại tđt. của 可能, 要). Lỗi in 以后 «yǐhōu» đã sửa thành «yǐhòu». Phần «Các từ bổ sung» sách không in Pinyin và nghĩa: Pinyin lấy từ CC-CEDICT (ghép liền theo từ); 4 từ không có trong CC-CEDICT (鸡蛋面, 面馆儿, 哪边, 听歌) để trống Pinyin, không tự đặt; không ghi nghĩa. Bộ biến thể in trong sách (⺩ ⻊ ⺮ ⻗…) ghi bằng chữ gốc 王 足 竹 雨 vì font hiển thị ô trống."
+  }
+ },
+ "posAbbreviations": [
+  {
+   "zh": "名词",
+   "vi": "danh từ",
+   "abbr": "dt."
+  },
+  {
+   "zh": "动词",
+   "vi": "động từ",
+   "abbr": "đgt."
+  },
+  {
+   "zh": "形容词",
+   "vi": "tính từ",
+   "abbr": "tt."
+  },
+  {
+   "zh": "代词",
+   "vi": "đại từ",
+   "abbr": "đt."
+  },
+  {
+   "zh": "数词",
+   "vi": "từ chỉ số đếm",
+   "abbr": "số."
+  },
+  {
+   "zh": "量词",
+   "vi": "lượng từ",
+   "abbr": "lượng."
+  },
+  {
+   "zh": "数量词",
+   "vi": "từ chỉ số lượng",
+   "abbr": "sl."
+  },
+  {
+   "zh": "助动词",
+   "vi": "trợ động từ",
+   "abbr": "tđt."
+  },
+  {
+   "zh": "副词",
+   "vi": "phó từ",
+   "abbr": "phó."
+  },
+  {
+   "zh": "介词",
+   "vi": "giới từ",
+   "abbr": "giới."
+  },
+  {
+   "zh": "连词",
+   "vi": "liên từ",
+   "abbr": "liên."
+  },
+  {
+   "zh": "助词",
+   "vi": "trợ từ",
+   "abbr": "trợ."
+  },
+  {
+   "zh": "叹词",
+   "vi": "từ cảm thán",
+   "abbr": "ct."
+  },
+  {
+   "zh": "拟声词",
+   "vi": "từ tượng thanh",
+   "abbr": "tượng."
+  },
+  {
+   "zh": "前缀",
+   "vi": "tiền tố",
+   "abbr": "ttố."
+  },
+  {
+   "zh": "后缀",
+   "vi": "hậu tố",
+   "abbr": "htố."
+  }
+ ],
+ "words": [
+  {
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "pos": "trợ.",
+   "vi": "được dùng ở cuối câu để chỉ sự thương lượng, lời đề nghị, thỉnh cầu hay mệnh lệnh",
+   "lesson": 5,
+   "page": 135
+  },
+  {
+   "hanzi": "白",
+   "pinyin": "bái",
+   "pos": "tt.",
+   "vi": "có màu trắng",
+   "lesson": 8,
+   "page": 135
+  },
+  {
+   "hanzi": "百",
+   "pinyin": "bǎi",
+   "pos": "số.",
+   "vi": "một trăm, trăm",
+   "lesson": 14,
+   "page": 135
+  },
+  {
+   "hanzi": "帮助",
+   "pinyin": "bāngzhù",
+   "pos": "đgt.",
+   "vi": "giúp ích, giúp đỡ",
+   "lesson": 10,
+   "page": 135
+  },
+  {
+   "hanzi": "报纸",
+   "pinyin": "bàozhǐ",
+   "pos": "dt.",
+   "vi": "báo",
+   "lesson": 3,
+   "page": 135
+  },
+  {
+   "hanzi": "比",
+   "pinyin": "bǐ",
+   "pos": "giới.",
+   "vi": "hơn (dùng trong cấu trúc so sánh)",
+   "lesson": 11,
+   "page": 135
+  },
+  {
+   "hanzi": "别",
+   "pinyin": "bié",
+   "pos": "phó.",
+   "vi": "đừng",
+   "lesson": 10,
+   "page": 135
+  },
+  {
+   "hanzi": "宾馆",
+   "pinyin": "bīnguǎn",
+   "pos": "dt.",
+   "vi": "khách sạn",
+   "lesson": 13,
+   "page": 135
+  },
+  {
+   "hanzi": "长",
+   "pinyin": "cháng",
+   "pos": "tt.",
+   "vi": "dài, lâu",
+   "lesson": 4,
+   "page": 135
+  },
+  {
+   "hanzi": "唱歌",
+   "pinyin": "chàng gē",
+   "pos": "đgt.",
+   "vi": "hát",
+   "lesson": 11,
+   "page": 135
+  },
+  {
+   "hanzi": "出",
+   "pinyin": "chū",
+   "pos": "đgt.",
+   "vi": "ra, ra ngoài",
+   "lesson": 2,
+   "page": 135
+  },
+  {
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "pos": "đgt.",
+   "vi": "mặc, mang",
+   "lesson": 12,
+   "page": 135
+  },
+  {
+   "hanzi": "次",
+   "pinyin": "cì",
+   "pos": "lượng.",
+   "vi": "lần",
+   "lesson": 14,
+   "page": 135
+  },
+  {
+   "hanzi": "从",
+   "pinyin": "cóng",
+   "pos": "giới.",
+   "vi": "từ",
+   "lesson": 9,
+   "page": 136
+  },
+  {
+   "hanzi": "错",
+   "pinyin": "cuò",
+   "pos": "tt.",
+   "vi": "sai, nhầm",
+   "lesson": 9,
+   "page": 136
+  },
+  {
+   "hanzi": "打篮球",
+   "pinyin": "dǎ lánqiú",
+   "pos": null,
+   "vi": "chơi bóng rổ",
+   "lesson": 6,
+   "page": 136
+  },
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "pos": "dt.",
+   "vi": "mọi người",
+   "lesson": 15,
+   "page": 136
+  },
+  {
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "pos": "liên.",
+   "vi": "nhưng",
+   "lesson": 14,
+   "page": 136
+  },
+  {
+   "hanzi": "到",
+   "pinyin": "dào",
+   "pos": "đgt.",
+   "vi": "đến, tới",
+   "lesson": 7,
+   "page": 136
+  },
+  {
+   "hanzi": "得",
+   "pinyin": "de",
+   "pos": "trợ.",
+   "vi": "được dùng sau động từ hay tính từ, theo sau 得 là bổ ngữ chỉ kết quả hay mức độ",
+   "lesson": 12,
+   "page": 136
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "pos": "đgt.",
+   "vi": "đợi",
+   "lesson": 8,
+   "page": 136
+  },
+  {
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "pos": "dt.",
+   "vi": "em trai",
+   "lesson": 12,
+   "page": 136
+  },
+  {
+   "hanzi": "第一",
+   "pinyin": "dì yī",
+   "pos": "số.",
+   "vi": "thứ nhất, đầu tiên",
+   "lesson": 9,
+   "page": 136
+  },
+  {
+   "hanzi": "懂",
+   "pinyin": "dǒng",
+   "pos": "đgt.",
+   "vi": "hiểu, biết",
+   "lesson": 9,
+   "page": 136
+  },
+  {
+   "hanzi": "对",
+   "pinyin": "duì",
+   "pos": "giới.",
+   "vi": "(được dùng trước danh từ hay đại từ) đối với, cho",
+   "lesson": 5,
+   "page": 136
+  },
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "pos": "dt.",
+   "vi": "phòng",
+   "lesson": 3,
+   "page": 136
+  },
+  {
+   "hanzi": "非常",
+   "pinyin": "fēicháng",
+   "pos": "phó.",
+   "vi": "rất, vô cùng",
+   "lesson": 4,
+   "page": 136
+  },
+  {
+   "hanzi": "服务员",
+   "pinyin": "fúwùyuán",
+   "pos": "dt.",
+   "vi": "nhân viên phục vụ",
+   "lesson": 8,
+   "page": 136
+  },
+  {
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "pos": "tt.",
+   "vi": "cao",
+   "lesson": 2,
+   "page": 136
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosù",
+   "pos": "đgt.",
+   "vi": "nói cho biết",
+   "lesson": 8,
+   "page": 136
+  },
+  {
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "pos": "dt.",
+   "vi": "anh trai",
+   "lesson": 10,
+   "page": 136
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "pos": "giới.",
+   "vi": "(được dùng sau động từ) cho",
+   "lesson": 4,
+   "page": 136
+  },
+  {
+   "hanzi": "公共汽车",
+   "pinyin": "gōnggòng qìchē",
+   "pos": null,
+   "vi": "xe buýt",
+   "lesson": 7,
+   "page": 136
+  },
+  {
+   "hanzi": "公司",
+   "pinyin": "gōngsī",
+   "pos": "dt.",
+   "vi": "công ty",
+   "lesson": 7,
+   "page": 136
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "pos": "tt.",
+   "vi": "đắt",
+   "lesson": 8,
+   "page": 136
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "hái",
+   "pos": "phó.",
+   "vi": "cũng, khá",
+   "lesson": 5,
+   "page": 136
+  },
+  {
+   "hanzi": "孩子",
+   "pinyin": "háizi",
+   "pos": "dt.",
+   "vi": "trẻ con, trẻ em",
+   "lesson": 11,
+   "page": 136
+  },
+  {
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "pos": "tt.",
+   "vi": "ngon",
+   "lesson": 6,
+   "page": 136
+  },
+  {
+   "hanzi": "黑",
+   "pinyin": "hēi",
+   "pos": "tt.",
+   "vi": "có màu đen",
+   "lesson": 8,
+   "page": 136
+  },
+  {
+   "hanzi": "红",
+   "pinyin": "hóng",
+   "pos": "tt.",
+   "vi": "có màu đỏ",
+   "lesson": 3,
+   "page": 136
+  },
+  {
+   "hanzi": "火车站",
+   "pinyin": "huǒchēzhàn",
+   "pos": "dt.",
+   "vi": "ga tàu hỏa",
+   "lesson": 15,
+   "page": 136
+  },
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "pos": "dt.",
+   "vi": "sân bay",
+   "lesson": 7,
+   "page": 136
+  },
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "pos": "dt.",
+   "vi": "trứng gà",
+   "lesson": 10,
+   "page": 136
+  },
+  {
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "pos": "lượng.",
+   "vi": "(được dùng cho áo) cái, chiếc",
+   "lesson": 5,
+   "page": 136
+  },
+  {
+   "hanzi": "觉得",
+   "pinyin": "juéde",
+   "pos": "đgt.",
+   "vi": "cho rằng, nghĩ rằng",
+   "lesson": 1,
+   "page": 136
+  },
+  {
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "pos": "dt.",
+   "vi": "lớp học",
+   "lesson": 7,
+   "page": 137
+  },
+  {
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "pos": "dt.",
+   "vi": "chị gái",
+   "lesson": 6,
+   "page": 137
+  },
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "pos": "đgt.",
+   "vi": "giới thiệu",
+   "lesson": 4,
+   "page": 137
+  },
+  {
+   "hanzi": "进",
+   "pinyin": "jìn",
+   "pos": "đgt.",
+   "vi": "vào",
+   "lesson": 12,
+   "page": 137
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "pos": "tt.",
+   "vi": "gần",
+   "lesson": 12,
+   "page": 137
+  },
+  {
+   "hanzi": "就",
+   "pinyin": "jiù",
+   "pos": "phó.",
+   "vi": "được dùng để chỉ một kết luận hay sự kiên quyết",
+   "lesson": 5,
+   "page": 137
+  },
+  {
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "pos": "dt.",
+   "vi": "cà phê",
+   "lesson": 5,
+   "page": 137
+  },
+  {
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "pos": "đgt.",
+   "vi": "bắt đầu",
+   "lesson": 4,
+   "page": 137
+  },
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "pos": "dt.",
+   "vi": "cuộc thi, bài kiểm tra",
+   "lesson": 5,
+   "page": 137
+  },
+  {
+   "hanzi": "可能",
+   "pinyin": "kěnéng",
+   "pos": "tđt.",
+   "vi": "có thể, có lẽ",
+   "lesson": 11,
+   "page": 137
+  },
+  {
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "pos": "tt.",
+   "vi": "không tồi, tạm được",
+   "lesson": 5,
+   "page": 137
+  },
+  {
+   "hanzi": "课",
+   "pinyin": "kè",
+   "pos": "dt.",
+   "vi": "giờ học, môn, bài",
+   "lesson": 10,
+   "page": 137
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "pos": "tt.",
+   "vi": "nhanh",
+   "lesson": 7,
+   "page": 137
+  },
+  {
+   "hanzi": "快乐",
+   "pinyin": "kuàilè",
+   "pos": "tt.",
+   "vi": "vui vẻ",
+   "lesson": 4,
+   "page": 137
+  },
+  {
+   "hanzi": "离",
+   "pinyin": "lí",
+   "pos": "đgt.",
+   "vi": "cách",
+   "lesson": 7,
+   "page": 137
+  },
+  {
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "pos": "số.",
+   "vi": "hai",
+   "lesson": 4,
+   "page": 137
+  },
+  {
+   "hanzi": "零",
+   "pinyin": "líng",
+   "pos": "số.",
+   "vi": "số không",
+   "lesson": 12,
+   "page": 137
+  },
+  {
+   "hanzi": "路",
+   "pinyin": "lù",
+   "pos": "dt.",
+   "vi": "đường, lối đi",
+   "lesson": 7,
+   "page": 137
+  },
+  {
+   "hanzi": "旅游",
+   "pinyin": "lǚyóu",
+   "pos": "đgt.",
+   "vi": "du lịch",
+   "lesson": 1,
+   "page": 137
+  },
+  {
+   "hanzi": "慢",
+   "pinyin": "màn",
+   "pos": "tt.",
+   "vi": "chậm",
+   "lesson": 7,
+   "page": 137
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "pos": "tt.",
+   "vi": "bận",
+   "lesson": 2,
+   "page": 137
+  },
+  {
+   "hanzi": "每",
+   "pinyin": "měi",
+   "pos": "đt.",
+   "vi": "mỗi",
+   "lesson": 2,
+   "page": 137
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "pos": "dt.",
+   "vi": "em gái",
+   "lesson": 15,
+   "page": 137
+  },
+  {
+   "hanzi": "门",
+   "pinyin": "mén",
+   "pos": "dt.",
+   "vi": "cửa, cổng",
+   "lesson": 6,
+   "page": 137
+  },
+  {
+   "hanzi": "面条",
+   "pinyin": "miàntiáo",
+   "pos": "dt.",
+   "vi": "mì sợi",
+   "lesson": 6,
+   "page": 137
+  },
+  {
+   "hanzi": "男",
+   "pinyin": "nán",
+   "pos": "tt.",
+   "vi": "thuộc về nam giới",
+   "lesson": 11,
+   "page": 137
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "pos": "dt.",
+   "vi": "sữa bò",
+   "lesson": 3,
+   "page": 137
+  },
+  {
+   "hanzi": "女",
+   "pinyin": "nǚ",
+   "pos": "tt.",
+   "vi": "thuộc về nữ giới",
+   "lesson": 11,
+   "page": 137
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "pos": "dt.",
+   "vi": "bên cạnh",
+   "lesson": 3,
+   "page": 137
+  },
+  {
+   "hanzi": "跑步",
+   "pinyin": "pǎo bù",
+   "pos": "đgt.",
+   "vi": "chạy bộ",
+   "lesson": 2,
+   "page": 137
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "pos": "tt.",
+   "vi": "rẻ",
+   "lesson": 11,
+   "page": 137
+  },
+  {
+   "hanzi": "票",
+   "pinyin": "piào",
+   "pos": "dt.",
+   "vi": "vé",
+   "lesson": 15,
+   "page": 137
+  },
+  {
+   "hanzi": "妻子",
+   "pinyin": "qīzi",
+   "pos": "dt.",
+   "vi": "vợ",
+   "lesson": 12,
+   "page": 138
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐ chuáng",
+   "pos": "đgt.",
+   "vi": "thức dậy",
+   "lesson": 2,
+   "page": 138
+  },
+  {
+   "hanzi": "千",
+   "pinyin": "qiān",
+   "pos": "số.",
+   "vi": "nghìn",
+   "lesson": 3,
+   "page": 138
+  },
+  {
+   "hanzi": "铅笔",
+   "pinyin": "qiānbǐ",
+   "pos": "dt.",
+   "vi": "bút chì",
+   "lesson": 13,
+   "page": 138
+  },
+  {
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "pos": "tt.",
+   "vi": "có nắng, nắng ráo",
+   "lesson": 14,
+   "page": 138
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "pos": "dt.",
+   "vi": "năm ngoái",
+   "lesson": 11,
+   "page": 138
+  },
+  {
+   "hanzi": "让",
+   "pinyin": "ràng",
+   "pos": "đgt.",
+   "vi": "để, bảo",
+   "lesson": 8,
+   "page": 138
+  },
+  {
+   "hanzi": "日",
+   "pinyin": "rì",
+   "pos": "dt.",
+   "vi": "ngày",
+   "lesson": 15,
+   "page": 138
+  },
+  {
+   "hanzi": "上班",
+   "pinyin": "shàng bān",
+   "pos": "đgt.",
+   "vi": "đi làm",
+   "lesson": 9,
+   "page": 138
+  },
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "pos": "dt.",
+   "vi": "sức khỏe, cơ thể",
+   "lesson": 2,
+   "page": 138
+  },
+  {
+   "hanzi": "生病",
+   "pinyin": "shēng bìng",
+   "pos": "đgt.",
+   "vi": "bị bệnh, bị ốm",
+   "lesson": 2,
+   "page": 138
+  },
+  {
+   "hanzi": "生日",
+   "pinyin": "shēngrì",
+   "pos": "dt.",
+   "vi": "sinh nhật",
+   "lesson": 4,
+   "page": 138
+  },
+  {
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "pos": "dt.",
+   "vi": "thời gian",
+   "lesson": 2,
+   "page": 138
+  },
+  {
+   "hanzi": "事情",
+   "pinyin": "shìqing",
+   "pos": "dt.",
+   "vi": "sự việc",
+   "lesson": 8,
+   "page": 138
+  },
+  {
+   "hanzi": "手表",
+   "pinyin": "shǒubiǎo",
+   "pos": "dt.",
+   "vi": "đồng hồ đeo tay",
+   "lesson": 3,
+   "page": 138
+  },
+  {
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "pos": "dt.",
+   "vi": "điện thoại di động",
+   "lesson": 10,
+   "page": 138
+  },
+  {
+   "hanzi": "说话",
+   "pinyin": "shuō huà",
+   "pos": "đgt.",
+   "vi": "nói chuyện",
+   "lesson": 11,
+   "page": 138
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "pos": "đgt.",
+   "vi": "giao, đưa",
+   "lesson": 3,
+   "page": 138
+  },
+  {
+   "hanzi": "虽然",
+   "pinyin": "suīrán",
+   "pos": "liên.",
+   "vi": "mặc dù, tuy",
+   "lesson": 14,
+   "page": 138
+  },
+  {
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "pos": "liên.",
+   "vi": "cho nên",
+   "lesson": 6,
+   "page": 138
+  },
+  {
+   "hanzi": "它",
+   "pinyin": "tā",
+   "pos": "đt.",
+   "vi": "nó",
+   "lesson": 1,
+   "page": 138
+  },
+  {
+   "hanzi": "踢足球",
+   "pinyin": "tī zúqiú",
+   "pos": null,
+   "vi": "đá bóng",
+   "lesson": 1,
+   "page": 138
+  },
+  {
+   "hanzi": "题",
+   "pinyin": "tí",
+   "pos": "dt.",
+   "vi": "câu hỏi",
+   "lesson": 9,
+   "page": 138
+  },
+  {
+   "hanzi": "跳舞",
+   "pinyin": "tiào wǔ",
+   "pos": "đgt.",
+   "vi": "múa, khiêu vũ",
+   "lesson": 9,
+   "page": 138
+  },
+  {
+   "hanzi": "外",
+   "pinyin": "wài",
+   "pos": "dt.",
+   "vi": "bên ngoài",
+   "lesson": 6,
+   "page": 138
+  },
+  {
+   "hanzi": "完",
+   "pinyin": "wán",
+   "pos": "đgt.",
+   "vi": "xong, hết",
+   "lesson": 9,
+   "page": 138
+  },
+  {
+   "hanzi": "玩儿",
+   "pinyin": "wánr",
+   "pos": "đgt.",
+   "vi": "chơi, chơi đùa",
+   "lesson": 14,
+   "page": 138
+  },
+  {
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "pos": "dt.",
+   "vi": "buổi tối",
+   "lesson": 4,
+   "page": 138
+  },
+  {
+   "hanzi": "往",
+   "pinyin": "wǎng",
+   "pos": "giới.",
+   "vi": "về phía",
+   "lesson": 13,
+   "page": 138
+  },
+  {
+   "hanzi": "为什么",
+   "pinyin": "wèi shénme",
+   "pos": null,
+   "vi": "tại sao",
+   "lesson": 1,
+   "page": 138
+  },
+  {
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "pos": "đgt.",
+   "vi": "hỏi",
+   "lesson": 4,
+   "page": 138
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "pos": "dt.",
+   "vi": "vấn đề, câu hỏi",
+   "lesson": 9,
+   "page": 138
+  },
+  {
+   "hanzi": "西瓜",
+   "pinyin": "xīguā",
+   "pos": "dt.",
+   "vi": "dưa hấu",
+   "lesson": 10,
+   "page": 139
+  },
+  {
+   "hanzi": "希望",
+   "pinyin": "xīwàng",
+   "pos": "đgt.",
+   "vi": "mong, hy vọng",
+   "lesson": 9,
+   "page": 139
+  },
+  {
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "pos": "đgt.",
+   "vi": "giặt, rửa",
+   "lesson": 10,
+   "page": 139
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "pos": "dt.",
+   "vi": "giờ (đồng hồ)",
+   "lesson": 7,
+   "page": 139
+  },
+  {
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "pos": "đgt.",
+   "vi": "cười",
+   "lesson": 13,
+   "page": 139
+  },
+  {
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "pos": "tt.",
+   "vi": "mới",
+   "lesson": 1,
+   "page": 139
+  },
+  {
+   "hanzi": "姓",
+   "pinyin": "xìng",
+   "pos": "đgt.",
+   "vi": "mang họ",
+   "lesson": 11,
+   "page": 139
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "pos": "đgt.",
+   "vi": "nghỉ ngơi",
+   "lesson": 2,
+   "page": 139
+  },
+  {
+   "hanzi": "雪",
+   "pinyin": "xuě",
+   "pos": "dt.",
+   "vi": "tuyết",
+   "lesson": 12,
+   "page": 139
+  },
+  {
+   "hanzi": "颜色",
+   "pinyin": "yánsè",
+   "pos": "dt.",
+   "vi": "màu sắc, màu",
+   "lesson": 3,
+   "page": 139
+  },
+  {
+   "hanzi": "眼睛",
+   "pinyin": "yǎnjing",
+   "pos": "dt.",
+   "vi": "mắt",
+   "lesson": 1,
+   "page": 139
+  },
+  {
+   "hanzi": "羊肉",
+   "pinyin": "yángròu",
+   "pos": "dt.",
+   "vi": "thịt cừu/dê",
+   "lesson": 6,
+   "page": 139
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "pos": "dt.",
+   "vi": "thuốc",
+   "lesson": 2,
+   "page": 139
+  },
+  {
+   "hanzi": "要",
+   "pinyin": "yào",
+   "pos": "tđt.",
+   "vi": "muốn, cần",
+   "lesson": 1,
+   "page": 139
+  },
+  {
+   "hanzi": "也",
+   "pinyin": "yě",
+   "pos": "phó.",
+   "vi": "cũng",
+   "lesson": 1,
+   "page": 139
+  },
+  {
+   "hanzi": "一下",
+   "pinyin": "yíxià",
+   "pos": "sl.",
+   "vi": "được dùng sau động từ để diễn tả rằng người nào đó thực hiện việc gì trong thời gian ngắn/thử làm việc gì",
+   "lesson": 3,
+   "page": 139
+  },
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "pos": "phó.",
+   "vi": "đã",
+   "lesson": 4,
+   "page": 139
+  },
+  {
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "pos": "phó.",
+   "vi": "cùng",
+   "lesson": 1,
+   "page": 139
+  },
+  {
+   "hanzi": "意思",
+   "pinyin": "yìsi",
+   "pos": "dt.",
+   "vi": "nghĩa, ý nghĩa",
+   "lesson": 5,
+   "page": 139
+  },
+  {
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "pos": "liên.",
+   "vi": "bởi vì",
+   "lesson": 6,
+   "page": 139
+  },
+  {
+   "hanzi": "阴",
+   "pinyin": "yīn",
+   "pos": "tt.",
+   "vi": "u ám, nhiều mây",
+   "lesson": 15,
+   "page": 139
+  },
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóu yǒng",
+   "pos": "đgt.",
+   "vi": "bơi",
+   "lesson": 6,
+   "page": 139
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòubian",
+   "pos": "dt.",
+   "vi": "bên phải",
+   "lesson": 11,
+   "page": 139
+  },
+  {
+   "hanzi": "鱼",
+   "pinyin": "yú",
+   "pos": "dt.",
+   "vi": "cá, món cá",
+   "lesson": 5,
+   "page": 139
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "pos": "tt.",
+   "vi": "xa",
+   "lesson": 7,
+   "page": 139
+  },
+  {
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "pos": "dt./đgt.",
+   "vi": "môn thể thao; tập thể dục/thể thao",
+   "lesson": 1,
+   "page": 139
+  },
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "pos": "phó.",
+   "vi": "lại, lần nữa, hãy, sẽ, hẵng",
+   "lesson": 8,
+   "page": 139
+  },
+  {
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "pos": "dt.",
+   "vi": "buổi sáng",
+   "lesson": 2,
+   "page": 139
+  },
+  {
+   "hanzi": "丈夫",
+   "pinyin": "zhàngfu",
+   "pos": "dt.",
+   "vi": "chồng",
+   "lesson": 3,
+   "page": 139
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "pos": "đgt.",
+   "vi": "tìm",
+   "lesson": 8,
+   "page": 139
+  },
+  {
+   "hanzi": "着",
+   "pinyin": "zhe",
+   "pos": "trợ.",
+   "vi": "được dùng để chỉ trạng thái",
+   "lesson": 13,
+   "page": 139
+  },
+  {
+   "hanzi": "真",
+   "pinyin": "zhēn",
+   "pos": "phó.",
+   "vi": "thật, quả là",
+   "lesson": 3,
+   "page": 139
+  },
+  {
+   "hanzi": "正在",
+   "pinyin": "zhèngzài",
+   "pos": "phó.",
+   "vi": "đang",
+   "lesson": 10,
+   "page": 139
+  },
+  {
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "pos": "đgt.",
+   "vi": "biết",
+   "lesson": 2,
+   "page": 140
+  },
+  {
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "pos": "đgt.",
+   "vi": "dự định, định",
+   "lesson": 5,
+   "page": 140
+  },
+  {
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "pos": "đgt.",
+   "vi": "đi, đi bộ",
+   "lesson": 7,
+   "page": 140
+  },
+  {
+   "hanzi": "最",
+   "pinyin": "zuì",
+   "pos": "phó.",
+   "vi": "nhất",
+   "lesson": 1,
+   "page": 140
+  },
+  {
+   "hanzi": "左边",
+   "pinyin": "zuǒbian",
+   "pos": "dt.",
+   "vi": "bên trái",
+   "lesson": 3,
+   "page": 140
+  }
+ ],
+ "proper": [
+  {
+   "hanzi": "花花",
+   "pinyin": "Huāhua",
+   "vi": "Hoa Hoa (tên con mèo)",
+   "lesson": 1
+  },
+  {
+   "hanzi": "杨笑笑",
+   "pinyin": "Yáng Xiàoxiao",
+   "vi": "Dương Tiếu Tiếu (tên người)",
+   "lesson": 13
+  }
+ ],
+ "supplementary": [
+  {
+   "hanzi": "班",
+   "pinyin": "bān",
+   "pos": "dt.",
+   "vi": "lớp",
+   "lesson": 13,
+   "level": "三级"
+  },
+  {
+   "hanzi": "度",
+   "pinyin": "dù",
+   "pos": "dt.",
+   "vi": "độ (đơn vị đo nhiệt độ)",
+   "lesson": 12,
+   "level": null
+  },
+  {
+   "hanzi": "粉色",
+   "pinyin": "fěnsè",
+   "pos": "dt.",
+   "vi": "màu hồng",
+   "lesson": 3,
+   "level": "六级"
+  },
+  {
+   "hanzi": "更",
+   "pinyin": "gèng",
+   "pos": "phó.",
+   "vi": "càng, hơn nữa",
+   "lesson": 15,
+   "level": "三级"
+  },
+  {
+   "hanzi": "公斤",
+   "pinyin": "gōngjīn",
+   "pos": "lượng.",
+   "vi": "kilôgram",
+   "lesson": 6,
+   "level": "三级"
+  },
+  {
+   "hanzi": "过",
+   "pinyin": "guò",
+   "pos": "đgt.",
+   "vi": "ăn (mừng), trải qua",
+   "lesson": 7,
+   "level": "三级"
+  },
+  {
+   "hanzi": "欢迎",
+   "pinyin": "huānyíng",
+   "pos": "đgt.",
+   "vi": "hoan nghênh",
+   "lesson": 9,
+   "level": "三级"
+  },
+  {
+   "hanzi": "接",
+   "pinyin": "jiē",
+   "pos": "đgt.",
+   "vi": "nhận, nghe/trả lời (điện thoại)",
+   "lesson": 4,
+   "level": "三级"
+  },
+  {
+   "hanzi": "经常",
+   "pinyin": "jīngcháng",
+   "pos": "phó.",
+   "vi": "thường xuyên",
+   "lesson": 6,
+   "level": "三级"
+  },
+  {
+   "hanzi": "米",
+   "pinyin": "mǐ",
+   "pos": "lượng.",
+   "vi": "mét",
+   "lesson": 2,
+   "level": "三级"
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "pos": "đgt.",
+   "vi": "cầm",
+   "lesson": 13,
+   "level": "三级"
+  },
+  {
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "pos": "dt.",
+   "vi": "sau này",
+   "lesson": 5,
+   "level": null,
+   "correction": "Sách in «yǐhōu», sửa thành «yǐhòu» (以后) theo bài 5."
+  },
+  {
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "pos": "phó.",
+   "vi": "thẳng",
+   "lesson": 13,
+   "level": "三级"
+  },
+  {
+   "hanzi": "长",
+   "pinyin": "zhǎng",
+   "pos": "đgt.",
+   "vi": "sinh ra, mọc",
+   "lesson": 13,
+   "level": "三级"
+  },
+  {
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "pos": "dt.",
+   "vi": "xe đạp",
+   "lesson": 6,
+   "level": "三级"
+  }
+ ],
+ "related": [
+  {
+   "hanzi": "帮",
+   "pinyin": "bāng",
+   "pos": "đgt.",
+   "vi": "giúp, giúp đỡ",
+   "lesson": 4,
+   "learned": [
+    "帮助"
+   ]
+  },
+  {
+   "hanzi": "不错",
+   "pinyin": "búcuò",
+   "pos": "tt.",
+   "vi": "tuyệt, khá tốt",
+   "lesson": 5,
+   "learned": [
+    "不",
+    "错"
+   ]
+  },
+  {
+   "hanzi": "出院",
+   "pinyin": "chū yuàn",
+   "pos": null,
+   "vi": "xuất viện",
+   "lesson": 2,
+   "learned": [
+    "出",
+    "医院"
+   ]
+  },
+  {
+   "hanzi": "粉",
+   "pinyin": "fěn",
+   "pos": "tt.",
+   "vi": "có màu hồng",
+   "lesson": 3,
+   "learned": [
+    "粉色"
+   ]
+  },
+  {
+   "hanzi": "红色",
+   "pinyin": "hóngsè",
+   "pos": "dt.",
+   "vi": "màu đỏ",
+   "lesson": 3,
+   "learned": [
+    "红",
+    "颜色"
+   ]
+  },
+  {
+   "hanzi": "路口",
+   "pinyin": "lùkǒu",
+   "pos": "dt.",
+   "vi": "giao lộ",
+   "lesson": 13,
+   "learned": [
+    "路",
+    "口"
+   ]
+  },
+  {
+   "hanzi": "手",
+   "pinyin": "shǒu",
+   "pos": "dt.",
+   "vi": "tay",
+   "lesson": 13,
+   "learned": [
+    "手表",
+    "手机"
+   ]
+  },
+  {
+   "hanzi": "外面",
+   "pinyin": "wàimiàn",
+   "pos": "dt.",
+   "vi": "bên ngoài, phía ngoài",
+   "lesson": 5,
+   "learned": [
+    "外",
+    "后面",
+    "前面"
+   ]
+  },
+  {
+   "hanzi": "新年",
+   "pinyin": "xīnnián",
+   "pos": "dt.",
+   "vi": "năm mới, Tết",
+   "lesson": 15,
+   "learned": [
+    "新",
+    "年"
+   ]
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "pos": null,
+   "vi": "thú vị",
+   "lesson": 14,
+   "learned": [
+    "有",
+    "意思"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "hanzi": "白色",
+   "pinyin": "báisè",
+   "learned": [
+    "白",
+    "颜色"
+   ]
+  },
+  {
+   "hanzi": "茶馆儿",
+   "pinyin": "cháguǎnr",
+   "learned": [
+    "茶",
+    "宾馆"
+   ]
+  },
+  {
+   "hanzi": "电视机",
+   "pinyin": "diànshìjī",
+   "learned": [
+    "电视",
+    "手机"
+   ]
+  },
+  {
+   "hanzi": "房子",
+   "pinyin": "fángzi",
+   "learned": [
+    "房间",
+    "杯子"
+   ]
+  },
+  {
+   "hanzi": "黑色",
+   "pinyin": "hēisè",
+   "learned": [
+    "黑",
+    "颜色"
+   ]
+  },
+  {
+   "hanzi": "鸡蛋面",
+   "pinyin": null,
+   "learned": [
+    "鸡蛋",
+    "面条"
+   ]
+  },
+  {
+   "hanzi": "鸡肉",
+   "pinyin": "jīròu",
+   "learned": [
+    "鸡蛋",
+    "羊肉"
+   ]
+  },
+  {
+   "hanzi": "进站",
+   "pinyin": "jìnzhàn",
+   "learned": [
+    "进",
+    "火车站"
+   ]
+  },
+  {
+   "hanzi": "咖啡馆儿",
+   "pinyin": "kāfēiguǎnr",
+   "learned": [
+    "咖啡",
+    "宾馆"
+   ]
+  },
+  {
+   "hanzi": "旅馆",
+   "pinyin": "lǚguǎn",
+   "learned": [
+    "旅游",
+    "宾馆"
+   ]
+  },
+  {
+   "hanzi": "面馆儿",
+   "pinyin": null,
+   "learned": [
+    "面条",
+    "宾馆"
+   ]
+  },
+  {
+   "hanzi": "哪边",
+   "pinyin": null,
+   "learned": [
+    "哪",
+    "旁边",
+    "左边",
+    "右边"
+   ]
+  },
+  {
+   "hanzi": "那边",
+   "pinyin": "nàbian",
+   "learned": [
+    "那",
+    "旁边",
+    "左边",
+    "右边"
+   ]
+  },
+  {
+   "hanzi": "奶茶",
+   "pinyin": "nǎichá",
+   "learned": [
+    "牛奶",
+    "茶"
+   ]
+  },
+  {
+   "hanzi": "女孩儿",
+   "pinyin": "nǚháir",
+   "learned": [
+    "女",
+    "孩子"
+   ]
+  },
+  {
+   "hanzi": "听歌",
+   "pinyin": null,
+   "learned": [
+    "听",
+    "唱歌"
+   ]
+  },
+  {
+   "hanzi": "洗手",
+   "pinyin": "xǐshǒu",
+   "learned": [
+    "洗",
+    "手表",
+    "手机"
+   ]
+  },
+  {
+   "hanzi": "下班",
+   "pinyin": "xiàbān",
+   "learned": [
+    "下",
+    "上班"
+   ]
+  },
+  {
+   "hanzi": "游泳馆",
+   "pinyin": "yóuyǒngguǎn",
+   "learned": [
+    "游泳",
+    "宾馆"
+   ]
+  },
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "learned": [
+    "早上",
+    "米饭"
+   ]
+  },
+  {
+   "hanzi": "这边",
+   "pinyin": "zhèbiān",
+   "learned": [
+    "这",
+    "旁边",
+    "左边",
+    "右边"
+   ]
+  }
+ ],
+ "characters": [
+  {
+   "hanzi": "也",
+   "lesson": 1
+  },
+  {
+   "hanzi": "干",
+   "lesson": 1
+  },
+  {
+   "hanzi": "出",
+   "lesson": 2
+  },
+  {
+   "hanzi": "门",
+   "lesson": 2
+  },
+  {
+   "hanzi": "斤",
+   "lesson": 3
+  },
+  {
+   "hanzi": "两",
+   "lesson": 3
+  },
+  {
+   "hanzi": "白",
+   "lesson": 4
+  },
+  {
+   "hanzi": "长",
+   "lesson": 4
+  },
+  {
+   "hanzi": "丈",
+   "lesson": 5
+  },
+  {
+   "hanzi": "夫",
+   "lesson": 5
+  },
+  {
+   "hanzi": "乐",
+   "lesson": 6
+  },
+  {
+   "hanzi": "为",
+   "lesson": 6
+  },
+  {
+   "hanzi": "牛",
+   "lesson": 7
+  },
+  {
+   "hanzi": "瓜",
+   "lesson": 7
+  }
+ ],
+ "radicals": [
+  {
+   "radical": "王",
+   "lesson": 1
+  },
+  {
+   "radical": "足",
+   "lesson": 1
+  },
+  {
+   "radical": "竹",
+   "lesson": 2
+  },
+  {
+   "radical": "欠",
+   "lesson": 2
+  },
+  {
+   "radical": "木",
+   "lesson": 3
+  },
+  {
+   "radical": "刂",
+   "lesson": 3
+  },
+  {
+   "radical": "纟",
+   "lesson": 4
+  },
+  {
+   "radical": "忄",
+   "lesson": 4
+  },
+  {
+   "radical": "子",
+   "lesson": 5
+  },
+  {
+   "radical": "广",
+   "lesson": 5
+  },
+  {
+   "radical": "犭",
+   "lesson": 6
+  },
+  {
+   "radical": "心",
+   "lesson": 6
+  },
+  {
+   "radical": "彳",
+   "lesson": 7
+  },
+  {
+   "radical": "攵",
+   "lesson": 7
+  },
+  {
+   "radical": "又",
+   "lesson": 8
+  },
+  {
+   "radical": "巾",
+   "lesson": 8
+  },
+  {
+   "radical": "土",
+   "lesson": 9
+  },
+  {
+   "radical": "灬",
+   "lesson": 9
+  },
+  {
+   "radical": "走",
+   "lesson": 10
+  },
+  {
+   "radical": "穴",
+   "lesson": 10
+  },
+  {
+   "radical": "疒",
+   "lesson": 11
+  },
+  {
+   "radical": "冫",
+   "lesson": 11
+  },
+  {
+   "radical": "止",
+   "lesson": 12
+  },
+  {
+   "radical": "冂",
+   "lesson": 12
+  },
+  {
+   "radical": "斤",
+   "lesson": 13
+  },
+  {
+   "radical": "页",
+   "lesson": 13
+  },
+  {
+   "radical": "雨",
+   "lesson": 14
+  },
+  {
+   "radical": "贝",
+   "lesson": 14
+  },
+  {
+   "radical": "山",
+   "lesson": 15
+  },
+  {
+   "radical": "大",
+   "lesson": 15
+  }
+ ]
+}

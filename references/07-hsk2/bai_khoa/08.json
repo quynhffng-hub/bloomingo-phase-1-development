@@ -1,0 +1,38 @@
+{"lesson":8,"titleZh":"让我想想再告诉你。","titlePinyin":"Ràng wǒ xiǎngxiang zài gàosu nǐ.","titleVi":"Để mình suy nghĩ rồi sẽ nói cho bạn biết.","page":71,
+"texts":[
+{"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","lines":[
+{"s":"A","zh":"我们下午去看电影，好吗？","py":"Wǒmen xiàwǔ qù kàn diànyǐng, hǎo ma?","vi":"Buổi chiều chúng ta đi xem phim được không?"},
+{"s":"B","zh":"今天下午我没有时间，明天下午再去吧。","py":"Jīntiān xiàwǔ wǒ méiyǒu shíjiān, míngtiān xiàwǔ zài qù ba.","vi":"Chiều nay mình không rảnh rồi, chiều mai hãy đi vậy!"},
+{"s":"A","zh":"你想看什么电影？","py":"Nǐ xiǎng kàn shénme diànyǐng?","vi":"Bạn muốn xem phim gì?"},
+{"s":"B","zh":"让我想想再告诉你。","py":"Ràng wǒ xiǎngxiang zài gàosu nǐ.","vi":"Để mình suy nghĩ rồi sẽ nói cho bạn biết."}],
+"words":[["再","zài","phó.","lại, lần nữa, hẵng, hãy, sẽ"],["让","ràng","đgt.","để, bảo"],["告诉","gàosu","đgt.","nói cho biết"]]},
+{"n":2,"sceneZh":"在宿舍","sceneVi":"Ở ký túc xá","lines":[
+{"s":"A","zh":"外边天气很好，我们出去运动运动吧！","py":"Wàibian tiānqì hěn hǎo, wǒmen chūqu yùndòng yùndòng ba!","vi":"Bên ngoài trời rất đẹp, chúng ta ra ngoài tập thể dục một chút đi!"},
+{"s":"B","zh":"你等等我，好吗？王老师让我给大卫打个电话。","py":"Nǐ děngdeng wǒ, hǎo ma? Wáng lǎoshī ràng wǒ gěi Dàwèi dǎ ge diànhuà.","vi":"Cậu đợi mình một lát được không? Cô Vương bảo mình gọi điện cho David."},
+{"s":"A","zh":"回来再打吧。找大卫有什么事情吗？","py":"Huílai zài dǎ ba. Zhǎo Dàwèi yǒu shénme shìqing ma?","vi":"Khi nào quay về hãy gọi. Cậu tìm David có chuyện gì không?"},
+{"s":"B","zh":"听说大卫病了，我想找时间去看看他。","py":"Tīngshuō Dàwèi bìng le, wǒ xiǎng zhǎo shíjiān qù kànkan tā.","vi":"Nghe nói David bị bệnh rồi. Mình định lúc nào rảnh sẽ đi thăm."}],
+"words":[["等","děng","đgt.","đợi"],["找","zhǎo","đgt.","tìm"],["事情","shìqing","dt.","sự việc"]]},
+{"n":3,"sceneZh":"在宾馆的前台","sceneVi":"Tại quầy lễ tân của khách sạn","lines":[
+{"s":"A","zh":"服务员，我房间的门打不开了。","py":"Fúwùyuán, wǒ fángjiān de mén dǎ bu kāi le.","vi":"Anh phục vụ ơi, ở phòng tôi cửa không mở được."},
+{"s":"B","zh":"您住哪个房间？","py":"Nín zhù nǎge fángjiān?","vi":"Chị ở phòng nào ạ?"},
+{"s":"A","zh":"317。","py":"Sān yāo qī.","vi":"317."},
+{"s":"B","zh":"好的，我叫人去看看。","py":"Hǎo de, wǒ jiào rén qù kànkan.","vi":"Dạ được, tôi sẽ gọi người đến xem."}],
+"words":[["服务员","fúwùyuán","dt.","nhân viên phục vụ"]]},
+{"n":4,"sceneZh":"在商店","sceneVi":"Ở cửa hàng","lines":[
+{"s":"A","zh":"你看看这几件衣服怎么样。","py":"Nǐ kànkan zhè jǐ jiàn yīfu zěnmeyàng.","vi":"Cô xem xem mấy cái đầm này thế nào."},
+{"s":"B","zh":"这件白的有点儿长，那件黑的有点儿贵。","py":"Zhè jiàn bái de yǒudiǎnr cháng, nà jiàn hēi de yǒudiǎnr guì.","vi":"Cái màu trắng này hơi dài còn cái màu đen kia hơi đắt."},
+{"s":"A","zh":"这件红的呢？这是今天新来的。","py":"Zhè jiàn hóng de ne? Zhè shì jīntiān xīn lái de.","vi":"Vậy cái màu đỏ này thì sao? Đây là hàng mới về hôm nay đấy."},
+{"s":"B","zh":"让我再看看。","py":"Ràng wǒ zài kànkan.","vi":"Để tôi xem đã."}],
+"words":[["白","bái","tt.","có màu trắng"],["黑","hēi","tt.","có màu đen"],["贵","guì","tt.","đắt"]]}],
+"notes":[
+{"titleZh":"疑问句“……，好吗？”","titleVi":"Câu hỏi có cấu trúc: ……，好吗？","vi":"Mẫu câu này thường được dùng để hỏi ý kiến, quan điểm của người khác.",
+ "examples":[{"zh":"我们一起去吃饭，好吗？"},{"zh":"你明天下午给我打电话，好吗？"},{"zh":"我们下午去看电影，好吗？"}]},
+{"titleZh":"副词“再”","titleVi":"Phó từ 再","vi":"再 được sử dụng để diễn tả một hành động/trạng thái được lặp lại hay tiếp tục diễn ra. Nó cũng được dùng để chỉ một hành động sẽ xảy ra trong tình huống nào đó.",
+ "table":{"head":["Chủ ngữ","再","Động từ (+ Tân ngữ)"],"rows":[["你","再","看看这本书吧。"],["你","（明天）再","给我打电话吧。"],["（你）","（让我想想）再","告诉你。"]]}},
+{"titleZh":"兼语句","titleVi":"Câu kiêm ngữ","vi":"Trong mẫu câu này, vị ngữ được tạo thành bởi hai cụm động từ, tân ngữ của động từ thứ nhất là chủ ngữ của động từ thứ hai. Động từ thứ nhất thường là các từ: 请 (mời), 让 (để, bảo), 叫 (gọi, bảo).",
+ "table":{"head":["Chủ ngữ","Động từ","Tân ngữ/Chủ ngữ","Vị ngữ"],"rows":[["我","请","你","吃饭。"],["你","让","我","再想想。"],["我","叫","人","去看看。"]]}},
+{"titleZh":"动词的重叠","titleVi":"Sự lặp lại động từ","vi":"Lặp lại động từ được dùng như một cách diễn tả thời gian ngắn, số lượng ít, mức độ nhẹ hay hành động làm thử điều gì đó, mang sắc thái khá nhẹ nhàng, thoải mái và thường xuất hiện trong văn nói.",
+ "table":{"head":["Động từ (một âm tiết)","Động từ + động từ","Động từ + 一 + động từ"],"rows":[["说","说说","说一说"],["听","听听","听一听"],["看","看看","看一看"]]},
+ "table2":{"head":["Động từ (hai âm tiết)","Động từ + động từ"],"rows":[["学习","学习学习"],["准备","准备准备"],["运动","运动运动"]]}}],
+"questionsKind":"comprehension",
+"questions":[["他们为什么今天下午不去看电影？","Tāmen wèi shénme jīntiān xiàwǔ bú qù kàn diànyǐng?"],["王老师为什么让他给大卫打电话？","Wáng lǎoshī wèi shénme ràng tā gěi Dàwèi dǎ diànhuà?"],["大卫怎么了？","Dàwèi zěnme le?"],["她为什么去找服务员？","Tā wèi shénme qù zhǎo fúwùyuán?"],["她为什么不喜欢那件黑的？","Tā wèi shénme bù xǐhuan nà jiàn hēi de?"]]}

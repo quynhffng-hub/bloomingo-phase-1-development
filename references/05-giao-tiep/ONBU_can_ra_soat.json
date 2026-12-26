@@ -1,0 +1,1282 @@
+[
+  {
+    "no": 61,
+    "vi": "Hôm nay công việc của tôi rất mệt.",
+    "zh": "今天我的工作很忙。",
+    "pinyin": "Jīntiān wǒ de gōngzuò hěn lèi.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 4
+  },
+  {
+    "no": 67,
+    "vi": "Bạn của tôi muốn đổi 3000 đô Mỹ.",
+    "zh": "我的朋友要换三千美元。",
+    "pinyin": "Wǒ de péngyǒu yào huàn sān qiān měiyuán.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: mỹ/美国",
+    "page": 4
+  },
+  {
+    "no": 108,
+    "vi": "Buổi trưa hôm nay chúng tôi muốn đến nhà ăn ăn cơm.",
+    "zh": "今天中午我要去食堂吃饭。",
+    "pinyin": "Jīntiān zhōngwǔ wǒmen yào qù shítáng chīfàn.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 6
+  },
+  {
+    "no": 133,
+    "vi": "Chúng tôi đều học tiếng Trung tại Trung tâm Tiếng Trung TiengTrungNet.",
+    "zh": "我们都在TiengTrungNet汉语中心学习汉语。",
+    "pinyin": "Wǒmen dōu zài TiengTrungNet.com hànyǔ zhòng xīn xuéxí hànyǔ.",
+    "issue": "Có chữ số/chữ Latinh — chưa đối chiếu tự động",
+    "page": 7
+  },
+  {
+    "no": 160,
+    "vi": "Bạn sống ở đâu?",
+    "zh": "你住在哪儿/你住哪儿/你在哪儿住？",
+    "pinyin": "Nǐ zhù zài nǎr/nǐ zhù nǎr/nǐ zài nǎr zhù?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 9
+  },
+  {
+    "no": 165,
+    "vi": "Anh trai bạn có điện thoại di động không?",
+    "zh": "你的哥哥有手机号吗？",
+    "pinyin": "Nǐ de gēge yǒu shǒujī ma?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 9
+  },
+  {
+    "no": 198,
+    "vi": "Tôi không biết trường đó ở đâu.",
+    "zh": "我不知道河内大学在哪儿。",
+    "pinyin": "Wǒ bù zhīdào hénèi dàxué zài nǎr.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: hà nội/河内",
+    "page": 11
+  },
+  {
+    "no": 286,
+    "vi": "Bạn đi thẳng một mạch đến ngã tư thứ nhất thì rẽ phải, đi bộ khoảng 5 phút sẽ tới, ngân hàng ở phía bên trái bạn.",
+    "zh": "红绿灯就往右拐，走路大概五分钟就到，银行就在",
+    "pinyin": "yí ge shízì lùkǒu jiù wǎng yòu guǎi, zǒulù dàgài wǔ fēnzhōng jiù dào, yínháng jiù zài nǐ de",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 17
+  },
+  {
+    "no": 287,
+    "vi": "Ngân hàng cách đây bao xa?",
+    "zh": "你的左边。银行离这儿有多远？",
+    "pinyin": "Yínháng lí zhèr yǒu duō yuǎn?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 17
+  },
+  {
+    "no": 293,
+    "vi": "Rất đơn giản, bạn ngồi taxi khoảng 5 phút là tới.",
+    "zh": "很简单的，你坐出租车大概五分钟就到。",
+    "pinyin": "Hěn jiǎndān, nǐ zuò chūzū chē dàgài wǔ fēnzhōng jiù dào.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 17
+  },
+  {
+    "no": 311,
+    "vi": "Thỉnh thoảng tôi ở nhà nghỉ ngơi, thỉnh thoảng tôi đi công viên chơi với bạn bè hoặc đi siêu thị mua ít đồ.",
+    "zh": "候我跟朋友一起去公园玩儿或者去超市买一些东西",
+    "pinyin": "Yǒu shíhou wǒ zàijiā xiūxi, yǒu shíhou wǒ gēn péngyou yìqǐ qù gōngyuán wánr huòzhě qù chāoshì mǎi yì xiē dōngxi.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 18
+  },
+  {
+    "no": 315,
+    "vi": "ở nhà ôn tập từ mới tiếng Trung, nên ngày mai tôi không thể đi cùng với bạn được, bạn",
+    "zh": "复习汉语生词，所以明天我不能跟你一起去，你找",
+    "pinyin": "wǒ yào zàijiā fùxí hànyǔ shēngcí, suǒyǐ míngtiān wǒ bù néng gēn nǐ yì qǐ qù, nǐ zhǎo",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 19
+  },
+  {
+    "no": 317,
+    "vi": "tĩnh lắm, nên buổi tối tôi thường đến thư viện học bài. Tôi đọc sách tiếng Trung và",
+    "zh": "晚上我常常去图书馆学习。我在那儿看汉语书和看",
+    "pinyin": "suǒyǐ wǎnshàng wǒ chángcháng qù túshū guǎn xuéxí. Wǒ zài nàr kàn hànyǔ",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 19
+  },
+  {
+    "no": 335,
+    "vi": "Học kỳ này chúng tôi có bốn môn: môn nghe hiểu, môn đọc hiểu, môn khẩu ngữ và môn tổng hợp.",
+    "zh": "这个学期我们有四门课：听力课、阅读课、口语课和综合科。",
+    "pinyin": "zhè ge xuéqī wǒmen yǒu sì mén kè: tīnglì kè, yuèdú kè, kǒuyǔ kè hé zōnghé kè.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 20
+  },
+  {
+    "no": 338,
+    "vi": "Ai dạy các bạn môn đọc hiểu và môn tổng hợp?",
+    "zh": "谁教你们阅读课和综合课？",
+    "pinyin": "Shuí jiāo nǐmen yuèdú kè hé zònghé kè?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 20
+  },
+  {
+    "no": 339,
+    "vi": "Cô Quyên dạy các bạn môn đọc hiểu và môn tổng hợp.",
+    "zh": "娟老师教你们阅读课和综合课。",
+    "pinyin": "Juān lǎoshī jiāo nǐmen yuèdú kè hé zònghé kè.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 20
+  },
+  {
+    "no": 345,
+    "vi": "Cô ta sống ở phòng số 888.",
+    "zh": "她住在888号房间。",
+    "pinyin": "Tā zhù zài bā bā bā hào fángjiān.",
+    "issue": "Có chữ số/chữ Latinh — chưa đối chiếu tự động",
+    "page": 21
+  },
+  {
+    "no": 349,
+    "vi": "Ngày mai chúng ta ngồi máy bay đi Bắc Kinh đi.",
+    "zh": "我们明天坐飞机去吧。",
+    "pinyin": "Wǒmen míngtiān zuò fēijī qù ba.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: bắc kinh/北京",
+    "page": 21
+  },
+  {
+    "no": 381,
+    "vi": "thế nào, cô ta nói là ngồi xe đi, tôi nói là hôm nay Chủ nhật, người đi xe rất nhiều, hiệu sách cách đây không xa lắm,",
+    "zh": "坐车去，我说，今天星期日，坐车太挤，书店离这儿不太远，所以骑自行车",
+    "pinyin": "tā shuō zuòchē qù, wǒ shuō, jīntiān xīngqī rì, zuòchē tài jǐ, shūdiàn lí zhèr bú tài yuǎn, suǒyǐ qí zìxíng chē qù bǐjiào",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 23
+  },
+  {
+    "no": 387,
+    "vi": "Không đi, lát nữa cô ta tới tìm tôi. Tiện thể bạn mua hộ tôi mấy chiếc tem và một tờ báo nhé.",
+    "zh": "不去，一会儿她来找我。你顺便替我买几张邮票和一份报纸吧。",
+    "pinyin": "Bú qù, yíhuǐ’r tā lái zhǎo wǒ. Nǐ shùnbiàn tì wǒ mǎi jǐ zhāng yóupiào hé yí fèn bàozhǐ ba.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 24
+  },
+  {
+    "no": 389,
+    "vi": "tôi đi, đây là thẻ ngân hàng của tôi, trong thẻ có mười nghìn USD, bạn giúp tôi mua",
+    "zh": "这是我的银行卡，卡里有一万美元，你帮我去买吧",
+    "pinyin": "Méi shìr, nǐ yòng wǒ de qián ba, zhè shì wǒ de yínháng kǎ, kǎ li yǒu yí wàn měiyuán, nǐ bāng wǒ qù mǎi ba.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 24
+  },
+  {
+    "no": 438,
+    "vi": "Chị gái của bạn nghe nói tôi muốn đi mua quần áo, nên cũng muốn đi cùng tôi mua áo lông vũ.",
+    "zh": "你的姐姐听说我要去买衣服，所以也想跟我一起去买羽绒服。",
+    "pinyin": "Nǐ de jiěje tīngshuō wǒ yào qù mǎi yīfu, suǒyǐ yě xiǎng gēn wǒ yì qǐ qù mǎi yǔróngfú.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 28
+  },
+  {
+    "no": 481,
+    "vi": "Hàng năm đều có rất nhiều lưu học sinh tới Quốc học Tiếng Trung.",
+    "zh": "每年都有很多留学生来中国学习汉语。",
+    "pinyin": "Měinián dōu yǒu hěnduō liúxuéshēng lái zhōngguó xuéxí hànyǔ.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: trung quốc/中国",
+    "page": 31
+  },
+  {
+    "no": 485,
+    "vi": "thức dậy, 6:30 ăn sáng, 7h đọc bài khóa, học từ vựng, ôn tập ngữ pháp, 7:44 phút đến",
+    "zh": "点半吃早饭，七点读课文，记生词，复习语法，七点四十四分去教室，八点",
+    "pinyin": "qǐchuáng, liù diǎn bàn chī zǎofàn, qī diǎn dú kèwén, jì shēngcí, fùxí yǔfǎ, qī diǎn sìshísì fēn qù jiàoshì, bā diǎn",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 31
+  },
+  {
+    "no": 490,
+    "vi": "Buổi tối lúc không có tiết học, tôi thường đến thư viện làm bài tập, đọc sách hoặc lên mạng tìm tài liệu học tập.",
+    "zh": "晚上没有课的时候，我常常去图书馆做练习，看书，或者上网查学习资料。",
+    "pinyin": "shíhòu, wǒ cháng cháng qù túshū guǎn zuò liànxí, kànshū, huòzhě shàngwǎng chá xuéxí",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 31
+  },
+  {
+    "no": 491,
+    "vi": "thường đến sân tập rèn luyện sức khỏe, chạy bộ, chơi bóng, 6h về ký túc xá, tắm rửa, giặt",
+    "zh": "操场锻炼身体，跑步、打球，六点回宿舍，洗澡、",
+    "pinyin": "cháng cháng qù cāochǎng duànliàn shēntǐ, pǎobù, dǎqiú, liù diǎn huí sùshè, xǐzǎo, xǐ",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 32
+  },
+  {
+    "no": 495,
+    "vi": "Buổi tối tôi thường lên mạng xem phim Trung Quốc, nghe nhạc hoặc chơi game, sau đó 11:30 đi ngủ.",
+    "zh": "晚上我常常上网看中国电影、听音乐或者玩儿游戏，然后十一点半睡觉。",
+    "pinyin": "shàngwǎng kàn zhōng guó diànyǐng, tīng yīnyuè huòzhě wánr yóuxì, ránhòu shíyī diǎn",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 32
+  },
+  {
+    "no": 503,
+    "vi": "Công ty chúng tôi cử anh ta đến Quốc học Trung.",
+    "zh": "我们公司派她去中国学习汉语。",
+    "pinyin": "Wǒmen gōngsī pài tā qù zhōngguó xuéxí hànyǔ.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: trung quốc/中国",
+    "page": 33
+  },
+  {
+    "no": 507,
+    "vi": "Thời gian rảnh rỗi tôi thường xem tivi hoặc chơi máy tính.",
+    "zh": "业余时间我常常看电视或者玩电脑。",
+    "pinyin": "Yèyú shíjiān wǒ cháng cháng kàn diànshì huòzhě wánr diànnǎo.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 33
+  },
+  {
+    "no": 519,
+    "vi": "Tôi đều thích ăn món Nam và món Quốc.",
+    "zh": "越南菜和中国菜我都喜欢。",
+    "pinyin": "Yuènán cài hé zhōngguó cài wǒ dōu xǐhuān.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南, trung quốc/中国",
+    "page": 34
+  },
+  {
+    "no": 534,
+    "vi": "Hiện tôi đang học Tiếng Trung với một cô giáo Trung Quốc.",
+    "zh": "我现在在跟一个汉语老师学习汉语。",
+    "pinyin": "Wǒ xiànzài zài gēn yí ge hànyǔ lǎoshī xuéxí hànyǔ.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: trung quốc/中国",
+    "page": 35
+  },
+  {
+    "no": 541,
+    "vi": "Tôi thích chơi máy tính.",
+    "zh": "我喜欢玩儿电脑。我喜欢听听轻音乐，下课",
+    "pinyin": "Wǒ xǐhuān wánr diànnǎo. Wǒ xǐhuān tīngting qīng",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 35
+  },
+  {
+    "no": 542,
+    "vi": "Tôi thích nghe nhạc nhẹ, sau khi tan học, nghe chút nhạc hoặc nói chuyện với bạn bè, cảm thấy tâm trạng rất vui.",
+    "zh": "以后，听听音乐或者跟朋友聊聊天儿，感到心情很",
+    "pinyin": "yīnyuè, xiàkè yǐhòu, tīngting yīnyuè huòzhě gēn péngyǒu liáoliao tiānr, gǎndào xīnqíng",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 35
+  },
+  {
+    "no": 561,
+    "vi": "Công ty Thương mại Quốc tế cử tôi đến Quốc học Tiếng Trung.",
+    "zh": "外贸公司派我去中国学习汉语。",
+    "pinyin": "Wàimào gōngsī pài wǒ qù zhōngguó xuéxí hànyǔ.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: trung quốc/中国",
+    "page": 37
+  },
+  {
+    "no": 590,
+    "vi": "Tôi hy vọng sau này có thể thường xuyên tới Nam du lịch.",
+    "zh": "我希望以后能常来越南旅游。",
+    "pinyin": "Wǒ xīwàng yǐhòu néng cháng lái yuènán lǚyóu.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 39
+  },
+  {
+    "no": 640,
+    "vi": "Tôi hỏi một người, đến Đại học Bắc Kinh đi như thế nào, người đó nói không biết, lúc này thì một chiếc xe taxi đi tới.",
+    "zh": "怎么走，那个人说不知道，这时候来了一辆出租车",
+    "pinyin": "Wǒ wèn yí ge rén, qù běijīng dàxué zěnme zǒu, nà ge rén shuō bù zhīdào, zhè shíhòu lái le yí liàng chūzū chē.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 42
+  },
+  {
+    "no": 695,
+    "vi": "vì sao cô ta không đến học, tôi nói với cô giáo rằng cô ta bị ốm rồi, hôm nay không tới học",
+    "zh": "怎么没来上课，我告诉老师，她生病了，今天不能",
+    "pinyin": "wèn wǒ tā zěnme méi lái shàngkè, wǒ gàosu lǎoshī, tā shēngbìng le, jīntiān bù néng",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 45
+  },
+  {
+    "no": 756,
+    "vi": "tôi nói không được tốt lắm, rất nhiều âm tôi phát không chuẩn, cũng không",
+    "zh": "语说得不太好，很多音发得不准，也不会表演节目",
+    "pinyin": "Wǒ shuō, wǒ bù xíng, yīnwèi wǒ hànyǔ shuō de bú tài hǎo, hěn duō yīn fā de bù zhǔn, yě bú huì biǎoyǎn jiémù.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 49
+  },
+  {
+    "no": 817,
+    "vi": "Rất nhiều lưu học sinh Việt Nam muốn thi HSK.",
+    "zh": "很多越南留学生都想考HSK。",
+    "pinyin": "Hěn duō yuènán liúxuéshēng dōu xiǎng kǎo HSK.",
+    "issue": "Có chữ số/chữ Latinh — chưa đối chiếu tự động",
+    "page": 52
+  },
+  {
+    "no": 843,
+    "vi": "thi Đại học Nước ngoài, kỳ thi này cực kỳ khó, nhưng mà cô ta đã thi rất tốt, thi được điểm",
+    "zh": "考试，这个考试非常难，但是她考得很好，得了满",
+    "pinyin": "Zhè cì tā cānjiā le wàiguó dàxué de kǎoshì, zhè ge kǎoshì fēicháng nán, dànshì tā kǎo de hěn hǎo, dé le mǎnfēn.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 54
+  },
+  {
+    "no": 862,
+    "vi": "Tôi muốn hỏi bạn chút. Chẳng phải bạn muốn thi HSK sao? Bạn đã đăng ký chưa?",
+    "zh": "我想问问你，你不是要考HSK吗？你去报名了没有？",
+    "pinyin": "Wǒ xiǎng wènwen nǐ, nǐ bú shì yào kǎo HSK ma? Nǐ qù bàomíng le méiyǒu?",
+    "issue": "Có chữ số/chữ Latinh — chưa đối chiếu tự động",
+    "page": 55
+  },
+  {
+    "no": 875,
+    "vi": "Tôi chưa uống.",
+    "zh": "我没（有）喝。",
+    "pinyin": "Wǒ méi (yǒu) hē.",
+    "issue": "Có phần tùy chọn trong ngoặc / nhiều phương án trong một câu",
+    "page": 56
+  },
+  {
+    "no": 922,
+    "vi": "Buổi sáng tôi cảm thấy hơi sốt chút, tan học xong sẽ về nhà nghỉ ngơi.",
+    "zh": "上午我觉得有点儿发烧，下了课就回家休息。",
+    "pinyin": "Shàngwǔ wǒ juédé yǒudiǎn er fāshāo, xiàle kè jiù huí jiā xiūxí.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 59
+  },
+  {
+    "no": 958,
+    "vi": "rất tốt, cô giáo đối với tôi rất tốt, còn có rất nhiều bạn bè, tôi cảm thấy rất vui khi ở cùng với",
+    "zh": "好，老师对我很好，还有很多朋友，跟他们在一起",
+    "pinyin": "shēnghuó de hěn hǎo, lǎoshī duì wǒ hěn hǎo, hái yǒu hěn duō péngyǒu, gēn tāmen zài",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 61
+  },
+  {
+    "no": 1025,
+    "vi": "Tuy chỉ học hơn một tháng, nhưng mà cô ta đã nói được rất nhiều rồi.",
+    "zh": "虽然只学了一个多月，但是已经她会说很多话了。",
+    "pinyin": "Suīrán zhǐ xué le yí ge duō yuè, dànshì tā yǐjīng huì shuō hěn duō huà le.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 66
+  },
+  {
+    "no": 1044,
+    "vi": "nay cô ta 20 tuổi, cô ta rất thích học Tiếng Trung. Tôi dạy cô ta Tiếng Trung, cô ta dạy tôi Tiếng Việt. Tôi và cô ta là",
+    "zh": "。今年她二十岁，她很喜欢学汉语。我教她汉语，她教我越语。我和她是好",
+    "pinyin": "yuènán nǚhái. Jīnnián tā èrshí suì, tā hěn xǐhuān xué hànyǔ. Wǒ jiāo tā hànyǔ, tā jiāo wǒ yuèyǔ. Wǒ hé tā shì hǎo",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 67
+  },
+  {
+    "no": 1046,
+    "vi": "Nam, tôi vẫn chưa có người bạn Việt Nam, lúc ở Hà Nội cô ta thường xuyên giúp đỡ tôi, cô ta cũng giống như người",
+    "zh": "没有越南朋友，在河内的时候她常常帮助我，她就",
+    "pinyin": "wǒ hái méiyǒu yuènán péngyǒu, zài hénèi de shíhòu tā cháng cháng bāngzhù wǒ, tā jiù xiàng wǒ de mèimei yí",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 67
+  },
+  {
+    "no": 1049,
+    "vi": "sáo với tôi, tôi cũng rất lễ phép với cô ta. Sau một thời gian, chúng tôi giống như người nhà, tôi cảm thấy ở đây cũng",
+    "zh": "气，我对她也非常礼貌。时间长了，我们就像一家人了。我觉得这儿就是我",
+    "pinyin": "hěn kèqi, wǒ duì tā yě fēicháng lǐmào. Shíjiān cháng le, wǒmen jiù xiàng yì jiā rén le. Wǒ juéde zhèr jiùshì wǒ de",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 68
+  },
+  {
+    "no": 1050,
+    "vi": "ta thường kể cho tôi nghe những chuyện thú vị ở trong trường học. Cô ta cũng muốn",
+    "zh": "给我讲一些学校里有意思的事。她也想知道越南的",
+    "pinyin": "cháng cháng gěi wǒ jiǎng yì xiē xuéxiào lǐ yǒu yìsi de shì. Tā yě xiǎng zhīdào yuènán de",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 68
+  },
+  {
+    "no": 1052,
+    "vi": "cô ta, mỗi lần cô ta đều rất ân cần giải đáp cho tôi. Hàng ngày chúng tôi sống đều rất",
+    "zh": "每次她都很认真地给我解答。每天我们都过得很愉",
+    "pinyin": "cháng wèn tā, měi cì tā dōu hěn rènzhēn de gěi wǒ jiědá. Měitiān wǒmen dōu guò de",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 68
+  },
+  {
+    "no": 1053,
+    "vi": "xuyên có cơ hội luyện nói Tiếng Trung với người Trung Quốc, cũng có thể tìm hiểu",
+    "zh": "我在北京的时候常常有机会跟中国人练习说汉语，也能了解中国的文化。",
+    "pinyin": "cháng cháng yǒu jīhuì gēn zhōngguó rén liànxí shuō hànyǔ, yě néng liǎojiě",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 68
+  },
+  {
+    "no": 1055,
+    "vi": "tôi sống ở Bắc Kinh rất vui, nghe xong cô ta rất vui, còn nói là cũng muốn đến Trung",
+    "zh": "生活得很愉快，她听了很高兴，还说，她也想来中",
+    "pinyin": "běijīng shēnghuó de hěn yúkuài, tā tīng le hěn gāoxìng, hái shuō, tā yě xiǎng lái",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 68
+  },
+  {
+    "no": 1061,
+    "vi": "bếp, phòng ngủ còn tạm được, nhưng mà phòng khách diện tích hơi nhỏ chút. Bạn có cái",
+    "zh": "还可以，但是客厅面积小了点儿。你有没有大点儿",
+    "pinyin": "Zhè jǐ tào fángzi, chúfáng, wòshì hái kěyǐ, dànshì kètīng miànjī xiǎo le diǎnr. Nǐ yǒu méiyǒu dà diǎnr de?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 69
+  },
+  {
+    "no": 1067,
+    "vi": "căn, có một căn tôi cảm thấy không tệ, đợi lúc bạn nghỉ ngơi thì chúng ta cùng đi xem chút",
+    "zh": "，有一套我觉得不错，等你休息的时候，我们一起",
+    "pinyin": "Jīntiān wǒ qù kàn le sān sì tào fángzi, yǒu yí tào wǒ juéde bú cuò, děng nǐ xiūxi de shíhou, wǒmen yì qǐ qù kànkan ba.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 70
+  },
+  {
+    "no": 1068,
+    "vi": "nhé. Tiền thuê phòng bao nhiêu?",
+    "zh": "去看看吧。房租多少钱？",
+    "pinyin": "Fángzū duōshǎo qián?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 70
+  },
+  {
+    "no": 1071,
+    "vi": "trước là ngân hàng, bên cạnh ngân hàng là bưu điện, đàng sau bưu điện là một siêu thị lớn, phía sau siêu thị là một",
+    "zh": "，银行旁边是邮局，邮局后边是一个大超市，超市",
+    "pinyin": "shì yínháng, yínháng pángbiān shì yóujú, yóujú hòubiān shì yí ge dà chāoshì, chāoshì hòubiān shì yí ge hěn",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 70
+  },
+  {
+    "no": 1072,
+    "vi": "công viên rất to. Giao thông thuận tiện không? Giao thông rất thuận tiện, phía",
+    "zh": "交通方便吗？",
+    "pinyin": "dà de gōngyuán. Jiāotōng fāngbiàn ma? Jiāotōng hěn fāngbiàn, lóu xià",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 70
+  },
+  {
+    "no": 1073,
+    "vi": "ngồi xe 10 phút là tới công ty. Bên cạnh trạm xe là trạm tầu điện ngầm, gần đó còn có",
+    "zh": "汽车站，坐车十分钟就到公司了。汽车站旁边就是地铁站，附近还有学校、",
+    "pinyin": "zuò chē shí fēn zhōng jiù dào gōngsī le. Qìchē zhàn pángbiān jiùshì dìtiě zhàn,",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 70
+  },
+  {
+    "no": 1188,
+    "vi": "Tôi học Tiếng Trung hai năm rồi.",
+    "zh": "我学了两年（的）汉语",
+    "pinyin": "Wǒ xué le liǎng nián (de) hànyǔ",
+    "issue": "Có phần tùy chọn trong ngoặc / nhiều phương án trong một câu",
+    "page": 77
+  },
+  {
+    "no": 1228,
+    "vi": "Bạn đã ngồi máy bay bao lâu?",
+    "zh": "你坐了多长时间（的）飞机？",
+    "pinyin": "Nǐ zuò le duō cháng shíjiān (de) fēijī?",
+    "issue": "Có phần tùy chọn trong ngoặc / nhiều phương án trong một câu",
+    "page": 79
+  },
+  {
+    "no": 1311,
+    "vi": "thấy có một chiếc ghế dài cách đó không xa. Cô ta muốn đến đó ngồi một chút. Lúc này thì",
+    "zh": "正好在离她不远的地方有一个长椅子。她想过去坐一会儿。这时一个老人也",
+    "pinyin": "lí tā bù yuǎn de dìfang yǒu yí ge cháng yǐzi. Tā xiǎng guòqù zuò yí huìr. Zhè shí yí ge",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 85
+  },
+  {
+    "no": 1313,
+    "vi": "tháng rồi, hầu như là đã quen với cuộc sống ở đây, nhưng mà có một vài chỗ vẫn chưa",
+    "zh": "儿的生活差不多已经习惯了，不过有的地方还不太",
+    "pinyin": "duì zhèr de shēnghuó chàbùduō yǐjīng xíguàn le, bú guò yǒu de dìfang hái bú tài",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 85
+  },
+  {
+    "no": 1316,
+    "vi": "giờ hơn tôi mới thức dậy, vì vậy thường xuyên không có thời gian ăn sáng, uống một",
+    "zh": "，所以常常没有时间吃早饭，喝一杯牛奶就去上课",
+    "pinyin": "duō cái qǐchuáng, suǒyǐ cháng cháng méiyǒu shíjiān chī zǎofàn, hè yì bēi niúnǎi jiù qù",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 86
+  },
+  {
+    "no": 1326,
+    "vi": "phải đọc thành thạo, vì vậy hàng ngày buổi tối tôi phải tự học ba tiếng đồng hồ, thường",
+    "zh": "，所以每天晚上我要自习三个小时，常常十一点半",
+    "pinyin": "niàn shú, suǒyǐ měitiān wǎnshang wǒ yào zìxí sān ge xiǎoshí, cháng cháng shíyī",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 87
+  },
+  {
+    "no": 1328,
+    "vi": "Trung Quốc du học, lúc đầu tôi dự định học ở Trung Quốc một năm, bây giờ tôi cảm thấy thời gian một năm quá ngắn,",
+    "zh": "会，让我来中国留学，原来我打算在中国学一年，现在我觉得一年时间太短",
+    "pinyin": "zhōngguó liúxué, yuánlái wǒ dǎsuàn zài zhōngguó xué yì nián, xiànzài wǒ juéde yì nián",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 87
+  },
+  {
+    "no": 1336,
+    "vi": "khỏe, trước đây tôi bị mấy bệnh mãn tính liền, cao huyết áp, mất ngủ, kiên trì luyện được mấy năm, những bệnh",
+    "zh": "身体很有好处，以前我有好几种慢性病，高血压、失眠，坚持练了几年，我",
+    "pinyin": "hǎochù, yǐqián wǒ yǒu hǎo jǐ zhǒng mànxìng bìng, gāo xuèyā, shīmián, jiānchí liàn le",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 88
+  },
+  {
+    "no": 1337,
+    "vi": "luyện tập hàng ngày, càng sốt ruột càng không được, tôi cũng rất muốn học Tiếng Trung, nhưng mà công việc",
+    "zh": "，越着急越学不好，我也很想学汉语，但是工作太",
+    "pinyin": "tiān liànxí, yuè zháojí yuè xué bù hǎo, wǒ yě hěn xiǎng xué hànyǔ, dànshì gōngzuò tài",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 88
+  },
+  {
+    "no": 1339,
+    "vi": "Buổi tối tôi ở nhà xem sách.",
+    "zh": "我玩上在宿舍看书。",
+    "pinyin": "Wǒ wǎnshang zài sùshè kànshū.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 88
+  },
+  {
+    "no": 1377,
+    "vi": "Tôi hỏi một người, đến trường Đại học Hà Nội đi như thế nào, người đó nói không biết vì không phải là người Việt Nam.",
+    "zh": "怎么走，那个人说，他不是越南人，所以不知道怎",
+    "pinyin": "Wǒ wèn yí ge rén, qù hénèi dàxué zěnme zǒu, nà ge rén shuō, tā bú shì yuènán rén, suǒyǐ bù zhīdào zěnme zǒu.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 90
+  },
+  {
+    "no": 1382,
+    "vi": "Tôi và cô ta cùng đến bến xe, sau đó cô ta nói với tôi: “Bạn ngồi xe số 29 đi từ đây là có thể đến trường của bạn.”",
+    "zh": "后她对我说：“你从这儿坐29路车，就可以到你的",
+    "pinyin": "chēzhàn, ránhòu tā duì wǒ shuō: “Nǐ cóng zhèr zuò 29 lù chē, jiù kěyǐ dào nǐ de",
+    "issue": "Có chữ số/chữ Latinh — chưa đối chiếu tự động",
+    "page": 91
+  },
+  {
+    "no": 1389,
+    "vi": "về phía trước, đến đèn xanh đỏ đang kia thì rẽ phải, phía bên phải con đường có một tòa nhà mầu trắng, đó chính là",
+    "zh": "红绿灯那儿往右拐，马路左边有一座白色的大楼，",
+    "pinyin": "zǒu, dào hónglǜdēng nàr wǎng yòu guǎi, mǎlù zuǒbiān yǒu yí zuò báisè de dàlóu, nà",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 91
+  },
+  {
+    "no": 1412,
+    "vi": "Danh lam thắng cảnh của Nam rất nhiều, bạn muốn đi du lịch nơi nào?",
+    "zh": "越南的名胜古迹多得很，你想去哪个地方旅行呢？",
+    "pinyin": "Yuènán de míngshèng gǔjī duō de hěn, nǐ xiǎng qù Nǎ ge dìfāng lǚxíng ne?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 93
+  },
+  {
+    "no": 1424,
+    "vi": "Thành phố HCM là thành phố phát triển nhất của Nam, bạn có thể đến đó tham quan chút triển lãm xe.",
+    "zh": "胡志明市是越南最发达的城市，你可以去那儿参观一下儿车展。",
+    "pinyin": "Húzhìmíng shì shì yuènán zuì fādá de chéngshì, nǐ kěyǐ qù nàr cānguān yíxiàr chēzhǎn.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南, hồ chí minh/胡志明",
+    "page": 94
+  },
+  {
+    "no": 1425,
+    "vi": "chuyện, nếu thay người khác thì tôi nghe không quen. Lúc đi du lịch, tôi phải nói chuyện với",
+    "zh": "如果换一个人的话，我就听不习惯。旅行的时候，我要跟各种各样的人说话",
+    "pinyin": "tīng lǎoshī shuōhuà, rúguǒ huàn yí ge rén dehuà, wǒ jiù tīng bù xíguàn. Lǚxíng de shíhòu, wǒ yào gēn gè zhǒng",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 94
+  },
+  {
+    "no": 1447,
+    "vi": "Xin hỏi, từ đây tới Bắc Kinh cần bao nhiêu thời gian?",
+    "zh": "请问，从这儿到越南要多长时间？",
+    "pinyin": "Qǐngwèn, cóng zhèr dào yuènán yào duō cháng shíjiān?",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: bắc kinh/北京, việt nam/越南",
+    "page": 95
+  },
+  {
+    "no": 1473,
+    "vi": "Tôi không tìm được hộ chiếu của cô giáo tôi.",
+    "zh": "我没找到我老师的护照。",
+    "pinyin": "Wǒ méi zhǎo dào wǒ lǎo shì de hùzhào.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 97
+  },
+  {
+    "no": 1475,
+    "vi": "rất lâu, cũng rất đắt, ăn ở nhà tôi đi. Tôi còn muốn mời các bạn món sở trường của tôi",
+    "zh": "，也很贵，就在我家吃吧。我还要请你们尝尝我的",
+    "pinyin": "hěn cháng shíjiān, yě hěn guì, jiù zài wǒjiā chī ba. Wǒ hái yào qǐng nǐmen chángchang wǒ de",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 97
+  },
+  {
+    "no": 1476,
+    "vi": "mà. Vậy làm phiền bạn rồi.",
+    "zh": "拿手菜呢。那麻烦你了。",
+    "pinyin": "Nà máfan nǐ le.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 97
+  },
+  {
+    "no": 1512,
+    "vi": "Bạn thường lên mạng xem phim không?",
+    "zh": "你常常上网看电影吗？",
+    "pinyin": "Nǐ cháng cháng shàngwǎng kàn diànyǐng ma? Zuótiān wǎnshang de diànyǐng nǐ kàn le méiyǒu?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 100
+  },
+  {
+    "no": 1523,
+    "vi": "Việt Nam, Thứ 7 cô ta mời tôi đến nhà cô ta chơi, sau đó thưởng thức món ăn cô ta tự",
+    "zh": "六她请我去她家做客，然后品尝她亲手给我做的菜",
+    "pinyin": "Tā shuō tā huì zuò yuènán cài, xīngqī liù tā qǐng wǒ qù tā jiā zuòkè, ránhòu pǐncháng tā qīnshǒu gěi wǒ zuò de cài.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 100
+  },
+  {
+    "no": 1535,
+    "vi": "Vũ ơi, bạn mau xuống đây. Cô ta nói với tôi rằng cách",
+    "zh": "阿武，你快下来。她告诉我，离我们学校不",
+    "pinyin": "Āwǔ, nǐ kuài xià lái.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 101
+  },
+  {
+    "no": 1536,
+    "vi": "vườn cây ăn quả, trong vườn cây ăn quả đó có rất nhiều hoa quả, có thể xem, có thể ăn, cũng có thể mua, chúng ta nên",
+    "zh": "有很多水果，可以看，可以吃，也可以买，我们应",
+    "pinyin": "guǒyuán, nà ge guǒyuán yǒu hěn duō shuǐguǒ, kěyǐ kàn, kěyǐ chī, yě kěyǐ mǎi, wǒmen",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 101
+  },
+  {
+    "no": 1574,
+    "vi": "Tôi chưa từng một lần tới Nam.",
+    "zh": "我一次也没去过越南。",
+    "pinyin": "Wǒ yí cì yě méi qù guò yuènán.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 104
+  },
+  {
+    "no": 1578,
+    "vi": "Việt Nam tôi chưa từng học Tiếng Trung, tôi không biết nói Tiếng Trung, cũng không biết viết. Bây giờ tôi biết nói một",
+    "zh": "汉语。在越南我没学过汉语，我不会说汉语，也不会写汉字。现在我会说一",
+    "pinyin": "yuènán wǒ méi xuéguò hànyǔ, wǒ bú huì shuō hànyǔ, yě bú huì xiě hànzì. Xiànzài wǒ huì",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 104
+  },
+  {
+    "no": 1587,
+    "vi": "Làm sao bạn biết được là tôi đến Nam?",
+    "zh": "你怎么知道我要来越南？",
+    "pinyin": "Nǐ zěnme zhīdào wǒ yào lái yuènán?",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 105
+  },
+  {
+    "no": 1593,
+    "vi": "Tôi ngồi máy bay đến.",
+    "zh": "我（是）坐飞机来的。",
+    "pinyin": "Wǒ (shì) zuò fēijī lái de.",
+    "issue": "Có phần tùy chọn trong ngoặc / nhiều phương án trong một câu",
+    "page": 105
+  },
+  {
+    "no": 1601,
+    "vi": "Cách kỳ thi HSK chúng ta còn ba tháng nữa.",
+    "zh": "我们离HSK考试还有三个月。",
+    "pinyin": "Wǒmen lí HSK kǎoshì hái yǒu sān ge yuè.",
+    "issue": "Có chữ số/chữ Latinh — chưa đối chiếu tự động",
+    "page": 105
+  },
+  {
+    "no": 1618,
+    "vi": "Từ Hà Nội đi Thành phố HCM rất gần, ngồi máy bay khoảng ba tiếng là tới nơi.",
+    "zh": "从河内到胡志明市很近，坐飞机大概三个小时就到。",
+    "pinyin": "Cóng hénèi dào húzhìmíng shì hěn jìn, zuò fēijī dàgài sān ge xiǎoshí jiù dào.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: hồ chí minh/胡志明",
+    "page": 107
+  },
+  {
+    "no": 1664,
+    "vi": "Nghe nói bạn rất biết nấu ăn.",
+    "zh": "听说你很会做越南菜。",
+    "pinyin": "Tīngshuō nǐ hěn huì zuò yuènán cài.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 109
+  },
+  {
+    "no": 1682,
+    "vi": "Đại học Bắc Kinh học Tiếng Trung, tôi rất vui, nhân tiện tôi giới thiệu một chút cho bạn về",
+    "zh": "汉语了，我很高兴，顺便我给你介绍一下儿那个学",
+    "pinyin": "Tīngshuō nǐ yào qù běijīng dàxué xuéxí hànyǔ le, wǒ hěn gāoxìng, shùnbiàn wǒ gěi nǐ jièshào yí xiàr nà ge xuéxiào.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 110
+  },
+  {
+    "no": 1683,
+    "vi": "rất nhiều lưu học sinh, cũng có học sinh Trung Quốc, lưu học sinh học Tiếng Trung, học sinh",
+    "zh": "学生，也有中国学生，留学生学汉语，中国学生学",
+    "pinyin": "duō liúxuéshēng, yě yǒu zhōngguó xuéshēng, liúxuéshēng xué hànyǔ, zhōngguó xuéshēng xuéxí",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 110
+  },
+  {
+    "no": 1687,
+    "vi": "một siêu thị, đồ ở đó rất nhiều, cũng rất rẻ, lúc tôi ở trường Đại học Bắc Kinh thường đến",
+    "zh": "那儿东西很多，也很便宜，我在北京大学的时候常",
+    "pinyin": "chāoshì, nàr dōngxi hěn duō, yě hěn piányi, wǒ zài běijīng dàxué de shíhòu cháng cháng",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 111
+  },
+  {
+    "no": 1698,
+    "vi": "phiên dịch của công ty chúng tôi gọi điện thông báo cho cô ta nói rằng chiều 5:30 đợi chúng tôi ở phòng, chúng tôi",
+    "zh": "翻译阿武打电话通知她，告诉她五点半在房间等我",
+    "pinyin": "wǒmen gōngsī de fānyì ā wǔ dǎ diànhuà tōngzhī tā, gàosu tā wǔ diǎn bàn zài fángjiān děng wǒmen, wǒmen kāichē",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 112
+  },
+  {
+    "no": 1700,
+    "vi": "Hãy chuyển sang máy nội bộ 120.",
+    "zh": "请转120分机。",
+    "pinyin": "Qǐng zhuǎn 120 fēnjī.",
+    "issue": "Có chữ số/chữ Latinh — chưa đối chiếu tự động",
+    "page": 112
+  },
+  {
+    "no": 1706,
+    "vi": "Hãy thông báo, sáng mai đi tham quan, 8:00 lên xe tại phía trước tòa nhà lưu học sinh.",
+    "zh": "明天上午去参观，八点在留学生楼前边上车，请通知一下儿。",
+    "pinyin": "cānguān, bā diǎn zài liúxuéshēng lóu qiánbiān shàng chē, qǐng tōngzhī yí",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 112
+  },
+  {
+    "no": 1770,
+    "vi": "Có phải cô ta về Nam rồi không?",
+    "zh": "她是不是回越南了？",
+    "pinyin": "Tā shì bú shì huí yuènán le?",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 117
+  },
+  {
+    "no": 1779,
+    "vi": "Không biết vì sao máy bay bị chậm lại.",
+    "zh": "不知道为什么飞机晚点了。",
+    "pinyin": "Bù zhīdào wèishéme fēijī wǎn diǎn le.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 117
+  },
+  {
+    "no": 1793,
+    "vi": "Đồ ở đây vừa tốt vừa rẻ.",
+    "zh": "这儿的东西又好又便宜。",
+    "pinyin": "Zhèr de dōngxi yòu hǎo yòu piányì.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 118
+  },
+  {
+    "no": 1907,
+    "vi": "cô ta nói, Thứ 7 người ngồi buýt nhiều lắm, tốt nhất chúng ta đi xe đạp đi, còn có thể rèn",
+    "zh": "期六坐公共汽车的人太多，我们最好骑自行车去，",
+    "pinyin": "xīngqī liù zuò gōnggòng qìchē de rén tài duō, wǒmen zuì hǎo qí zìxíng chē qù, hái kěyǐ",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 125
+  },
+  {
+    "no": 1917,
+    "vi": "cách công viên này không xa lắm, có thể đi xe đạp đến đây chơi, leo leo núi, chèo chèo thuyền hoặc đi dạo và nói",
+    "zh": "园不太远，可以经常骑自行车来玩儿，爬爬山，划划船或者跟朋友一起散散",
+    "pinyin": "ge gōngyuán bú tài yuǎn, kěyǐ jīngcháng qí zìxíng chē lái wánr, pá pá shān, huá huá chuán huòzhě gēn péngyǒu yì",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 126
+  },
+  {
+    "no": 1923,
+    "vi": "Ngày Tết lớn nhất của Nam là Tết Xuân.",
+    "zh": "越南最大的节日是春节。",
+    "pinyin": "Yuènán zuì dà de jiérì shì chūnjié.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 127
+  },
+  {
+    "no": 1934,
+    "vi": "Xe cộ trong thành phố càng ngày càng nhiều, giao thông thành phố càng ngày càng chen chúc.",
+    "zh": "城市的汽车越来越多了，城市的交通越来越拥挤了。",
+    "pinyin": "Chéngshì de qìchē yuè lái yuè duō le, chéngshì de jiāotōng yuè lái yuè yǒngjǐ le.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 127
+  },
+  {
+    "no": 1957,
+    "vi": "không quen với khí hậu ở Bắc Kinh, thường xuyên bị cảm, bây giờ càng ngày càng quen",
+    "zh": "刚来中国的时候，我不习惯北京的气候，常常感冒，现在越来越习惯了。",
+    "pinyin": "Gāng lái zhōngguó de shíhòu, wǒ bù xíguàn běijīng de qìhòu, cháng cháng gǎnmào, xiànzài yuè lái yuè xíguàn le.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: trung quốc/中国",
+    "page": 129
+  },
+  {
+    "no": 1963,
+    "vi": "Tôi nhìn thấy rất nhiều người Nam mua cây thông Noel và quà Noel.",
+    "zh": "我看见很多越南人买圣诞树和圣诞礼物。",
+    "pinyin": "Wǒ kànjiàn hěn duō yuènán rén mǎi shèngdànshù hé shèngdàn lǐwù.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 130
+  },
+  {
+    "no": 1965,
+    "vi": "số người đón Noel có thể là thích không khí vui vẻ của Noel, trẻ em thì được nhận",
+    "zh": "是喜欢圣诞节那种欢乐的气氛，孩子们能从爸爸妈",
+    "pinyin": "guò shèngdàn jié, kěnéng shì xǐhuān shèngdàn jié nà zhǒng huānlè de qìfēn, háizimen",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 130
+  },
+  {
+    "no": 1966,
+    "vi": "Tối qua chúng tôi tới nhà cô giáo chơi. Lúc đi thì trời mưa rất to, lúc chúng tôi tới nhà cô giáo thì trời hết mưa.",
+    "zh": "做客。去的时候，雨下得很大，我们到老师的家雨",
+    "pinyin": "lǎoshī jiā qù zuòkè. Qù de shíhòu, yǔ xià de hěn dà, wǒmen dào lǎoshī de jiā yǔ jiù",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 130
+  },
+  {
+    "no": 1974,
+    "vi": "xung quanh có kê mấy giá sách, trong giá sách có để rất nhiều sách, sách Tiếng Trung, cũng có sách Tiếng Nước",
+    "zh": "几个书架，书架里放着很多书，有中文的，也有外",
+    "pinyin": "zhōuwéi bǎi zhe jǐ ge shūjià, shūjià lǐ fàng zhe hěnduō shū, yǒu zhōngwén de, yě yǒu",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 131
+  },
+  {
+    "no": 1991,
+    "vi": "Ăn nem xong, chúng tôi ngồi một lúc, sau đó tôi nói với cô ta, tôi phải đi rồi, cảm ơn bạn, hôm nay tôi rất vui.",
+    "zh": "儿，然后对她说，我该走了，谢谢你，今天我过得",
+    "pinyin": "Chī wán chūnjuǎn, wǒmen zuò le yí huìr, ránhòu duì tā shuō, wǒ gāi zǒu le, xièxie nǐ, jīntiān wǒ guò de hěn yúkuài.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 132
+  },
+  {
+    "no": 2010,
+    "vi": "Hôm nay tôi tiễn cô ta tới sân bay.",
+    "zh": "今天我把她送到了机场。",
+    "pinyin": "Jīntiān wǒ bǎ tā sòng dào jīchǎng.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 133
+  },
+  {
+    "no": 2049,
+    "vi": "của cô ta đúng vào ngày chủ nhật, vì vậy chúng tôi còn chuẩn bị cho cô ta một món",
+    "zh": "她的生日正好是这个星期日，所以我们还为她准备了一份生日礼物和一个生",
+    "pinyin": "tóngxué, tā de shēngrì zhènghǎo shì zhè ge xīngqī rì, suǒyǐ wǒmen hái wèi tā zhǔnbèi le yí fèn shēngrì lǐwù",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 136
+  },
+  {
+    "no": 2057,
+    "vi": "Vì sao bọn họ lại treo ngược chữ “Phúc” ở trên cửa vậy?",
+    "zh": "为什么他们把“福”字倒着贴在门上呢？",
+    "pinyin": "Wèishéme tāmen bǎ “fú” zì dàozhe tiē zài mén shàng ne?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 137
+  },
+  {
+    "no": 2059,
+    "vi": "chữ “Phúc” về treo trên cửa, trên bàn, trên ghế, trên tủ lạnh, trên máy giặt, trên điều hòa…",
+    "zh": "字，把它倒着贴在门上、桌子上、椅子上、冰箱上、洗衣机上、空调上……",
+    "pinyin": "mén shàng, zhuōzi shàng, yǐzi shàng, bīngxiāng shàng, xǐyījī shàng, kōngtiáo",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 137
+  },
+  {
+    "no": 2139,
+    "vi": "muốn đặt chiếc vali lên giá để hành lý, nhưng mà cô ta không thể tự mình đặt lên được, bạn muốn giúp cô ta,",
+    "zh": "她的箱子放在行李架上，但是她自己不能放上去，",
+    "pinyin": "měinǚ xiǎng bǎ tā de xiāngzi fàng zài xíngli jià shàng, dànshì tā zìjǐ bùnéng fàng shàngqù, nǐ yào bāng zhù tā,",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 142
+  },
+  {
+    "no": 2142,
+    "vi": "Lúc nghĩ đến đây, mặt tôi lập tức đỏ bừng, vì sao tôi lại có ý nghĩ xấu như vậy, con người tôi đã trở nên xấu xa rồi sao?",
+    "zh": "马上觉得发热。我怎么会有这种不好的想法呢，我",
+    "pinyin": "liǎn shàng mǎshàng juéde fārè. Wǒ zěnme huì yǒu zhè zhǒng bù hǎo de xiǎngfǎ ne,",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 142
+  },
+  {
+    "no": 2180,
+    "vi": "Quần áo của cô ta bị ướt sũng rồi.",
+    "zh": "她的衣服被雨淋🗎了。",
+    "pinyin": "Tā de yīfu bèi yǔ lín shī le.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 145
+  },
+  {
+    "no": 2203,
+    "vi": "Không nghiêm trọng, chưa bị va vào xương, chỉ là chảy ít máu thôi.",
+    "zh": "不要紧，骨头没有被碰上，只是流了一点儿血。",
+    "pinyin": "Bú yàojǐn, gǔtou méiyǒu bèi pèng shāng, zhǐshì liú le yì diǎnr xuě.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 146
+  },
+  {
+    "no": 2206,
+    "vi": "Hôm nay lúc tôi đi xe máy trên phố thì bị một cô gái đẹp va vào làm tôi bị ngã xuống đường, đùi bị thương.",
+    "zh": "候，被一个美女撞倒了，从车上摔下来把腿摔伤了",
+    "pinyin": "jiē de shíhou, bèi yí ge měinǚ zhuàng dǎo le, cóng chē shàng shuāi xiàlái bǎ tuǐ shuāi",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 146
+  },
+  {
+    "no": 2218,
+    "vi": "Hôm nay trời mưa rất to, cô ta không đem theo ô che mưa, bị ướt như chuột lột, quần áo bị ướt đẫm hết.",
+    "zh": "今天雨下得特别大，她没带雨伞，都淋得像落汤鸡似的，衣服全都🗎了。",
+    "pinyin": "Jīntiān yǔ xià de tèbié dà, tā méi dài yǔsǎn, dōu lín de xiàng luòtāngjī shì de, yīfu quán dōu shī le.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 147
+  },
+  {
+    "no": 2221,
+    "vi": "tôi không được tốt lắm, năm sau mới tốt, để cảm ơn cô ta, tôi cho cô ta 100 tệ, bạn bè đều bảo tôi ngốc, tiêu tiền bị",
+    "zh": "明年就好了，为了感谢她，我给了她一百块钱，朋友们都说我傻，花钱受骗",
+    "pinyin": "tài hǎo, míngnián jiù hǎo le, wèi le gǎnxiè tā, wǒ gěi le tā yì bǎi kuài qián, péngyǒumen dōu shuō wǒ shǎ, huā qián",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 148
+  },
+  {
+    "no": 2230,
+    "vi": "trong bình hoa đang cắm một bó hoa tươi, bên cạnh bình đang để một quyển sách Tiếng",
+    "zh": "桌子上摆着一个花瓶，花瓶里插着一束鲜花，花瓶旁边放着一本汉语书。",
+    "pinyin": "huāpíng, huāpíng lǐ chā zhe yí shù xiānhuā, huāpíng pángbiān fàng zhe yì běn",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 148
+  },
+  {
+    "no": 2231,
+    "vi": "Thấy chúng tôi đi vào, cô giáo liền ngồi dậy khỏi giường, cười và nói: “Cảm ơn các em tới thăm cô.”",
+    "zh": "看见我们进来，老师很快地从床上坐起来，笑着说：“谢谢你们来看我。”",
+    "pinyin": "hěn kuài de cóng chuáng shàng zuò qǐlái, xiào zhe shuō:“Xièxie nǐmen lái kàn",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 148
+  },
+  {
+    "no": 2248,
+    "vi": "Bây giờ đã rất muộn rồi, còn mua được vé không?",
+    "zh": "现在已经很晚了，还买得到票吗？",
+    "pinyin": "Xiànzài yǐjīng hěn wǎn le, hái néng mǎi de dào piào ma?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 150
+  },
+  {
+    "no": 2269,
+    "vi": "Ngày mai sẽ kiểm tra, bạn đi được không?",
+    "zh": "明天要考试了，你去得了吗？",
+    "pinyin": "Míngtiān yào kǎoshì le, nǐ qǔ de liǎo ma?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 151
+  },
+  {
+    "no": 2372,
+    "vi": "Đài phát thanh Tiếng Trung nói nhanh quá, tôi nghe không hiểu.",
+    "zh": "中文广播说得太快了，我听不懂。",
+    "pinyin": "Zhōngwén guǎngbò shuō de tài kuài le, wǒ tīng bù dǒng.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 158
+  },
+  {
+    "no": 2378,
+    "vi": "xuống xe, tự mình không cầm hết được, đúng lúc nhìn thấy cô ta đi tới, bạn mời thế nào",
+    "zh": "来以后，自己拿不了，正好看见她过来，你怎么请",
+    "pinyin": "chē shàng xiàlái yǐhòu, zìjǐ ná bù liǎo, zhènghǎo kànjiàn tā guò lái, nǐ zěnme qǐng tā bāng",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 159
+  },
+  {
+    "no": 2383,
+    "vi": "Tôi xem qua rồi.",
+    "zh": "我看过了。昨天我给她打电话，约她",
+    "pinyin": "Wǒ kàn guò le. Zuótiān wǒ gěi tā dǎ diànhuà,",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 159
+  },
+  {
+    "no": 2384,
+    "vi": "cô ta, hẹn cô ta tối nay đi xem phim với tôi, nhưng mà cô ta nói buổi tối có việc, không đi được, vì vậy chúng tôi quyết",
+    "zh": "今天晚上跟我一起去看电影，但是她说晚上有事，去不了。所以我们就决定",
+    "pinyin": "wǒ yì qǐ qù kàn diànyǐng, dànshì tā shuō wǎnshang yǒu shì, qù bù liǎo. Suǒyǐ wǒmen",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 159
+  },
+  {
+    "no": 2385,
+    "vi": "cũng chính là lúc giờ cao điểm, trên đường rất nhiều người và xe cũng rất nhiều, xe buýt không chen lên được,",
+    "zh": "上下班时间，路上人多车也多，公共汽车上不去，",
+    "pinyin": "zhèng shì shàng xiàbān shíjiān, lù shàng rén duō chē yě duō, gōnggòng qìchē shàng bú qù, wǒmen zhǐhǎo",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 159
+  },
+  {
+    "no": 2387,
+    "vi": "mắt của cô ta không được tốt lắm, ngồi xa quá sẽ không nhìn rõ, nhưng mà vé mười hàng ghế đầu đã bán hết rồi,",
+    "zh": "坐得太远看不清楚，但是前十排的票都卖完了，没",
+    "pinyin": "yǎnjīng bú tài hǎo, zuò de tài yuǎn kàn bù qīngchu, dànshì qián shí pái de piào dōu mài",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 160
+  },
+  {
+    "no": 2390,
+    "vi": "“Đây là câu chuyện thần thoại nói về một tiên nữ trên trời rất ngưỡng mộ trần gian nên đã lén lút xuống hạ giới và kết",
+    "zh": "神话故事。说的是天上一个仙女，很羡慕人间的生活，就偷偷来到人间，跟",
+    "pinyin": "shì tiān shàng yí ge xiānnǚ, hěn xiànmù rénjiān de shēnghuó, jiù tōu tōu lái dào",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 160
+  },
+  {
+    "no": 2405,
+    "vi": "Tiết mục này cô ta diễn có tốt không?",
+    "zh": "这个节目她演得好不好？",
+    "pinyin": "Zhè ge jiémù tā yǎn de hǎo yǎn bù hǎo?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 161
+  },
+  {
+    "no": 2415,
+    "vi": "Chiếc bàn này to quá, không bê vào được.",
+    "zh": "这个桌子太大，搬不进去。",
+    "pinyin": "Zhè ge zhuōzi tài dà, bàn bú jìnqù.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 162
+  },
+  {
+    "no": 2430,
+    "vi": "Bạn cầm lên được không?",
+    "zh": "你拿得动吗？",
+    "pinyin": "Shàng tīnglì kè de shíhòu, nǐ de ěrjī méiyǒu shēngyīn, nǐ zěnme duì lǎoshī shuō?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 162
+  },
+  {
+    "no": 2451,
+    "vi": "là sợ nói sai, học ngoại ngữ nhất định không được sợ nói sai, càng sợ nói sai thì càng không dám nói, thì cũng sẽ",
+    "zh": "，学习外语一定不要怕说错，越怕说错越不敢说，",
+    "pinyin": "pà shuō cuò, xuéxí wàiyǔ yí dìng bú yào pà shuō cuò, yuè pà shuō cuò yuè bù gǎn shuō,",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 164
+  },
+  {
+    "no": 2515,
+    "vi": "Chỉ có nỗ lực học tập thì mới có thể đạt được thành tích tốt.",
+    "zh": "只有努力学习才能得到好成绩。",
+    "pinyin": "Zhǐyǒu nǔlì xuéxí cáinéng dé dào hǎo chéngjī.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 169
+  },
+  {
+    "no": 2563,
+    "vi": "Chỉ có thông qua kỳ thi HSK mới có thể đi du học Trung Quốc",
+    "zh": "只有通过HSK考试才能去中国留学。",
+    "pinyin": "Zhǐyǒu tōngguò HSK kǎoshì cái néng qù zhōngguó liúxué.",
+    "issue": "Có chữ số/chữ Latinh — chưa đối chiếu tự động",
+    "page": 172
+  },
+  {
+    "no": 2569,
+    "vi": "Tôi cảm thấy làm công việc giao lưu văn hóa Trung Quốc và Nước ngoài rất thú vị.",
+    "zh": "我觉得搞中外文化交流工作很有意思。",
+    "pinyin": "Wǒ juéde gǎo zhōngwài wénhuà jiāoliú gōngzuò hěn yǒuyìsi.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: trung quốc/中国",
+    "page": 172
+  },
+  {
+    "no": 2584,
+    "vi": "học đã lâu năm không gặp bước tới và bắt tay tôi, nhưng mà tôi không nhận ra cô ta là",
+    "zh": "见的同学走过来，跟我握手，但是我认不出来她是",
+    "pinyin": "duōnián bú jiàn de tóngxué zǒu guò lái, gēn wǒ wòshǒu, dànshì wǒ rén bù chūlái tā shì",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 173
+  },
+  {
+    "no": 2585,
+    "vi": "món ăn rất là ngon, bạn bè hỏi bạn là món gì, bạn ăn có nhận ra được không? Bạn ăn không nhận ra được món gì, bạn trả",
+    "zh": "好吃，朋友问你，是什么菜，你吃得出来吗？你吃",
+    "pinyin": "cài hěn hào chī, péngyǒu wèn nǐ, shì shénme cài, nǐ chī dé chūlái ma? Nǐ chī bù chūlái, nǐ",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 174
+  },
+  {
+    "no": 2588,
+    "vi": "hỏi bạn có nhận ra đây là bài do ai hát không? Bạn không nhận ra là ai hát, bạn trả lời",
+    "zh": "得出来这是谁唱的歌吗？你认不出来是谁唱的，你",
+    "pinyin": "wèn nǐ tīng de chūlái zhè shì shuí chàng de gē ma? Nǐ rén bù chūlái shì shuí chàng de, nǐ",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 174
+  },
+  {
+    "no": 2605,
+    "vi": "Cô ta làm việc trong một công ty góp vốn của Trung Quốc và Nước ngoài.",
+    "zh": "她在北京的一家中外合资公司工作。",
+    "pinyin": "Tā zài běijīng de yì jiā zhōngwài hézī gōngsī gōngzuò.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: bắc kinh/北京, trung quốc/中国",
+    "page": 175
+  },
+  {
+    "no": 2615,
+    "vi": "Công ty chúng tôi làm về giao lưu văn hóa giữa Trung Quốc và Nước ngoài.",
+    "zh": "我们公司是搞中外文化交流的。",
+    "pinyin": "Wǒmen gōngsī shì gǎo zhōngwài wénhuà jiāoliú de.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: trung quốc/中国",
+    "page": 176
+  },
+  {
+    "no": 2622,
+    "vi": "thường xuyên nghe ghi âm, đọc bài khóa, sau này do công việc bận rộn, cũng không kiên",
+    "zh": "听听录音，读读课文，后来因为工作很忙，也没坚",
+    "pinyin": "hái cháng cháng tīng tīng lùyīn, dúdu kèwén, hòulái yīnwèi gōngzuò hěn máng, yě",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 176
+  },
+  {
+    "no": 2705,
+    "vi": "Sau khi đến Việt Nam, bạn đã từng đến nơi nào?",
+    "zh": "来越南以后，你去过什么地方？",
+    "pinyin": "Lái yuènán yǐhòu, nǐ qù guò shèn me dìfang?",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 182
+  },
+  {
+    "no": 2716,
+    "vi": "Hôm đầu tiên, tôi đến bể bơi bơi một lát, hôm sau đầu tôi bắt đầu đau lên.",
+    "zh": "第一天，我去游泳馆游了一会儿泳，第二天头就疼起来。",
+    "pinyin": "Yì tiān, wǒ qù yóuyǒng guǎn yóu le yí huìr yǒng, dì èr tiān tóu jiù téng qǐlái.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 183
+  },
+  {
+    "no": 2717,
+    "vi": "tôi uống thuốc, sau ba ngày, cổ họng của tôi không đau nữa, nhưng mà lại bị ho, mà",
+    "zh": "过了三天，我的嗓子不疼了，但是又咳嗽起来，而",
+    "pinyin": "yòu ràng wǒ chī yào,guò le sān tiān, wǒ de sǎngzi bù téng le, dànshì yòu késòu qǐlái, érqiě yuè késòu yuè lìhai, ké",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 183
+  },
+  {
+    "no": 2718,
+    "vi": "xong thì hết sốt luôn, nhưng mà mấy hôm thì không thấy đi ngoài, bác sỹ khám cho tôi",
+    "zh": "，我吃了以后很快就不发烧了，但是好几天没有大便了，大夫给我检查以后",
+    "pinyin": "de hěn hǎo, wǒ chī le yǐhòu hěn kuài jiù bù fāshāo le, dànshì hǎo jǐ tiān méiyǒu dàbiàn le, dàifu gěi wǒ jiǎnchá",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 183
+  },
+  {
+    "no": 2720,
+    "vi": "tôi cũng rất tốt, sau khi uống xong thì ngày thứ hai có cảm giác đi ngoài, liên tục đi vệ sinh, không ngờ là lại bị đau",
+    "zh": "，吃了以后，第二天就有了要大便的感觉，连忙去厕所，没想到又拉起肚子",
+    "pinyin": "yě hěn hǎo, chī le yǐhòu, dì èr tiān jiù yǒu le yào dàbiàn de gǎnjué, liánmáng qù cèsuǒ,",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 184
+  },
+  {
+    "no": 2725,
+    "vi": "khám bệnh mấy hôm nay, cô ta nghe xong liền cười ồ lên và nói với tôi, bạn không được uống thuốc nữa, có điều, cần",
+    "zh": "她说了说，她听了以后大笑起来，对我说，你不能再吃药了，不过，应该去",
+    "pinyin": "jīngguò gēn tā shuō le yí xiàr, tā tīng le yǐhòu dà xiào qǐlái, duì wǒ shuō, nǐ bù néng zài chī yào le, bú guò, yīnggāi qù",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 184
+  },
+  {
+    "no": 2806,
+    "vi": "Nam với cô ta, nhưng mà dự báo thời tiết nói là ngày mai Việt Nam có mưa, vì vậy",
+    "zh": "，但是天气预报说明天越南有雨，所以我们不去了",
+    "pinyin": "Wǒ xiǎng gēn tā míngtiān qù yuènán wánr, dànshì tiānqì yùbào shuō míngtiān yuènán yǒu yǔ, suǒyǐ wǒmen bù qù le.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 190
+  },
+  {
+    "no": 2813,
+    "vi": "trước mặt tôi, cô ta chào hỏi lễ phép với tôi nói rằng: “Mời bạn lái xe sang bên kia”. Cô ta chỉ",
+    "zh": "她向我敬个礼说：“请你把车开到那边去。”她指",
+    "pinyin": "wǒ miànqián, tā xiàng wǒ jìng ge lǐ shuō: “Qǐng nǐ bǎ chē kāi dào nà biān qù.” Tā zhǐ le zhǐ",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 190
+  },
+  {
+    "no": 2814,
+    "vi": "Trên phố chỗ nào cũng đều là quán cơm.",
+    "zh": "街上到处都是越南饭店。",
+    "pinyin": "Jiē shàng dàochù dōu shì yuènán fàndiàn.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 190
+  },
+  {
+    "no": 2816,
+    "vi": "nhiều quá, đợi cả nửa ngày trời cũng không qua được. Lúc này, một công an giao thông",
+    "zh": "，等了半天，也没干过来。这时，一个交通警察看",
+    "pinyin": "duō, děng le bàntiān, yě méi gǎn guòlái. Zhè shí, yí ge jiāotōng jǐngchá kànjiàn le, jiù",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 191
+  },
+  {
+    "no": 2818,
+    "vi": "ruột. Đang lúc không biết làm như thế nào thì cô ta trông thấy bên đường có một cảnh",
+    "zh": "正在不知道怎么办的时候，她看见路边有一个警察",
+    "pinyin": "zháojí. Zhèngzài bù zhīdào zěnme bàn de shíhou, tā kànjiàn lùbiān yǒu yí ge",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 191
+  },
+  {
+    "no": 2819,
+    "vi": "Cô bé nói một câu: “Cảm ơn”. Vừa mới bước đi, lại quay trở lại nói với cảnh sát: “Cô ơi,",
+    "zh": "儿说了一声：”谢谢。”，刚要走，又回来对警察说：“阿姨，我的鞋带开",
+    "pinyin": "shuō le yì shēng: “Xièxie.”, Gāng yào zǒu, yòu huílai duì jǐngchá shuō: “Āyí, wǒ de xié",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 192
+  },
+  {
+    "no": 2826,
+    "vi": "Tôi đâu có đến Nam đâu.",
+    "zh": "我哪儿去过越南。",
+    "pinyin": "Wǒ nǎr qù guò yuènán.",
+    "issue": "Tên riêng trong bản dịch không khớp câu tiếng Trung: việt nam/越南",
+    "page": 193
+  },
+  {
+    "no": 2916,
+    "vi": "Đâu có, bình thường thôi.",
+    "zh": "哪儿啊，马马虎虎。",
+    "pinyin": "Nǎr a, mǎmǎ hūhū .",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 199
+  },
+  {
+    "no": 2953,
+    "vi": "Buổi sáng tôi thường uống một cốc café hoặc một cốc trà.",
+    "zh": "上午我常常和一杯咖啡或者一杯茶。",
+    "pinyin": "Shàngwǔ wǒ cháng cháng hē yì bēi kāfēi huòzhě yì bēi chá.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 201
+  },
+  {
+    "no": 2964,
+    "vi": "Chủ Nhật chúng ta đi chơi công viên nhé.",
+    "zh": "星期天我们去公园玩儿吧。",
+    "pinyin": "Xīngqítiān wǒmen qù gōngyuán wánr ba.",
+    "issue": "Pinyin không khớp CC-CEDICT hoặc dòng bị tách giữa hai trang",
+    "page": 202
+  },
+  {
+    "no": 1524,
+    "vi": "(cặp 1524 → 1525)",
+    "zh": "你知道哪儿卖手机吗？ → 你买到票以后就告诉我吧。",
+    "pinyin": "",
+    "issue": "Cặp hỏi–đáp ghép tự động theo dòng liền kề nhưng không khớp nghĩa; đã bỏ liên kết, hai câu vẫn giữ trong dữ liệu",
+    "page": null
+  }
+]

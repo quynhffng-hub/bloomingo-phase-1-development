@@ -1,0 +1,8 @@
+{"lesson": 1, "sections": [
+ {"kind": "warmup", "page": 15, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [280, 425, 990, 935],
+  "items": [["旅游", "lǚyóu", null], ["运动", "yùndòng", null], ["眼睛", "yǎnjing", null], ["足球", "zúqiú", null], ["椅子", "yǐzi", null], ["猫", "māo", null]], "tables": []},
+ {"kind": "warmup", "page": 15, "titleZh": "看下面的图片，说说来北京旅游最好的时间", "titleVi": "Xem các hình dưới đây và nói về thời gian phù hợp nhất để đi du lịch ở Bắc Kinh", "crop": [280, 1065, 990, 1392],
+  "items": [["三月", "sān yuè", "tháng ba"], ["六月", "liù yuè", "tháng sáu"], ["九月", "jiǔ yuè", "tháng chín"], ["十二月", "shí'èr yuè", "tháng mười hai"]], "tables": []},
+ {"kind": "exercise", "page": 20, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [210, 285, 975, 700],
+  "items": [["我要去买___个新杯子。", "Wǒ yào qù mǎi ___ ge xīn bēizi.", null], ["你___买衣服，去那个商店吧。", "Nǐ ___ mǎi yīfu, qù nàge shāngdiàn ba.", null], ["我的猫三岁___了，", "Wǒ de māo sān suì ___ le,", null], ["你的猫多大了？", "nǐ de māo duō dà le?", null], ["我不想学习，我想和朋友去___。", "Wǒ bù xiǎng xuéxí, wǒ xiǎng hé péngyou qù ___.", null]], "tables": []}
+]}

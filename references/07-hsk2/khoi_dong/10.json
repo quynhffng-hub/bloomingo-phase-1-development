@@ -1,0 +1,142 @@
+{
+ "lesson": 10,
+ "sections": [
+  {
+   "kind": "warmup",
+   "page": 87,
+   "titleZh": "给下面的词语选择对应的图片",
+   "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới",
+   "crop": [
+    282,
+    395,
+    990,
+    880
+   ],
+   "items": [
+    [
+     "西瓜",
+     "xīguā",
+     null
+    ],
+    [
+     "鸡蛋",
+     "jīdàn",
+     null
+    ],
+    [
+     "休息",
+     "xiūxi",
+     null
+    ],
+    [
+     "吃药",
+     "chī yào",
+     null
+    ],
+    [
+     "手机",
+     "shǒujī",
+     null
+    ],
+    [
+     "准备午饭",
+     "zhǔnbèi wǔfàn",
+     null
+    ]
+   ],
+   "tables": []
+  },
+  {
+   "kind": "warmup",
+   "page": 87,
+   "titleZh": "给下面的动词加上合适的宾语",
+   "titleVi": "Thêm tân ngữ phù hợp vào sau các động từ dưới đây",
+   "bodyZh": "例如：学汉语",
+   "bodyVi": "Ví dụ: 学汉语 (xué Hànyǔ)",
+   "items": [
+    [
+     "听___",
+     "tīng ___",
+     null
+    ],
+    [
+     "踢___",
+     "tī ___",
+     null
+    ],
+    [
+     "玩儿___",
+     "wánr ___",
+     "chơi"
+    ],
+    [
+     "写___",
+     "xiě ___",
+     null
+    ],
+    [
+     "下___",
+     "xià ___",
+     null
+    ],
+    [
+     "开___",
+     "kāi ___",
+     null
+    ]
+   ],
+   "tables": []
+  },
+  {
+   "kind": "exercise",
+   "page": 91,
+   "titleZh": "用本课新学的语言点和词语描述图片",
+   "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+   "crop": [
+    245,
+    500,
+    980,
+    905
+   ],
+   "items": [
+    [
+     "你的病已经好了，别___了。",
+     "Nǐ de bìng yǐjīng hǎo le, bié ___ le.",
+     null
+    ],
+    [
+     "别___了，明天还要上学呢。",
+     "Bié ___ le, míngtiān hái yào shàng xué ne.",
+     null
+    ],
+    [
+     "___对身体很好。",
+     "___ duì shēntǐ hěn hǎo.",
+     null
+    ],
+    [
+     "___对学习英语有帮助。",
+     "___ duì xuéxí Yīngyǔ yǒu bāngzhù.",
+     null
+    ]
+   ],
+   "tables": []
+  },
+  {
+   "kind": "culture",
+   "page": 94,
+   "titleZh": "中国的茶文化",
+   "titleVi": "Văn hóa uống trà của người Trung Quốc",
+   "crop": [
+    40,
+    760,
+    1000,
+    1500
+   ],
+   "bodyZh": "中国人喜欢喝茶。茶不仅好喝，而且对身体有好处。它可以提神醒脑、抵抗衰老、预防疾病，还有减肥的功效。中国茶有很多种，比如，红茶、绿茶、青茶、花茶等。随着季节的不同，人们会选择喝不同的茶。一般来说，春天的时候喝花茶，夏天的时候喝绿茶，秋天的时候喝青茶，冬天的时候喝红茶。\n如果你有机会来中国，一定要体验一下中国的茶文化。",
+   "bodyVi": "Người Trung Quốc thích uống trà. Trà không những ngon mà còn có lợi cho sức khỏe. Nó có thể làm cho tinh thần hưng phấn, đầu óc tỉnh táo, chống lão hóa, ngăn ngừa bệnh tật và còn có tác dụng giảm cân. Trà Trung Quốc có rất nhiều loại, ví dụ trà đen, trà xanh, trà ô long, trà ướp hoa... Tùy theo mùa mà người ta uống các loại trà khác nhau. Nói chung, người ta uống trà ướp hoa vào mùa xuân, uống trà xanh vào mùa hè, uống trà ô long vào mùa thu và uống trà đen vào mùa đông.\nNếu có cơ hội đến Trung Quốc, bạn nên dùng thử trà để có trải nghiệm về văn hóa uống trà của người Trung Quốc.",
+   "items": [],
+   "tables": []
+  }
+ ]
+}

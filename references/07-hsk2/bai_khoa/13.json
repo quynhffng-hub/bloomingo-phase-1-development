@@ -1,0 +1,38 @@
+{"lesson":13,"titleZh":"门开着呢。","titlePinyin":"Mén kāi zhe ne.","titleVi":"Cửa đang mở.","page":111,
+"texts":[
+{"n":1,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","lines":[
+{"s":"A","zh":"门开着呢，请进。","py":"Mén kāi zhe ne, qǐng jìn.","vi":"Cửa đang mở, mời vào."},
+{"s":"B","zh":"请问，张先生在吗？","py":"Qǐngwèn, Zhāng xiānsheng zài ma?","vi":"Cho tôi hỏi là ông Trương có ở đây không."},
+{"s":"A","zh":"他出去了。你下午再来吧。","py":"Tā chūqu le. Nǐ xiàwǔ zài lái ba.","vi":"Ông ấy ra ngoài rồi. Cô hãy quay lại vào buổi chiều nhé."},
+{"s":"B","zh":"好的，谢谢！","py":"Hǎo de, xièxie!","vi":"Được, cám ơn cô!"}],
+"words":[["着","zhe","trợ.","được dùng để chỉ trạng thái"]]},
+{"n":2,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","lines":[
+{"s":"A","zh":"那个正在说话的女孩儿是谁？","py":"Nàge zhèngzài shuōhuà de nǚháir shì shéi?","vi":"Cô gái đang nói chuyện là ai vậy?"},
+{"s":"B","zh":"我知道她的名字，她姓杨，叫杨笑笑，她姐姐是我同学。","py":"Wǒ zhīdào tā de míngzi, tā xìng Yáng, jiào Yáng Xiàoxiao, tā jiějie shì wǒ tóngxué.","vi":"Mình biết tên cô ấy. Cô ấy họ Dương, tên là Dương Tiếu Tiếu. Chị cô ấy là bạn học của mình."},
+{"s":"A","zh":"那个手里拿着铅笔的呢？","py":"Nàge shǒu li názhe qiānbǐ de ne?","vi":"Còn cô gái đang cầm bút chì trong tay thì sao?"},
+{"s":"B","zh":"我不认识。","py":"Wǒ bú rènshi.","vi":"Mình không biết cô ấy."}],
+"words":[["手","shǒu","dt.","tay"],["*拿","ná","đgt.","cầm"],["铅笔","qiānbǐ","dt.","bút chì"]],"proper":[["杨笑笑","Yáng Xiàoxiao","Dương Tiếu Tiếu (tên người)"]]},
+{"n":3,"sceneZh":"在运动场","sceneVi":"Ở sân vận động","lines":[
+{"s":"A","zh":"听说你有女朋友了？我认识她吗？","py":"Tīngshuō nǐ yǒu nǚpéngyou le? Wǒ rènshi tā ma?","vi":"Nghe nói cậu đã có bạn gái rồi, phải vậy không? Mình có biết cô ấy không nhỉ?"},
+{"s":"B","zh":"就是我们班那个长着两个大眼睛，非常爱笑的女孩儿。","py":"Jiù shì wǒmen bān nàge zhǎngzhe liǎng ge dà yǎnjing, fēicháng ài xiào de nǚháir.","vi":"Đó là cô gái có đôi mắt to và rất hay cười. Cô ấy học ở lớp bọn mình đấy."},
+{"s":"A","zh":"她不是有男朋友吗？","py":"Tā bú shì yǒu nánpéngyou ma?","vi":"Chẳng phải cô ấy đã có bạn trai rồi sao?"},
+{"s":"B","zh":"那个已经是她的前男友了。","py":"Nàge yǐjīng shì tā de qián nányǒu le.","vi":"Người đó là bạn trai cũ rồi."}],
+"words":[["*班","bān","dt.","lớp học"],["*长","zhǎng","đgt.","sinh ra, mọc"],["笑","xiào","đgt.","cười"]]},
+{"n":4,"sceneZh":"在路上","sceneVi":"Trên đường","lines":[
+{"s":"A","zh":"请问，这儿离新京宾馆远吗？","py":"Qǐngwèn, zhèr lí Xīnjīng Bīnguǎn yuǎn ma?","vi":"Cho tôi hỏi là khách sạn Tân Kinh có ở xa chỗ này không."},
+{"s":"B","zh":"不远，走路二十分钟就到。","py":"Bù yuǎn, zǒu lù èrshí fēnzhōng jiù dào.","vi":"Không xa đâu, đi bộ 20 phút là đến rồi."},
+{"s":"A","zh":"你能告诉我怎么走吗？","py":"Nǐ néng gàosu wǒ zěnme zǒu ma?","vi":"Anh có thể cho tôi biết đi thế nào không?"},
+{"s":"B","zh":"从这儿一直往前走，到了前面的路口再往右走。","py":"Cóng zhèr yìzhí wǎng qián zǒu, dàole qiánmiàn de lùkǒu zài wǎng yòu zǒu.","vi":"Từ đây đi thẳng về phía trước, đến giao lộ thì rẽ phải."}],
+"words":[["宾馆","bīnguǎn","dt.","khách sạn"],["*一直","yìzhí","phó.","thẳng"],["往","wǎng","giới.","về phía"],["路口","lùkǒu","dt.","giao lộ"]]}],
+"notes":[
+{"titleZh":"动态助词“着”","titleVi":"Trợ từ động thái 着","vi":"Động từ kết hợp với trợ từ động thái 着 có thể chỉ sự kéo dài của trạng thái nào đó.\nĐể có dạng phủ định, ta thêm 没 vào trước động từ.\nĐể chuyển câu sang thể nghi vấn, ta thêm 没有 vào cuối câu.",
+ "tables":[
+ {"head":["Chủ ngữ","Động từ","着","Tân ngữ"],"rows":[["门","开","着。",""],["他们","穿","着","红色的衣服。"],["（她）","拿","着","铅笔。"]]},
+ {"head":["Chủ ngữ","没 + Động từ","着","Tân ngữ"],"rows":[["门","没开","着。",""],["他们","没穿","着","红色的衣服。"],["（她）","没拿","着","铅笔。"]]},
+ {"head":["Chủ ngữ","Động từ","着","Tân ngữ","没有"],"rows":[["门","开","着","","没有？"],["他们","穿","着","红色的衣服","没有？"],["她（手里）","拿","着","铅笔","没有？"]]}]},
+{"titleZh":"反问句“不是……吗”","titleVi":"Câu hỏi có cấu trúc: 不是……吗？","vi":"Mẫu câu này thường được dùng để nhắc ai nhớ đến điều gì hoặc bày tỏ sự khó hiểu/thái độ không hài lòng.",
+ "examples":[{"zh":"不是说今天有雨吗？怎么没下？"},{"zh":"你不是北京人吗？怎么不会说北京话？"},{"zh":"（她是你的女朋友？）她不是有男朋友了吗？"}]},
+{"titleZh":"介词“往”","titleVi":"Giới từ 往","vi":"Giới từ 往 thường được dùng để chỉ phương hướng.",
+ "examples":[{"zh":"从这儿往前走，就是我们学校。"},{"zh":"你看，往左走是医院，往右走是银行。"},{"zh":"从这儿一直往前走，到了前面的路口再往右走。"}]}],
+"questionsKind":"comprehension",
+"questions":[["张先生去哪儿了？","Zhāng xiānsheng qù nǎr le?"],["杨笑笑是谁？","Yáng Xiàoxiao shì shéi?"],["他的女朋友是谁？","Tā de nǚpéngyou shì shéi?"],["“前男友”是什么意思？","“Qián nányǒu” shì shénme yìsi?"],["去新京宾馆怎么走？","Qù Xīnjīng Bīnguǎn zěnme zǒu?"]]}

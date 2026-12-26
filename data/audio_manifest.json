@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "provider": "google-cloud-tts",
+    "languageCode": "cmn-CN",
+    "voices": { "female": null, "male": null },
+    "generatedAt": null,
+    "reviewStatus": "machine-generated-unreviewed",
+    "note": "Audio is generated offline by `npm run data:tts` (needs GOOGLE_TTS_API_KEY). Files live in public/audio/tts/<voice>/. Empty until generated — the app then hides every audio button."
+  },
+  "items": {}
+}

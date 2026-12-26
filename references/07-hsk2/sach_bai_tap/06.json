@@ -1,0 +1,214 @@
+{
+ "lesson": 6,
+ "start": 57,
+ "r1": {
+  "page": 60,
+  "crop": [
+   180,
+   530,
+   1060,
+   1050
+  ],
+  "items": [
+   [
+    "你的新家很漂亮，我想去你家玩儿。",
+    "Nǐ de xīn jiā hěn piàoliang, wǒ xiǎng qù nǐ jiā wánr."
+   ],
+   [
+    "我和朋友们买的衣服件件都很贵。",
+    "Wǒ hé péngyoumen mǎi de yīfu jiànjiàn dōu hěn guì."
+   ],
+   [
+    "这个星期天天吃羊肉，我想吃鱼了。",
+    "Zhège xīngqī tiāntiān chī yángròu, wǒ xiǎng chī yú le."
+   ],
+   [
+    "我每天运动，现在五十公斤了。",
+    "Wǒ měi tiān yùndòng, xiànzài wǔshí gōngjīn le."
+   ],
+   [
+    "听说李朋和他女朋友去旅游了。",
+    "Tīngshuō Lǐ Péng hé tā nǚpéngyou qù lǚyóu le."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 61,
+  "options": [
+   [
+    "件件",
+    "jiànjiàn"
+   ],
+   [
+    "因为",
+    "yīnwèi"
+   ],
+   [
+    "打",
+    "dǎ"
+   ],
+   [
+    "经常",
+    "jīngcháng"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "公斤",
+    "gōngjīn"
+   ]
+  ],
+  "items": [
+   [
+    "昨天下雨了，所以我们都没去（　）篮球。",
+    "Zuótiān xià yǔ le, suǒyǐ wǒmen dōu méi qù (　) lánqiú."
+   ],
+   [
+    "这家商店的衣服（　）都漂亮。",
+    "Zhè jiā shāngdiàn de yīfu (　) dōu piàoliang."
+   ],
+   [
+    "我（　）跟同学们一起学习汉语。",
+    "Wǒ (　) gēn tóngxuémen yìqǐ xuéxí Hànyǔ."
+   ],
+   [
+    "（　）工作很忙，所以我没有时间运动。",
+    "(　) gōngzuò hěn máng, suǒyǐ wǒ méiyǒu shíjiān yùndòng."
+   ],
+   [
+    "你知道一（　）苹果多少钱吗？",
+    "Nǐ zhīdào yì (　) píngguǒ duōshao qián ma?"
+   ]
+  ]
+ },
+ "r3": {
+  "page": 62,
+  "items": [
+   [
+    "我在门外看见小王的自行车了。",
+    "Wǒ zài mén wài kànjiàn Xiǎo Wáng de zìxíngchē le.",
+    "小王来了，我看见他了。",
+    "Xiǎo Wáng lái le, wǒ kànjiàn tā le."
+   ],
+   [
+    "天天都吃羊肉，有鸡蛋面条吗？",
+    "Tiāntiān dōu chī yángròu, yǒu jīdàn miàntiáo ma?",
+    "我不想吃羊肉了。",
+    "Wǒ bù xiǎng chī yángròu le."
+   ],
+   [
+    "因为昨天下雨，所以我们都没去打篮球。",
+    "Yīnwèi zuótiān xià yǔ, suǒyǐ wǒmen dōu méi qù dǎ lánqiú.",
+    "昨天天气不好。",
+    "Zuótiān tiānqì bù hǎo."
+   ],
+   [
+    "听说小王去北京看他姐姐了，所以没来学校。",
+    "Tīngshuō Xiǎo Wáng qù Běijīng kàn tā jiějie le, suǒyǐ méi lái xuéxiào.",
+    "小王现在在北京呢。",
+    "Xiǎo Wáng xiànzài zài Běijīng ne."
+   ],
+   [
+    "爸爸在医院工作，他每天都很忙，所以很少有时间休息。",
+    "Bàba zài yīyuàn gōngzuò, tā měi tiān dōu hěn máng, suǒyǐ hěn shǎo yǒu shíjiān xiūxi.",
+    "爸爸是大夫，他在医院工作。",
+    "Bàba shì dàifu, tā zài yīyuàn gōngzuò."
+   ]
+  ]
+ },
+ "r4": {
+  "page": 63,
+  "options": [
+   [
+    "是啊，下雨了。",
+    "Shì a, xià yǔ le."
+   ],
+   [
+    "他已经来了，你没看见吗？",
+    "Tā yǐjīng lái le, nǐ méi kànjiàn ma?"
+   ],
+   [
+    "他今天身体不太好。",
+    "Tā jīntiān shēntǐ bú tài hǎo."
+   ],
+   [
+    "天天吃米饭，我想来点儿面条。",
+    "Tiāntiān chī mǐfàn, wǒ xiǎng lái diǎnr miàntiáo."
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "昨天下雨了。",
+    "Zuótiān xià yǔ le."
+   ]
+  ],
+  "items": [
+   [
+    "小王今天怎么没来学校？",
+    "Xiǎo Wáng jīntiān zěnme méi lái xuéxiào?"
+   ],
+   [
+    "你们昨天怎么没去打篮球？",
+    "Nǐmen zuótiān zěnme méi qù dǎ lánqiú?"
+   ],
+   [
+    "大卫什么时候来学校？",
+    "Dàwèi shénme shíhou lái xuéxiào?"
+   ],
+   [
+    "你还想吃什么？",
+    "Nǐ hái xiǎng chī shénme?"
+   ],
+   [
+    "今天天气很冷。",
+    "Jīntiān tiānqì hěn lěng."
+   ]
+  ]
+ },
+ "h1": {
+  "page": 65,
+  "radicals": [
+   "犭",
+   "心"
+  ],
+  "chars": "想独狗念猫忑猪忽"
+ },
+ "h2": {
+  "page": 65,
+  "crop": [
+   290,
+   1150,
+   940,
+   1600
+  ],
+  "words": [
+   "公共汽车",
+   "火车",
+   "出租车",
+   "自行车"
+  ]
+ },
+ "h3": {
+  "page": 66,
+  "crop": [
+   200,
+   440,
+   920,
+   735
+  ],
+  "chars": [
+   [
+    "门",
+    "mén"
+   ],
+   [
+    "羊",
+    "yáng"
+   ]
+  ]
+ }
+}

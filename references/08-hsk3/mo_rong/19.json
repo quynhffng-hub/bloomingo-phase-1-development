@@ -1,0 +1,437 @@
+{
+"lesson": 19,
+"sections": [
+{
+"kind": "warmup",
+"page": 175,
+"titleZh": "给下面的词语选择对应的位置",
+"titleVi": "Chọn vị trí tương ứng với các từ ngữ bên dưới",
+"crop": [
+175,
+330,
+290,
+640,
+650
+],
+"items": [
+[
+"眼睛",
+"yǎnjing",
+null,
+"Câu 1"
+],
+[
+"头发",
+"tóufa",
+null,
+"Câu 2"
+],
+[
+"鼻子",
+"bízi",
+null,
+"Câu 3"
+],
+[
+"耳朵",
+"ěrduo",
+null,
+"Câu 4"
+],
+[
+"嘴",
+"zuǐ",
+null,
+"Câu 5"
+],
+[
+"脸",
+"liǎn",
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "warmup",
+"page": 175,
+"titleZh": "说说什么时候你会有下面的这些感觉",
+"titleVi": "Cho biết trong tình huống nào thì bạn sẽ có những cảm giác bên dưới",
+"items": [
+[
+"高兴",
+"gāoxìng",
+null,
+"Ví dụ"
+],
+[
+"去公园",
+"qù gōngyuán",
+null,
+"Ví dụ — tình huống"
+],
+[
+"生气",
+"shēng qì",
+null
+],
+[
+"难忘",
+"nánwàng",
+null
+],
+[
+"害怕",
+"hàipà",
+null
+],
+[
+"担心",
+"dān xīn",
+null
+],
+[
+"着急",
+"zháo jí",
+null
+]
+]
+},
+{
+"kind": "exercise",
+"page": 180,
+"titleZh": "朗读下列短语和句子",
+"titleVi": "Đọc to các cụm từ và các câu sau",
+"items": [
+[
+"短：很短/短头发/短一点儿/她小时候喜欢短头发。"
+],
+[
+"蓝：蓝色/蓝衬衫/天很蓝/他今天穿蓝西服，看上去像40多岁。"
+],
+[
+"过：过生日/过节/过周末/她刚过完一岁生日。"
+],
+[
+"船：一条船/坐船/船上/我坐在船上一边看（黄河），一边照相。"
+],
+[
+"经过：经过超市/经过图书馆/经过一条河/一路上经过了很多地方。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 180,
+"titleZh": "选择恰当的词语填空",
+"titleVi": "Điền từ ngữ thích hợp vào chỗ trống",
+"bodyZh": "1–5：秋天　过　鸟　船　张\n6–10：位　经过　马　哭　耳朵",
+"items": [
+[
+"帮我把这儿____照片洗出来吧。",
+null,
+null,
+"Câu 1"
+],
+[
+"你还记得18岁生日是在哪儿____的吗？",
+null,
+null,
+"Câu 2"
+],
+[
+"____是北京最好的季节。",
+null,
+null,
+"Câu 3"
+],
+[
+"她真爱说话，像只小____一样。",
+null,
+null,
+"Câu 4"
+],
+[
+"我希望能坐____去旅行一次。",
+null,
+null,
+"Câu 5"
+],
+[
+"A：你怎么又____了？",
+null,
+null,
+"Câu 6"
+],
+[
+"B：我想家了。"
+],
+[
+"A：你一会儿____超市吗？帮我买瓶水吧。",
+null,
+null,
+"Câu 7"
+],
+[
+"B：行，没问题。"
+],
+[
+"A：你怎么了？",
+null,
+null,
+"Câu 8"
+],
+[
+"B：我____里边有点儿疼。"
+],
+[
+"A：您好，欢迎，请问您几____？",
+null,
+null,
+"Câu 9"
+],
+[
+"B：您好，我们一共是五个人。"
+],
+[
+"A：你会骑____吗？",
+null,
+null,
+"Câu 10"
+],
+[
+"B：不会，我从来没骑过。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 181,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+"crop": [
+181,
+200,
+205,
+775,
+780
+],
+"bodyVi": "Các lượt lời được giữ đúng ký hiệu A/B như sách in (một số lượt liên tiếp đều in là A).",
+"items": [
+[
+"A：你____不太舒服。",
+null,
+null,
+"Hình 1"
+],
+[
+"B：昨天晚上没休息好。"
+],
+[
+"A：怎么了？"
+],
+[
+"A：复习考试真让我____！"
+],
+[
+"A：天黑____了。",
+null,
+null,
+"Hình 2"
+],
+[
+"B：你快点儿回家吧。"
+],
+[
+"A：你能送我回去吗？"
+],
+[
+"A：没问题。是不是黑天让你____？"
+],
+[
+"A：阿姨，我是大卫啊！您____了吗？",
+null,
+null,
+"Hình 3"
+],
+[
+"B：几年没见了，我真看不出来了。"
+],
+[
+"A：您跟以前一样年轻！"
+],
+[
+"A：是吗？这话真让我____。"
+],
+[
+"A：外边雨那么大，你怎么才回来？真让我____。",
+null,
+null,
+"Hình 4"
+],
+[
+"B：别担心，雨已经小____了。"
+],
+[
+"A：忙了一天了，想吃点儿什么？"
+],
+[
+"A：今天下雨，有点儿冷，吃碗热面条吧。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 181,
+"titleZh": "根据课文回答问题",
+"titleVi": "Trả lời câu hỏi theo nội dung bài học",
+"items": [
+[
+"女儿最近有什么变化？",
+null,
+null,
+"Câu 1"
+],
+[
+"同事为什么没看出来照片里的小刚？",
+null,
+null,
+"Câu 2"
+],
+[
+"小刚上班穿什么？看上去怎么样？",
+null,
+null,
+"Câu 3"
+],
+[
+"小丽为什么说她不能送朋友女儿喜欢的礼物？",
+null,
+null,
+"Câu 4"
+],
+[
+"“我”觉得这次旅行怎么样？",
+null,
+null,
+"Câu 5"
+],
+[
+"“我”想给大家看什么？为什么？",
+null,
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "hanzi",
+"page": 182,
+"titleZh": "旧字新词",
+"titleVi": "Cách thành lập từ mới",
+"bodyZh": "读读下面的词语，想想组成的新词是什么意思。",
+"bodyVi": "Đọc các từ ngữ sau và đoán nghĩa của những từ mới được tạo ra.",
+"tables": [
+{
+"head": [
+"Từ đã học",
+"Từ đã học",
+"Từ mới"
+],
+"rows": [
+[
+"以前",
+"年",
+"前年"
+],
+[
+"走路",
+"经过",
+"路过"
+],
+[
+"运动",
+"衣服",
+"运动服"
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 182,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp",
+"bodyZh": "两个人一组，把动词与趋向补语连起来，然后用“动词＋趋向补语”的结构说句子。\n动词：看　听　想　黑　吃　瘦\n趋向补语：起来　出来　下来　上去",
+"bodyVi": "Hai người ghép thành cặp, nối các động từ và bổ ngữ chỉ phương hướng với nhau, sau đó dùng cấu trúc “động từ + bổ ngữ chỉ phương hướng” để đặt câu và tập nói các câu này."
+},
+{
+"kind": "application",
+"page": 182,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyZh": "3~4人一组，一个人跟大家说说最近自己经历过的一件事，这件事对自己有什么影响，其他人记录。请用“使、叫、让”。",
+"bodyVi": "Lập nhóm từ 3 đến 4 người, một người kể về một việc mà mình đã trải qua trong thời gian gần đây và cho biết ảnh hưởng của việc đó đối với bản thân. Các thành viên khác ghi lại những thông tin này, chú ý sử dụng 使, 叫 và 让.",
+"items": [
+[
+"最近我一直努力学习，考试考得很好，妈妈送给我一个照相机，让我很高兴，我以后会更努力的。",
+null,
+null,
+"Ví dụ"
+]
+],
+"tables": [
+{
+"head": [
+"",
+"谁",
+"事情",
+"影响"
+],
+"rows": [
+[
+"1",
+"小红",
+"考得好，妈妈送了礼物",
+"让她很高兴，她会更努力的。"
+],
+[
+"2",
+"",
+"",
+""
+],
+[
+"3",
+"",
+"",
+""
+],
+[
+"4",
+"",
+"",
+""
+]
+]
+}
+]
+},
+{
+"kind": "proverb",
+"page": 183,
+"titleZh": "百闻不如一见",
+"titleVi": "Trăm nghe không bằng một thấy",
+"items": [
+[
+"百闻不如一见",
+"Bǎi wén bù rú yí jiàn",
+null
+]
+],
+"bodyZh": "“百闻不如一见”，这里“闻”是“听说、听见”的意思。这句话的意思是听见一百次不如亲眼看到一次。这句话告诉我们亲眼看到的总是比听别人说的更可靠。",
+"bodyVi": "Trong câu 百闻不如一见, 闻 có nghĩa là nghe nói, nghe thấy. Câu tục ngữ trên diễn tả một thực tế là nghe nói về chuyện gì đó một trăm lần cũng không bằng tận mắt chứng kiến chuyện đó dù chỉ một lần. Câu này nhắc nhở chúng ta rằng những điều ta nhìn thấy tận mắt luôn đáng tin cậy hơn so với những điều ta nghe người khác nói."
+}
+]
+}

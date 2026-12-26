@@ -1,0 +1,8 @@
+{"lesson": 2, "sections": [
+ {"kind": "warmup", "page": 23, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [278, 395, 985, 915],
+  "items": [["起床", "qǐ chuáng", null], ["跑步", "pǎo bù", null], ["吃药", "chī yào", null], ["生病", "shēng bìng", null], ["休息", "xiūxi", null], ["出院", "chū yuàn", null]], "tables": []},
+ {"kind": "warmup", "page": 23, "titleZh": "看下面的图片，说说马丁（Mǎdīng）什么时间做什么事情", "titleVi": "Xem các hình dưới đây và cho biết Martin làm gì vào lúc nào", "crop": [275, 1065, 985, 1365],
+  "items": [["马丁早上……，下午……，晚上……，", "Mǎdīng zǎoshang……, xiàwǔ……, wǎnshang……,", null], ["星期六和星期天……", "xīngqīliù hé xīngqītiān……", null]], "tables": []},
+ {"kind": "exercise", "page": 27, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [240, 668, 990, 1070],
+  "items": [["小丽___天都很忙，也很累。", "Xiǎolì ___ tiān dōu hěn máng, yě hěn lèi.", null], ["他每天早上出去___，身体很好。", "Tā měi tiān zǎoshang chūqu ___, shēntǐ hěn hǎo.", null], ["王医生的儿子多___？", "Wáng yīshēng de érzi duō ___?", null], ["我听说安妮___了，我想去看看她。", "Wǒ tīngshuō Ānni ___ le, wǒ xiǎng qù kànkan tā.", null]], "tables": []}
+]}

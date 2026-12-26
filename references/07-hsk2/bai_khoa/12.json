@@ -1,0 +1,40 @@
+{"lesson":12,"titleZh":"你穿得太少了。","titlePinyin":"Nǐ chuān de tài shǎo le.","titleVi":"Anh mặc ít quần áo quá.","page":103,
+"texts":[
+{"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","lines":[
+{"s":"A","zh":"你每天早上几点起床？","py":"Nǐ měi tiān zǎoshang jǐ diǎn qǐ chuáng?","vi":"Mỗi sáng bạn thức dậy lúc mấy giờ vậy?"},
+{"s":"B","zh":"六点多。","py":"Liù diǎn duō.","vi":"Hơn 6 giờ."},
+{"s":"A","zh":"你比我早起一个小时。","py":"Nǐ bǐ wǒ zǎo qǐ yí ge xiǎoshí.","vi":"Bạn dậy sớm hơn mình một giờ rồi."},
+{"s":"B","zh":"我睡得也早，我每天晚上十点就睡觉。早睡早起身体好。","py":"Wǒ shuì de yě zǎo, wǒ měi tiān wǎnshang shí diǎn jiù shuì jiào. Zǎo shuì zǎo qǐ shēntǐ hǎo.","vi":"Mình đi ngủ cũng sớm, vào lúc 10 giờ mỗi tối. Ngủ sớm dậy sớm tốt cho sức khỏe mà."}],
+"words":[["得","de","trợ.","được dùng sau động từ hay tính từ, theo sau 得 là bổ ngữ chỉ kết quả hay mức độ"]]},
+{"n":2,"sceneZh":"在朋友家","sceneVi":"Ở nhà bạn","lines":[
+{"s":"A","zh":"再来点儿米饭吧，你吃得太少了。","py":"Zài lái diǎnr mǐfàn ba, nǐ chī de tài shǎo le.","vi":"Ăn thêm chút cơm đi, anh ăn ít quá."},
+{"s":"B","zh":"不少了，今天吃得很好，太谢谢你了。","py":"Bù shǎo le, jīntiān chī de hěn hǎo, tài xièxie nǐ le.","vi":"Không ít đâu, hôm nay tôi ăn rất ngon miệng, cám ơn chị rất nhiều."},
+{"s":"A","zh":"你做饭做得怎么样？","py":"Nǐ zuò fàn zuò de zěnmeyàng?","vi":"Anh nấu ăn thế nào?"},
+{"s":"B","zh":"不怎么样，我妻子比我做得好。","py":"Bù zěnmeyàng, wǒ qīzi bǐ wǒ zuò de hǎo.","vi":"Chẳng ra làm sao, vợ tôi nấu ngon hơn tôi."}],
+"words":[["妻子","qīzi","dt.","vợ"]]},
+{"n":3,"sceneZh":"在家门口","sceneVi":"Ở trước cửa nhà","lines":[
+{"s":"A","zh":"下雪了，今天真冷。","py":"Xià xuě le, jīntiān zhēn lěng.","vi":"Tuyết rơi rồi, hôm nay lạnh thật."},
+{"s":"B","zh":"有零下10度吧？","py":"Yǒu líng xià shí dù ba?","vi":"Chắc là tới âm 10 độ phải không?"},
+{"s":"A","zh":"是啊，你穿得太少了，我们进房间吧。","py":"Shì a, nǐ chuān de tài shǎo le, wǒmen jìn fángjiān ba.","vi":"Đúng vậy, anh mặc ít quần áo quá, chúng ta vào nhà đi."},
+{"s":"B","zh":"好吧。","py":"Hǎo ba.","vi":"Được thôi."}],
+"words":[["雪","xuě","dt.","tuyết"],["零","líng","số.","số không"],["*度","dù","dt.","độ (đơn vị đo nhiệt độ)"],["穿","chuān","đgt.","mặc, mang"],["进","jìn","đgt.","vào"]]},
+{"n":4,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"你在忙什么呢？","py":"Nǐ zài máng shénme ne?","vi":"Bạn đang bận việc gì vậy?"},
+{"s":"B","zh":"我弟弟让我帮他找个房子，现在他家离公司有点儿远。","py":"Wǒ dìdi ràng wǒ bāng tā zhǎo ge fángzi, xiànzài tā jiā lí gōngsī yǒudiǎnr yuǎn.","vi":"Cậu em trai nhờ mình tìm giúp một căn nhà, hiện giờ nhà nó hơi xa công ty."},
+{"s":"A","zh":"住得远真的很累！","py":"Zhù de yuǎn zhēn de hěn lèi!","vi":"Ở xa quả là rất mệt!"},
+{"s":"B","zh":"是啊，他也希望能住得近一点儿。","py":"Shì a, tā yě xīwàng néng zhù de jìn yìdiǎnr.","vi":"Đúng vậy, nó cũng mong có thể ở gần hơn một chút."}],
+"words":[["弟弟","dìdi","dt.","em trai"],["近","jìn","tt.","gần"]]}],
+"notes":[
+{"titleZh":"状态补语","titleVi":"Bổ ngữ chỉ trạng thái","vi":"Bổ ngữ chỉ trạng thái được dùng để mô tả hay đánh giá kết quả, mức độ hoặc trạng thái của hành động. Nó đứng sau động từ, giữa nó và động từ thường có trợ từ kết cấu 得.\nNếu động từ có tân ngữ, ta phải đặt tân ngữ trước động từ hoặc lặp lại động từ.\nĐể có câu phủ định, ta đặt từ phủ định sau trợ từ kết cấu 得.\nĐể có câu nghi vấn, ta dùng cấu trúc “tính từ + 不 + tính từ” sau trợ từ kết cấu 得. Đây là kiểu câu hỏi có thành phần khẳng định và phủ định.",
+ "tables":[
+ {"head":["Chủ ngữ","Động từ","得","Tính từ"],"rows":[["他","说","得","很好。"],["我","起","得","很早。"],["我","睡","得","也早。"]]},
+ {"head":["Chủ ngữ","(Động từ +) Tân ngữ","Động từ","得","Tính từ"],"rows":[["他","（说）汉语","说","得","很好。"],["我","（写）汉字","写","得","很好。"],["姐姐","（唱）歌","唱","得","不错。"]]},
+ {"head":["Chủ ngữ","Động từ","得","不 + Tính từ"],"rows":[["他","说","得","不好。"],["我","起","得","不早。"],["我","住","得","不远。"]]},
+ {"head":["Chủ ngữ","(Động từ +) Tân ngữ","Động từ","得","不 + Tính từ"],"rows":[["他","（说）汉语","说","得","不好。"],["我","（写）汉字","写","得","不好。"],["姐姐","（唱）歌","唱","得","不太好。"]]},
+ {"head":["Chủ ngữ","Động từ","得","Tính từ + 不 + Tính từ"],"rows":[["他","说","得","好不好？"],["姐姐","起","得","早不早？"],["你","住","得","远不远？"]]}]},
+{"titleZh":"“比”字句（2）","titleVi":"Câu có từ 比 (2)","vi":"Nếu động từ có bổ ngữ chỉ trạng thái, ta có thể đặt 比 trước động từ hoặc trước bổ ngữ.",
+ "tables":[
+ {"head":["A","比","B","Động từ + 得 + Tính từ"],"rows":[["他","比","我","学得好。"],["姐姐","比","我","跑得快。"],["我妻子","比","我","做得好。"]]},
+ {"head":["A","Động từ + 得","比","B","Tính từ"],"rows":[["他","学得","比","我","好。"],["姐姐","跑得","比","我","快。"],["我妻子","做得","比","我","好。"]]}]}],
+"questionsKind":"comprehension",
+"questions":[["她为什么每天晚上十点就睡觉？","Tā wèi shénme měi tiān wǎnshang shí diǎn jiù shuì jiào?"],["他们家谁做饭做得好？","Tāmen jiā shéi zuò fàn zuò de hǎo?"],["今天天气怎么样？","Jīntiān tiānqì zěnmeyàng?"],["她这两天在忙什么呢？","Tā zhè liǎng tiān zài máng shénme ne?"],["她弟弟为什么要找新的房子？","Tā dìdi wèi shénme yào zhǎo xīn de fángzi?","Sách in “d'di”; sửa thành “dìdi” (弟弟) theo từ mới của bài."]]}

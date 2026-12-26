@@ -1,0 +1,8 @@
+{"lesson": 3, "sections": [
+ {"kind": "warmup", "page": 31, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [280, 375, 990, 840],
+  "items": [["手表", "shǒubiǎo", null], ["报纸", "bàozhǐ", null], ["牛奶", "niúnǎi", null], ["房间", "fángjiān", null], ["丈夫", "zhàngfu", null], ["红色", "hóngsè", null]], "tables": []},
+ {"kind": "warmup", "page": 31, "titleZh": "看下面的图片，说说地图中这些地方的位置", "titleVi": "Xem bản đồ dưới đây và cho biết vị trí của những nơi có trong bản đồ", "crop": [280, 960, 990, 1445],
+  "items": [["后边", "hòubian", "phía sau"], ["左边", "zuǒbian", "bên trái"], ["右边", "yòubian", "bên phải"], ["中间", "zhōngjiān", "chính giữa"], ["旁边", "pángbiān", "bên cạnh"], ["前边", "qiánbian", "phía trước"]], "tables": []},
+ {"kind": "exercise", "page": 35, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [250, 465, 990, 960],
+  "items": [["外面下雨，他们都在___里呢。", "Wàimian xià yǔ, tāmen dōu zài ___ li ne.", null], ["李先生的手表很好，三___多块钱。", "Lǐ xiānsheng de shǒubiǎo hěn hǎo, sān ___ duō kuài qián.", null], ["我觉得左边那个___的漂亮。", "Wǒ juéde zuǒbian nàge ___ de piàoliang.", null], ["今天___牛奶的来了，___报纸的没来。", "Jīntiān ___ niúnǎi de lái le, ___ bàozhǐ de méi lái.", null]], "tables": []}
+]}

@@ -1,0 +1,1897 @@
+{
+  "meta": {
+    "title": "Bloomingo — Số đếm và cách dùng số",
+    "language": "zh-CN",
+    "explanationLanguage": "vi",
+    "version": 2,
+    "review": {
+      "status": "source-reference",
+      "reviewedAt": "2026-12-01",
+      "policy": "Nguồn chính là tài liệu trong references/ (người dùng xác nhận tổng hợp chủ yếu từ PREP và CGE). Chỉ sửa lỗi đánh máy và định dạng; mục thiếu dữ liệu hoặc mâu thuẫn rõ ràng được gắn flags và không dùng trong bài học."
+    },
+    "sources": {
+      "REF-P": "references/01-pinyin/bảng thanh mẫu, vận mẫu.docx",
+      "REF-T": "references/02-tones/Thanh điệu.docx",
+      "REF-N": "references/03-numbers/numbers.docx",
+      "REF-H": "references/04-hanzi/nét cơ bản và bộ thủ.docx",
+      "PROJ": "data/*.json ban đầu (bộ tài liệu dự án, 29/11/2026)"
+    },
+    "pinyinConvention": "Pinyin viết liền theo từ; 一 ghi theo cách đọc thực tế (đã biến điệu) khi đứng trước 百、千、万、亿 hoặc lượng từ.",
+    "origin": "Tài liệu tổng hợp của dự án — theo người dùng, chủ yếu từ PREP và CGE.",
+    "citations": {
+      "REF-N": [
+        "https://tiengtrungcamxu.com/cach-hoc-va-phat-am-so-dem-tieng-trung-chuan-nhat.html",
+        "https://study4.com/posts/1348/cach-doc-so-dem-tieng-trung-tu-co-ban-den-nang-cao-sieu-don-gian/"
+      ],
+      "REF-H": [
+        "PREP (ảnh 8 nét cơ bản, 7 quy tắc bút thuận, quy tắc bổ sung — có watermark PREP)",
+        "https://cge.edu.vn/chu-han/cau-tao-chu-han.html",
+        "https://prepedu.com/vi/blog/cau-tao-chu-han",
+        "https://gioitiengtrung.vn/cau-tao-cua-chu-han"
+      ],
+      "REF-P": [],
+      "REF-T": []
+    }
+  },
+  "items": [
+    {
+      "number": 0,
+      "hanzi": "零",
+      "pinyin": "líng",
+      "meaningVi": "không",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 1,
+      "hanzi": "一",
+      "pinyin": "yī",
+      "meaningVi": "một",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 2,
+      "hanzi": "二",
+      "pinyin": "èr",
+      "meaningVi": "hai",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 3,
+      "hanzi": "三",
+      "pinyin": "sān",
+      "meaningVi": "ba",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 4,
+      "hanzi": "四",
+      "pinyin": "sì",
+      "meaningVi": "bốn",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 5,
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "meaningVi": "năm",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 6,
+      "hanzi": "六",
+      "pinyin": "liù",
+      "meaningVi": "sáu",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 7,
+      "hanzi": "七",
+      "pinyin": "qī",
+      "meaningVi": "bảy",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 8,
+      "hanzi": "八",
+      "pinyin": "bā",
+      "meaningVi": "tám",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 9,
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "meaningVi": "chín",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 10,
+      "hanzi": "十",
+      "pinyin": "shí",
+      "meaningVi": "mười",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "number": 11,
+      "hanzi": "十一",
+      "pinyin": "shíyī",
+      "meaningVi": "mười một",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 12,
+      "hanzi": "十二",
+      "pinyin": "shí'èr",
+      "meaningVi": "mười hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 13,
+      "hanzi": "十三",
+      "pinyin": "shísān",
+      "meaningVi": "mười ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 14,
+      "hanzi": "十四",
+      "pinyin": "shísì",
+      "meaningVi": "mười bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 15,
+      "hanzi": "十五",
+      "pinyin": "shíwǔ",
+      "meaningVi": "mười lăm",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 16,
+      "hanzi": "十六",
+      "pinyin": "shíliù",
+      "meaningVi": "mười sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 17,
+      "hanzi": "十七",
+      "pinyin": "shíqī",
+      "meaningVi": "mười bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 18,
+      "hanzi": "十八",
+      "pinyin": "shíbā",
+      "meaningVi": "mười tám",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 19,
+      "hanzi": "十九",
+      "pinyin": "shíjiǔ",
+      "meaningVi": "mười chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 20,
+      "hanzi": "二十",
+      "pinyin": "èrshí",
+      "meaningVi": "hai mươi",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 21,
+      "hanzi": "二十一",
+      "pinyin": "èrshíyī",
+      "meaningVi": "hai mươi mốt",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 22,
+      "hanzi": "二十二",
+      "pinyin": "èrshí'èr",
+      "meaningVi": "hai mươi hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 23,
+      "hanzi": "二十三",
+      "pinyin": "èrshísān",
+      "meaningVi": "hai mươi ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 24,
+      "hanzi": "二十四",
+      "pinyin": "èrshísì",
+      "meaningVi": "hai mươi bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 25,
+      "hanzi": "二十五",
+      "pinyin": "èrshíwǔ",
+      "meaningVi": "hai mươi lăm",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 26,
+      "hanzi": "二十六",
+      "pinyin": "èrshíliù",
+      "meaningVi": "hai mươi sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 27,
+      "hanzi": "二十七",
+      "pinyin": "èrshíqī",
+      "meaningVi": "hai mươi bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 28,
+      "hanzi": "二十八",
+      "pinyin": "èrshíbā",
+      "meaningVi": "hai mươi tám",
+      "derivedByRule": false,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 29,
+      "hanzi": "二十九",
+      "pinyin": "èrshíjiǔ",
+      "meaningVi": "hai mươi chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 30,
+      "hanzi": "三十",
+      "pinyin": "sānshí",
+      "meaningVi": "ba mươi",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 31,
+      "hanzi": "三十一",
+      "pinyin": "sānshíyī",
+      "meaningVi": "ba mươi mốt",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 32,
+      "hanzi": "三十二",
+      "pinyin": "sānshí'èr",
+      "meaningVi": "ba mươi hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 33,
+      "hanzi": "三十三",
+      "pinyin": "sānshísān",
+      "meaningVi": "ba mươi ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 34,
+      "hanzi": "三十四",
+      "pinyin": "sānshísì",
+      "meaningVi": "ba mươi bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 35,
+      "hanzi": "三十五",
+      "pinyin": "sānshíwǔ",
+      "meaningVi": "ba mươi lăm",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 36,
+      "hanzi": "三十六",
+      "pinyin": "sānshíliù",
+      "meaningVi": "ba mươi sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 37,
+      "hanzi": "三十七",
+      "pinyin": "sānshíqī",
+      "meaningVi": "ba mươi bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 38,
+      "hanzi": "三十八",
+      "pinyin": "sānshíbā",
+      "meaningVi": "ba mươi tám",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 39,
+      "hanzi": "三十九",
+      "pinyin": "sānshíjiǔ",
+      "meaningVi": "ba mươi chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 40,
+      "hanzi": "四十",
+      "pinyin": "sìshí",
+      "meaningVi": "bốn mươi",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 41,
+      "hanzi": "四十一",
+      "pinyin": "sìshíyī",
+      "meaningVi": "bốn mươi mốt",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 42,
+      "hanzi": "四十二",
+      "pinyin": "sìshí'èr",
+      "meaningVi": "bốn mươi hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 43,
+      "hanzi": "四十三",
+      "pinyin": "sìshísān",
+      "meaningVi": "bốn mươi ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 44,
+      "hanzi": "四十四",
+      "pinyin": "sìshísì",
+      "meaningVi": "bốn mươi bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 45,
+      "hanzi": "四十五",
+      "pinyin": "sìshíwǔ",
+      "meaningVi": "bốn mươi lăm",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 46,
+      "hanzi": "四十六",
+      "pinyin": "sìshíliù",
+      "meaningVi": "bốn mươi sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 47,
+      "hanzi": "四十七",
+      "pinyin": "sìshíqī",
+      "meaningVi": "bốn mươi bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 48,
+      "hanzi": "四十八",
+      "pinyin": "sìshíbā",
+      "meaningVi": "bốn mươi tám",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 49,
+      "hanzi": "四十九",
+      "pinyin": "sìshíjiǔ",
+      "meaningVi": "bốn mươi chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 50,
+      "hanzi": "五十",
+      "pinyin": "wǔshí",
+      "meaningVi": "năm mươi",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.3 (bảng 1–50)"
+      ]
+    },
+    {
+      "number": 51,
+      "hanzi": "五十一",
+      "pinyin": "wǔshíyī",
+      "meaningVi": "năm mươi mốt",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 52,
+      "hanzi": "五十二",
+      "pinyin": "wǔshí'èr",
+      "meaningVi": "năm mươi hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 53,
+      "hanzi": "五十三",
+      "pinyin": "wǔshísān",
+      "meaningVi": "năm mươi ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 54,
+      "hanzi": "五十四",
+      "pinyin": "wǔshísì",
+      "meaningVi": "năm mươi bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 55,
+      "hanzi": "五十五",
+      "pinyin": "wǔshíwǔ",
+      "meaningVi": "năm mươi lăm",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 56,
+      "hanzi": "五十六",
+      "pinyin": "wǔshíliù",
+      "meaningVi": "năm mươi sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 57,
+      "hanzi": "五十七",
+      "pinyin": "wǔshíqī",
+      "meaningVi": "năm mươi bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 58,
+      "hanzi": "五十八",
+      "pinyin": "wǔshíbā",
+      "meaningVi": "năm mươi tám",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 59,
+      "hanzi": "五十九",
+      "pinyin": "wǔshíjiǔ",
+      "meaningVi": "năm mươi chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 60,
+      "hanzi": "六十",
+      "pinyin": "liùshí",
+      "meaningVi": "sáu mươi",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 61,
+      "hanzi": "六十一",
+      "pinyin": "liùshíyī",
+      "meaningVi": "sáu mươi mốt",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 62,
+      "hanzi": "六十二",
+      "pinyin": "liùshí'èr",
+      "meaningVi": "sáu mươi hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 63,
+      "hanzi": "六十三",
+      "pinyin": "liùshísān",
+      "meaningVi": "sáu mươi ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 64,
+      "hanzi": "六十四",
+      "pinyin": "liùshísì",
+      "meaningVi": "sáu mươi bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 65,
+      "hanzi": "六十五",
+      "pinyin": "liùshíwǔ",
+      "meaningVi": "sáu mươi lăm",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 66,
+      "hanzi": "六十六",
+      "pinyin": "liùshíliù",
+      "meaningVi": "sáu mươi sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 67,
+      "hanzi": "六十七",
+      "pinyin": "liùshíqī",
+      "meaningVi": "sáu mươi bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 68,
+      "hanzi": "六十八",
+      "pinyin": "liùshíbā",
+      "meaningVi": "sáu mươi tám",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 69,
+      "hanzi": "六十九",
+      "pinyin": "liùshíjiǔ",
+      "meaningVi": "sáu mươi chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 70,
+      "hanzi": "七十",
+      "pinyin": "qīshí",
+      "meaningVi": "bảy mươi",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 71,
+      "hanzi": "七十一",
+      "pinyin": "qīshíyī",
+      "meaningVi": "bảy mươi mốt",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 72,
+      "hanzi": "七十二",
+      "pinyin": "qīshí'èr",
+      "meaningVi": "bảy mươi hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 73,
+      "hanzi": "七十三",
+      "pinyin": "qīshísān",
+      "meaningVi": "bảy mươi ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 74,
+      "hanzi": "七十四",
+      "pinyin": "qīshísì",
+      "meaningVi": "bảy mươi bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 75,
+      "hanzi": "七十五",
+      "pinyin": "qīshíwǔ",
+      "meaningVi": "bảy mươi lăm",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 76,
+      "hanzi": "七十六",
+      "pinyin": "qīshíliù",
+      "meaningVi": "bảy mươi sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 77,
+      "hanzi": "七十七",
+      "pinyin": "qīshíqī",
+      "meaningVi": "bảy mươi bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 78,
+      "hanzi": "七十八",
+      "pinyin": "qīshíbā",
+      "meaningVi": "bảy mươi tám",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 79,
+      "hanzi": "七十九",
+      "pinyin": "qīshíjiǔ",
+      "meaningVi": "bảy mươi chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 80,
+      "hanzi": "八十",
+      "pinyin": "bāshí",
+      "meaningVi": "tám mươi",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 81,
+      "hanzi": "八十一",
+      "pinyin": "bāshíyī",
+      "meaningVi": "tám mươi mốt",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 82,
+      "hanzi": "八十二",
+      "pinyin": "bāshí'èr",
+      "meaningVi": "tám mươi hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 83,
+      "hanzi": "八十三",
+      "pinyin": "bāshísān",
+      "meaningVi": "tám mươi ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 84,
+      "hanzi": "八十四",
+      "pinyin": "bāshísì",
+      "meaningVi": "tám mươi bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 85,
+      "hanzi": "八十五",
+      "pinyin": "bāshíwǔ",
+      "meaningVi": "tám mươi lăm",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 86,
+      "hanzi": "八十六",
+      "pinyin": "bāshíliù",
+      "meaningVi": "tám mươi sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 87,
+      "hanzi": "八十七",
+      "pinyin": "bāshíqī",
+      "meaningVi": "tám mươi bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 88,
+      "hanzi": "八十八",
+      "pinyin": "bāshíbā",
+      "meaningVi": "tám mươi tám",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 89,
+      "hanzi": "八十九",
+      "pinyin": "bāshíjiǔ",
+      "meaningVi": "tám mươi chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 90,
+      "hanzi": "九十",
+      "pinyin": "jiǔshí",
+      "meaningVi": "chín mươi",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 91,
+      "hanzi": "九十一",
+      "pinyin": "jiǔshíyī",
+      "meaningVi": "chín mươi mốt",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 92,
+      "hanzi": "九十二",
+      "pinyin": "jiǔshí'èr",
+      "meaningVi": "chín mươi hai",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 93,
+      "hanzi": "九十三",
+      "pinyin": "jiǔshísān",
+      "meaningVi": "chín mươi ba",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 94,
+      "hanzi": "九十四",
+      "pinyin": "jiǔshísì",
+      "meaningVi": "chín mươi bốn",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 95,
+      "hanzi": "九十五",
+      "pinyin": "jiǔshíwǔ",
+      "meaningVi": "chín mươi lăm",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 96,
+      "hanzi": "九十六",
+      "pinyin": "jiǔshíliù",
+      "meaningVi": "chín mươi sáu",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 97,
+      "hanzi": "九十七",
+      "pinyin": "jiǔshíqī",
+      "meaningVi": "chín mươi bảy",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 98,
+      "hanzi": "九十八",
+      "pinyin": "jiǔshíbā",
+      "meaningVi": "chín mươi tám",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    },
+    {
+      "number": 99,
+      "hanzi": "九十九",
+      "pinyin": "jiǔshíjiǔ",
+      "meaningVi": "chín mươi chín",
+      "derivedByRule": true,
+      "sources": [
+        "REF-N p.1 (quy tắc ghép số)",
+        "REF-N p.1 (21–99)"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "value": 100,
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "meaningVi": "trăm",
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "value": 1000,
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "meaningVi": "nghìn",
+      "sources": [
+        "REF-N p.1"
+      ]
+    },
+    {
+      "value": 10000,
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "meaningVi": "vạn (mười nghìn)",
+      "sources": [
+        "REF-N p.1",
+        "REF-N p.2"
+      ]
+    },
+    {
+      "value": 100000000,
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "meaningVi": "trăm triệu",
+      "sources": [
+        "REF-N p.2",
+        "REF-H p.3"
+      ]
+    }
+  ],
+  "largeNumberExamples": [
+    {
+      "number": 100,
+      "hanzi": "一百",
+      "pinyin": "yìbǎi",
+      "meaningVi": "một trăm",
+      "sources": [
+        "REF-N p.2"
+      ]
+    },
+    {
+      "number": 105,
+      "hanzi": "一百零五",
+      "pinyin": "yìbǎi líng wǔ",
+      "meaningVi": "một trăm linh năm",
+      "sources": [
+        "REF-N p.2"
+      ]
+    },
+    {
+      "number": 200,
+      "hanzi": "两百",
+      "pinyin": "liǎngbǎi",
+      "meaningVi": "hai trăm",
+      "sources": [
+        "REF-N p.2"
+      ]
+    },
+    {
+      "number": 2026,
+      "hanzi": "两千零二十六",
+      "pinyin": "liǎngqiān líng èrshíliù",
+      "meaningVi": "hai nghìn không trăm hai mươi sáu",
+      "sources": [
+        "REF-N p.2"
+      ]
+    },
+    {
+      "number": 10000,
+      "hanzi": "一万",
+      "pinyin": "yíwàn",
+      "meaningVi": "mười nghìn",
+      "sources": [
+        "REF-N p.2"
+      ]
+    },
+    {
+      "number": 100000000,
+      "hanzi": "一亿",
+      "pinyin": "yíyì",
+      "meaningVi": "một trăm triệu",
+      "sources": [
+        "REF-N p.2"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "compose_11_19",
+      "ruleVi": "11–19: 十 + số hàng đơn vị.",
+      "examples": [
+        {
+          "hanzi": "十五",
+          "pinyin": "shíwǔ",
+          "meaningVi": "mười lăm",
+          "sources": [
+            "REF-N p.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compose_tens",
+      "ruleVi": "Số tròn chục: số hàng chục + 十.",
+      "examples": [
+        {
+          "hanzi": "二十",
+          "pinyin": "èrshí",
+          "meaningVi": "hai mươi",
+          "sources": [
+            "REF-N p.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compose_21_99",
+      "ruleVi": "21–99: số hàng chục + 十 + số hàng đơn vị.",
+      "examples": [
+        {
+          "hanzi": "二十八",
+          "pinyin": "èrshíbā",
+          "meaningVi": "hai mươi tám",
+          "sources": [
+            "REF-N p.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hundreds_zero",
+      "ruleVi": "Hàng trăm: số trăm + 百; thiếu hàng chục nhưng có hàng đơn vị thì thêm 零.",
+      "examples": [
+        {
+          "hanzi": "一百零五",
+          "pinyin": "yìbǎi líng wǔ",
+          "meaningVi": "một trăm linh năm",
+          "sources": [
+            "REF-N p.2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeros",
+      "ruleVi": "Nhiều số 0 liên tiếp ở giữa chỉ đọc một lần 零; số 0 ở cuối không đọc.",
+      "examples": []
+    },
+    {
+      "id": "groups_of_four",
+      "ruleVi": "Tiếng Trung chia số thành nhóm 4 chữ số (万, 亿).",
+      "examples": [
+        {
+          "hanzi": "一万",
+          "pinyin": "yíwàn",
+          "meaningVi": "mười nghìn",
+          "sources": [
+            "REF-N p.2"
+          ]
+        },
+        {
+          "hanzi": "一亿",
+          "pinyin": "yíyì",
+          "meaningVi": "một trăm triệu",
+          "sources": [
+            "REF-N p.2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liang_measure_word",
+      "ruleVi": "Dùng 两 (liǎng) trước lượng từ.",
+      "examples": [
+        {
+          "hanzi": "两本书",
+          "pinyin": "liǎng běn shū",
+          "meaningVi": "hai quyển sách",
+          "sources": [
+            "REF-N p.5"
+          ]
+        },
+        {
+          "hanzi": "两岁",
+          "pinyin": "liǎng suì",
+          "meaningVi": "2 tuổi",
+          "sources": [
+            "REF-N p.5"
+          ]
+        },
+        {
+          "hanzi": "两点",
+          "pinyin": "liǎng diǎn",
+          "meaningVi": "2 giờ",
+          "sources": [
+            "REF-N p.4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yao_digit_reading",
+      "ruleVi": "Khi đọc số điện thoại, số phòng hoặc mã số, đọc từng chữ số; số 1 thường đọc là 幺 (yāo).",
+      "examples": [
+        {
+          "hanzi": "幺三八 幺二三四 五六七八",
+          "pinyin": "yāo sān bā yāo èr sān sì wǔ liù qī bā",
+          "meaningVi": "số điện thoại minh họa 138 1234 5678",
+          "sources": [
+            "REF-N p.6"
+          ]
+        },
+        {
+          "hanzi": "幺零二",
+          "pinyin": "yāo líng èr",
+          "meaningVi": "mã số 102",
+          "sources": [
+            "REF-N p.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "year_digits",
+      "ruleVi": "Khi đọc năm, đọc từng chữ số.",
+      "examples": [
+        {
+          "hanzi": "二零二六年",
+          "pinyin": "èr líng èr liù nián",
+          "meaningVi": "năm 2026",
+          "sources": [
+            "REF-N p.4"
+          ]
+        }
+      ]
+    }
+  ],
+  "dates": {
+    "structureVi": "Năm + 年 + Tháng + 月 + Ngày + 日/号 (từ đơn vị lớn đến nhỏ).",
+    "terms": [
+      {
+        "hanzi": "年",
+        "pinyin": "nián",
+        "meaningVi": "năm",
+        "sources": [
+          "REF-N p.3"
+        ]
+      },
+      {
+        "hanzi": "月",
+        "pinyin": "yuè",
+        "meaningVi": "tháng",
+        "sources": [
+          "REF-N p.3"
+        ]
+      },
+      {
+        "hanzi": "日",
+        "pinyin": "rì",
+        "meaningVi": "ngày (thường gặp trong văn viết)",
+        "sources": [
+          "REF-N p.3"
+        ]
+      },
+      {
+        "hanzi": "号",
+        "pinyin": "hào",
+        "meaningVi": "ngày (thường dùng trong giao tiếp)",
+        "sources": [
+          "REF-N p.3"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "hanzi": "2003年3月2日",
+        "pinyin": "èr líng líng sān nián sānyuè èr rì",
+        "meaningVi": "02/03/2003",
+        "sources": [
+          "REF-N p.4"
+        ]
+      },
+      {
+        "hanzi": "1995年10月15日",
+        "pinyin": "yī jiǔ jiǔ wǔ nián shíyuè shíwǔ rì",
+        "meaningVi": "15/10/1995",
+        "sources": [
+          "REF-N p.4"
+        ]
+      },
+      {
+        "hanzi": "2024年12月30号",
+        "pinyin": "èr líng èr sì nián shí'èryuè sānshí hào",
+        "meaningVi": "30/12/2024",
+        "sources": [
+          "REF-N p.4"
+        ]
+      }
+    ],
+    "sentence": {
+      "hanzi": "我出生于2003年3月2日。",
+      "pinyin": "Wǒ chūshēng yú èr líng líng sān nián sānyuè èr rì.",
+      "meaningVi": "Tôi sinh ngày 2 tháng 3 năm 2003.",
+      "sources": [
+        "REF-N p.4"
+      ]
+    },
+    "formatNote": "Tên tháng viết liền theo quy ước Pinyin của dự án (Q4): sānyuè; nguồn viết tách \"sān yuè\"."
+  },
+  "time": [
+    {
+      "hanzi": "两点",
+      "pinyin": "liǎng diǎn",
+      "meaningVi": "2:00",
+      "sources": [
+        "REF-N p.4"
+      ]
+    },
+    {
+      "hanzi": "七点零五分",
+      "pinyin": "qī diǎn líng wǔ fēn",
+      "meaningVi": "7:05",
+      "sources": [
+        "REF-N p.4"
+      ]
+    },
+    {
+      "hanzi": "八点十五分",
+      "pinyin": "bā diǎn shíwǔ fēn",
+      "meaningVi": "8:15",
+      "sources": [
+        "REF-N p.4"
+      ]
+    },
+    {
+      "hanzi": "九点半",
+      "pinyin": "jiǔ diǎn bàn",
+      "meaningVi": "9:30",
+      "sources": [
+        "REF-N p.4"
+      ]
+    },
+    {
+      "hanzi": "十点四十五分",
+      "pinyin": "shí diǎn sìshíwǔ fēn",
+      "meaningVi": "10:45",
+      "sources": [
+        "REF-N p.4"
+      ]
+    }
+  ],
+  "age": [
+    {
+      "hanzi": "两岁",
+      "pinyin": "liǎng suì",
+      "meaningVi": "2 tuổi",
+      "sources": [
+        "REF-N p.5"
+      ]
+    },
+    {
+      "hanzi": "十八岁",
+      "pinyin": "shíbā suì",
+      "meaningVi": "18 tuổi",
+      "sources": [
+        "REF-N p.5"
+      ]
+    },
+    {
+      "hanzi": "二十二岁",
+      "pinyin": "èrshí'èr suì",
+      "meaningVi": "22 tuổi",
+      "sources": [
+        "REF-N p.5"
+      ]
+    },
+    {
+      "hanzi": "三十五岁",
+      "pinyin": "sānshíwǔ suì",
+      "meaningVi": "35 tuổi",
+      "sources": [
+        "REF-N p.5"
+      ]
+    },
+    {
+      "hanzi": "六十岁",
+      "pinyin": "liùshí suì",
+      "meaningVi": "60 tuổi",
+      "sources": [
+        "REF-N p.5"
+      ]
+    }
+  ],
+  "ageDialogue": [
+    {
+      "hanzi": "你今年多大？",
+      "pinyin": "Nǐ jīnnián duō dà?",
+      "meaningVi": "Bạn năm nay bao nhiêu tuổi?",
+      "sources": [
+        "REF-N p.5"
+      ]
+    },
+    {
+      "hanzi": "我今年二十二岁。",
+      "pinyin": "Wǒ jīnnián èrshí'èr suì.",
+      "meaningVi": "Tôi năm nay 22 tuổi.",
+      "sources": [
+        "REF-N p.5"
+      ]
+    }
+  ],
+  "quantity": {
+    "structureVi": "Số đếm + lượng từ + danh từ.",
+    "examples": [
+      {
+        "hanzi": "两本书",
+        "pinyin": "liǎng běn shū",
+        "meaningVi": "hai quyển sách",
+        "sources": [
+          "REF-N p.5"
+        ]
+      },
+      {
+        "hanzi": "三杯茶",
+        "pinyin": "sān bēi chá",
+        "meaningVi": "ba cốc trà",
+        "sources": [
+          "REF-N p.5"
+        ]
+      },
+      {
+        "hanzi": "五张桌子",
+        "pinyin": "wǔ zhāng zhuōzi",
+        "meaningVi": "năm chiếc bàn",
+        "sources": [
+          "REF-N p.5"
+        ]
+      },
+      {
+        "hanzi": "十件衣服",
+        "pinyin": "shí jiàn yīfu",
+        "meaningVi": "mười món quần áo",
+        "sources": [
+          "REF-N p.5"
+        ]
+      }
+    ],
+    "flags": []
+  },
+  "roomAndHouseNumbers": [
+    {
+      "hanzi": "三零五号房间",
+      "pinyin": "sān líng wǔ hào fángjiān",
+      "meaningVi": "phòng 305",
+      "sources": [
+        "REF-N p.6"
+      ]
+    },
+    {
+      "hanzi": "十八号",
+      "pinyin": "shíbā hào",
+      "meaningVi": "số nhà 18",
+      "sources": [
+        "REF-N p.6"
+      ]
+    },
+    {
+      "hanzi": "八零八号房间",
+      "pinyin": "bā líng bā hào fángjiān",
+      "meaningVi": "phòng 808",
+      "sources": [
+        "REF-N p.6"
+      ]
+    }
+  ],
+  "money": {
+    "units": [
+      {
+        "hanzi": "元",
+        "pinyin": "yuán",
+        "meaningVi": "tệ, đơn vị tiền tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "块",
+        "pinyin": "kuài",
+        "meaningVi": "cách gọi tệ trong giao tiếp",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "角",
+        "pinyin": "jiǎo",
+        "meaningVi": "hào, bằng 0,1 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "毛",
+        "pinyin": "máo",
+        "meaningVi": "cách gọi hào trong giao tiếp",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "分",
+        "pinyin": "fēn",
+        "meaningVi": "xu, bằng 0,01 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "hanzi": "十元",
+        "pinyin": "shí yuán",
+        "meaningVi": "10 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "二十五块",
+        "pinyin": "èrshíwǔ kuài",
+        "meaningVi": "25 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "一百元",
+        "pinyin": "yìbǎi yuán",
+        "meaningVi": "100 tệ",
+        "sources": [
+          "REF-N p.7",
+          "REF-N p.2"
+        ]
+      },
+      {
+        "hanzi": "五百元",
+        "pinyin": "wǔbǎi yuán",
+        "meaningVi": "500 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "一千二百元",
+        "pinyin": "yìqiān èrbǎi yuán",
+        "meaningVi": "1.200 tệ",
+        "sources": [
+          "REF-N p.7",
+          "REF-T p.2"
+        ]
+      },
+      {
+        "hanzi": "两万五千元",
+        "pinyin": "liǎngwàn wǔqiān yuán",
+        "meaningVi": "25.000 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "五块五毛",
+        "pinyin": "wǔ kuài wǔ máo",
+        "meaningVi": "5,5 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "十二块八毛",
+        "pinyin": "shí'èr kuài bā máo",
+        "meaningVi": "12,8 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "三十五块五毛",
+        "pinyin": "sānshíwǔ kuài wǔ máo",
+        "meaningVi": "35,50 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      },
+      {
+        "hanzi": "八元零五分",
+        "pinyin": "bā yuán líng wǔ fēn",
+        "meaningVi": "8,05 tệ",
+        "sources": [
+          "REF-N p.7"
+        ]
+      }
+    ]
+  },
+  "decimals": {
+    "ruleVi": "Dấu thập phân đọc là 点 (diǎn); phần sau dấu thập phân đọc từng chữ số.",
+    "examples": [
+      {
+        "hanzi": "零点二",
+        "pinyin": "líng diǎn èr",
+        "meaningVi": "0,2",
+        "sources": [
+          "REF-N p.8"
+        ]
+      },
+      {
+        "hanzi": "一点五",
+        "pinyin": "yī diǎn wǔ",
+        "meaningVi": "1,5",
+        "sources": [
+          "REF-N p.8"
+        ]
+      },
+      {
+        "hanzi": "三点一四",
+        "pinyin": "sān diǎn yī sì",
+        "meaningVi": "3,14",
+        "sources": [
+          "REF-N p.8"
+        ]
+      },
+      {
+        "hanzi": "十二点零八",
+        "pinyin": "shí'èr diǎn líng bā",
+        "meaningVi": "12,08",
+        "sources": [
+          "REF-N p.8"
+        ]
+      }
+    ]
+  },
+  "fractions": {
+    "ruleVi": "Mẫu số + 分之 + tử số (đọc mẫu số trước).",
+    "examples": [
+      {
+        "hanzi": "二分之一",
+        "pinyin": "èr fēn zhī yī",
+        "meaningVi": "1/2",
+        "sources": [
+          "REF-N p.8"
+        ]
+      },
+      {
+        "hanzi": "三分之二",
+        "pinyin": "sān fēn zhī èr",
+        "meaningVi": "2/3",
+        "sources": [
+          "REF-N p.8"
+        ]
+      },
+      {
+        "hanzi": "四分之三",
+        "pinyin": "sì fēn zhī sān",
+        "meaningVi": "3/4",
+        "sources": [
+          "REF-N p.8"
+        ]
+      },
+      {
+        "hanzi": "八分之五",
+        "pinyin": "bā fēn zhī wǔ",
+        "meaningVi": "5/8",
+        "sources": [
+          "REF-N p.8"
+        ]
+      }
+    ]
+  },
+  "percent": {
+    "ruleVi": "百分之 (bǎi fēn zhī) + số phần trăm.",
+    "examples": [
+      {
+        "hanzi": "百分之五",
+        "pinyin": "bǎi fēn zhī wǔ",
+        "meaningVi": "5%",
+        "sources": [
+          "REF-N p.9"
+        ]
+      },
+      {
+        "hanzi": "百分之二十",
+        "pinyin": "bǎi fēn zhī èrshí",
+        "meaningVi": "20%",
+        "sources": [
+          "REF-N p.9"
+        ]
+      },
+      {
+        "hanzi": "百分之五十",
+        "pinyin": "bǎi fēn zhī wǔshí",
+        "meaningVi": "50%",
+        "sources": [
+          "REF-N p.9"
+        ]
+      },
+      {
+        "hanzi": "百分之一百",
+        "pinyin": "bǎi fēn zhī yìbǎi",
+        "meaningVi": "100%",
+        "sources": [
+          "REF-N p.9",
+          "REF-N p.2"
+        ]
+      }
+    ]
+  },
+  "ordinals": {
+    "ruleVi": "Thêm 第 (dì) trước số đếm.",
+    "examples": [
+      {
+        "hanzi": "第一",
+        "pinyin": "dìyī",
+        "meaningVi": "thứ nhất",
+        "sources": [
+          "REF-N p.9"
+        ]
+      },
+      {
+        "hanzi": "第二",
+        "pinyin": "dì'èr",
+        "meaningVi": "thứ hai",
+        "sources": [
+          "REF-N p.9"
+        ]
+      },
+      {
+        "hanzi": "第三",
+        "pinyin": "dìsān",
+        "meaningVi": "thứ ba",
+        "sources": [
+          "REF-N p.9"
+        ]
+      },
+      {
+        "hanzi": "第四次",
+        "pinyin": "dìsì cì",
+        "meaningVi": "lần thứ tư",
+        "sources": [
+          "REF-N p.9"
+        ]
+      },
+      {
+        "hanzi": "第十课",
+        "pinyin": "dìshí kè",
+        "meaningVi": "bài học thứ mười",
+        "sources": [
+          "REF-N p.9"
+        ]
+      }
+    ]
+  }
+}

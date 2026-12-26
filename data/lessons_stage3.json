@@ -1,0 +1,2650 @@
+{
+ "meta": {
+  "title": "Bloomingo — Bài học Chặng 3 (Giáo trình chuẩn HSK 3)",
+  "version": 1,
+  "xpPerFirstCompletion": 10,
+  "note": "s3-u1…u20 ứng với bài 1–20 của Giáo trình chuẩn HSK 3 (data/hsk3_textbook.json; từ mới qua thư viện từ vựng). Sách không in bản dịch tiếng Việt của bài khóa nên không có quiz nghĩa câu (dialogue-meaning). Mỗi bài có thêm l4 (khởi động, bài tập) và l5 (chữ Hán, vận dụng, tục ngữ, văn hóa) — tự luyện, sách không in đáp án; s3-u20-l6 là phụ lục từ vựng (data/hsk3_appendix.json)."
+ },
+ "lessons": [
+  {
+   "id": "s3-u1-l1",
+   "unitId": "s3-u1",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 15 từ mới của bài 1 «周末你有什么打算？»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u1"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u1"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u1"
+    }
+   ]
+  },
+  {
+   "id": "s3-u1-l2",
+   "unitId": "s3-u1",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 1; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 1,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 1,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 1,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u1-l3",
+   "unitId": "s3-u1",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 3 điểm ngữ pháp của bài 1 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 1,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 1,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u1-l4",
+   "unitId": "s3-u1",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 1, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 1,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u1-l5",
+   "unitId": "s3-u1",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 1.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 1,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u2-l1",
+   "unitId": "s3-u2",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 18 từ mới của bài 2 «他什么时候回来？»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u2"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u2"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u2"
+    }
+   ]
+  },
+  {
+   "id": "s3-u2-l2",
+   "unitId": "s3-u2",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 2; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 2,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 2,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 2,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u2-l3",
+   "unitId": "s3-u2",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 3 điểm ngữ pháp của bài 2 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 2,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 2,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u2-l4",
+   "unitId": "s3-u2",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 2, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 2,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u2-l5",
+   "unitId": "s3-u2",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 2.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 2,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u3-l1",
+   "unitId": "s3-u3",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 17 từ mới của bài 3 «桌子上放着很多饮料。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u3"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u3"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u3"
+    }
+   ]
+  },
+  {
+   "id": "s3-u3-l2",
+   "unitId": "s3-u3",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 3; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 3,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 3,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 3,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u3-l3",
+   "unitId": "s3-u3",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 3 điểm ngữ pháp của bài 3 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 3,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 3,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u3-l4",
+   "unitId": "s3-u3",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 3, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 3,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u3-l5",
+   "unitId": "s3-u3",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 3.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 3,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u4-l1",
+   "unitId": "s3-u4",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 16 từ mới của bài 4 «她总是笑着跟客人说话。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u4"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u4"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u4"
+    }
+   ]
+  },
+  {
+   "id": "s3-u4-l2",
+   "unitId": "s3-u4",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 4; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 4,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 4,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 4,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u4-l3",
+   "unitId": "s3-u4",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 4 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 4,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 4,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u4-l4",
+   "unitId": "s3-u4",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 4, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 4,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u4-l5",
+   "unitId": "s3-u4",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 4.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 4,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u5-l1",
+   "unitId": "s3-u5",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 13 từ mới của bài 5 «我最近越来越胖了。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u5"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u5"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u5"
+    }
+   ]
+  },
+  {
+   "id": "s3-u5-l2",
+   "unitId": "s3-u5",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 5; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 5,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 5,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 5,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u5-l3",
+   "unitId": "s3-u5",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 5 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 5,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 5,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u5-l4",
+   "unitId": "s3-u5",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 5, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 5,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u5-l5",
+   "unitId": "s3-u5",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ và văn hóa",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 5 và đọc phần văn hóa.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 5,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u6-l1",
+   "unitId": "s3-u6",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 15 từ mới của bài 6 «怎么突然找不到了？»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u6"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u6"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u6"
+    }
+   ]
+  },
+  {
+   "id": "s3-u6-l2",
+   "unitId": "s3-u6",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 6; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 6,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 6,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 6,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u6-l3",
+   "unitId": "s3-u6",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 3 điểm ngữ pháp của bài 6 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 6,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 6,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u6-l4",
+   "unitId": "s3-u6",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 6, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 6,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u6-l5",
+   "unitId": "s3-u6",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 6.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 6,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u7-l1",
+   "unitId": "s3-u7",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 12 từ mới của bài 7 «我跟她都认识五年了。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u7"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u7"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u7"
+    }
+   ]
+  },
+  {
+   "id": "s3-u7-l2",
+   "unitId": "s3-u7",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 7; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 7,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 7,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 7,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u7-l3",
+   "unitId": "s3-u7",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 3 điểm ngữ pháp của bài 7 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 7,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 7,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u7-l4",
+   "unitId": "s3-u7",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 7, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 7,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u7-l5",
+   "unitId": "s3-u7",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 7.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 7,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u8-l1",
+   "unitId": "s3-u8",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 17 từ mới của bài 8 «你去哪儿我就去哪儿。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u8"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u8"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u8"
+    }
+   ]
+  },
+  {
+   "id": "s3-u8-l2",
+   "unitId": "s3-u8",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 8; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 8,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 8,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 8,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u8-l3",
+   "unitId": "s3-u8",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 8 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 8,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 8,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u8-l4",
+   "unitId": "s3-u8",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 8, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 8,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u8-l5",
+   "unitId": "s3-u8",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 8.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 8,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u9-l1",
+   "unitId": "s3-u9",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 13 từ mới của bài 9 «她的汉语说得跟中国人一样好。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u9"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u9"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u9"
+    }
+   ]
+  },
+  {
+   "id": "s3-u9-l2",
+   "unitId": "s3-u9",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 9; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 9,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 9,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 9,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u9-l3",
+   "unitId": "s3-u9",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 9 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 9,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 9,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u9-l4",
+   "unitId": "s3-u9",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 9, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 9,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u9-l5",
+   "unitId": "s3-u9",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 9.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 9,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u10-l1",
+   "unitId": "s3-u10",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 15 từ mới của bài 10 «数学比历史难多了。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u10"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u10"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u10"
+    }
+   ]
+  },
+  {
+   "id": "s3-u10-l2",
+   "unitId": "s3-u10",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 10; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 10,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 10,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 10,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u10-l3",
+   "unitId": "s3-u10",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 10 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 10,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 10,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u10-l4",
+   "unitId": "s3-u10",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 10, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 10,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u10-l5",
+   "unitId": "s3-u10",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ và văn hóa",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 10 và đọc phần văn hóa.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 10,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u11-l1",
+   "unitId": "s3-u11",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 19 từ mới của bài 11 «别忘了把空调关了。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u11"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u11"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u11"
+    }
+   ]
+  },
+  {
+   "id": "s3-u11-l2",
+   "unitId": "s3-u11",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 11 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 11,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 11,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 11,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u11-l3",
+   "unitId": "s3-u11",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 11 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 11,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 11,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u11-l4",
+   "unitId": "s3-u11",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 11, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 11,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u11-l5",
+   "unitId": "s3-u11",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 11.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 11,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u12-l1",
+   "unitId": "s3-u12",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 14 từ mới của bài 12 «把重要的东西放在我这儿吧。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u12"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u12"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u12"
+    }
+   ]
+  },
+  {
+   "id": "s3-u12-l2",
+   "unitId": "s3-u12",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 12 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 12,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 12,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 12,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u12-l3",
+   "unitId": "s3-u12",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 12 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 12,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 12,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u12-l4",
+   "unitId": "s3-u12",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 12, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 12,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u12-l5",
+   "unitId": "s3-u12",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 12.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 12,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u13-l1",
+   "unitId": "s3-u13",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 15 từ mới của bài 13 «我是走回来的。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u13"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u13"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u13"
+    }
+   ]
+  },
+  {
+   "id": "s3-u13-l2",
+   "unitId": "s3-u13",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 13 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 13,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 13,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 13,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u13-l3",
+   "unitId": "s3-u13",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 13 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 13,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 13,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u13-l4",
+   "unitId": "s3-u13",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 13, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 13,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u13-l5",
+   "unitId": "s3-u13",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 13.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 13,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u14-l1",
+   "unitId": "s3-u14",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 17 từ mới của bài 14 «你把水果拿过来。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u14"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u14"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u14"
+    }
+   ]
+  },
+  {
+   "id": "s3-u14-l2",
+   "unitId": "s3-u14",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 14 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 14,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 14,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 14,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u14-l3",
+   "unitId": "s3-u14",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 14 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 14,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 14,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u14-l4",
+   "unitId": "s3-u14",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 14, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 14,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u14-l5",
+   "unitId": "s3-u14",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 14.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 14,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u15-l1",
+   "unitId": "s3-u15",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 21 từ mới của bài 15 «其他都没什么问题。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u15"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u15"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u15"
+    }
+   ]
+  },
+  {
+   "id": "s3-u15-l2",
+   "unitId": "s3-u15",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 15 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 15,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 15,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 15,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u15-l3",
+   "unitId": "s3-u15",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 3 điểm ngữ pháp của bài 15 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 15,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 15,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u15-l4",
+   "unitId": "s3-u15",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 15, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 15,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u15-l5",
+   "unitId": "s3-u15",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ và văn hóa",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 15 và đọc phần văn hóa.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 15,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u16-l1",
+   "unitId": "s3-u16",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 16 từ mới của bài 16 «我现在累得下了班就想睡觉。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u16"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u16"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u16"
+    }
+   ]
+  },
+  {
+   "id": "s3-u16-l2",
+   "unitId": "s3-u16",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 16 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 16,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 16,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 16,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u16-l3",
+   "unitId": "s3-u16",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 3 điểm ngữ pháp của bài 16 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 16,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 16,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u16-l4",
+   "unitId": "s3-u16",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 16, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 16,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u16-l5",
+   "unitId": "s3-u16",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 16.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 16,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u17-l1",
+   "unitId": "s3-u17",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 16 từ mới của bài 17 «谁都有办法看好你的“病”。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u17"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u17"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u17"
+    }
+   ]
+  },
+  {
+   "id": "s3-u17-l2",
+   "unitId": "s3-u17",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 17 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 17,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 17,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 17,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u17-l3",
+   "unitId": "s3-u17",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 17 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 17,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 17,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u17-l4",
+   "unitId": "s3-u17",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 17, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 17,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u17-l5",
+   "unitId": "s3-u17",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 17.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 17,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u18-l1",
+   "unitId": "s3-u18",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 17 từ mới của bài 18 «我相信他们会同意的。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u18"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u18"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u18"
+    }
+   ]
+  },
+  {
+   "id": "s3-u18-l2",
+   "unitId": "s3-u18",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 18 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 18,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 18,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 18,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u18-l3",
+   "unitId": "s3-u18",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 18 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 18,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 18,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u18-l4",
+   "unitId": "s3-u18",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 18, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 18,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u18-l5",
+   "unitId": "s3-u18",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 18.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 18,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u19-l1",
+   "unitId": "s3-u19",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 14 từ mới của bài 19 «你没看出来吗？»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u19"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u19"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u19"
+    }
+   ]
+  },
+  {
+   "id": "s3-u19-l2",
+   "unitId": "s3-u19",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 19 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 19,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 19,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 19,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u19-l3",
+   "unitId": "s3-u19",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 19 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 19,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 19,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u19-l4",
+   "unitId": "s3-u19",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 19, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 19,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u19-l5",
+   "unitId": "s3-u19",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 19.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 19,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u20-l1",
+   "unitId": "s3-u20",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 14 từ mới của bài 20 «我被他影响了。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s3-u20"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s3-u20"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s3-u20"
+    }
+   ]
+  },
+  {
+   "id": "s3-u20-l2",
+   "unitId": "s3-u20",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe và đọc 4 bài khóa của bài 20 (3 hội thoại và 1 đoạn văn); sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 20,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 20,
+     "book": 3
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 20,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u20-l3",
+   "unitId": "s3-u20",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 2 điểm ngữ pháp của bài 20 và tự làm phần 练一练 (sách không in đáp án).",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 20,
+      "book": 3
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 20,
+     "book": 3
+    }
+   ]
+  },
+  {
+   "id": "s3-u20-l4",
+   "unitId": "s3-u20",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 20, làm 4 bài tập trong sách (đọc to, điền từ, mô tả tranh, trả lời câu hỏi); tự luyện, sách không in đáp án.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 20,
+      "book": 3,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u20-l5",
+   "unitId": "s3-u20",
+   "order": 5,
+   "title": "Chữ Hán, vận dụng, tục ngữ và văn hóa",
+   "objectiveVi": "Đoán nghĩa từ mới ghép từ chữ đã học, hoạt động theo cặp và nhóm, học câu tục ngữ của bài 20 và đọc phần văn hóa.",
+   "estimatedMinutes": 10,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 20,
+      "book": 3,
+      "kinds": [
+       "hanzi",
+       "application",
+       "proverb",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-u20-l6",
+   "unitId": "s3-u20",
+   "order": 6,
+   "title": "Phụ lục: bảng từ vựng",
+   "objectiveVi": "Ôn toàn bộ từ mới, danh từ riêng, từ vựng bổ sung và từ liên quan của Giáo trình chuẩn HSK 3 theo bảng phụ lục cuối sách.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk3Appendix"
+     }
+    }
+   ]
+  }
+ ]
+}

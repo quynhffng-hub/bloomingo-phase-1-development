@@ -1,0 +1,20 @@
+{"lesson":8,"titleZh":"我想喝茶。","titlePinyin":"Wǒ xiǎng hē chá.","titleVi":"Tôi muốn uống trà.","page":68,
+"texts":[
+ {"n":1,"sceneZh":"在饭馆儿","sceneVi":"Ở quán ăn","lines":[{"s":"A","zh":"你想喝什么？","py":"Nǐ xiǎng hē shénme?","vi":"Cô muốn uống gì?"},{"s":"B","zh":"我想喝茶。","py":"Wǒ xiǎng hē chá.","vi":"Tôi muốn uống trà."},{"s":"A","zh":"你想吃什么？","py":"Nǐ xiǎng chī shénme?","vi":"Cô muốn dùng món gì?"},{"s":"B","zh":"我想吃米饭。","py":"Wǒ xiǎng chī mǐfàn.","vi":"Tôi muốn ăn cơm."}],
+  "words":[["想","xiǎng","đtnn.","muốn"],["喝","hē","đgt.","uống"],["茶","chá","dt.","trà"],["吃","chī","đgt.","ăn"],["米饭","mǐfàn","dt.","cơm"]]},
+ {"n":2,"sceneZh":"在客厅","sceneVi":"Trong phòng khách","lines":[{"s":"A","zh":"下午你想做什么？","py":"Xiàwǔ nǐ xiǎng zuò shénme?","vi":"Buổi chiều bạn muốn làm gì?"},{"s":"B","zh":"下午我想去商店。","py":"Xiàwǔ wǒ xiǎng qù shāngdiàn.","vi":"Mình muốn đến cửa hàng."},{"s":"A","zh":"你想买什么？","py":"Nǐ xiǎng mǎi shénme?","vi":"Bạn muốn mua gì vậy?"},{"s":"B","zh":"我想买一个杯子。","py":"Wǒ xiǎng mǎi yí ge bēizi.","vi":"Mình muốn mua một cái ly."}],
+  "words":[["下午","xiàwǔ","dt.","buổi chiều"],["商店","shāngdiàn","dt.","cửa hàng"],["买","mǎi","đgt.","mua"],["个","gè","lượng.","cái"],["杯子","bēizi","dt.","ly, tách"]]},
+ {"n":3,"sceneZh":"在商店","sceneVi":"Ở cửa hàng","lines":[{"s":"A","zh":"你好！这个杯子多少钱？","py":"Nǐ hǎo! Zhège bēizi duōshao qián?","vi":"Chào cô! Cái ly này bao nhiêu tiền?"},{"s":"B","zh":"28块。","py":"Èrshíbā kuài.","vi":"28 đồng."},{"s":"A","zh":"那个杯子多少钱？","py":"Nàge bēizi duōshao qián?","vi":"Còn cái ly đó?"},{"s":"B","zh":"那个杯子18块钱。","py":"Nàge bēizi shíbā kuài qián.","vi":"Ly đó 18 đồng."}],
+  "words":[["这","zhè","đt.","đây, này"],["多少","duōshao","đt.","bao nhiêu"],["钱","qián","dt.","tiền"],["块","kuài","lượng.","đồng (đơn vị tiền tệ)"],["那","nà","đt.","kia, đó"]]}
+],
+"notes":[
+ {"titleZh":"能愿动词“想”","titleVi":"Động từ năng nguyện 想","vi":"Động từ năng nguyện 想 thường được dùng trước động từ để diễn tả mong muốn hay dự định.",
+  "examples":[{"zh":"我想学汉语。"},{"zh":"明天我想去学校看书。"},{"zh":"我想买一个杯子。"}]},
+ {"titleZh":"疑问代词“多少”","titleVi":"Đại từ nghi vấn 多少","vi":"Đại từ nghi vấn 多少 được dùng để hỏi số lượng trên 10, lượng từ đứng sau 多少 có thể được lược bỏ. 多少 cũng được sử dụng để hỏi giá cả với cấu trúc thường gặp là: ……多少钱?",
+  "examples":[{"zh":"你们学校有多少（个）学生？"},{"zh":"你有多少（个）汉语老师？"},{"zh":"这个杯子多少钱？"}]},
+ {"titleZh":"量词“个”、“口”","titleVi":"Lượng từ 个 và 口","vi":"个 là lượng từ thường gặp nhất trong tiếng Trung Quốc, thường được dùng trước những danh từ không có lượng từ riêng. 口 cũng là lượng từ, thường được dùng để nói về số lượng người (xem bài 5).",
+  "examples":[{"zh":"三个老师"},{"zh":"五个学生"},{"zh":"一个杯子"},{"zh":"李老师家有六口人。"},{"zh":"你家有几口人？"},{"zh":"我家有三口人。"}]},
+ {"titleZh":"钱数的表达","titleVi":"Cách diễn đạt số tiền","vi":"Đơn vị cơ bản của nhân dân tệ (tiền Trung Quốc) là 元. Trong văn nói, 元 thường được thay bằng 块.",
+  "table":{"head":["Số tiền","Nghĩa"],"rows":[["一元（块）","một đồng"],["五元（块）","năm đồng"],["十元（块）","mười đồng"],["五十元（块）","năm mươi đồng"],["一百元（块）","một trăm đồng"]]}}
+],
+"questions":[["你想吃什么？","Nǐ xiǎng chī shénme?"],["你想喝什么？","Nǐ xiǎng hē shénme?"],["明天下午你想做什么？","Míngtiān xiàwǔ nǐ xiǎng zuò shénme?"],["你去哪个商店买杯子？","Nǐ qù nǎge shāngdiàn mǎi bēizi?"],["一个杯子多少钱？","Yí ge bēizi duōshao qián?"]]}

@@ -1,0 +1,35 @@
+{"lesson":3,"titleZh":"左边那个红色的是我的。","titlePinyin":"Zuǒbian nàge hóngsè de shì wǒ de.","titleVi":"Ly màu đỏ ở bên trái là của tôi.","page":31,
+"texts":[
+{"n":1,"sceneZh":"在房间","sceneVi":"Trong phòng","lines":[
+{"s":"A","zh":"这块手表是你的吗？","py":"Zhè kuài shǒubiǎo shì nǐ de ma?","vi":"Chiếc đồng hồ đeo tay này là của anh phải không?"},
+{"s":"B","zh":"不是我的。是我爸爸的。","py":"Bú shì wǒ de. Shì wǒ bàba de.","vi":"Không phải, đồng hồ đó là của cha tôi."},
+{"s":"A","zh":"多少钱买的？","py":"Duōshao qián mǎi de?","vi":"Mua hết bao nhiêu tiền vậy?"},
+{"s":"B","zh":"三千多块。","py":"Sānqiān duō kuài.","vi":"Hơn 3.000 đồng."}],
+"words":[["手表","shǒubiǎo","dt.","đồng hồ đeo tay"],["千","qiān","số.","nghìn"]]},
+{"n":2,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"这是今天早上的报纸吗？","py":"Zhè shì jīntiān zǎoshang de bàozhǐ ma?","vi":"Đây là báo ra sáng nay phải không?"},
+{"s":"B","zh":"不是，是昨天的。","py":"Bú shì, shì zuótiān de.","vi":"Không phải. Báo đó ra hôm qua."},
+{"s":"A","zh":"你听，是不是送报纸的来了？","py":"Nǐ tīng, shì bu shì sòng bàozhǐ de lái le?","vi":"Em nghe thử xem, có phải người giao báo đến không?"},
+{"s":"B","zh":"我看一下。不是，是送牛奶的。","py":"Wǒ kàn yíxià. Bú shì, shì sòng niúnǎi de.","vi":"Để em xem nào. Không phải đâu, đó là người giao sữa bò."}],
+"words":[["报纸","bàozhǐ","dt.","báo"],["送","sòng","đgt.","giao, đưa"],["一下","yíxià","sl.","được dùng sau động từ để diễn tả rằng người nào đó thực hiện việc gì trong thời gian ngắn/thử làm việc gì"],["牛奶","niúnǎi","dt.","sữa bò"]]},
+{"n":3,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"这是谁的房间？","py":"Zhè shì shéi de fángjiān?","vi":"Đây là phòng của ai vậy?"},
+{"s":"B","zh":"这是我和我丈夫的，旁边那个小的房间是我女儿的。","py":"Zhè shì wǒ hé wǒ zhàngfu de, pángbiān nàge xiǎo de fángjiān shì wǒ nǚ'ér de.","vi":"Đó là phòng của vợ chồng tôi, còn phòng nhỏ bên cạnh là của con gái tôi."},
+{"s":"A","zh":"你女儿的房间真漂亮！都是粉色的。","py":"Nǐ nǚ'ér de fángjiān zhēn piàoliang! Dōu shì fěnsè de.","vi":"Phòng của con gái chị đẹp thật! Toàn là màu hồng."},
+{"s":"B","zh":"是啊，粉色是我女儿最喜欢的颜色。","py":"Shì a, fěnsè shì wǒ nǚ'ér zuì xǐhuan de yánsè.","vi":"Đúng vậy, con bé thích màu hồng nhất."}],
+"words":[["房间","fángjiān","dt.","phòng"],["丈夫","zhàngfu","dt.","chồng"],["旁边","pángbiān","dt.","bên cạnh"],["真","zhēn","phó.","thật, quả là"],["*粉色","fěnsè","dt.","màu hồng"],["*粉","fěn","tt.","có màu hồng"],["颜色","yánsè","dt.","màu, màu sắc"]]},
+{"n":4,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","lines":[
+{"s":"A","zh":"你看见我的杯子了吗？","py":"Nǐ kànjiàn wǒ de bēizi le ma?","vi":"Anh có thấy cái ly của tôi không?"},
+{"s":"B","zh":"这里有几个杯子，哪个是你的？","py":"Zhèli yǒu jǐ ge bēizi, nǎge shì nǐ de?","vi":"Chỗ này có mấy cái ly, cái nào là của cô vậy?"},
+{"s":"A","zh":"左边那个红色的是我的。","py":"Zuǒbian nàge hóngsè de shì wǒ de.","vi":"Ly màu đỏ ở bên trái là của tôi."},
+{"s":"B","zh":"给你。","py":"Gěi nǐ.","vi":"Ly của cô đây."}],
+"words":[["左边","zuǒbian","dt.","bên trái"],["红色","hóngsè","dt.","màu đỏ"],["红","hóng","tt.","có màu đỏ"]]}],
+"notes":[
+{"titleZh":"“的”字短语","titleVi":"Cụm từ có 的","vi":"Đại từ, tính từ hay động từ kết hợp với 的 sẽ tạo thành cụm từ có tính chất như danh từ (cụm danh từ), trong đó thành phần trọng tâm được lược bỏ.",
+ "examples":[{"zh":"这本书不是我的。（=我的书）"},{"zh":"这个杯子是昨天买的。（=昨天买的杯子）"},{"zh":"这块手表是你的吗？（=你的手表）"}]},
+{"titleZh":"一下","titleVi":"Cách dùng 一下","vi":"一下 được dùng sau động từ để diễn tả hành động xảy ra trong thời gian ngắn, tương đương với việc lặp lại động từ (xem bài 8). Trong trường hợp này, ta có thể lược bỏ tân ngữ.",
+ "table":{"head":["Chủ ngữ","Động từ","一下","Tân ngữ"],"rows":[["我","看","一下。",""],["你","休息","一下吧。",""],["我","问","一下","老师。"]]}},
+{"titleZh":"语气副词“真”","titleVi":"Phó từ ngữ khí 真","vi":"“真 + tính từ” được dùng để thể hiện cảm xúc. 真 có nghĩa là thật, quả là.",
+ "examples":[{"zh":"你真好！"},{"zh":"今天天气真好！"},{"zh":"你女儿的房间真漂亮！"}]}],
+"questionsKind":"comprehension",
+"questions":[["爸爸的手表多少钱？","Bàba de shǒubiǎo duōshao qián?"],["送报纸的来了吗？","Sòng bàozhǐ de lái le ma?"],["旁边那个小的房间是谁的？","Pángbiān nàge xiǎo de fángjiān shì shéi de?"],["她女儿的房间怎么样？","Tā nǚ'ér de fángjiān zěnmeyàng?"],["哪个杯子是她的？","Nǎge bēizi shì tā de?"]]}

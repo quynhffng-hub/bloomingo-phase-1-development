@@ -1,0 +1,36 @@
+{"lesson":11,"titleZh":"别忘了把空调关了。","titlePinyin":"Bié wàngle bǎ kōngtiáo guān le.","titleVi":"Đừng quên tắt máy điều hòa không khí nhé.","page":106,
+"texts":[
+{"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","page":107,"lines":[
+{"s":"小明","zh":"我先走了。","py":"Wǒ xiān zǒu le."},
+{"s":"同学","zh":"你去哪儿？","py":"Nǐ qù nǎr?"},
+{"s":"小明","zh":"我去图书馆借本书。","py":"Wǒ qù túshūguǎn jiè běn shū."},
+{"s":"同学","zh":"帮我把这本词典还了吧。","py":"Bāng wǒ bǎ zhè běn cídiǎn huánle ba."},
+{"s":"小明","zh":"好，等一会儿你离开教室的时候，记得把灯关了。","py":"Hǎo, děng yíhuìr nǐ lí kāi jiàoshì de shíhou, jìde bǎ dēng guān le."},
+{"s":"同学","zh":"好的，放心吧。","py":"Hǎo de, fàng xīn ba."}],
+"words":[["图书馆","túshūguǎn","dt.","thư viện"],["借","jiè","đgt.","mượn, vay"],["词典","cídiǎn","dt.","từ điển"],["还","huán","đgt.","trả"],["灯","dēng","dt.","đèn"]]},
+{"n":2,"sceneZh":"在会议室","sceneVi":"Trong phòng họp","page":107,"lines":[
+{"s":"周明","zh":"会议结束后，别忘记把空调关了。","py":"Huìyì jiéshù hòu, bié wàngjì bǎ kōngtiáo guān le."},
+{"s":"小丽","zh":"好的。王经理两点左右来了个电话。","py":"Hǎo de. Wáng jīnglǐ liǎng diǎn zuǒyòu láile ge diànhuà."},
+{"s":"周明","zh":"他已经到北京了？","py":"Tā yǐjīng dào Běijīng le?"},
+{"s":"小丽","zh":"是的，他正坐地铁来我们公司呢。","py":"Shì de, tā zhèng zuò dìtiě lái wǒmen gōngsī ne."},
+{"s":"周明","zh":"等他到了就告诉我。","py":"Děng tā dàole jiù gàosu wǒ."}],
+"words":[["会议","huìyì","dt.","hội nghị, cuộc họp"],["结束","jiéshù","đgt.","kết thúc, chấm dứt"],["忘记","wàngjì","đgt.","quên"],["空调","kōngtiáo","dt.","máy điều hòa không khí"],["关","guān","đgt.","tắt, đóng"],["地铁","dìtiě","dt.","tàu điện ngầm"]]},
+{"n":3,"sceneZh":"在客厅","sceneVi":"Trong phòng khách","page":107,"lines":[
+{"s":"妈妈","zh":"还差一双筷子，你去拿一下。","py":"Hái chà yì shuāng kuàizi, nǐ qù ná yíxià."},
+{"s":"儿子","zh":"今天怎么做了这么多菜？","py":"Jīntiān zěnme zuòle zhème duō cài?"},
+{"s":"妈妈","zh":"今天是你爸爸的生日。","py":"Jīntiān shì nǐ bàba de shēngrì."},
+{"s":"儿子","zh":"真的啊？我把爸爸的生日忘了。那我们今天喝点儿啤酒吧。","py":"Zhēn de a? Wǒ bǎ bàba de shēngrì wàng le. Nà wǒmen jīntiān hē diǎnr píjiǔ ba."},
+{"s":"妈妈","zh":"医生说你爸爸一口酒都不能喝，别让他看见酒瓶子。","py":"Yīshēng shuō nǐ bàba yì kǒu jiǔ dōu bù néng hē, bié ràng tā kànjiàn jiǔ píngzi."}],
+"words":[["双","shuāng","lượng.","đôi"],["筷子","kuàizi","dt.","đũa"],["啤酒","píjiǔ","dt.","bia, rượu bia"],["口","kǒu","lượng.","miếng, ngụm, hớp"],["瓶子","píngzi","dt.","lọ, bình"]]},
+{"n":4,"sceneZh":null,"sceneVi":null,"page":108,"lines":[
+{"s":null,"zh":"这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。","py":"Zhège bǐjìběn diànnǎo wǒ qùnián mǎi de shíhou yào wǔ qiān kuài zuǒyòu, xiànzài piányi duō le."},
+{"s":null,"zh":"我想把这个电脑卖了，再买一个更好的。","py":"Wǒ xiǎng bǎ zhège diànnǎo mài le, zài mǎi yí ge gèng hǎo de."},
+{"s":null,"zh":"现在我每天起床后的第一件事就是打开电脑，看电子邮件。","py":"Xiànzài wǒ měi tiān qǐ chuáng hòu de dì yī jiàn shì jiù shì dǎ kāi diànnǎo, kàn diànzǐ yóujiàn."},
+{"s":null,"zh":"我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。","py":"Wǒ yǐjīng hěn shǎo xiě xìn, yě hěn shǎo yòng bǐ xiě zì, yǐjīng xíguàn yòng diànnǎo lái xuéxí hé gōngzuò le."},
+{"s":null,"zh":"哪一天突然没有了电脑，我们怎么办呢？","py":"Nǎ yì tiān tūrán méiyǒule diànnǎo, wǒmen zěnme bàn ne?"}],
+"words":[["笔记本(电脑)","bǐjìběn (diànnǎo)","dt.","máy tính xách tay"],["电子邮件","diànzǐ yóujiàn","","email"],["习惯","xíguàn","đgt./dt.","quen; thói quen"]]}],
+"notes":[
+{"titleZh":"“把”字句1：A把B+动词+……","titleVi":"Câu có từ 把 (1): A 把 B + động từ + ……","page":109,"vi":"Mẫu câu “A 把 B + động từ + ……” chỉ một hành động được thực hiện và có tác động đến người/sự vật xác định, thường được dùng để đưa ra đề nghị hay mệnh lệnh. Trong mẫu câu này, A là chủ thể của hành động còn B là đối tượng chịu tác động của hành động. Cả A và B phải là người/sự vật cụ thể hoặc những đối tượng mà người nói và người nghe đều biết. Phó từ phủ định, động từ năng nguyện... phải được đặt trước từ 把.","examples":[{"zh":"请你把衣服洗了。"},{"zh":"帮我把这本词典还了。"},{"zh":"你把灯关了吧。"},{"zh":"我把爸爸的生日忘了。"},{"zh":"你没把书给我。"},{"zh":"你别把手机忘了。"},{"zh":"我不能把电脑给你。"},{"zh":"你可以把空调关了吗？"}],
+"practice":{"vi":"Hoàn thành câu với các từ gợi ý.","items":["房间里有点儿冷，你可以____？（关门）","你发烧还没好，快____。（吃药）","吃饭以前别忘了____。（洗手）"]}},
+{"titleZh":"概数的表达2：左右","titleVi":"Cách diễn tả số ước lượng (2): 左右","page":109,"vi":"Trong tiếng Trung Quốc, 左右 được dùng sau chữ số để diễn tả số ước lượng, chẳng hạn 三点左右 (khoảng ba giờ), 五个左右 (khoảng năm cái), 十年左右 (khoảng mười năm).","examples":[{"zh":"周末我一般十点左右起床。"},{"zh":"我们公司有五百人左右。"},{"zh":"王经理两点左右来了个电话。"},{"zh":"这个笔记本电脑我去年买的时候要五千块左右。"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：你每天几点睡觉？B：____。","A：你学了多长时间的汉语了？B：____。","A：从你家到学校坐多长时间车？B：____。"]}}]}

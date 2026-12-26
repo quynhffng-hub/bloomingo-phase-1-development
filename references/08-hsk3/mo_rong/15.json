@@ -1,0 +1,568 @@
+{
+"lesson": 15,
+"sections": [
+{
+"kind": "warmup",
+"page": 141,
+"titleZh": "给下面的词语选择对应的图片",
+"titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới",
+"crop": [
+141,
+218,
+268,
+775,
+530
+],
+"items": [
+[
+"节日",
+"jiérì",
+null,
+"Câu 1"
+],
+[
+"留学生",
+"liúxuéshēng",
+null,
+"Câu 2"
+],
+[
+"街道",
+"jiēdào",
+null,
+"Câu 3"
+],
+[
+"世界",
+"shìjiè",
+null,
+"Câu 4"
+],
+[
+"上网",
+"shàng wǎng",
+null,
+"Câu 5"
+],
+[
+"新闻",
+"xīnwén",
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "warmup",
+"page": 141,
+"titleZh": "说说你喜欢什么，不喜欢什么。喜欢的画✓，不喜欢的画×。",
+"titleVi": "Hãy cho biết bạn thích gì và không thích gì. Đánh dấu √ vào những thứ bạn thích và dấu x vào những thứ bạn không thích",
+"items": [
+[
+"饮料",
+"yǐnliào",
+null,
+"Nhóm"
+],
+[
+"咖啡",
+"kāfēi",
+null
+],
+[
+"牛奶",
+"niúnǎi",
+null
+],
+[
+"茶",
+"chá",
+null
+],
+[
+"水",
+"shuǐ",
+null
+],
+[
+"水果",
+"shuǐguǒ",
+null,
+"Nhóm"
+],
+[
+"苹果",
+"píngguǒ",
+null
+],
+[
+"香蕉",
+"xiāngjiāo",
+null
+],
+[
+"西瓜",
+"xīguā",
+null
+],
+[
+"香瓜",
+"xiāngguā",
+null
+],
+[
+"肉类",
+"ròulèi",
+null,
+"Nhóm"
+],
+[
+"牛肉",
+"niúròu",
+null
+],
+[
+"羊肉",
+"yángròu",
+null
+],
+[
+"鸡肉",
+"jīròu",
+null
+],
+[
+"鱼肉",
+"yúròu",
+null
+],
+[
+"颜色",
+"yánsè",
+null,
+"Nhóm"
+],
+[
+"红色",
+"hóngsè",
+null
+],
+[
+"白色",
+"báisè",
+null
+],
+[
+"绿色",
+"lǜsè",
+null
+],
+[
+"黑色",
+"hēisè",
+null
+],
+[
+"运动",
+"yùndòng",
+null,
+"Nhóm"
+],
+[
+"跑步",
+"pǎo bù",
+null
+],
+[
+"爬山",
+"pá shān",
+null
+],
+[
+"游泳",
+"yóu yǒng",
+null
+],
+[
+"打篮球",
+"dǎ lánqiú",
+null
+],
+[
+"学习",
+"xuéxí",
+null,
+"Nhóm"
+],
+[
+"数学",
+"shùxué",
+null
+],
+[
+"英语",
+"yīngyǔ",
+null
+],
+[
+"历史",
+"lìshǐ",
+null
+],
+[
+"汉语",
+"Hànyǔ",
+null
+]
+]
+},
+{
+"kind": "exercise",
+"page": 146,
+"titleZh": "朗读下列短语和句子",
+"titleVi": "Đọc to các cụm từ và các câu sau",
+"items": [
+[
+"其他：其他人/其他问题/其他时间/除了小云，其他人都来了。"
+],
+[
+"水平：汉语水平/电脑水平/水平高/我的汉语水平提高得一点儿也不快。"
+],
+[
+"完成：完成作业/完成工作/没完成/你每天认真学习，做练习、完成作业。"
+],
+[
+"上网：上网看电影/上网聊天儿/上一会儿网/现在用电脑上网真方便啊！"
+],
+[
+"注意：很注意/没注意/注意身体/我给大家讲讲需要注意的地方。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 146,
+"titleZh": "选择恰当的词语填空",
+"titleVi": "Điền từ ngữ thích hợp vào chỗ trống",
+"bodyZh": "1–5：花　发　练习　提高　完成\n6–10：文化　句子　新闻　节日　世界",
+"items": [
+[
+"王经理，电子邮件我已经给您____过去了。",
+null,
+null,
+"Câu 1"
+],
+[
+"你每天跟谁____口语？",
+null,
+null,
+"Câu 2"
+],
+[
+"已经夜里12点多了，但是今天的作业我还没____。",
+null,
+null,
+"Câu 3"
+],
+[
+"这个月我的钱都____完了，不能再买新衣服了。",
+null,
+null,
+"Câu 4"
+],
+[
+"我在这里只学了三个月汉语，但是水平____了不少。",
+null,
+null,
+"Câu 5"
+],
+[
+"A：今天听写五个____，请大家准备好笔和纸。",
+null,
+null,
+"Câu 6"
+],
+[
+"B：五个？老师，太多了！"
+],
+[
+"A：____上有多少个国家？你知道吗？",
+null,
+null,
+"Câu 7"
+],
+[
+"B：这个……，我真不知道。"
+],
+[
+"A：你为什么想去那个地方旅游？",
+null,
+null,
+"Câu 8"
+],
+[
+"B：我对那儿的____很感兴趣。"
+],
+[
+"A：你们国家最重要的____是什么？",
+null,
+null,
+"Câu 9"
+],
+[
+"B：当然是春节！"
+],
+[
+"A：刚才电视上的那条____真有意思！",
+null,
+null,
+"Câu 10"
+],
+[
+"B：你快说说。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 147,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+"crop": [
+147,
+200,
+205,
+768,
+835
+],
+"items": [
+[
+"A：我们去这家饭馆吧，这儿的服务好____。",
+null,
+null,
+"Hình 1"
+],
+[
+"B：我也听说过，____服务好____，菜____。"
+],
+[
+"A：这儿____好吃的菜？"
+],
+[
+"B：这儿的鱼做得最好。"
+],
+[
+"A：我想快点儿____汉语____，应该怎么做呢？",
+null,
+null,
+"Hình 2"
+],
+[
+"B：你要多听、多说、多做____。"
+],
+[
+"A：____更容易的吗？"
+],
+[
+"B：没有了。"
+],
+[
+"A：有____喝的吗？",
+null,
+null,
+"Hình 3"
+],
+[
+"B：这儿有一些咖啡。"
+],
+[
+"A：____，还有其他的吗？"
+],
+[
+"B：那边还有牛奶和茶。"
+],
+[
+"A：经理，今天的工作我们已经____了。",
+null,
+null,
+"Hình 4"
+],
+[
+"B：好____！明天的工作大家有问题吗？"
+],
+[
+"A：没____问题。"
+],
+[
+"B：好的，大家一起努力。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 147,
+"titleZh": "根据课文回答问题",
+"titleVi": "Trả lời câu hỏi theo nội dung bài học",
+"items": [
+[
+"老师觉得大山的汉语怎么样？",
+null,
+null,
+"Câu 1"
+],
+[
+"大家都来参加比赛了吗？谁没来？",
+null,
+null,
+"Câu 2"
+],
+[
+"老师现在在做什么？",
+null,
+null,
+"Câu 3"
+],
+[
+"大家可以上网做什么？",
+null,
+null,
+"Câu 4"
+],
+[
+"小刚从网上买的那件衣服怎么了？",
+null,
+null,
+"Câu 5"
+],
+[
+"啤酒节上可以做什么？",
+null,
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "hanzi",
+"page": 148,
+"titleZh": "旧字新词",
+"titleVi": "Cách thành lập từ mới",
+"bodyZh": "读读下面的词语，想想组成的新词是什么意思。",
+"bodyVi": "Đọc các từ ngữ sau và đoán nghĩa của những từ mới được tạo ra.",
+"tables": [
+{
+"head": [
+"Từ đã học",
+"Từ đã học",
+"Từ mới"
+],
+"rows": [
+[
+"电影",
+"节日",
+"电影节"
+],
+[
+"春天",
+"节日",
+"春节"
+],
+[
+"文化",
+"节日",
+"文化节"
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 148,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp",
+"bodyZh": "两人一组，互相询问对方对本班学生的态度。一人问，一人回答，并记录。\n提示词：忙　可爱　认真　热情　聪明　客气",
+"bodyVi": "Hai người ghép thành cặp và hỏi nhau đánh giá thế nào về các bạn cùng lớp, sau đó ghi lại.",
+"items": [
+[
+"A：我们班谁最努力？",
+null,
+null,
+"Ví dụ"
+],
+[
+"B：我们班王美努力极了。"
+],
+[
+"A：为什么？"
+],
+[
+"B：她每天下了课就去图书馆学习。"
+]
+]
+},
+{
+"kind": "application",
+"page": 148,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyZh": "3~4人一组，介绍你们国家的一个节日。说说是什么时候，大家怎么过节、吃什么、喝什么、做什么。一人做记录，并向全班汇报。",
+"bodyVi": "Lập nhóm từ 3 đến 4 người, từng người giới thiệu về một trong những ngày lễ tết của nước mình (ngày lễ đó diễn ra vào khoảng thời gian nào, mọi người đón mừng ngày đó như thế nào, ăn uống ra sao và làm gì vào ngày đó). Cử một đại diện ghi lại những thông tin này và trình bày trước cả lớp.",
+"items": [
+[
+"春节是我们国家的重要节日。春节一般在每年的1月或2月。过春节的时候，人们都要回家，除了一起吃饭以外，一家人还一起看电视台的春节晚会。",
+null,
+null,
+"Ví dụ"
+]
+],
+"tables": [
+{
+"head": [
+"",
+"什么节日",
+"什么时候",
+"怎么过节"
+],
+"rows": [
+[
+"1",
+"春节",
+"1月或2月",
+"一家人一起吃饭、看春节晚会"
+],
+[
+"",
+"",
+"",
+""
+]
+]
+}
+]
+},
+{
+"kind": "proverb",
+"page": 149,
+"titleZh": "一是一，二是二",
+"titleVi": "Một là một, hai là hai",
+"items": [
+[
+"一是一，二是二",
+"Yī shì yī, èr shì èr",
+null
+]
+],
+"bodyZh": "“一是一，二是二”，这句话的意思是保留事物的真实面貌，不做任何改变，常常用来比喻一个人说话做事很诚实，不骗别人。",
+"bodyVi": "一是一，二是二 có nghĩa là giữ nguyên hình dáng/bản chất của sự vật, không tạo ra bất kỳ sự thay đổi nào. Câu này thường được dùng để chỉ một người rất thành thật trong lời nói cũng như trong công việc, không gian dối, không lừa gạt người khác."
+},
+{
+"kind": "culture",
+"page": 150,
+"titleZh": "中国人过生日吃什么",
+"titleVi": "Món ăn của người Trung Quốc trong dịp sinh nhật",
+"bodyZh": "西方人过生日都要吃生日蛋糕，中国人的习俗是吃面条。面条长长的，表示“长寿”的意思。因此，生日面也叫长寿面。在你们国家，人们过生日时吃什么呢？",
+"bodyVi": "Người phương Tây ăn bánh kem để mừng sinh nhật trong khi tập tục của người Trung Quốc là ăn mì sợi. Mì sợi dài có ý nghĩa là “sống lâu”. Do đó, món mì ăn trong ngày mừng sinh nhật còn được gọi là mì trường thọ. Ở nước bạn, mọi người ăn gì vào dịp sinh nhật?"
+}
+]
+}

@@ -1,0 +1,193 @@
+{
+ "lesson": 9,
+ "start": 85,
+ "r1": {
+  "page": 88,
+  "crop": null,
+  "items": [
+   [
+    "非常欢迎你来我们公司上班。",
+    "Fēicháng huānyíng nǐ lái wǒmen gōngsī shàng bān."
+   ],
+   [
+    "吃完晚饭后，她还要慢跑一个小时。",
+    "Chīwán wǎnfàn hòu, tā hái yào màn pǎo yí ge xiǎoshí."
+   ],
+   [
+    "考试不难，我都做对了。",
+    "Kǎoshì bù nán, wǒ dōu zuòduì le."
+   ],
+   [
+    "我希望能和朋友们一起过生日。",
+    "Wǒ xīwàng néng hé péngyoumen yìqǐ guò shēngrì."
+   ],
+   [
+    "从我家到学校要坐一个多小时的公共汽车。",
+    "Cóng wǒ jiā dào xuéxiào yào zuò yí ge duō xiǎoshí de gōnggòngqìchē."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 89,
+  "options": [
+   [
+    "上班",
+    "shàng bān"
+   ],
+   [
+    "从",
+    "cóng"
+   ],
+   [
+    "希望",
+    "xīwàng"
+   ],
+   [
+    "问题",
+    "wèntí"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "懂",
+    "dǒng"
+   ]
+  ],
+  "items": [
+   [
+    "我每天（　）八点到十二点都在公司工作。",
+    "Wǒ měi tiān (　) bā diǎn dào shí'èr diǎn dōu zài gōngsī gōngzuò."
+   ],
+   [
+    "我家离公司不太远，所以每天走路去（　）。",
+    "Wǒ jiā lí gōngsī bú tài yuǎn, suǒyǐ měi tiān zǒu lù qù (　)."
+   ],
+   [
+    "今天的课你都听（　）了没有？",
+    "Jīntiān de kè nǐ dōu tīng (　) le méiyǒu?"
+   ],
+   [
+    "你有什么（　）都可以问老师。",
+    "Nǐ yǒu shénme (　) dōu kěyǐ wèn lǎoshī."
+   ],
+   [
+    "我（　）能找到一个好的工作。",
+    "Wǒ (　) néng zhǎodào yí ge hǎo de gōngzuò."
+   ]
+  ]
+ },
+ "r3": {
+  "page": 90,
+  "items": [
+   [
+    "我女儿已经六岁了，我希望她能跟您学唱歌。",
+    "Wǒ nǚ'ér yǐjīng liù suì le, wǒ xīwàng tā néng gēn nín xué chànggē.",
+    "她女儿唱歌非常好。",
+    "Tā nǚ'ér chànggē fēicháng hǎo."
+   ],
+   [
+    "这是他的第一个工作，从下个星期开始上班，希望他能喜欢这个工作。",
+    "Zhè shì tā de dì yī ge gōngzuò, cóng xià ge xīngqī kāishǐ shàng bān, xīwàng tā néng xǐhuan zhège gōngzuò.",
+    "他还没有上班呢。",
+    "Tā hái méiyǒu shàng bān ne."
+   ],
+   [
+    "昨天的考试不太难，题很多，我有两个题没有做完。",
+    "Zuótiān de kǎoshì bú tài nán, tí hěn duō, wǒ yǒu liǎng ge tí méiyǒu zuòwán.",
+    "这次考试题很多，很难。",
+    "Zhè cì kǎoshì tí hěn duō, hěn nán."
+   ],
+   [
+    "今天是9月20号，还有三天就是爸爸的生日了。我想送他一个新手机。",
+    "Jīntiān shì jiǔ yuè èrshí hào, hái yǒu sān tiān jiù shì bàba de shēngrì le. Wǒ xiǎng sòng tā yí ge xīn shǒujī.",
+    "9月23号是我的生日。",
+    "Jiǔ yuè èrshísān hào shì wǒ de shēngrì."
+   ],
+   [
+    "我的一个朋友正在找房子，希望离公司近一些，这样他每天七点起床就可以了。",
+    "Wǒ de yí ge péngyou zhèngzài zhǎo fángzi, xīwàng lí gōngsī jìn yìxiē, zhèyàng tā měi tiān qī diǎn qǐ chuáng jiù kěyǐ le.",
+    "他的朋友现在每天七点起床。",
+    "Tā de péngyou xiànzài měi tiān qī diǎn qǐ chuáng."
+   ]
+  ],
+  "fix": [
+   "Câu 26 (★): sách in «Tān nǚ'ér», sửa thành «Tā nǚ'ér» (她)."
+  ]
+ },
+ "r4": {
+  "page": 91,
+  "options": [
+   [
+    "就在前面，你还没看见吗？",
+    "Jiù zài qiánmian, nǐ hái méi kànjiàn ma?"
+   ],
+   [
+    "非常好，我想明年再来一次。",
+    "Fēicháng hǎo, wǒ xiǎng míngnián zài lái yí cì."
+   ],
+   [
+    "还可以，都做完了。",
+    "Hái kěyǐ, dōu zuòwán le."
+   ],
+   [
+    "这些衣服你一个人能洗完吗？",
+    "Zhèxiē yīfu nǐ yí ge rén néng xǐwán ma?"
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "等等我，我也想去。",
+    "Děngdeng wǒ, wǒ yě xiǎng qù."
+   ]
+  ],
+  "items": [
+   [
+    "昨天的考试怎么样？题都做完了吗？",
+    "Zuótiān de kǎoshì zěnmeyàng? Tí dōu zuòwán le ma?"
+   ],
+   [
+    "没关系，今天洗一些，明天再洗一些。",
+    "Méi guānxi, jīntiān xǐ yìxiē, míngtiān zài xǐ yìxiē."
+   ],
+   [
+    "你看见我哥哥了吗？",
+    "Nǐ kànjiàn wǒ gēge le ma?"
+   ],
+   [
+    "羊肉吃完了，我再去商店买一些吧。",
+    "Yángròu chīwán le, wǒ zài qù shāngdiàn mǎi yìxiē ba."
+   ],
+   [
+    "第一次来北京吧？北京漂亮吗？",
+    "Dì yī cì lái Běijīng ba? Běijīng piàoliang ma?"
+   ]
+  ]
+ },
+ "h1": {
+  "page": 93,
+  "radicals": [
+   "土",
+   "灬"
+  ],
+  "chars": "地羔杰场照埋热块"
+ },
+ "h2": {
+  "page": 93,
+  "crop": [
+   300,
+   1150,
+   960,
+   1640
+  ],
+  "words": [
+   "电视",
+   "电话",
+   "电灯",
+   "电冰箱"
+  ]
+ }
+}

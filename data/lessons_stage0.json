@@ -1,0 +1,1030 @@
+{
+  "meta": {
+    "title": "Bloomingo — Bài học Chặng 0",
+    "version": 1,
+    "xpPerFirstCompletion": 10,
+    "note": "Bài học chỉ tham chiếu nội dung qua selector; không chứa kiến thức riêng. Xem docs/09_MILESTONE3_LESSONS.md."
+  },
+  "lessons": [
+    {
+      "id": "s0-u1-l1",
+      "unitId": "s0-u1",
+      "order": 1,
+      "title": "Từ khóa đầu tiên: tiếng Phổ thông, Pinyin, chữ Hán",
+      "objectiveVi": "Nhận biết 7 từ khóa sẽ gặp suốt Chặng 0: 普通话, 汉语, 汉字, 拼音, 声母, 韵母, 声调.",
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "vocabulary",
+            "unit": "s0-u1"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "vocab-meaning",
+          "count": 4,
+          "unit": "s0-u1"
+        },
+        {
+          "type": "quiz",
+          "generator": "meaning-vocab",
+          "count": 3,
+          "unit": "s0-u1"
+        }
+      ]
+    },
+    {
+      "id": "s0-u2-l1",
+      "unitId": "s0-u2",
+      "order": 1,
+      "title": "Thanh mẫu nhóm 1–2",
+      "objectiveVi": "Nhận biết b, p, m, f và d, t, n, l; phân biệt âm bật hơi và không bật hơi.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "initials",
+            "groups": [
+              "labial",
+              "apical"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-group",
+          "count": 4,
+          "groups": [
+            "labial",
+            "apical"
+          ]
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-pair",
+          "count": 2,
+          "groups": [
+            "labial",
+            "apical"
+          ]
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-example",
+          "count": 3,
+          "groups": [
+            "labial",
+            "apical"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u2-l2",
+      "unitId": "s0-u2",
+      "order": 2,
+      "title": "Thanh mẫu nhóm 3–4",
+      "objectiveVi": "Nhận biết g, k, h và z, c, s.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "initials",
+            "groups": [
+              "velar",
+              "dental"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-group",
+          "count": 4,
+          "groups": [
+            "velar",
+            "dental"
+          ]
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-pair",
+          "count": 2,
+          "groups": [
+            "velar",
+            "dental"
+          ]
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-example",
+          "count": 3,
+          "groups": [
+            "velar",
+            "dental"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u2-l3",
+      "unitId": "s0-u2",
+      "order": 3,
+      "title": "Thanh mẫu nhóm 5–6",
+      "objectiveVi": "Nhận biết zh, ch, sh, r và j, q, x.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "initials",
+            "groups": [
+              "retroflex",
+              "palatal"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-group",
+          "count": 4,
+          "groups": [
+            "retroflex",
+            "palatal"
+          ]
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-pair",
+          "count": 2,
+          "groups": [
+            "retroflex",
+            "palatal"
+          ]
+        },
+        {
+          "type": "quiz",
+          "generator": "initial-example",
+          "count": 3,
+          "groups": [
+            "retroflex",
+            "palatal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u2-l4",
+      "unitId": "s0-u2",
+      "order": 4,
+      "title": "Ôn tập: Thanh mẫu",
+      "objectiveVi": "Ôn tổng hợp 6 nhóm thanh mẫu: nhóm, bật hơi, điền thanh mẫu, nối đáp án.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "quiz",
+          "generator": "topic-review",
+          "count": 10,
+          "topic": "initials"
+        }
+      ]
+    },
+    {
+      "id": "s0-u3-l1",
+      "unitId": "s0-u3",
+      "order": 1,
+      "title": "Vận mẫu đơn và kép",
+      "objectiveVi": "Nhận biết 6 vận mẫu đơn và 13 vận mẫu kép.",
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "finals",
+            "groups": [
+              "simple",
+              "compound"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "final-group",
+          "count": 6,
+          "groups": [
+            "simple",
+            "compound"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u3-l2",
+      "unitId": "s0-u3",
+      "order": 2,
+      "title": "Vận mẫu mũi và er",
+      "objectiveVi": "Nhận biết 16 vận mẫu mũi, vận mẫu er và cách viết tắt iu, ui, un.",
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "finals",
+            "groups": [
+              "nasal",
+              "retroflex"
+            ]
+          }
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "spellingRules",
+            "ids": [
+              "rule_abbreviation"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "final-group",
+          "count": 6,
+          "groups": [
+            "simple",
+            "compound",
+            "nasal",
+            "retroflex"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u3-l3",
+      "unitId": "s0-u3",
+      "order": 3,
+      "title": "Quy tắc viết Pinyin",
+      "objectiveVi": "Viết đúng âm tiết khi vận mẫu đứng đầu (y, w, yu) và sau j, q, x, n, l.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "spellingRules",
+            "ids": [
+              "rule_i_to_y",
+              "rule_u_to_w",
+              "rule_u_umlaut",
+              "rule_special_i"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "spelling-example",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "s0-u3-l4",
+      "unitId": "s0-u3",
+      "order": 4,
+      "title": "Ôn tập: Vận mẫu và quy tắc viết",
+      "objectiveVi": "Ôn tổng hợp vận mẫu: loại vận mẫu, điền vận mẫu, nối đáp án, quy tắc viết Pinyin.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "quiz",
+          "generator": "topic-review",
+          "count": 10,
+          "topic": "finals"
+        }
+      ]
+    },
+    {
+      "id": "s0-u4-l1",
+      "unitId": "s0-u4",
+      "order": 1,
+      "title": "Bốn thanh điệu và thanh nhẹ",
+      "objectiveVi": "Nhận biết dấu thanh và đường nét cao độ của từng thanh.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "tones"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "tone-mark",
+          "count": 4
+        },
+        {
+          "type": "quiz",
+          "generator": "tone-contour",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "s0-u5-l1",
+      "unitId": "s0-u5",
+      "order": 1,
+      "title": "Biến điệu: thanh 3, 不 và 一",
+      "objectiveVi": "Biết khi nào 不 và 一 đổi thanh, và cách đọc hai thanh 3 liền nhau.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "toneSandhi"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "sandhi-spoken",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "s0-u5-l2",
+      "unitId": "s0-u5",
+      "order": 2,
+      "title": "Ôn tập: Thanh điệu và biến điệu",
+      "objectiveVi": "Ôn tổng hợp dấu thanh, đường nét cao độ, ví dụ thanh điệu và quy tắc biến điệu.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "quiz",
+          "generator": "topic-review",
+          "count": 10,
+          "topic": "tones"
+        }
+      ]
+    },
+    {
+      "id": "s0-u6-l1",
+      "unitId": "s0-u6",
+      "order": 1,
+      "title": "Số đếm 0–10",
+      "objectiveVi": "Học lần lượt từng chữ số 0–10: cách đọc, nghĩa, cách viết, ví dụ thực tế — rồi ôn tập tổng hợp.",
+      "estimatedMinutes": 15,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 0
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 0,
+          "to": 0
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 1
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 1,
+          "to": 1
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 2
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 2,
+          "to": 2
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 3
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 3,
+          "to": 3
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 4
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 4,
+          "to": 4
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 5
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 5,
+          "to": 5
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 6
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 6,
+          "to": 6
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 7
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 7,
+          "to": 7
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 8
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 8,
+          "to": 8
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 9
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 9,
+          "to": 9
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberIntro",
+            "number": 10
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-focus",
+          "count": 2,
+          "from": 10,
+          "to": 10
+        },
+        {
+          "type": "quiz",
+          "generator": "number-hanzi",
+          "count": 5,
+          "from": 0,
+          "to": 10
+        },
+        {
+          "type": "quiz",
+          "generator": "hanzi-pinyin",
+          "count": 5,
+          "from": 0,
+          "to": 10
+        }
+      ]
+    },
+    {
+      "id": "s0-u7-l1",
+      "unitId": "s0-u7",
+      "order": 1,
+      "title": "Ghép số 11–99",
+      "objectiveVi": "Ghép số từ 11 đến 99 theo quy tắc.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberRules",
+            "ids": [
+              "compose_11_19",
+              "compose_tens",
+              "compose_21_99"
+            ]
+          }
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numbers",
+            "from": 11,
+            "to": 99,
+            "sample": [
+              11,
+              15,
+              19,
+              20,
+              28,
+              30,
+              45,
+              99
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "number-hanzi",
+          "count": 5,
+          "from": 11,
+          "to": 99
+        },
+        {
+          "type": "quiz",
+          "generator": "hanzi-pinyin",
+          "count": 3,
+          "from": 11,
+          "to": 99
+        }
+      ]
+    },
+    {
+      "id": "s0-u7-l2",
+      "unitId": "s0-u7",
+      "order": 2,
+      "title": "Số lớn, số 0 và 两",
+      "objectiveVi": "Đọc trăm, nghìn, vạn, trăm triệu; dùng 零 và 两.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberUnits"
+          }
+        },
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numberRules",
+            "ids": [
+              "hundreds_zero",
+              "zeros",
+              "groups_of_four",
+              "liang_measure_word"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "unit-meaning",
+          "count": 4
+        },
+        {
+          "type": "quiz",
+          "generator": "large-number-pinyin",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "s0-u7-l3",
+      "unitId": "s0-u7",
+      "order": 3,
+      "title": "Giờ và tuổi",
+      "objectiveVi": "Nói giờ (点, 分, 半) và tuổi (岁).",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numbersInLife",
+            "sections": [
+              "time",
+              "age"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "life-pinyin",
+          "count": 6,
+          "sections": [
+            "time",
+            "age"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u7-l4",
+      "unitId": "s0-u7",
+      "order": 4,
+      "title": "Tiền và giá cả",
+      "objectiveVi": "Nhận biết đơn vị tiền 元, 块, 角, 毛, 分 và đọc giá tiền.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numbersInLife",
+            "sections": [
+              "moneyUnits",
+              "prices"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "life-pinyin",
+          "count": 6,
+          "sections": [
+            "prices"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u7-l5",
+      "unitId": "s0-u7",
+      "order": 5,
+      "title": "Ngày tháng và đọc từng chữ số",
+      "objectiveVi": "Đọc ngày tháng năm và đọc từng chữ số (năm, số điện thoại, số phòng).",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numbersInLife",
+            "sections": [
+              "dates",
+              "digits"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "life-pinyin",
+          "count": 4,
+          "sections": [
+            "dates",
+            "rooms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u7-l6",
+      "unitId": "s0-u7",
+      "order": 6,
+      "title": "Thập phân, phân số, phần trăm, số thứ tự",
+      "objectiveVi": "Đọc số thập phân (点), phân số (分之), phần trăm (百分之) và số thứ tự (第).",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "numbersInLife",
+            "sections": [
+              "decimals",
+              "fractions",
+              "percent",
+              "ordinals"
+            ]
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "life-pinyin",
+          "count": 8,
+          "sections": [
+            "decimals",
+            "fractions",
+            "percent",
+            "ordinals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s0-u7-l7",
+      "unitId": "s0-u7",
+      "order": 7,
+      "title": "Ôn tập: Số đếm",
+      "objectiveVi": "Ôn tổng hợp số 0–99, số lớn và số trong đời sống: chọn, nối, điền khuyết, sắp xếp.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "quiz",
+          "generator": "topic-review",
+          "count": 10,
+          "topic": "numbers"
+        }
+      ]
+    },
+    {
+      "id": "s0-u8-l1",
+      "unitId": "s0-u8",
+      "order": 1,
+      "title": "8 nét cơ bản",
+      "objectiveVi": "Nhận biết 8 nét cơ bản và cách viết.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "basicStrokes"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "stroke-name",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "s0-u8-l2",
+      "unitId": "s0-u8",
+      "order": 2,
+      "title": "Nét phát sinh",
+      "objectiveVi": "Làm quen các nét ghép thường gặp.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "compoundStrokes"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "compound-stroke-name",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "s0-u8-l3",
+      "unitId": "s0-u8",
+      "order": 3,
+      "title": "Quy tắc thứ tự viết",
+      "objectiveVi": "Nắm 7 quy tắc bút thuận và các quy tắc bổ sung.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "strokeOrderRules"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "order-rule",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "s0-u8-l4",
+      "unitId": "s0-u8",
+      "order": 4,
+      "title": "Ôn tập: Nét và thứ tự viết",
+      "objectiveVi": "Ôn tổng hợp tên nét, nét đầu tiên của chữ và sắp xếp thứ tự nét.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "quiz",
+          "generator": "topic-review",
+          "count": 10,
+          "topic": "strokes"
+        }
+      ]
+    },
+    {
+      "id": "s0-u9-l1",
+      "unitId": "s0-u9",
+      "order": 1,
+      "title": "Bộ thủ cấp 1 (phần 1)",
+      "objectiveVi": "Nhận biết 10 bộ thủ đầu tiên và chữ có chứa chúng.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "radicals",
+            "from": 0,
+            "to": 9
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "radical-meaning",
+          "count": 6,
+          "from": 0,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "id": "s0-u9-l2",
+      "unitId": "s0-u9",
+      "order": 2,
+      "title": "Bộ thủ cấp 1 (phần 2)",
+      "objectiveVi": "Nhận biết các bộ thủ tiếp theo và dạng biến thể.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "radicals",
+            "from": 10,
+            "to": 19
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "radical-meaning",
+          "count": 5,
+          "from": 10,
+          "to": 19
+        },
+        {
+          "type": "quiz",
+          "generator": "radical-form",
+          "count": 3,
+          "from": 0,
+          "to": 19
+        }
+      ]
+    },
+    {
+      "id": "s0-u9-l3",
+      "unitId": "s0-u9",
+      "order": 3,
+      "title": "Cấu tạo chữ Hán",
+      "objectiveVi": "Hiểu bố cục chữ và các cách cấu tạo chữ cơ bản.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "structure"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "layout-example",
+          "count": 4
+        },
+        {
+          "type": "quiz",
+          "generator": "writing-definition",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "s0-u9-l4",
+      "unitId": "s0-u9",
+      "order": 4,
+      "title": "Nhận diện mặt chữ",
+      "objectiveVi": "Nhận ra mặt chữ và nghĩa của các chữ Hán đơn giản đầu tiên.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "characters",
+            "set": "radical-characters"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "hanzi-meaning",
+          "count": 5
+        },
+        {
+          "type": "quiz",
+          "generator": "meaning-hanzi",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "s0-u9-l5",
+      "unitId": "s0-u9",
+      "order": 5,
+      "title": "Phân biệt chữ dễ nhầm",
+      "objectiveVi": "Phân biệt các bộ thủ có hình dạng gần giống nhau: 口/囗, 宀/广, 阝, 冫/氵, 日/目.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "confusables"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "confusable",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "s0-u9-l6",
+      "unitId": "s0-u9",
+      "order": 6,
+      "title": "Ôn tập: Chữ Hán và bộ thủ",
+      "objectiveVi": "Ôn tổng hợp bộ thủ, nghĩa chữ, cách đọc, chữ dễ nhầm.",
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "type": "quiz",
+          "generator": "topic-review",
+          "count": 10,
+          "topic": "hanzi"
+        }
+      ]
+    },
+    {
+      "id": "s0-u10-l1",
+      "unitId": "s0-u10",
+      "order": 1,
+      "title": "Chào hỏi và giới thiệu đầu tiên",
+      "objectiveVi": "Chào hỏi, cảm ơn, tạm biệt và nói câu giới thiệu đơn giản với 我, 你, 是, 人.",
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "type": "cards",
+          "selector": {
+            "kind": "vocabulary",
+            "unit": "s0-u10"
+          }
+        },
+        {
+          "type": "quiz",
+          "generator": "vocab-meaning",
+          "count": 4,
+          "unit": "s0-u10"
+        },
+        {
+          "type": "quiz",
+          "generator": "vocab-pinyin",
+          "count": 3,
+          "unit": "s0-u10"
+        }
+      ]
+    }
+  ]
+}

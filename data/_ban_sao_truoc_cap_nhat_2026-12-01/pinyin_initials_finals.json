@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "title": "Pinyin foundations starter reference",
+    "note": "Teaching reference starter only. Have a Mandarin language reviewer verify presentation, audio and example coverage before production.",
+    "categories": [
+      "initials",
+      "finals",
+      "tones"
+    ]
+  },
+  "initials": [
+    {
+      "id": "pinyin_b",
+      "symbol": "b",
+      "group": "basic",
+      "hintVi": "Âm môi, không bật hơi mạnh",
+      "example": "bā"
+    },
+    {
+      "id": "pinyin_p",
+      "symbol": "p",
+      "group": "basic",
+      "hintVi": "Âm môi, bật hơi",
+      "example": "pā"
+    },
+    {
+      "id": "pinyin_m",
+      "symbol": "m",
+      "group": "basic",
+      "hintVi": "Âm mũi môi",
+      "example": "mā"
+    },
+    {
+      "id": "pinyin_f",
+      "symbol": "f",
+      "group": "basic",
+      "hintVi": "Âm môi-răng",
+      "example": "fā"
+    },
+    {
+      "id": "pinyin_d",
+      "symbol": "d",
+      "group": "basic",
+      "hintVi": "Đầu lưỡi, không bật hơi mạnh",
+      "example": "dā"
+    },
+    {
+      "id": "pinyin_t",
+      "symbol": "t",
+      "group": "basic",
+      "hintVi": "Đầu lưỡi, bật hơi",
+      "example": "tā"
+    },
+    {
+      "id": "pinyin_n",
+      "symbol": "n",
+      "group": "basic",
+      "hintVi": "Âm mũi đầu lưỡi",
+      "example": "nǐ"
+    },
+    {
+      "id": "pinyin_l",
+      "symbol": "l",
+      "group": "basic",
+      "hintVi": "Âm bên đầu lưỡi",
+      "example": "lǎi"
+    },
+    {
+      "id": "pinyin_g",
+      "symbol": "g",
+      "group": "basic",
+      "hintVi": "Gốc lưỡi, không bật hơi mạnh",
+      "example": "gāo"
+    },
+    {
+      "id": "pinyin_k",
+      "symbol": "k",
+      "group": "basic",
+      "hintVi": "Gốc lưỡi, bật hơi",
+      "example": "kā"
+    },
+    {
+      "id": "pinyin_h",
+      "symbol": "h",
+      "group": "basic",
+      "hintVi": "Âm xát gốc lưỡi",
+      "example": "hǎo"
+    },
+    {
+      "id": "pinyin_j",
+      "symbol": "j",
+      "group": "basic",
+      "hintVi": "Âm mặt lưỡi trước",
+      "example": "jī"
+    },
+    {
+      "id": "pinyin_q",
+      "symbol": "q",
+      "group": "basic",
+      "hintVi": "Âm mặt lưỡi trước, bật hơi",
+      "example": "qī"
+    },
+    {
+      "id": "pinyin_x",
+      "symbol": "x",
+      "group": "basic",
+      "hintVi": "Âm xát mặt lưỡi trước",
+      "example": "xī"
+    },
+    {
+      "id": "pinyin_zh",
+      "symbol": "zh",
+      "group": "retroflex",
+      "hintVi": "Âm quặt lưỡi",
+      "example": "zhōng"
+    },
+    {
+      "id": "pinyin_ch",
+      "symbol": "ch",
+      "group": "retroflex",
+      "hintVi": "Âm quặt lưỡi, bật hơi",
+      "example": "chī"
+    },
+    {
+      "id": "pinyin_sh",
+      "symbol": "sh",
+      "group": "retroflex",
+      "hintVi": "Âm xát quặt lưỡi",
+      "example": "shū"
+    },
+    {
+      "id": "pinyin_r",
+      "symbol": "r",
+      "group": "retroflex",
+      "hintVi": "Âm đầu lưỡi cong; cần nghe mẫu chuẩn",
+      "example": "rén"
+    },
+    {
+      "id": "pinyin_z",
+      "symbol": "z",
+      "group": "dental",
+      "hintVi": "Âm tắc-xát đầu lưỡi",
+      "example": "zì"
+    },
+    {
+      "id": "pinyin_c",
+      "symbol": "c",
+      "group": "dental",
+      "hintVi": "Âm tắc-xát đầu lưỡi, bật hơi",
+      "example": "cài"
+    },
+    {
+      "id": "pinyin_s",
+      "symbol": "s",
+      "group": "dental",
+      "hintVi": "Âm xát đầu lưỡi",
+      "example": "sān"
+    }
+  ],
+  "finals": [
+    {
+      "id": "final_a",
+      "symbol": "a",
+      "group": "simple"
+    },
+    {
+      "id": "final_o",
+      "symbol": "o",
+      "group": "simple"
+    },
+    {
+      "id": "final_e",
+      "symbol": "e",
+      "group": "simple"
+    },
+    {
+      "id": "final_i",
+      "symbol": "i",
+      "group": "simple"
+    },
+    {
+      "id": "final_u",
+      "symbol": "u",
+      "group": "simple"
+    },
+    {
+      "id": "final_ü",
+      "symbol": "ü",
+      "group": "simple"
+    },
+    {
+      "id": "final_ai",
+      "symbol": "ai",
+      "group": "compound"
+    },
+    {
+      "id": "final_ei",
+      "symbol": "ei",
+      "group": "compound"
+    },
+    {
+      "id": "final_ao",
+      "symbol": "ao",
+      "group": "compound"
+    },
+    {
+      "id": "final_ou",
+      "symbol": "ou",
+      "group": "compound"
+    },
+    {
+      "id": "final_an",
+      "symbol": "an",
+      "group": "nasal"
+    },
+    {
+      "id": "final_en",
+      "symbol": "en",
+      "group": "nasal"
+    },
+    {
+      "id": "final_ang",
+      "symbol": "ang",
+      "group": "nasal"
+    },
+    {
+      "id": "final_eng",
+      "symbol": "eng",
+      "group": "nasal"
+    },
+    {
+      "id": "final_ong",
+      "symbol": "ong",
+      "group": "nasal"
+    },
+    {
+      "id": "final_iao",
+      "symbol": "iao",
+      "group": "compound"
+    },
+    {
+      "id": "final_ian",
+      "symbol": "ian",
+      "group": "compound"
+    },
+    {
+      "id": "final_in",
+      "symbol": "in",
+      "group": "nasal"
+    },
+    {
+      "id": "final_uo",
+      "symbol": "uo",
+      "group": "compound"
+    },
+    {
+      "id": "final_ui",
+      "symbol": "ui",
+      "group": "compound"
+    },
+    {
+      "id": "final_un",
+      "symbol": "un",
+      "group": "nasal"
+    },
+    {
+      "id": "final_üe",
+      "symbol": "üe",
+      "group": "compound"
+    }
+  ],
+  "tones": [
+    {
+      "tone": 1,
+      "mark": "ā",
+      "contour": "high level",
+      "descriptionVi": "Giữ giọng cao và tương đối ngang"
+    },
+    {
+      "tone": 2,
+      "mark": "á",
+      "contour": "rising",
+      "descriptionVi": "Giọng đi lên"
+    },
+    {
+      "tone": 3,
+      "mark": "ǎ",
+      "contour": "low/dipping",
+      "descriptionVi": "Giọng xuống thấp rồi có thể đi lên tùy ngữ cảnh"
+    },
+    {
+      "tone": 4,
+      "mark": "à",
+      "contour": "falling",
+      "descriptionVi": "Giọng đi xuống dứt khoát"
+    },
+    {
+      "tone": "neutral",
+      "mark": "a",
+      "contour": "light/short",
+      "descriptionVi": "Thanh nhẹ, ngắn và phụ thuộc ngữ cảnh"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{"lesson":10,"titleZh":"我能坐这儿吗？","titlePinyin":"Wǒ néng zuò zhèr ma?","titleVi":"Tôi có thể ngồi ở đây được không?","page":84,
+"texts":[
+ {"n":1,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","lines":[{"s":"A","zh":"桌子上有什么？","py":"Zhuōzi shang yǒu shénme?","vi":"Trên bàn có gì vậy?"},{"s":"B","zh":"桌子上有一个电脑和一本书。","py":"Zhuōzi shang yǒu yí ge diànnǎo hé yì běn shū.","vi":"Có một chiếc máy vi tính và một quyển sách."},{"s":"A","zh":"杯子在哪儿？","py":"Bēizi zài nǎr?","vi":"Vậy cái ly đâu?"},{"s":"B","zh":"杯子在桌子里。","py":"Bēizi zài zhuōzi li.","vi":"Ở trong bàn."}],
+  "words":[["桌子","zhuōzi","dt.","bàn"],["上","shang","dt.","trên, phía trên"],["电脑","diànnǎo","dt.","máy vi tính"],["和","hé","liên.","và"],["本","běn","lượng.","quyển, cuốn"],["里","li","dt.","trong, bên trong"]]},
+ {"n":2,"sceneZh":"在健身房","sceneVi":"Ở phòng tập thể dục","lines":[{"s":"A","zh":"前面那个人叫什么名字？","py":"Qiánmiàn nàge rén jiào shénme míngzi?","vi":"Người ở phía trước tên gì vậy?"},{"s":"B","zh":"她叫王方，在医院工作。","py":"Tā jiào Wáng Fāng, zài yīyuàn gōngzuò.","vi":"Cô ấy tên là Vương Phương, làm việc ở bệnh viện."},{"s":"A","zh":"后面那个人呢？他叫什么名字？","py":"Hòumiàn nàge rén ne? Tā jiào shénme míngzi?","vi":"Còn người ở phía sau? Anh ấy tên gì?"},{"s":"B","zh":"他叫谢朋，在商店工作。","py":"Tā jiào Xiè Péng, zài shāngdiàn gōngzuò.","vi":"Anh ấy tên Tạ Bằng, làm việc ở cửa hàng."}],
+  "words":[["前面","qiánmiàn","dt.","phía trước"],["后面","hòumiàn","dt.","phía sau"]],"proper":[["王方","Wáng Fāng","Vương Phương (tên người)"],["谢朋","Xiè Péng","Tạ Bằng (tên người)"]]},
+ {"n":3,"sceneZh":"在图书馆","sceneVi":"Ở thư viện","lines":[{"s":"A","zh":"这儿有人吗？","py":"Zhèr yǒu rén ma?","vi":"Chỗ này có ai ngồi chưa?"},{"s":"B","zh":"没有。","py":"Méiyǒu.","vi":"Chưa."},{"s":"A","zh":"我能坐这儿吗？","py":"Wǒ néng zuò zhèr ma?","vi":"Tôi có thể ngồi ở đây được không?"},{"s":"B","zh":"请坐。","py":"Qǐng zuò.","vi":"Được, xin mời."}],
+  "words":[["这儿","zhèr","đt.","chỗ này, ở đây"],["没有","méiyǒu","phó.","không có"],["能","néng","đtnn.","có thể"],["坐","zuò","đgt.","ngồi"]]}
+],
+"notes":[
+ {"titleZh":"“有”字句：表示存在","titleVi":"Câu có từ 有: diễn tả sự tồn tại","vi":"Động từ 有 có thể được dùng trong câu diễn tả sự tồn tại, để cho biết một người/vật đang ở vị trí hoặc địa điểm nào đó. Để chuyển câu có từ 有 sang dạng phủ định, ta dùng 没有; khi đó, phía trước tân ngữ không có định ngữ chỉ số lượng.",
+  "table":{"head":["Từ chỉ vị trí","有","Người/Vật đang tồn tại"],"rows":[["椅子下面","有","一只小狗。"],["学校里","有","一个商店。"],["桌子上","有","一个电脑和一本书。"]]},
+  "examples":[{"zh":"椅子下面没有小狗。"},{"zh":"学校里没有商店。"},{"zh":"桌子上没有电脑和书。"}]},
+ {"titleZh":"连词“和”","titleVi":"Liên từ 和","vi":"Liên từ 和 được dùng để nối hai (hoặc nhiều hơn) thành phần ngang nhau nhằm thể hiện quan hệ ngang cấp.",
+  "examples":[{"zh":"我有一个中国朋友和一个美国朋友。"},{"zh":"我家有三口人，爸爸、妈妈和我。"},{"zh":"桌子上有一个电脑和一本书。"}]},
+ {"titleZh":"能愿动词“能”","titleVi":"Động từ năng nguyện 能","vi":"Động từ năng nguyện 能 thường đứng trước động từ khác, kết hợp với động từ đó tạo thành vị ngữ nhằm diễn tả năng lực hay khả năng làm việc gì. 能 cũng thường được sử dụng trong câu hỏi có cấu trúc 能……吗? để diễn tả lời thỉnh cầu hay mong muốn được phép làm việc gì đó.",
+  "examples":[{"zh":"明天下午我能去商店。"},{"zh":"你能在这儿写你的名字吗？"},{"zh":"我能坐这儿吗？"}]},
+ {"titleZh":"用“请”的祈使句","titleVi":"Câu cầu khiến với 请","vi":"Động từ 请 kết hợp với thành phần động từ đi sau nó tạo thành câu cầu khiến, diễn tả đề nghị, mong muốn và mang ngữ khí mềm mỏng, lịch sự.",
+  "examples":[{"zh":"请写您的名字。"},{"zh":"请喝茶。"},{"zh":"请坐。"}]}
+],
+"questionsKind":"comprehension",
+"questions":[["电脑在哪儿？","Diànnǎo zài nǎr?"],["书在哪儿？","Shū zài nǎr?"],["桌子里面有什么？","Zhuōzi lǐmiàn yǒu shénme?"],["哪个人是王方？","Nǎge rén shì Wáng Fāng?"],["哪个人是谢朋？","Nǎge rén shì Xiè Péng?"]]}

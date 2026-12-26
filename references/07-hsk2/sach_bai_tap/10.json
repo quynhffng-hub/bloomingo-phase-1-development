@@ -1,0 +1,190 @@
+{
+ "lesson": 10,
+ "start": 95,
+ "r1": {
+  "page": 97,
+  "crop": null,
+  "items": [
+   [
+    "我每天早上都看报纸。",
+    "Wǒ měi tiān zǎoshang dōu kàn bàozhǐ."
+   ],
+   [
+    "妈妈正在给我们洗衣服呢。",
+    "Māma zhèngzài gěi wǒmen xǐ yīfu ne."
+   ],
+   [
+    "别玩儿电脑了，看电脑时间长了对眼睛不好。",
+    "Bié wánr diànnǎo le, kàn diànnǎo shíjiān cháng le duì yǎnjing bù hǎo."
+   ],
+   [
+    "别工作了，睡觉吧，明天早点儿起床。",
+    "Bié gōngzuò le, shuì jiào ba, míngtiān zǎodiǎnr qǐ chuáng."
+   ],
+   [
+    "有什么问题，你可以打我的手机。",
+    "Yǒu shénme wèntí, nǐ kěyǐ dǎ wǒ de shǒujī."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 98,
+  "options": [
+   [
+    "帮助",
+    "bāngzhù"
+   ],
+   [
+    "正在",
+    "zhèngzài"
+   ],
+   [
+    "课",
+    "kè"
+   ],
+   [
+    "鸡蛋",
+    "jīdàn"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "别",
+    "bié"
+   ]
+  ],
+  "items": [
+   [
+    "明天的（　）我都准备好了，可以睡觉了。",
+    "Míngtiān de (　) wǒ dōu zhǔnbèi hǎo le, kěyǐ shuì jiào le."
+   ],
+   [
+    "大卫是一个喜欢（　）别人的好孩子。",
+    "Dàwèi shì yí ge xǐhuan (　) biéren de hǎo háizi."
+   ],
+   [
+    "我每天早上吃一个（　），喝一杯牛奶。",
+    "Wǒ měi tiān zǎoshang chī yí ge (　), hē yì bēi niúnǎi."
+   ],
+   [
+    "妈妈睡觉了，我们（　）看电视了。",
+    "Māma shuì jiào le, wǒmen (　) kàn diànshì le."
+   ],
+   [
+    "哥哥（　）玩儿电脑呢，没时间帮助我。",
+    "Gēge (　) wánr diànnǎo ne, méi shíjiān bāngzhù wǒ."
+   ]
+  ]
+ },
+ "r3": {
+  "page": 99,
+  "items": [
+   [
+    "这本书是我写的，希望能对你有帮助。",
+    "Zhè běn shū shì wǒ xiě de, xīwàng néng duì nǐ yǒu bāngzhù.",
+    "这本书还没写完。",
+    "Zhè běn shū hái méi xiěwán."
+   ],
+   [
+    "医生说这个药要饭前吃，吃药后两个小时别喝茶。",
+    "Yīshēng shuō zhège yào yào fànqián chī, chī yào hòu liǎng ge xiǎoshí bié hē chá.",
+    "医生说多喝茶对身体好。",
+    "Yīshēng shuō duō hē chá duì shēntǐ hǎo."
+   ],
+   [
+    "别找了，你的手机在桌子上呢，电脑旁边。",
+    "Bié zhǎo le, nǐ de shǒujī zài zhuōzi shang ne, diànnǎo pángbiān.",
+    "电脑也在桌子上。",
+    "Diànnǎo yě zài zhuōzi shang."
+   ],
+   [
+    "那件白色的衣服我帮你洗了，在外面呢。",
+    "Nà jiàn báisè de yīfu wǒ bāng nǐ xǐ le, zài wàimian ne.",
+    "衣服在外面。",
+    "Yīfu zài wàimian."
+   ],
+   [
+    "机场离这儿很远，坐公共汽车要一个多小时，坐出租车也要四五十分钟吧。",
+    "Jīchǎng lí zhèr hěn yuǎn, zuò gōnggòngqìchē yào yí ge duō xiǎoshí, zuò chūzūchē yě yào sì wǔshí fēnzhōng ba.",
+    "机场离这儿非常远。",
+    "Jīchǎng lí zhèr fēicháng yuǎn."
+   ]
+  ]
+ },
+ "r4": {
+  "page": 100,
+  "options": [
+   [
+    "爸，我们明天去跑步吧。",
+    "Bà, wǒmen míngtiān qù pǎo bù ba."
+   ],
+   [
+    "你弟弟正在学习汉语吗？",
+    "Nǐ dìdi zhèngzài xuéxí Hànyǔ ma?"
+   ],
+   [
+    "一个红的，一个白的，真漂亮。",
+    "Yí ge hóng de, yí ge bái de, zhēn piàoliang."
+   ],
+   [
+    "你明天的课都准备好了吗？",
+    "Nǐ míngtiān de kè dōu zhǔnbèi hǎo le ma?"
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "别看电视了，明天还要考试呢。",
+    "Bié kàn diànshì le, míngtiān hái yào kǎoshì ne."
+   ]
+  ],
+  "items": [
+   [
+    "你喜欢哪个？我可以送给你。",
+    "Nǐ xǐhuan nǎ ge? Wǒ kěyǐ sòng gěi nǐ."
+   ],
+   [
+    "好啊，医生说多运动对我的身体好。",
+    "Hǎo a, yīshēng shuō duō yùndòng duì wǒ de shēntǐ hǎo."
+   ],
+   [
+    "好吧，我这就去睡觉。",
+    "Hǎo ba, wǒ zhè jiù qù shuì jiào."
+   ],
+   [
+    "对，因为公司想让他明年去中国工作。",
+    "Duì, yīnwèi gōngsī xiǎng ràng tā míngnián qù Zhōngguó gōngzuò."
+   ],
+   [
+    "没问题，您放心吧。",
+    "Méi wèntí, nín fàngxīn ba."
+   ]
+  ]
+ },
+ "h1": {
+  "page": 102,
+  "radicals": [
+   "走",
+   "穴"
+  ],
+  "chars": "空超究起越穿赴穷"
+ },
+ "h2": {
+  "page": 102,
+  "crop": [
+   360,
+   1160,
+   920,
+   1645
+  ],
+  "words": [
+   "洗衣机",
+   "照相机",
+   "手机",
+   "电视机"
+  ]
+ }
+}

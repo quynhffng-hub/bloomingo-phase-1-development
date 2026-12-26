@@ -1,0 +1,39 @@
+{"lesson":5,"titleZh":"我最近越来越胖了。","titlePinyin":"Wǒ zuìjìn yuè lái yuè pàng le.","titleVi":"Dạo này em ngày càng béo ra.","page":53,
+"texts":[
+{"n":1,"sceneZh":"在小丽家","sceneVi":"Tại nhà chị Lệ","page":54,"lines":[
+{"s":"朋友","zh":"我听说你身体不舒服，怎么了？","py":"Wǒ tīngshuō nǐ shēntǐ bù shūfu, zěnme le?"},
+{"s":"小丽","zh":"前几天有点儿发烧，现在好多了。","py":"Qián jǐ tiān yǒudiǎnr fā shāo, xiànzài hǎoduō le."},
+{"s":"朋友","zh":"喝杯茶吧，这是我为你买的绿茶，很不错。","py":"Hē bēi chá ba, zhè shì wǒ wèi nǐ mǎi de lǜchá, hěn búcuò."},
+{"s":"小丽","zh":"谢谢，我要吃药，不喝茶了。","py":"Xièxie, wǒ yào chī yào, bù hē chá le."},
+{"s":"朋友","zh":"那喝杯水吧。","py":"Nà hē bēi shuǐ ba."},
+{"s":"小丽","zh":"好的。","py":"Hǎo de."}],
+"words":[["发烧","fā shāo","đgt.","sốt"],["为","wèi","giới.","cho"]]},
+{"n":2,"sceneZh":"在打电话","sceneVi":"Nói chuyện qua điện thoại","page":54,"lines":[
+{"s":"周太太","zh":"对不起，我明天不能和你们出去玩儿了。","py":"Duìbuqǐ, wǒ míngtiān bù néng hé nǐmen chūqu wánr le."},
+{"s":"张太太","zh":"为什么？怎么了？","py":"Wèi shénme? Zěnme le?"},
+{"s":"周太太","zh":"我儿子生病了，我要在家照顾他。","py":"Wǒ érzi shēng bìng le, wǒ yào zài jiā zhàogù tā."},
+{"s":"张太太","zh":"他吃药了吗？要不要去医院？","py":"Tā chī yào le ma? Yào bu yào qù yīyuàn?"},
+{"s":"周太太","zh":"不用去医院，昨天吃了感冒药，现在好一些了。","py":"Búyòng qù yīyuàn, zuótiān chīle gǎnmào yào, xiànzài hǎo yìxiē le."},
+{"s":"张太太","zh":"那我们下次再一起出去玩儿吧。","py":"Nà wǒmen xià cì zài yìqǐ chūqu wánr ba."}],
+"words":[["照顾","zhàogù","đgt.","chăm sóc"],["用","yòng","đgt.","cần"],["感冒","gǎnmào","đgt.","bị cảm"]],
+"proper":[["张","Zhāng","Trương (họ)"]]},
+{"n":3,"sceneZh":"在小刚家","sceneVi":"Tại nhà anh Cương","page":54,"lines":[
+{"s":"小丽","zh":"你最喜欢哪个季节？","py":"Nǐ zuì xǐhuan nǎge jìjié?"},
+{"s":"小刚","zh":"当然是春天，天气不那么冷了，草和树都绿了，花也开了。","py":"Dāngrán shì chūntiān, tiānqì bú nàme lěng le, cǎo hé shù dōu lǜ le, huā yě kāi le."},
+{"s":"小丽","zh":"我最喜欢夏天，因为我可以穿漂亮的裙子了。","py":"Wǒ zuì xǐhuan xiàtiān, yīnwèi wǒ kěyǐ chuān piàoliang de qúnzi le."},
+{"s":"小刚","zh":"那我也喜欢夏天了。","py":"Nà wǒ yě xǐhuan xiàtiān le."},
+{"s":"小丽","zh":"怎么？你也有漂亮的裙子？","py":"Zěnme? Nǐ yě yǒu piàoliang de qúnzi?"},
+{"s":"小刚","zh":"不，我喜欢看你穿漂亮的裙子。","py":"Bù, wǒ xǐhuan kàn nǐ chuān piàoliang de qúnzi."}],
+"words":[["季节","jìjié","dt.","mùa"],["当然","dāngrán","phó.","đương nhiên, dĩ nhiên"],["春(天)","chūn(tiān)","dt.","(mùa) xuân"],["草","cǎo","dt.","cỏ"],["夏(天)","xià(tiān)","dt.","(mùa) hè"],["裙子","qúnzi","dt.","váy"]]},
+{"n":4,"sceneZh":"在小刚家","sceneVi":"Tại nhà anh Cương","page":55,"lines":[
+{"s":"小丽","zh":"我最近越来越胖了。","py":"Wǒ zuìjìn yuè lái yuè pàng le."},
+{"s":"小刚","zh":"谁说的？我觉得你越来越漂亮了。","py":"Shéi shuō de? Wǒ juéde nǐ yuè lái yuè piàoliang le."},
+{"s":"小丽","zh":"你看，这条裙子是去年买的，今年就不能穿了。","py":"Nǐ kàn, zhè tiáo qúnzi shì qùnián mǎi de, jīnnián jiù bù néng chuān le."},
+{"s":"小刚","zh":"那是因为你吃得太多了，少吃点儿吧。","py":"Nà shì yīnwèi nǐ chī de tài duō le, shǎo chī diǎnr ba."},
+{"s":"小丽","zh":"我做的饭越来越好吃，我能少吃吗？","py":"Wǒ zuò de fàn yuè lái yuè hǎochī, wǒ néng shǎo chī ma?"}],
+"words":[["最近","zuìjìn","phó.","gần đây, dạo này"],["越","yuè","phó.","càng"]]}],
+"notes":[
+{"titleZh":"“了”表示变化","titleVi":"Trợ từ 了 chỉ sự thay đổi","page":56,"vi":"Trợ từ ngữ khí 了 được dùng ở cuối câu trần thuật để chỉ sự thay đổi trong một tình huống hoặc sự xuất hiện của một tình huống mới. Chẳng hạn câu 我现在没钱了 diễn tả sự thay đổi là trước kia tôi có tiền nhưng hiện giờ thì không có nữa.","examples":[{"zh":"上个月很冷，现在天气不那么冷了。"},{"zh":"我前几天有点儿发烧，现在好多了。"},{"zh":"我现在喜欢夏天了。"},{"zh":"这条裙子是去年买的，今年就不能穿了。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["上个月草和树还没绿，花还没开，____。","昨天腿有点儿疼，今天早上____。","这些水果是我上个星期买的，现在都____。"]}},
+{"titleZh":"越来越+形容词/心理动词","titleVi":"Cấu trúc: 越来越 + tính từ/động từ chỉ trạng thái tâm lý","page":56,"vi":"Cấu trúc “越来越 + tính từ/động từ chỉ trạng thái tâm lý” được dùng để chỉ sự thay đổi về mức độ theo thời gian, ví dụ: 越来越冷 (ngày càng lạnh), 越来越喜欢 (ngày càng thích). Lưu ý là bạn không được thêm phó từ chỉ mức độ vào trước tính từ hoặc động từ chỉ trạng thái tâm lý (không được nói 越来越很热, 越来越非常想).","examples":[{"zh":"我认识的汉字越来越多。"},{"zh":"你越来越漂亮。"},{"zh":"我越来越喜欢运动。"},{"zh":"我做的饭越来越好吃。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["最近天气____。","她每天都运动，现在____。","快要考试了，我____。","孩子还没有回来，妈妈____。"]}}]}

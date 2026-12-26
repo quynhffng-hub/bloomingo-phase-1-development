@@ -1,0 +1,8 @@
+{"lesson": 13, "sections": [
+ {"kind": "warmup", "page": 111, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [278, 405, 985, 895],
+  "items": [["铅笔", "qiānbǐ", null], ["手", "shǒu", null], ["宾馆", "bīnguǎn", null], ["拿", "ná", null], ["眼睛", "yǎnjing", null], ["路口", "lùkǒu", null]], "tables": []},
+ {"kind": "warmup", "page": 111, "titleZh": "给下面的动词加上合适的宾语", "titleVi": "Thêm tân ngữ phù hợp vào sau các động từ dưới đây", "bodyZh": "例如：学汉语", "bodyVi": "Ví dụ: 学汉语 (xué Hànyǔ)",
+  "items": [["下___", "xià ___", null], ["坐___", "zuò ___", null], ["听___", "tīng ___", null], ["上___", "shàng ___", null], ["送___", "sòng ___", null], ["拿___", "ná ___", null]], "tables": []},
+ {"kind": "exercise", "page": 116, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [225, 305, 965, 745],
+  "items": [["他___。（拿）", "Tā ___. (ná)", null], ["他___。（穿）", "Tā ___. (chuān)", null], ["电视___。（开）", "Diànshì ___. (kāi)", null], ["他___呢。（开）", "Tā ___ ne. (kāi)", null]], "tables": []}
+]}

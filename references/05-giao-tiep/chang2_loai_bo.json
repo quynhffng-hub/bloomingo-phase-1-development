@@ -1,0 +1,114 @@
+[
+ {
+  "no": 181,
+  "zh": "明天是我的妹妹的生日。",
+  "pinyin": "Míngtiān shì wǒ de mèimei de shēngrì.",
+  "vi": "Ngày mai là sinh nhật của em gái bạn.",
+  "page": 10,
+  "issue": "Bản dịch ghi “em gái bạn” cho 我的妹妹"
+ },
+ {
+  "no": 558,
+  "zh": "你请老师教什么？",
+  "pinyin": "Nǐ qǐng lǎoshī jiāo shénme?",
+  "vi": "Bạn mời cô giáo làm gì?",
+  "page": 36,
+  "issue": "Bản dịch ghi “làm gì” cho 教什么 (dạy gì)"
+ },
+ {
+  "no": 924,
+  "zh": "昨天晚上我们看了电影就去跳舞了。",
+  "pinyin": "Zuótiān wǎnshàng wǒmen kànle diànyǐng jiù qù tiàowǔle.",
+  "vi": "Tối qua chúng tôi xem xong phi là đi nhảy.",
+  "page": 59,
+  "issue": "Lỗi chính tả trong bản dịch (“phi” thay cho “phim”)"
+ },
+ {
+  "no": 1197,
+  "zh": "每天晚上我学习两三个小时。",
+  "pinyin": "Měitiān wǎnshang wǒ xuéxí liǎng sān ge xiǎoshí.",
+  "vi": "Hàng ngày buổi tối tôi học bài ba tiếng đồng hồ.",
+  "page": 78,
+  "issue": "Bản dịch ghi “ba tiếng” cho 两三个小时 (hai ba tiếng)"
+ },
+ {
+  "no": 1305,
+  "zh": "我学了十三年汉语了。",
+  "pinyin": "Wǒ xué le shísān nián hànyǔ le.",
+  "vi": "Tôi đã học được ba năm nay rồi.",
+  "page": 84,
+  "issue": "Bản dịch ghi “ba năm” cho 十三年"
+ },
+ {
+  "no": 1753,
+  "zh": "我们快进电影院去吧。",
+  "pinyin": "Wǒmen kuài jìn diànyǐngyuàn qù ba.",
+  "vi": "Chúng ta mau vào rạp chiếc phim đi.",
+  "page": 115,
+  "issue": "Lỗi chính tả trong bản dịch (“rạp chiếc phim”)"
+ },
+ {
+  "no": 1817,
+  "zh": "今天我比你来得早。",
+  "pinyin": "Jīntiān wǒ bǐ nǐ lái de zǎo.",
+  "vi": "Hôm nay tối đến sớm hơn bạn.",
+  "page": 119,
+  "issue": "Lỗi chính tả trong bản dịch (“tối” thay cho “tôi”)"
+ },
+ {
+  "no": 1818,
+  "zh": "今天我来得比你早。",
+  "pinyin": "Jīntiān wǒ lái de bǐ nǐ zǎo.",
+  "vi": "Hôm nay tối đến sớm hơn bạn.",
+  "page": 119,
+  "issue": "Lỗi chính tả trong bản dịch (“tối” thay cho “tôi”)"
+ },
+ {
+  "no": 1848,
+  "zh": "她有你高吗？",
+  "pinyin": "Tā yǒu nǐ gāo ma?",
+  "vi": "Cô ta cao bằng tôi không?",
+  "page": 121,
+  "issue": "Bản dịch đảo người so sánh (“bằng tôi” cho 你)"
+ },
+ {
+  "no": 1849,
+  "zh": "她没有我高。",
+  "pinyin": "Tā méiyǒu wǒ gāo.",
+  "vi": "Cô ta không cao bằng bạn.",
+  "page": 121,
+  "issue": "Bản dịch đảo người so sánh (“bằng bạn” cho 我)"
+ },
+ {
+  "no": 1880,
+  "zh": "明天我下了课就去看她。",
+  "pinyin": "Míngtiān wǒ xià le kè jiù qù kàn tā.",
+  "vi": "Ngày mai ăn cơm xong tôi sẽ đi thăm cô ta.",
+  "page": 123,
+  "issue": "Bản dịch ghi “ăn cơm xong” cho 下了课 (tan học)"
+ },
+ {
+  "no": 2273,
+  "zh": "你吃得了这么多菜吗？",
+  "pinyin": "Nǐ chī de liǎo zhème duō cài ma?",
+  "vi": "Bạn ăn được hết tưng đây món không?",
+  "page": 151,
+  "issue": "Lỗi chính tả trong bản dịch (“tưng đây”)"
+ },
+ {
+  "no": 1499,
+  "zh": "你看过这个电影没有？",
+  "pinyin": "Nǐ kàn guò zhè ge diànyǐng méiyǒu?",
+  "vi": "Bạn đã từng xem phim này chưa?",
+  "page": 99,
+  "issue": "Câu kế tiếp trong sách không phải câu trả lời — không ghép thành cặp hỏi–đáp (câu vẫn được dùng nếu đủ điều kiện)"
+ },
+ {
+  "no": 1559,
+  "zh": "你是哪儿上车的？",
+  "pinyin": "Nǐ shì nǎr shàng chē de?",
+  "vi": "Bạn lên xe ở đâu?",
+  "page": 103,
+  "issue": "Câu kế tiếp trong sách không phải câu trả lời — không ghép thành cặp hỏi–đáp (câu vẫn được dùng nếu đủ điều kiện)"
+ }
+]

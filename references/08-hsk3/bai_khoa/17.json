@@ -1,0 +1,37 @@
+{"lesson":17,"titleZh":"谁都有办法看好你的“病”。","titlePinyin":"Shéi dōu yǒu bànfǎ kànhǎo nǐ de “bìng”.","titleVi":"Ai cũng có cách chữa khỏi “bệnh” của em.","page":159,
+"texts":[
+{"n":1,"sceneZh":"在公司","sceneVi":"Trong công ty","page":160,"lines":[
+{"s":"小丽","zh":"周经理，下个星期我可以请几天假吗？","py":"Zhōu jīnglǐ, xià ge xīngqī wǒ kěyǐ qǐng jǐ tiān jià ma?"},
+{"s":"周明","zh":"你有什么事？","py":"Nǐ yǒu shénme shì?"},
+{"s":"小丽","zh":"我的一个老朋友结婚，我跟他两年没见了。","py":"Wǒ de yí ge lǎo péngyou jié hūn, wǒ gēn tā liǎng nián méi jiàn le."},
+{"s":"周明","zh":"你一共想请几天假？","py":"Nǐ yígòng xiǎng qǐng jǐ tiān jià?"},
+{"s":"小丽","zh":"三天。","py":"Sān tiān."}],
+"words":[["请假","qǐng jià","đgt.","xin nghỉ phép"],["一共","yígòng","phó.","tổng cộng"]]},
+{"n":2,"sceneZh":"在公司","sceneVi":"Trong công ty","page":160,"lines":[
+{"s":"同事","zh":"小丽，那个高高的男人是你们公司的吗？你对他了解吗？","py":"Xiǎolì, nàge gāogāo de nánrén shì nǐmen gōngsī de ma? Nǐ duì tā liǎojiě ma?"},
+{"s":"小丽","zh":"我们过去是邻居，后来是大学同学，关系一直很不错。","py":"Wǒmen guòqù shì línjū, hòulái shì dàxué tóngxué, guānxì yìzhí hěn búcuò."},
+{"s":"同事","zh":"他一般喜欢做什么？","py":"Tā yìbān xǐhuan zuò shénme?"},
+{"s":"小丽","zh":"他有很多爱好，唱歌、画画儿、踢足球，什么都会。","py":"Tā yǒu hěn duō àihào, chàng gē, huà huàr, tī zúqiú, shénme dōu huì."},
+{"s":"同事","zh":"真的？那你介绍我们认识认识吧。","py":"Zhēn de? Nà nǐ jièshào wǒmen rènshi rènshi ba."},
+{"s":"小丽","zh":"不行，现在他是我丈夫。","py":"Bù xíng, xiànzài tā shì wǒ zhàngfu."}],
+"words":[["邻居","línjū","dt.","láng giềng"],["后来","hòulái","dt.","sau này, sau đó"],["爱好","àihào","dt.","sở thích"]]},
+{"n":3,"sceneZh":"在家","sceneVi":"Ở nhà","page":160,"lines":[
+{"s":"周太太","zh":"最近我觉得哪儿都不舒服，你带我去医院检查检查吧。","py":"Zuìjìn wǒ juéde nǎr dōu bù shūfu, nǐ dài wǒ qù yīyuàn jiǎnchá jiǎncha ba."},
+{"s":"周明","zh":"不用去医院，谁都有办法看好你的“病”。我问你，你多久没运动了？","py":"Búyòng qù yīyuàn, shéi dōu yǒu bànfǎ kànhǎo nǐ de “bìng”. Wǒ wèn nǐ, nǐ duō jiǔ méi yùndòng le?"},
+{"s":"周太太","zh":"我三年没运动了。","py":"Wǒ sān nián méi yùndòng le."},
+{"s":"周明","zh":"谁都知道运动对身体好。但是你吃饱了就睡。","py":"Shéi dōu zhīdào yùndòng duì shēntǐ hǎo. Dànshì nǐ chībǎole jiù shuì."},
+{"s":"周太太","zh":"为了健康，我真应该多锻炼锻炼了。从明天起，我决定每天去长跑。","py":"Wèile jiànkāng, wǒ zhēn yīnggāi duō duànliàn duànliàn le. Cóng míngtiān qǐ, wǒ juédìng měi tiān qù chángpǎo."}],
+"words":[["办法","bànfǎ","dt.","cách, biện pháp"],["饱","bǎo","tt.","no"],["为了","wèile","giới.","để, vì"],["决定","juédìng","đgt.","quyết định"]]},
+{"n":4,"sceneZh":null,"sceneVi":null,"page":161,"lines":[
+{"s":null,"zh":"“运动很重要”这句话谁都懂。但是你知道怎么运动吗？","py":"“Yùndòng hěn zhòngyào” zhè jù huà shéi dōu dǒng. Dànshì nǐ zhīdào zěnme yùndòng ma?"},
+{"s":null,"zh":"第一，要选择“对”的时间。一般来说，早上9点是最好的时间，冬天要再晚一些。","py":"Dì yī, yào xuǎnzé “duì” de shíjiān. Yìbān lái shuō, zǎoshang jiǔ diǎn shì zuì hǎo de shíjiān, dōngtiān yào zài wǎn yìxiē."},
+{"s":null,"zh":"第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。","py":"Dì èr, yào xuǎnzé “duì” de dìdiǎn, gōngyuán, shānshang, yóuyǒngguǎn, zhèxiē dìfang dōu kěyǐ yùndòng."},
+{"s":null,"zh":"第三，必须要根据自己的健康情况运动。","py":"Dì sān, bìxū yào gēnjù zìjǐ de jiànkāng qíngkuàng yùndòng."},
+{"s":null,"zh":"如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。","py":"Rúguǒ nǐ hěn jiǔ méi pá shān huòzhě yóu yǒng le, yùndòng yíhuìr jiù yídìng yào xiūxi xiūxi."},
+{"s":null,"zh":"还要记得刚运动完口渴的时候，不要马上喝水。","py":"Hái yào jìde gāng yùndòng wán kǒu kě de shíhou, búyào mǎshàng hē shuǐ."}],
+"words":[["选择","xuǎnzé","đgt.","lựa chọn"],["冬(天)","dōng (tiān)","dt.","(mùa) đông"],["必须","bìxū","phó.","cần phải"],["根据","gēnjù","giới.","căn cứ vào, dựa vào"],["*情况","qíngkuàng","dt.","tình hình, tình trạng"],["口","kǒu","dt.","miệng"],["渴","kě","tt.","khát"]]}],
+"notes":[
+{"titleZh":"双音节动词重叠","titleVi":"Động từ có hai âm tiết được lặp lại","page":162,"vi":"Người ta lặp lại động từ có hai âm tiết với hình thức là ABAB (chẳng hạn 休息休息) khi muốn diễn tả hành động xảy ra trong thời gian ngắn hoặc cho biết ai đó thử làm việc gì.","examples":[{"zh":"他是谁？你介绍我们认识认识吧。"},{"zh":"他是新来的，有时间你帮助帮助他吧。"},{"zh":"这是本新书，你学习学习吧。"},{"zh":"我真应该多锻炼锻炼了。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["我不太舒服，我想去医院____。","太累了，我们____吧。","房间不太干净，我们____吧。"]}},
+{"titleZh":"疑问代词活用3","titleVi":"Đại từ nghi vấn được sử dụng linh hoạt (3)","page":162,"vi":"Trong tiếng Trung Quốc, các đại từ nghi vấn như 谁, 什么, 怎么 và 哪儿 có thể được dùng để thay thế mọi đối tượng trong một phạm vi nào đó, cho biết tất cả các đối tượng này đều có đặc điểm giống nhau, không có trường hợp ngoại lệ.","examples":[{"zh":"谁都喜欢小丽。"},{"zh":"小刚什么都喜欢吃。"},{"zh":"我们怎么去公园都可以。"},{"zh":"最近我觉得哪儿都不舒服。"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：你喜欢吃什么菜？B：____。","A：我们什么时候去看电影？B：____。","A：我们星期天去哪儿玩儿？B：____。"]}}]}

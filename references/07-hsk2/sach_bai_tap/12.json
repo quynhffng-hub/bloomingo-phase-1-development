@@ -1,0 +1,190 @@
+{
+ "lesson": 12,
+ "start": 112,
+ "r1": {
+  "page": 115,
+  "crop": null,
+  "items": [
+   [
+    "别离电脑太近，对眼睛不好。",
+    "Bié lí diànnǎo tài jìn, duì yǎnjing bù hǎo."
+   ],
+   [
+    "妻子这几天很忙，所以我洗衣服。",
+    "Qīzi zhè jǐ tiān hěn máng, suǒyǐ wǒ xǐ yīfu."
+   ],
+   [
+    "今天零下十度，比昨天冷多了。你多穿点儿衣服吧。",
+    "Jīntiān língxià shí dù, bǐ zuótiān lěng duō le. Nǐ duō chuān diǎnr yīfu ba."
+   ],
+   [
+    "你唱歌唱得太好了，再来一个吧。",
+    "Nǐ chànggē chàng de tài hǎo le, zài lái yí ge ba."
+   ],
+   [
+    "今天比昨天起得早，所以我走路去上班。",
+    "Jīntiān bǐ zuótiān qǐ de zǎo, suǒyǐ wǒ zǒu lù qù shàng bān."
+   ]
+  ]
+ },
+ "r2": {
+  "page": 116,
+  "options": [
+   [
+    "穿",
+    "chuān"
+   ],
+   [
+    "进",
+    "jìn"
+   ],
+   [
+    "近",
+    "jìn"
+   ],
+   [
+    "让",
+    "ràng"
+   ],
+   [
+    "贵",
+    "guì"
+   ],
+   [
+    "希望",
+    "xīwàng"
+   ]
+  ],
+  "items": [
+   [
+    "他的家比我的家离公司（　）一点儿。",
+    "Tā de jiā bǐ wǒ de jiā lí gōngsī (　) yìdiǎnr."
+   ],
+   [
+    "我（　）找一个比现在钱多一点儿的工作。",
+    "Wǒ (　) zhǎo yí ge bǐ xiànzài qián duō yìdiǎnr de gōngzuò."
+   ],
+   [
+    "外面太冷了，快请（　）房间里来吧。",
+    "Wàimian tài lěng le, kuài qǐng (　) fángjiān li lái ba."
+   ],
+   [
+    "明天有一个新年晚会，我想（　）得漂亮一点儿。",
+    "Míngtiān yǒu yí ge xīnnián wǎnhuì, wǒ xiǎng (　) de piàoliang yìdiǎnr."
+   ],
+   [
+    "大卫生病了，他（　）我告诉王老师。",
+    "Dàwèi shēng bìng le, tā (　) wǒ gàosu Wáng lǎoshī."
+   ]
+  ]
+ },
+ "r3": {
+  "page": 117,
+  "items": [
+   [
+    "今年没有去年冷，北京到现在还没下雪呢。去年这个时候已经下雪了。",
+    "Jīnnián méiyǒu qùnián lěng, Běijīng dào xiànzài hái méi xià xuě ne. Qùnián zhège shíhou yǐjīng xià xuě le.",
+    "北京今年比去年冷。",
+    "Běijīng jīnnián bǐ qùnián lěng."
+   ],
+   [
+    "你上个月没怎么运动吧？明天和我一起去踢足球怎么样？打篮球也可以。",
+    "Nǐ shàng ge yuè méi zěnme yùndòng ba? Míngtiān hé wǒ yìqǐ qù tī zúqiú zěnmeyàng? Dǎ lánqiú yě kěyǐ.",
+    "他们可能明天一起运动。",
+    "Tāmen kěnéng míngtiān yìqǐ yùndòng."
+   ],
+   [
+    "妻子每天睡觉前都要喝一杯牛奶，她说这样可以睡得好一些。",
+    "Qīzi měi tiān shuì jiào qián dōu yào hē yì bēi niúnǎi, tā shuō zhèyàng kěyǐ shuì de hǎo yìxiē.",
+    "妻子起床后要喝牛奶。",
+    "Qīzi qǐ chuáng hòu yào hē niúnǎi."
+   ],
+   [
+    "谢谢您，没有您的帮助，这件事情可能到今天晚上也做不完。",
+    "Xièxie nín, méiyǒu nín de bāngzhù, zhè jiàn shìqing kěnéng dào jīntiān wǎnshang yě zuò bu wán.",
+    "事情已经做完了。",
+    "Shìqing yǐjīng zuòwán le."
+   ],
+   [
+    "慢一点儿，你走得太快了，我们去那个茶馆喝杯茶好不好？",
+    "Màn yìdiǎnr, nǐ zǒu de tài kuài le, wǒmen qù nàge cháguǎn hē bēi chá hǎo bu hǎo?",
+    "他想去喝茶。",
+    "Tā xiǎng qù hē chá."
+   ]
+  ]
+ },
+ "r4": {
+  "page": 118,
+  "options": [
+   [
+    "路上车太多，坐公共汽车还没有走路快呢。",
+    "Lùshang chē tài duō, zuò gōnggòngqìchē hái méiyǒu zǒu lù kuài ne."
+   ],
+   [
+    "上个星期怎么没看到你？",
+    "Shàng ge xīngqī zěnme méi kàndào nǐ?"
+   ],
+   [
+    "天气太冷了，都零下十度了。",
+    "Tiānqì tài lěng le, dōu língxià shí dù le."
+   ],
+   [
+    "他比我游得快，但是没有大卫游得快。",
+    "Tā bǐ wǒ yóu de kuài, dànshì méiyǒu Dàwèi yóu de kuài."
+   ],
+   [
+    "他在哪儿呢？你看见他了吗？",
+    "Tā zài nǎr ne? Nǐ kànjiàn tā le ma?"
+   ],
+   [
+    "住得远真的很累。",
+    "Zhù de yuǎn zhēn de hěn lèi."
+   ]
+  ],
+  "items": [
+   [
+    "你今天怎么穿得这么多？",
+    "Nǐ jīntiān zěnme chuān de zhème duō?"
+   ],
+   [
+    "我每天要坐一个多小时的公共汽车去上班。",
+    "Wǒ měi tiān yào zuò yí ge duō xiǎoshí de gōnggòngqìchē qù shàng bān."
+   ],
+   [
+    "小王每天都游泳，他游得快吗？",
+    "Xiǎo Wáng měi tiān dōu yóuyǒng, tā yóu de kuài ma?"
+   ],
+   [
+    "你每天坐公共汽车去学校吗？",
+    "Nǐ měi tiān zuò gōnggòngqìchē qù xuéxiào ma?"
+   ],
+   [
+    "我和妻子一起去北京旅游了几天。",
+    "Wǒ hé qīzi yìqǐ qù Běijīng lǚyóu le jǐ tiān."
+   ]
+  ]
+ },
+ "h1": {
+  "page": 120,
+  "radicals": [
+   "止",
+   "冂"
+  ],
+  "chars": "步肉内肯同些此网"
+ },
+ "h2": {
+  "page": 120,
+  "crop": [
+   320,
+   1160,
+   940,
+   1640
+  ],
+  "words": [
+   "公园",
+   "公司",
+   "公用电话",
+   "公共汽车"
+  ]
+ }
+}

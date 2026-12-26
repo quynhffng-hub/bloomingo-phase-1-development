@@ -1,0 +1,34 @@
+{"lesson":18,"titleZh":"我相信他们会同意的。","titlePinyin":"Wǒ xiāngxìn tāmen huì tóngyì de.","titleVi":"Tôi tin họ sẽ đồng ý.","page":167,
+"texts":[
+{"n":1,"sceneZh":"在打电话","sceneVi":"Nói chuyện qua điện thoại","page":168,"lines":[
+{"s":"朋友","zh":"老周，我打算买房子了，想向你借点儿钱。","py":"Lǎo Zhōu, wǒ dǎsuàn mǎi fángzi le, xiǎng xiàng nǐ jiè diǎnr qián."},
+{"s":"周明","zh":"没问题，只要我有，就一定会借给你的。还差多少？","py":"Méi wèntí, zhǐyào wǒ yǒu, jiù yídìng huì jiè gěi nǐ de. Hái chà duōshao?"},
+{"s":"朋友","zh":"还差5万块钱。","py":"Hái chà wǔ wàn kuài qián."},
+{"s":"周明","zh":"好，钱下午打给你。你打算在哪儿买房？","py":"Hǎo, qián xiàwǔ dǎ gěi nǐ. Nǐ dǎsuàn zài nǎr mǎi fáng?"},
+{"s":"朋友","zh":"就在我们医院前面。","py":"Jiù zài wǒmen yīyuàn qiánmian."},
+{"s":"周明","zh":"那你以后去医院就方便了。","py":"Nà nǐ yǐhòu qù yīyuàn jiù fāngbiàn le."}],
+"words":[["向","xiàng","giới.","đối với, về phía (chỉ hướng của hành động)"],["万","wàn","số.","vạn, mười nghìn"]]},
+{"n":2,"sceneZh":"在商店","sceneVi":"Ở cửa hàng","page":168,"lines":[
+{"s":"小明","zh":"妈妈，你看那只狗多可爱，眼睛大大的，嘴小小的，我们买回去吧。","py":"Māma, nǐ kàn nà zhī gǒu duō kě'ài, yǎnjing dàdà de, zuǐ xiǎoxiǎo de, wǒmen mǎi huiqu ba."},
+{"s":"妈妈","zh":"动物和小孩儿一样，都需要人照顾。买回家去，谁照顾它啊？","py":"Dòngwù hé xiǎoháir yíyàng, dōu xūyào rén zhàogù. Mǎi huí jiā qu, shéi zhàogù tā a?"},
+{"s":"小明","zh":"我照顾啊。","py":"Wǒ zhàogù a."},
+{"s":"妈妈","zh":"这段时间你自己的衣服都没洗，你能照顾好它吗？","py":"Zhè duàn shíjiān nǐ zìjǐ de yīfu dōu méi xǐ, nǐ néng zhàogù hǎo tā ma?"},
+{"s":"小明","zh":"只要你给我买，我就能照顾好它。","py":"Zhǐyào nǐ gěi wǒ mǎi, wǒ jiù néng zhàogù hǎo tā."}],
+"words":[["只","zhī","lượng.","(được dùng cho động vật) con"],["嘴","zuǐ","dt.","miệng"],["动物","dòngwù","dt.","động vật, loài vật"],["段","duàn","lượng.","khoảng, quãng"]]},
+{"n":3,"sceneZh":"在公司","sceneVi":"Trong công ty","page":168,"lines":[
+{"s":"经理","zh":"说说你为什么选择来我们公司工作。","py":"Shuōshuo nǐ wèi shénme xuǎnzé lái wǒmen gōngsī gōngzuò."},
+{"s":"学生","zh":"贵公司不但很有名，而且工作环境好。","py":"Guì gōngsī búdàn hěn yǒumíng, érqiě gōngzuò huánjìng hǎo."},
+{"s":"经理","zh":"做这个工作有点儿累，需要经常去外地。你家人同意吗？","py":"Zuò zhège gōngzuò yǒudiǎnr lèi, xūyào jīngcháng qù wàidì. Nǐ jiārén tóngyì ma?"},
+{"s":"学生","zh":"只要我愿意，我相信他们就会同意的。","py":"Zhǐyào wǒ yuànyì, wǒ xiāngxìn tāmen jiù huì tóngyì de."},
+{"s":"经理","zh":"好，那你明天来上班吧。关于这个工作，还有什么问题吗？","py":"Hǎo, nà nǐ míngtiān lái shàng bān ba. Guānyú zhège gōngzuò, hái yǒu shénme wèntí ma?"},
+{"s":"学生","zh":"没有了，谢谢您给我这个机会，我会努力的。","py":"Méiyǒu le, xièxie nín gěi wǒ zhège jīhuì, wǒ huì nǔlì de."}],
+"words":[["不但……而且……","búdàn……érqiě……","liên.","không những... mà còn..."],["有名","yǒumíng","tt.","có tiếng, nổi tiếng"],["同意","tóngyì","đgt.","đồng ý, tán thành"],["相信","xiāngxìn","đgt.","tin, tin tưởng"],["关于","guānyú","giới.","về"],["机会","jīhuì","dt.","cơ hội"]]},
+{"n":4,"sceneZh":null,"sceneVi":null,"page":169,"lines":[
+{"s":null,"zh":"不同的国家有不同的文化，每种文化都有自己的特点。","py":"Bùtóng de guójiā yǒu bùtóng de wénhuà, měi zhǒng wénhuà dōu yǒu zìjǐ de tèdiǎn."},
+{"s":null,"zh":"到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点奇怪：有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。","py":"Dàole yí ge xīn huánjìng, nǐ huì juéde shénme dōu hěn xīnxiān, érqiě hái huì juéde yǒudiǎnr qíguài: yǒuxiē guójiā de rénmíng xiě zài xìng qiánmian, yǒuxiē guójiā de rénmíng xiě zài xìng hòumian, dànshì zhǐyào jīngguò yí duàn shíjiān, jiù huì mànman de xíguàn."}],
+"words":[["国家","guójiā","dt.","đất nước, quốc gia"],["种","zhǒng","lượng.","loại"],["*特点","tèdiǎn","dt.","đặc điểm"],["奇怪","qíguài","tt.","kỳ lạ, lạ lùng"],["地","de","trợ.","được dùng để nối trạng ngữ với động từ mà nó bổ nghĩa"]]}],
+"notes":[
+{"titleZh":"只要……，就……","titleVi":"Cấu trúc 只要……，就……","page":170,"vi":"只要……, 就…… là cấu trúc được dùng để kết nối hai mệnh đề của một câu phức chỉ điều kiện. Theo sau 只要 là mệnh đề diễn tả điều kiện cần thiết, theo sau 就 là mệnh đề diễn tả kết quả tương ứng với điều kiện đó. Chủ ngữ có thể được đặt trước hoặc sau 只要. Nếu có chủ ngữ thứ hai thì ta phải đặt nó trước 就.","examples":[{"zh":"只要我有时间，就一定跟你去旅游。"},{"zh":"我只要喜欢，就一定会买。"},{"zh":"只要你想去，我就跟你去。"},{"zh":"只要你给我买，我就能照顾好它。"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：你对大家都这么好啊？B：是啊！我觉得只要我对别人好，____。","A：妈妈，你来跟我们一起玩儿吧。B：你们玩儿吧，只要你们玩儿得高兴，____。","A：只要你努力学习，____。B：老师，我一定会努力的。"]}},
+{"titleZh":"介词“关于”","titleVi":"Giới từ 关于","page":170,"vi":"关于 được dùng trước danh từ để giới thiệu về đối tượng mà người nói muốn đề cập đến.","examples":[{"zh":"我最近看了一些关于中国文化的电影。"},{"zh":"关于这件事，我们还没有决定呢。"},{"zh":"关于出国学习的事，妈妈已经同意了。"},{"zh":"关于这个工作，还有什么问题吗？"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["我想去图书馆借一些____的书。","今天没有时间回答了，____，我下次告诉你吧。","你去问问体育老师吧，他能告诉你一些____的方法。"]}}]}

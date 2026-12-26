@@ -1,0 +1,21 @@
+啊|1|vi=được dùng ở cuối câu để khẳng định hay biện hộ cho điều gì
+分+|4|fēn|lượng.|(đơn vị tiền tệ) xu
+故事|14|pinyin=gùshì
+角+|4|jiǎo|lượng.|(đơn vị tiền tệ) hào
+节目|14|vi=chương trình (truyền hình...)
+结婚|7|vi=kết hôn, đám cưới
+久|7|vi=lâu dài, lâu
+客人|4|vi=khách hàng, khách
+聊天(儿)|6|pinyin=liáotiān (r)
+帽子|16|vi=mũ
+南(方)|1|pinyin=nán (fāng)
+其实|2|vi=kỳ thực, thực ra
+其他|15|pos=đt.
+起来|13|vi=(chỉ một sự di chuyển hướng lên) lên
+生气|12|vi=tức giận, giận
+夏(天)|5|pinyin=xià (tiān)
+一会儿|8|vi=một chốc, một lát
+自己|12|pos=đt.
+最近|5|vi=gần đây
+情况|17|vi=tình hình
+春(天)|5|pinyin=chūn (tiān)

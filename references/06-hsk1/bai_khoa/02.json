@@ -1,0 +1,9 @@
+{"lesson":2,"titleZh":"谢谢你！","titlePinyin":"Xièxie nǐ!","titleVi":"Cảm ơn anh!","page":20,
+"texts":[
+ {"n":1,"lines":[{"s":"A","zh":"谢谢！","py":"Xièxie!","vi":"Cảm ơn!"},{"s":"B","zh":"不谢！","py":"Bú xiè!","vi":"Không cần cảm ơn đâu!"}],
+  "words":[["谢谢","xièxie","đgt.","cảm ơn"],["不","bù","phó.","không cần, không, đừng"]]},
+ {"n":2,"lines":[{"s":"A","zh":"谢谢你！","py":"Xièxie nǐ!","vi":"Cảm ơn cô!"},{"s":"B","zh":"不客气！","py":"Bú kèqi!","vi":"Đừng khách sáo!"}],
+  "words":[["不客气","bú kèqi","","đừng khách sáo"]]},
+ {"n":3,"lines":[{"s":"A","zh":"再见！","py":"Zàijiàn!","vi":"Tạm biệt!"},{"s":"B","zh":"再见！","py":"Zàijiàn!","vi":"Tạm biệt!"}],
+  "words":[["再见","zàijiàn","đgt.","tạm biệt"]]}
+],"notes":[]}

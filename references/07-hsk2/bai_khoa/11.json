@@ -1,0 +1,37 @@
+{"lesson":11,"titleZh":"他比我大三岁。","titlePinyin":"Tā bǐ wǒ dà sān suì.","titleVi":"Anh ấy lớn hơn mình ba tuổi.","page":95,
+"texts":[
+{"n":1,"sceneZh":"在歌厅","sceneVi":"Ở quán karaoke","lines":[
+{"s":"A","zh":"王方，昨天和你一起唱歌的人是谁？","py":"Wáng Fāng, zuótiān hé nǐ yìqǐ chàng gē de rén shì shéi?","vi":"Vương Phương, người hát cùng với cô ngày hôm qua là ai thế?"},
+{"s":"B","zh":"一个朋友。","py":"Yí ge péngyou.","vi":"Một người bạn."},
+{"s":"A","zh":"什么朋友？是不是男朋友？","py":"Shénme péngyou? Shì bu shì nánpéngyou?","vi":"Bạn thế nào vậy? Có phải là bạn trai không?"},
+{"s":"B","zh":"不是不是，我同学介绍的，昨天第一次见。","py":"Bú shì bú shì, wǒ tóngxué jièshào de, zuótiān dì yī cì jiàn.","vi":"Không, không phải đâu. Anh ấy là người mà bạn học tôi giới thiệu. Hôm qua là lần đầu tiên tôi gặp anh ấy đấy."}],
+"words":[["唱歌","chàng gē","đgt.","hát"],["男","nán","tt.","thuộc về nam giới"]]},
+{"n":2,"sceneZh":"在宿舍","sceneVi":"Ở ký túc xá","lines":[
+{"s":"A","zh":"左边这个看报纸的女孩子是你姐姐吗？","py":"Zuǒbian zhège kàn bàozhǐ de nǚ háizi shì nǐ jiějie ma?","vi":"Cô gái bên tay trái đang đọc báo là chị của bạn phải không?"},
+{"s":"B","zh":"是，右边写字的那个人是我哥哥。","py":"Shì, yòubian xiě zì de nàge rén shì wǒ gēge.","vi":"Đúng thế, còn người bên tay phải đang viết chữ là anh mình."},
+{"s":"A","zh":"你哥哥多大？","py":"Nǐ gēge duō dà?","vi":"Anh bạn bao nhiêu tuổi vậy?"},
+{"s":"B","zh":"25岁，他比我大三岁。","py":"Èrshíwǔ suì, tā bǐ wǒ dà sān suì.","vi":"25 tuổi, anh ấy lớn hơn mình ba tuổi."}],
+"words":[["女","nǚ","tt.","thuộc về nữ giới"],["孩子","háizi","dt.","trẻ con, trẻ em"],["右边","yòubian","dt.","bên phải"],["比","bǐ","giới.","hơn (dùng trong cấu trúc so sánh)"]]},
+{"n":3,"sceneZh":"在商店","sceneVi":"Ở cửa hàng","lines":[
+{"s":"A","zh":"今天的西瓜怎么卖？","py":"Jīntiān de xīguā zěnme mài?","vi":"Dưa hấu hôm nay bán thế nào vậy?"},
+{"s":"B","zh":"三块五一斤。","py":"Sān kuài wǔ yì jīn.","vi":"Ba đồng năm hào nửa kí lô."},
+{"s":"A","zh":"比昨天便宜。","py":"Bǐ zuótiān piányi.","vi":"Vậy là rẻ hơn hôm qua."},
+{"s":"B","zh":"是，苹果也比昨天便宜一些。您来点儿吧。","py":"Shì, píngguǒ yě bǐ zuótiān piányi yìxiē. Nín lái diǎnr ba.","vi":"Phải, táo cũng rẻ hơn hôm qua một chút. Ông mua một ít đi."}],
+"words":[["便宜","piányi","tt.","rẻ"]]},
+{"n":4,"sceneZh":"在学校","sceneVi":"Ở trường","lines":[
+{"s":"A","zh":"前边说话的那个人就是我的汉语老师。你可能不认识她。","py":"Qiánbian shuō huà de nàge rén jiù shì wǒ de Hànyǔ lǎoshī. Nǐ kěnéng bú rènshi tā.","vi":"Người đang nói chuyện ở phía trước chính là cô giáo dạy tôi tiếng Trung Quốc. Có lẽ anh không biết cô ấy."},
+{"s":"B","zh":"是新来的汉语老师吗？","py":"Shì xīn lái de Hànyǔ lǎoshī ma?","vi":"Có phải đó là cô giáo dạy tiếng Trung Quốc mới đến không?"},
+{"s":"A","zh":"是去年来的，她姓王，28岁。","py":"Shì qùnián lái de, tā xìng Wáng, èrshíbā suì.","vi":"Đến vào năm ngoái, cô ấy họ Vương, 28 tuổi."},
+{"s":"B","zh":"她比我们老师小两岁。","py":"Tā bǐ wǒmen lǎoshī xiǎo liǎng suì.","vi":"Vậy là cô ấy nhỏ hơn cô giáo dạy chúng tôi hai tuổi."}],
+"words":[["说话","shuō huà","đgt.","nói chuyện"],["可能","kěnéng","trđgt.","có thể, có lẽ"],["去年","qùnián","dt.","năm ngoái"],["姓","xìng","đgt.","mang họ"]]}],
+"notes":[
+{"titleZh":"动词结构做定语","titleVi":"Cấu trúc có động từ/cụm động từ làm định ngữ","vi":"Khi động từ hay cụm động từ được dùng làm định ngữ, ta phải thêm 的 vào giữa định ngữ và trung tâm ngữ.",
+ "table":{"head":["Định ngữ","的","Trung tâm ngữ"],"rows":[["新买","的","自行车"],["我妈妈做","的","饭"],["和你一起唱歌","的","人"]]}},
+{"titleZh":"“比”字句（1）","titleVi":"Câu có từ 比 (1)","vi":"Trong mẫu câu này, 比 được dùng để diễn tả sự so sánh. Vị ngữ của câu có thể là tính từ.\nDạng phủ định của mẫu câu trên là: A没有B……\nKhi muốn diễn tả sự chênh lệch (với mức cụ thể) giữa các đối tượng được so sánh, ta dùng số lượng cụ thể. 一点儿 hoặc 一些 được sử dụng để chỉ mức chênh lệch không lớn, 多 hoặc 得多 được sử dụng để chỉ mức chênh lệch lớn.",
+ "table":{"head":["A","比","B","Tính từ"],"rows":[["哥哥","比","姐姐","高。"],["今天","比","昨天","热。"],["（今天的西瓜）","比","昨天","便宜。"]]},
+ "table2":{"head":["A","没有","B","Tính từ"],"rows":[["哥哥","没有","姐姐","高。"],["今天","没有","昨天","热。"],["西瓜","没有","苹果","便宜。"]]},
+ "table3":{"head":["A","比","B","Tính từ","Cụm từ chỉ số lượng"],"rows":[["西瓜","比","苹果","贵","两块钱。"],["我的学习","比","他","好","一点儿。"],["今天","比","昨天","热","得多。"],["她","比","我们老师","小","两岁。"]]}},
+{"titleZh":"助动词“可能”","titleVi":"Trợ động từ 可能","vi":"可能 thường được dùng trước động từ hay trước chủ ngữ để diễn tả sự phỏng đoán, mang nghĩa là có lẽ, có thể.",
+ "examples":[{"zh":"他可能早就知道这件事情了。"},{"zh":"可能我明天不来上课了。"},{"zh":"你可能不认识她。"}]}],
+"questionsKind":"comprehension",
+"questions":[["昨天和王方一起唱歌的人是谁？","Zuótiān hé Wáng Fāng yìqǐ chàng gē de rén shì shéi?"],["左边看报纸的女孩子是谁？","Zuǒbian kàn bàozhǐ de nǚ háizi shì shéi?"],["她的哥哥25岁了，她多大了？","Tā de gēge èrshíwǔ suì le, tā duō dà le?"],["昨天的西瓜可能卖多少钱？","Zuótiān de xīguā kěnéng mài duōshao qián?"],["王老师是新老师吗？","Wáng lǎoshī shì xīn lǎoshī ma?"]]}

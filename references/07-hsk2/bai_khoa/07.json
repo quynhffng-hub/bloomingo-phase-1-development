@@ -1,0 +1,37 @@
+{"lesson":7,"titleZh":"你家离公司远吗？","titlePinyin":"Nǐ jiā lí gōngsī yuǎn ma?","titleVi":"Nhà chị có ở xa công ty không?","page":63,
+"texts":[
+{"n":1,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"大卫回来了吗？","py":"Dàwèi huílai le ma?","vi":"David về chưa vậy?"},
+{"s":"B","zh":"没有，他还在教室学习呢。","py":"Méiyǒu, tā hái zài jiàoshì xuéxí ne.","vi":"Chưa, anh ấy còn đang học trong lớp."},
+{"s":"A","zh":"已经9点多了，他怎么还在学习？","py":"Yǐjīng jiǔ diǎn duō le, tā zěnme hái zài xuéxí?","vi":"Đã hơn 9 giờ rồi, sao còn đang học?"},
+{"s":"B","zh":"明天有考试，他说今天要好好准备。","py":"Míngtiān yǒu kǎoshì, tā shuō jīntiān yào hǎohāo zhǔnbèi.","vi":"Ngày mai có bài kiểm tra, anh ấy nói hôm nay phải chuẩn bị thật tốt."}],
+"words":[["教室","jiàoshì","dt.","lớp học"]]},
+{"n":2,"sceneZh":"去机场的路上","sceneVi":"Trên đường ra sân bay","lines":[
+{"s":"A","zh":"你现在在哪儿呢？","py":"Nǐ xiànzài zài nǎr ne?","vi":"Hiện giờ anh đang ở đâu vậy?"},
+{"s":"B","zh":"在去机场的路上。你已经到了吗？","py":"Zài qù jīchǎng de lùshang. Nǐ yǐjīng dào le ma?","vi":"Đang trên đường ra sân bay. Em đến chưa?"},
+{"s":"A","zh":"我下飞机了。你还有多长时间能到这儿？","py":"Wǒ xià fēijī le. Nǐ hái yǒu duō cháng shíjiān néng dào zhèr?","vi":"Em xuống máy bay rồi. Còn bao lâu nữa anh mới đến đây?"},
+{"s":"B","zh":"二十分钟就到。","py":"Èrshí fēnzhōng jiù dào.","vi":"20 phút nữa."}],
+"words":[["机场","jīchǎng","dt.","sân bay"],["路","lù","dt.","đường, lối đi"]]},
+{"n":3,"sceneZh":"在健身房","sceneVi":"Ở phòng tập thể dục","lines":[
+{"s":"A","zh":"你家离公司远吗？","py":"Nǐ jiā lí gōngsī yuǎn ma?","vi":"Nhà chị có ở xa công ty không?"},
+{"s":"B","zh":"很远，坐公共汽车要一个多小时呢！","py":"Hěn yuǎn, zuò gōnggòng qìchē yào yí ge duō xiǎoshí ne!","vi":"Rất xa, đi xe buýt phải mất hơn một giờ đồng hồ!"},
+{"s":"A","zh":"坐公共汽车太慢了，你怎么不开车？","py":"Zuò gōnggòng qìchē tài màn le, nǐ zěnme bù kāi chē?","vi":"Đi xe buýt thì chậm quá, sao chị không lái xe?"},
+{"s":"B","zh":"开车也不快，路上车太多了！","py":"Kāi chē yě bú kuài, lùshang chē tài duō le!","vi":"Lái xe cũng chẳng nhanh được, trên đường có quá nhiều xe!"}],
+"words":[["离","lí","đgt.","cách"],["公司","gōngsī","dt.","công ty"],["远","yuǎn","tt.","xa"],["公共汽车","gōnggòng qìchē","","xe buýt"],["小时","xiǎoshí","dt.","giờ (đồng hồ)"],["慢","màn","tt.","chậm"],["快","kuài","tt.","nhanh"]]},
+{"n":4,"sceneZh":"在路上","sceneVi":"Trên đường","lines":[
+{"s":"A","zh":"今天晚上我们一起吃饭吧，给你过生日。","py":"Jīntiān wǎnshang wǒmen yìqǐ chī fàn ba, gěi nǐ guò shēngrì.","vi":"Tối nay chúng ta cùng đi ăn cơm nhé, mừng sinh nhật bạn đó."},
+{"s":"B","zh":"今天？离我的生日还有一个多星期呢！","py":"Jīntiān? Lí wǒ de shēngrì hái yǒu yí ge duō xīngqī ne!","vi":"Hôm nay à? Còn hơn một tuần nữa mới đến sinh nhật của mình mà!"},
+{"s":"A","zh":"下个星期我要去北京，今天过吧。","py":"Xià ge xīngqī wǒ yào qù Běijīng, jīntiān guò ba.","vi":"Tuần sau mình sẽ đi Bắc Kinh nên ăn mừng hôm nay đi."},
+{"s":"B","zh":"好吧，离这儿不远有一个中国饭馆，走几分钟就到了。","py":"Hǎo ba, lí zhèr bù yuǎn yǒu yí ge Zhōngguó fànguǎn, zǒu jǐ fēnzhōng jiù dào le.","vi":"Được thôi, gần đây có một quán ăn Trung Quốc, đi bộ vài phút là đến rồi."}],
+"words":[["*过","guò","đgt.","ăn (mừng), trải qua"],["走","zǒu","đgt.","đi, đi bộ"],["到","dào","đgt.","đến, tới"]]}],
+"notes":[
+{"titleZh":"语气副词“还”（2）","titleVi":"Phó từ ngữ khí 还 (2)","vi":"还 được dùng để chỉ sự tiếp diễn của hành động hay trạng thái. Dạng phủ định của nó là 还没.",
+ "examples":[{"zh":"八点了，他还在睡觉。"},{"zh":"你怎么还没吃饭？"},{"zh":"他还在教室学习呢。"}]},
+{"titleZh":"时间副词“就”","titleVi":"Phó từ chỉ thời gian 就","vi":"就 được dùng để nhấn mạnh, cho biết sự việc nào đó xảy ra sớm hay diễn ra nhanh và thuận lợi theo quan điểm của người nói.",
+ "table":{"head":["Chủ ngữ","就……了"],"rows":[["同学们","七点半就来教室了。"],["我","坐飞机一个半小时就到北京了。"],["（我）","二十分钟就到。"]]}},
+{"titleZh":"离","titleVi":"Động từ 离","vi":"离 được dùng để chỉ khoảng cách trong mối tương quan với một địa điểm, mốc thời gian hay mục đích.",
+ "table":{"head":["A","离","B","……"],"rows":[["我家","离","学校","很远。"],["学校","离","机场","有20多公里。"],["","离","我的生日","还有一个多星期呢！"]]}},
+{"titleZh":"语气助词“呢”","titleVi":"Trợ từ ngữ khí 呢","vi":"呢 được dùng ở cuối câu trần thuật hoặc sau câu có vị ngữ là tính từ/động từ để xác nhận sự việc và thuyết phục người khác, có ý cường điệu.",
+ "examples":[{"zh":"八点上课，时间还早呢。"},{"zh":"医院离我们这儿还远呢。"},{"zh":"坐公共汽车要一个多小时呢！"}]}],
+"questionsKind":"comprehension",
+"questions":[["大卫在哪儿学习呢？","Dàwèi zài nǎr xuéxí ne?"],["九点多了，大卫为什么还不休息？","Jiǔ diǎn duō le, Dàwèi wèi shénme hái bù xiūxi?"],["坐公共汽车一个小时能到公司吗？","Zuò gōnggòng qìchē yí ge xiǎoshí néng dào gōngsī ma?"],["公司离家很远，她为什么不开车？","Gōngsī lí jiā hěn yuǎn, tā wèi shénme bù kāi chē?"],["今天不是她的生日，为什么她朋友要今天给她过生日？","Jīntiān bú shì tā de shēngrì, wèi shénme tā péngyou yào jīntiān gěi tā guò shēngrì?"]]}

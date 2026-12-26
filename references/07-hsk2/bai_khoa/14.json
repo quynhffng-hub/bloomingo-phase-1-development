@@ -1,0 +1,42 @@
+{"lesson":14,"titleZh":"你看过那个电影吗？","titlePinyin":"Nǐ kànguo nàge diànyǐng ma?","titleVi":"Cậu đã từng xem phim đó chưa?","page":119,
+"texts":[
+{"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","lines":[
+{"s":"A","zh":"你看过那个电影没有？","py":"Nǐ kànguo nàge diànyǐng méiyǒu?","vi":"Cậu đã từng xem phim đó chưa?"},
+{"s":"B","zh":"没看过，听说很有意思。","py":"Méi kànguo, tīngshuō hěn yǒu yìsi.","vi":"Chưa, nghe nói đây là bộ phim rất thú vị."},
+{"s":"A","zh":"那我们下个星期一起去看吧？","py":"Nà wǒmen xià ge xīngqī yìqǐ qù kàn ba?","vi":"Vậy tuần sau chúng ta cùng đi xem nhé?"},
+{"s":"B","zh":"可以，但是我女朋友也想去。","py":"Kěyǐ, dànshì wǒ nǚpéngyou yě xiǎng qù.","vi":"Được, nhưng bạn gái của mình cũng muốn đi nữa."}],
+"words":[["有意思","yǒu yìsi","","thú vị"],["但是","dànshì","liên.","nhưng"]]},
+{"n":2,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","lines":[
+{"s":"A","zh":"听说你去过中国，还想去吗？","py":"Tīngshuō nǐ qùguo Zhōngguó, hái xiǎng qù ma?","vi":"Nghe nói em đã từng đi Trung Quốc. Em có muốn đi nữa không?"},
+{"s":"B","zh":"我虽然去过好几次，但是还想再去玩儿玩儿。","py":"Wǒ suīrán qùguo hǎojǐ cì, dànshì hái xiǎng zài qù wánrwanr.","vi":"Dù đã từng đi nhiều lần rồi nhưng em vẫn muốn đến đó chơi nữa."},
+{"s":"A","zh":"那我们一起去吧。","py":"Nà wǒmen yìqǐ qù ba.","vi":"Vậy chúng ta cùng đi nhé."},
+{"s":"B","zh":"好啊，到时候我给你打电话。","py":"Hǎo a, dào shíhou wǒ gěi nǐ dǎ diànhuà.","vi":"Được rồi, đến lúc ấy em sẽ gọi điện cho anh."}],
+"words":[["虽然","suīrán","liên.","mặc dù, tuy"],["次","cì","lượng.","lần"],["玩儿","wánr","đgt.","chơi, chơi đùa"]]},
+{"n":3,"sceneZh":"在房间","sceneVi":"Trong phòng","lines":[
+{"s":"A","zh":"明天天气怎么样？","py":"Míngtiān tiānqì zěnmeyàng?","vi":"Ngày mai thời tiết thế nào?"},
+{"s":"B","zh":"虽然是晴天，但是很冷。","py":"Suīrán shì qíngtiān, dànshì hěn lěng.","vi":"Dù là ngày nắng ráo nhưng trời rất lạnh đấy."},
+{"s":"A","zh":"那还能去跑步吗？","py":"Nà hái néng qù pǎo bù ma?","vi":"Vậy thì ra ngoài chạy bộ có được không?"},
+{"s":"B","zh":"可以，但是你自己去吧，我还有很多事情要做。","py":"Kěyǐ, dànshì nǐ zìjǐ qù ba, wǒ hái yǒu hěn duō shìqing yào zuò.","vi":"Được, nhưng anh đi một mình nhé, em còn rất nhiều việc phải làm."}],
+"words":[["晴","qíng","tt.","có nắng, nắng ráo"]]},
+{"n":4,"sceneZh":"在商店","sceneVi":"Ở cửa hàng","lines":[
+{"s":"A","zh":"你在这个商店买过东西没有？","py":"Nǐ zài zhège shāngdiàn mǎiguo dōngxi méiyǒu?","vi":"Anh đã từng mua đồ ở cửa hàng này chưa?"},
+{"s":"B","zh":"买过一次，这儿的东西还可以，就是不便宜。","py":"Mǎiguo yí cì, zhèr de dōngxi hái kěyǐ, jiùshì bù piányi.","vi":"Đã mua một lần rồi, đồ ở đây cũng được nhưng giá không rẻ đâu."},
+{"s":"A","zh":"我喜欢这件衣服，但是觉得有点儿贵。","py":"Wǒ xǐhuan zhè jiàn yīfu, dànshì juéde yǒudiǎnr guì.","vi":"Em thích chiếc áo này nhưng thấy nó hơi đắt."},
+{"s":"B","zh":"两百块还可以，喜欢就买吧。","py":"Liǎngbǎi kuài hái kěyǐ, xǐhuan jiù mǎi ba.","vi":"Hai trăm đồng cũng được mà, nếu em thích thì mua đi."}],
+"words":[["百","bǎi","số.","một trăm, trăm"]]}],
+"notes":[
+{"titleZh":"动态助词“过”","titleVi":"Trợ từ động thái 过","vi":"“Động từ + trợ từ động thái 过” được dùng để chỉ một trải nghiệm từng có hoặc hành động từng xảy ra trong quá khứ nhưng không kéo dài đến hiện tại.\nĐể có dạng phủ định, ta thêm 没（有） vào trước động từ.\nĐể chuyển câu sang thể nghi vấn, ta thêm 没有 vào cuối câu.",
+ "tables":[
+ {"head":["Chủ ngữ","Động từ","过","Tân ngữ"],"rows":[["他们","来","过","我家。"],["我","看","过","那个电影。"],["我","去","过","中国。"]]},
+ {"head":["Chủ ngữ","没（有）+ Động từ","过","Tân ngữ"],"rows":[["他们","没（有）来","过","我家。"],["我","没（有）看","过","那个电影。"],["我","没（有）去","过","中国。"]]},
+ {"head":["Chủ ngữ","Động từ","过","Tân ngữ + 没有"],"rows":[["他们","来","过","你家没有？"],["你","看","过","那个电影没有？"],["你","去","过","中国没有？"]]}]},
+{"titleZh":"关联词“虽然……，但是……”","titleVi":"Cấu trúc 虽然……，但是……","vi":"Cấu trúc 虽然……，但是…… được dùng để nối hai mệnh đề nhằm thể hiện quan hệ đối lập.",
+ "examples":[{"zh":"虽然外面很冷，但是房间里很热。"},{"zh":"虽然汉字很难，但是我很喜欢写汉字。"},{"zh":"虽然是晴天，但是很冷。"}]},
+{"titleZh":"动量补语“次”","titleVi":"Bổ ngữ chỉ tần suất 次","vi":"Bổ ngữ chỉ tần suất 次 thường được dùng sau động từ để chỉ số lần xảy ra hay thực hiện hành động nào đó.\nKhi tân ngữ là danh từ chỉ nơi chốn, ta có thể đặt bổ ngữ chỉ tần suất ở trước hoặc sau tân ngữ.\nKhi tân ngữ là đại từ nhân xưng, ta phải đặt bổ ngữ chỉ tần suất sau tân ngữ.",
+ "tables":[
+ {"head":["Chủ ngữ","Động từ","过","Từ chỉ số đếm + 次","Tân ngữ"],"rows":[["我们","看","过","三次","电影。"],["他们","坐","过","一次","飞机。"],["我","（在这个商店）买","过","一次","（东西）。"]]},
+ {"head":["Chủ ngữ","Động từ","过","Từ chỉ số đếm + 次","Tân ngữ"],"rows":[["我们","去","过","三次","北京。"],["他们","来","过","一次","中国。"],["我","（上星期）去","过","一次","医院。"]]},
+ {"head":["Chủ ngữ","Động từ","过","Tân ngữ","Từ chỉ số đếm + 次"],"rows":[["我们","去","过","北京","三次。"],["他们","来","过","中国","一次。"],["我","（上星期）去","过","医院","一次。"]]},
+ {"head":["Chủ ngữ","Động từ","过","Tân ngữ","Từ chỉ số đếm + 次"],"rows":[["我们","找","过","他","三次。"],["他们","看","过","我","一次。"],["老师","叫","过","我","两次。"]]}]}],
+"questionsKind":"comprehension",
+"questions":[["他们看过那个电影吗？","Tāmen kànguo nàge diànyǐng ma?"],["他们想几个人去看电影？","Tāmen xiǎng jǐ ge rén qù kàn diànyǐng?"],["他们想来中国做什么？","Tāmen xiǎng lái Zhōngguó zuò shénme?"],["为什么她明天不能去跑步？","Wèi shénme tā míngtiān bù néng qù pǎo bù?"],["女的觉得这个商店的东西怎么样？","Nǚde juéde zhège shāngdiàn de dōngxi zěnmeyàng?"]]}

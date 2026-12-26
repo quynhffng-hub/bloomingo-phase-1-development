@@ -1,0 +1,4816 @@
+[
+ {
+  "lesson": 1,
+  "where": "汉语的声调（四声）",
+  "zh": "妈",
+  "py": "mā",
+  "status": "ok",
+  "path": [
+   "妈:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉语的声调（四声）",
+  "zh": "麻",
+  "py": "má",
+  "status": "ok",
+  "path": [
+   "麻:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉语的声调（四声）",
+  "zh": "马",
+  "py": "mǎ",
+  "status": "ok",
+  "path": [
+   "马:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉语的声调（四声）",
+  "zh": "骂",
+  "py": "mà",
+  "status": "ok",
+  "path": [
+   "骂:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "课堂用语",
+  "zh": "上课！",
+  "py": "Shàng kè!",
+  "status": "ok",
+  "path": [
+   "上课:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "课堂用语",
+  "zh": "下课！",
+  "py": "Xià kè!",
+  "status": "ok",
+  "path": [
+   "下课:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "课堂用语",
+  "zh": "现在休息！",
+  "py": "Xiànzài xiūxi!",
+  "status": "ok",
+  "path": [
+   "现在:ok",
+   "休息:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "课堂用语",
+  "zh": "看黑板！",
+  "py": "Kàn hēibǎn!",
+  "status": "ok",
+  "path": [
+   "看:ok",
+   "黑板:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "课堂用语",
+  "zh": "跟我读！",
+  "py": "Gēn wǒ dú!",
+  "status": "ok",
+  "path": [
+   "跟:ok",
+   "我:ok",
+   "读:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "横",
+  "py": "héng",
+  "status": "ok",
+  "path": [
+   "横:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "一",
+  "py": "yī",
+  "status": "ok",
+  "path": [
+   "一:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "二",
+  "py": "èr",
+  "status": "ok",
+  "path": [
+   "二:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "竖",
+  "py": "shù",
+  "status": "ok",
+  "path": [
+   "竖:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "十",
+  "py": "shí",
+  "status": "ok",
+  "path": [
+   "十:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "工",
+  "py": "gōng",
+  "status": "ok",
+  "path": [
+   "工:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "撇",
+  "py": "piě",
+  "status": "ok",
+  "path": [
+   "撇:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "人",
+  "py": "rén",
+  "status": "ok",
+  "path": [
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "八",
+  "py": "bā",
+  "status": "ok",
+  "path": [
+   "八:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "点",
+  "py": "diǎn",
+  "status": "ok",
+  "path": [
+   "点:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "不",
+  "py": "bù",
+  "status": "ok",
+  "path": [
+   "不:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "六",
+  "py": "liù",
+  "status": "ok",
+  "path": [
+   "六:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "捺",
+  "py": "nà",
+  "status": "ok",
+  "path": [
+   "捺:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "大",
+  "py": "dà",
+  "status": "ok",
+  "path": [
+   "大:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "汉字的笔画（1）：一、丨、丿、丶、㇏",
+  "zh": "天",
+  "py": "tiān",
+  "status": "ok",
+  "path": [
+   "天:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "认识独体字",
+  "zh": "一",
+  "py": "yī",
+  "status": "ok",
+  "path": [
+   "一:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "认识独体字",
+  "zh": "二",
+  "py": "èr",
+  "status": "ok",
+  "path": [
+   "二:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "认识独体字",
+  "zh": "三",
+  "py": "sān",
+  "status": "ok",
+  "path": [
+   "三:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "认识独体字",
+  "zh": "十",
+  "py": "shí",
+  "status": "ok",
+  "path": [
+   "十:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "认识独体字",
+  "zh": "八",
+  "py": "bā",
+  "status": "ok",
+  "path": [
+   "八:ok"
+  ]
+ },
+ {
+  "lesson": 1,
+  "where": "认识独体字",
+  "zh": "六",
+  "py": "liù",
+  "status": "ok",
+  "path": [
+   "六:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉语的轻声",
+  "zh": "妈妈",
+  "py": "māma",
+  "status": "ok",
+  "path": [
+   "妈妈:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉语的轻声",
+  "zh": "爷爷",
+  "py": "yéye",
+  "status": "ok",
+  "path": [
+   "爷爷:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉语的轻声",
+  "zh": "奶奶",
+  "py": "nǎinai",
+  "status": "ok",
+  "path": [
+   "奶奶:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉语的轻声",
+  "zh": "爸爸",
+  "py": "bàba",
+  "status": "ok",
+  "path": [
+   "爸爸:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "课堂用语",
+  "zh": "打开书。",
+  "py": "Dǎkāi shū.",
+  "status": "ok",
+  "path": [
+   "打开:ok",
+   "书:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "课堂用语",
+  "zh": "请大声读。",
+  "py": "Qǐng dà shēng dú.",
+  "status": "ok",
+  "path": [
+   "请:ok",
+   "大声:ok",
+   "读:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "课堂用语",
+  "zh": "再读一遍。",
+  "py": "Zài dú yí biàn.",
+  "status": "ok",
+  "path": [
+   "再读:ok",
+   "一遍:sandhi"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "课堂用语",
+  "zh": "一起读。",
+  "py": "Yìqǐ dú.",
+  "status": "ok",
+  "path": [
+   "一起:sandhi",
+   "读:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "课堂用语",
+  "zh": "有问题吗？",
+  "py": "Yǒu wèntí ma?",
+  "status": "ok",
+  "path": [
+   "有:ok",
+   "问题:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "横折",
+  "py": "héngzhé",
+  "status": "ok",
+  "path": [
+   "横折:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "口",
+  "py": "kǒu",
+  "status": "ok",
+  "path": [
+   "口:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "日",
+  "py": "rì",
+  "status": "ok",
+  "path": [
+   "日:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "竖折",
+  "py": "shùzhé",
+  "status": "ok",
+  "path": [
+   "竖折:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "山",
+  "py": "shān",
+  "status": "ok",
+  "path": [
+   "山:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "出",
+  "py": "chū",
+  "status": "ok",
+  "path": [
+   "出:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "竖钩",
+  "py": "shùgōu",
+  "status": "ok",
+  "path": [
+   "竖钩:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "丁",
+  "py": "dīng",
+  "status": "ok",
+  "path": [
+   "丁:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "汉字的笔画（2）：𠃍、𠃊、亅",
+  "zh": "小",
+  "py": "xiǎo",
+  "status": "ok",
+  "path": [
+   "小:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "认识独体字",
+  "zh": "口",
+  "py": "kǒu",
+  "status": "ok",
+  "path": [
+   "口:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "认识独体字",
+  "zh": "见",
+  "py": "jiàn",
+  "status": "ok",
+  "path": [
+   "见:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "认识独体字",
+  "zh": "山",
+  "py": "shān",
+  "status": "ok",
+  "path": [
+   "山:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "认识独体字",
+  "zh": "小",
+  "py": "xiǎo",
+  "status": "ok",
+  "path": [
+   "小:ok"
+  ]
+ },
+ {
+  "lesson": 2,
+  "where": "认识独体字",
+  "zh": "不",
+  "py": "bù",
+  "status": "ok",
+  "path": [
+   "不:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他叫乔丹（Michael Jordan），他是人。",
+  "py": "Tā jiào Qiáodān, tā shì  rén.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "叫:ok",
+   "乔丹:ok",
+   "他:ok",
+   "是:ok",
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他叫姚明，他是人。",
+  "py": "Tā jiào Yáo Míng, tā shì  rén.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "叫:ok",
+   "姚明:ok",
+   "他:ok",
+   "是:ok",
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我不是，我是学生，我是人。",
+  "py": "Wǒ bú shì , wǒ shì xuésheng, wǒ shì  rén.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "不是:sandhi",
+   "我:ok",
+   "是:ok",
+   "学生:ok",
+   "我:ok",
+   "是:ok",
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我是，我不是学生，我是人。",
+  "py": "Wǒ shì , wǒ bú shì xuésheng, wǒ shì  rén.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "是:ok",
+   "我:ok",
+   "不是:sandhi",
+   "学生:ok",
+   "我:ok",
+   "是:ok",
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔画（3）：㇆、㇃",
+  "zh": "横折钩",
+  "py": "héngzhégōu",
+  "status": "ok",
+  "path": [
+   "横折:ok",
+   "钩:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔画（3）：㇆、㇃",
+  "zh": "门",
+  "py": "mén",
+  "status": "ok",
+  "path": [
+   "门:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔画（3）：㇆、㇃",
+  "zh": "月",
+  "py": "yuè",
+  "status": "ok",
+  "path": [
+   "月:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔画（3）：㇆、㇃",
+  "zh": "卧钩",
+  "py": "wògōu",
+  "status": "ok",
+  "path": [
+   "卧:ok",
+   "钩:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔画（3）：㇆、㇃",
+  "zh": "心",
+  "py": "xīn",
+  "status": "ok",
+  "path": [
+   "心:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔画（3）：㇆、㇃",
+  "zh": "您",
+  "py": "nín",
+  "status": "ok",
+  "path": [
+   "您:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "认识独体字",
+  "zh": "月",
+  "py": "yuè",
+  "status": "ok",
+  "path": [
+   "月:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "认识独体字",
+  "zh": "心",
+  "py": "xīn",
+  "status": "ok",
+  "path": [
+   "心:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "认识独体字",
+  "zh": "中",
+  "py": "zhōng",
+  "status": "ok",
+  "path": [
+   "中:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "认识独体字",
+  "zh": "人",
+  "py": "rén",
+  "status": "ok",
+  "path": [
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔顺（1）：先横后竖，先撇后捺",
+  "zh": "十",
+  "py": "shí",
+  "status": "ok",
+  "path": [
+   "十:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔顺（1）：先横后竖，先撇后捺",
+  "zh": "工",
+  "py": "gōng",
+  "status": "ok",
+  "path": [
+   "工:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔顺（1）：先横后竖，先撇后捺",
+  "zh": "八",
+  "py": "bā",
+  "status": "ok",
+  "path": [
+   "八:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "汉字的笔顺（1）：先横后竖，先撇后捺",
+  "zh": "人",
+  "py": "rén",
+  "status": "ok",
+  "path": [
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "双人活动",
+  "zh": "我叫李月，我是中国人，我是老师。",
+  "py": "Wǒ jiào Lǐ Yuè, wǒ shì Zhōngguó rén, wǒ shì lǎoshī.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "叫:ok",
+   "李:ok",
+   "月:ok",
+   "我:ok",
+   "是:ok",
+   "中国人:ok",
+   "我:ok",
+   "是:ok",
+   "老师:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "双人活动",
+  "zh": "我叫大卫，我是美国人，我是学生。",
+  "py": "Wǒ jiào Dàwèi, wǒ shì Měiguó rén, wǒ shì xuésheng.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "叫:ok",
+   "大卫:ok",
+   "我:ok",
+   "是:ok",
+   "美国人:ok",
+   "我:ok",
+   "是:ok",
+   "学生:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "小组活动",
+  "zh": "李月",
+  "py": "Lǐ Yuè",
+  "status": "ok",
+  "path": [
+   "李:ok",
+   "月:ok"
+  ]
+ },
+ {
+  "lesson": 3,
+  "where": "小组活动",
+  "zh": "中国",
+  "py": "Zhōngguó",
+  "status": "ok",
+  "path": [
+   "中国:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他是乔布斯（Steve Jobs），他是人。",
+  "py": "Tā shì Qiáobùsī, tā shì  rén.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "是:ok",
+   "乔布斯:ok",
+   "他:ok",
+   "是:ok",
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "她是李娜（Li Na），她是人。",
+  "py": "Tā shì Lǐ Nà, tā shì  rén.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "是:ok",
+   "李娜:ok",
+   "她:ok",
+   "是:ok",
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "她叫玛丽，她不是我，她是我。",
+  "py": "Tā jiào Mǎlì, tā bú shì wǒ , tā shì wǒ .",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "叫:ok",
+   "玛丽:ok",
+   "她:ok",
+   "不是:sandhi",
+   "我:ok",
+   "她:ok",
+   "是:ok",
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他叫大卫，他是我们的。",
+  "py": "Tā jiào Dàwèi, tā shì wǒmen de .",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "叫:ok",
+   "大卫:ok",
+   "他:ok",
+   "是:ok",
+   "我们:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔画（4）：㇄、㇈",
+  "zh": "竖弯钩",
+  "py": "shùwāngōu",
+  "status": "ok",
+  "path": [
+   "竖弯钩:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔画（4）：㇄、㇈",
+  "zh": "七",
+  "py": "qī",
+  "status": "ok",
+  "path": [
+   "七:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔画（4）：㇄、㇈",
+  "zh": "儿",
+  "py": "ér",
+  "status": "ok",
+  "path": [
+   "儿:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔画（4）：㇄、㇈",
+  "zh": "横折弯钩",
+  "py": "héngzhéwāngōu",
+  "status": "ok",
+  "path": [
+   "横折:ok",
+   "弯:ok",
+   "钩:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔画（4）：㇄、㇈",
+  "zh": "九",
+  "py": "jiǔ",
+  "status": "ok",
+  "path": [
+   "九:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔画（4）：㇄、㇈",
+  "zh": "几",
+  "py": "jǐ",
+  "status": "ok",
+  "path": [
+   "几:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "认识独体字",
+  "zh": "七",
+  "py": "qī",
+  "status": "ok",
+  "path": [
+   "七:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "认识独体字",
+  "zh": "儿",
+  "py": "ér",
+  "status": "ok",
+  "path": [
+   "儿:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "认识独体字",
+  "zh": "几",
+  "py": "jǐ",
+  "status": "ok",
+  "path": [
+   "几:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "认识独体字",
+  "zh": "九",
+  "py": "jiǔ",
+  "status": "ok",
+  "path": [
+   "九:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔顺（2）：从上到下，从左到右",
+  "zh": "二",
+  "py": "èr",
+  "status": "ok",
+  "path": [
+   "二:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔顺（2）：从上到下，从左到右",
+  "zh": "三",
+  "py": "sān",
+  "status": "ok",
+  "path": [
+   "三:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔顺（2）：从上到下，从左到右",
+  "zh": "几",
+  "py": "jǐ",
+  "status": "ok",
+  "path": [
+   "几:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "汉字的笔顺（2）：从上到下，从左到右",
+  "zh": "八",
+  "py": "bā",
+  "status": "ok",
+  "path": [
+   "八:ok"
+  ]
+ },
+ {
+  "lesson": 4,
+  "where": "双人活动",
+  "zh": "A：他/她是谁？",
+  "py": "Tā/Tā shì shéi?",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 4,
+  "where": "双人活动",
+  "zh": "B：他/她是……",
+  "py": "Tā/Tā shì……",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 4,
+  "where": "双人活动",
+  "zh": "A：他/她是哪国人？",
+  "py": "Tā/Tā shì nǎ guó rén?",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 4,
+  "where": "双人活动",
+  "zh": "B：他/她是……",
+  "py": "Tā/Tā shì……",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 4,
+  "where": "小组活动",
+  "zh": "他/她是我同学/朋友，他/她叫……，他/她是……",
+  "py": "Tā/Tā shì wǒ tóngxué/péngyou, tā/tā jiào……, tā/tā shì……",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 5,
+  "where": "儿化的发音",
+  "zh": "小孩儿",
+  "py": "xiǎoháir",
+  "status": "ok",
+  "path": [
+   "小孩儿:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "儿化的发音",
+  "zh": "小鸟儿",
+  "py": "xiǎo niǎor",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "鸟儿:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "儿化的发音",
+  "zh": "饭馆儿",
+  "py": "fànguǎnr",
+  "status": "ok",
+  "path": [
+   "饭馆儿:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "儿化的发音",
+  "zh": "香水儿",
+  "py": "xiāngshuǐr",
+  "status": "ok",
+  "path": [
+   "香水:ok",
+   "儿:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔画（5）：㇇、㇛",
+  "zh": "横撇",
+  "py": "héngpiě",
+  "status": "ok",
+  "path": [
+   "横:ok",
+   "撇:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔画（5）：㇇、㇛",
+  "zh": "水",
+  "py": "shuǐ",
+  "status": "ok",
+  "path": [
+   "水:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔画（5）：㇇、㇛",
+  "zh": "又",
+  "py": "yòu",
+  "status": "ok",
+  "path": [
+   "又:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔画（5）：㇇、㇛",
+  "zh": "撇点",
+  "py": "piědiǎn",
+  "status": "ok",
+  "path": [
+   "撇:ok",
+   "点:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔画（5）：㇇、㇛",
+  "zh": "女",
+  "py": "nǚ",
+  "status": "ok",
+  "path": [
+   "女:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔画（5）：㇇、㇛",
+  "zh": "好",
+  "py": "hǎo",
+  "status": "ok",
+  "path": [
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "认识独体字",
+  "zh": "水",
+  "py": "shuǐ",
+  "status": "ok",
+  "path": [
+   "水:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "认识独体字",
+  "zh": "女",
+  "py": "nǚ",
+  "status": "ok",
+  "path": [
+   "女:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "认识独体字",
+  "zh": "了",
+  "py": "le",
+  "status": "ok",
+  "path": [
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "认识独体字",
+  "zh": "大",
+  "py": "dà",
+  "status": "ok",
+  "path": [
+   "大:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔顺（3）：先外后内，先中间后两边",
+  "zh": "四",
+  "py": "sì",
+  "status": "ok",
+  "path": [
+   "四:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔顺（3）：先外后内，先中间后两边",
+  "zh": "国",
+  "py": "guó",
+  "status": "ok",
+  "path": [
+   "国:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔顺（3）：先外后内，先中间后两边",
+  "zh": "小",
+  "py": "xiǎo",
+  "status": "ok",
+  "path": [
+   "小:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "汉字的笔顺（3）：先外后内，先中间后两边",
+  "zh": "水",
+  "py": "shuǐ",
+  "status": "ok",
+  "path": [
+   "水:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "A：你/你爸爸/你妈妈……今年多大了？",
+  "py": "Nǐ/Nǐ bàba/Nǐ māma……jīnnián duō dà le?",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "B：我/我爸爸/我妈妈……今年……",
+  "py": "Wǒ/Wǒ bàba/Wǒ māma……jīnnián……",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "爷爷",
+  "py": "yéye",
+  "status": "ok",
+  "path": [
+   "爷爷:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "奶奶",
+  "py": "nǎinai",
+  "status": "ok",
+  "path": [
+   "奶奶:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "爸爸",
+  "py": "bàba",
+  "status": "ok",
+  "path": [
+   "爸爸:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "妈妈",
+  "py": "māma",
+  "status": "ok",
+  "path": [
+   "妈妈:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "哥哥",
+  "py": "gēge",
+  "status": "ok",
+  "path": [
+   "哥哥:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "姐姐",
+  "py": "jiějie",
+  "status": "ok",
+  "path": [
+   "姐姐:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "弟弟",
+  "py": "dìdi",
+  "status": "ok",
+  "path": [
+   "弟弟:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "妹妹",
+  "py": "mèimei",
+  "status": "ok",
+  "path": [
+   "妹妹:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "你家有几口人？",
+  "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "家:ok",
+   "有:ok",
+   "几:ok",
+   "口:ok",
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "双人活动",
+  "zh": "我家有",
+  "py": "Wǒ jiā yǒu",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "家:ok",
+   "有:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "小组活动",
+  "zh": "……叫……，他/她是……，他/她今年……了。",
+  "py": "……jiào……, tā/tā shì……, tā/tā jīnnián……le.",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 5,
+  "where": "小组活动",
+  "zh": "我家有人。",
+  "py": "Wǒ jiā yǒurén.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "家:ok",
+   "有人:ok"
+  ]
+ },
+ {
+  "lesson": 5,
+  "where": "小组活动",
+  "zh": "这是我，这是我，这是我",
+  "py": "Zhè shì wǒ, zhè shì wǒ, zhè shì wǒ",
+  "status": "ok",
+  "path": [
+   "这:ok",
+   "是:ok",
+   "我:ok",
+   "这:ok",
+   "是:ok",
+   "我:ok",
+   "这:ok",
+   "是:ok",
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "看图，用本课新学的词语填空",
+  "zh": "我们都会。",
+  "py": "Wǒmen dōu huì .",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "都:ok",
+   "会:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "看图，用本课新学的词语填空",
+  "zh": "中国菜很。",
+  "py": "Zhōngguó cài hěn .",
+  "status": "ok",
+  "path": [
+   "中国菜:ok",
+   "很:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "看图，用本课新学的词语填空",
+  "zh": "他会做。",
+  "py": "Tā huì zuò .",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "会:ok",
+   "做:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "看图，用本课新学的词语填空",
+  "zh": "这个汉字我会，不会。",
+  "py": "Zhège Hànzì wǒ huì , bú huì .",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "汉字:ok",
+   "我:ok",
+   "会:ok",
+   "不会:sandhi"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双音节词语的声调搭配（1）：一声和各声调的搭配",
+  "zh": "咖啡",
+  "py": "kāfēi",
+  "status": "ok",
+  "path": [
+   "咖啡:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双音节词语的声调搭配（1）：一声和各声调的搭配",
+  "zh": "公园",
+  "py": "gōngyuán",
+  "status": "ok",
+  "path": [
+   "公园:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双音节词语的声调搭配（1）：一声和各声调的搭配",
+  "zh": "机场",
+  "py": "jīchǎng",
+  "status": "ok",
+  "path": [
+   "机场:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双音节词语的声调搭配（1）：一声和各声调的搭配",
+  "zh": "车站",
+  "py": "chēzhàn",
+  "status": "ok",
+  "path": [
+   "车站:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "撇折",
+  "py": "piězhé",
+  "status": "ok",
+  "path": [
+   "撇:ok",
+   "折:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "么",
+  "py": "me",
+  "status": "ok",
+  "path": [
+   "么:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "东",
+  "py": "dōng",
+  "status": "ok",
+  "path": [
+   "东:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "斜钩",
+  "py": "xiégōu",
+  "status": "ok",
+  "path": [
+   "斜钩:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "我",
+  "py": "wǒ",
+  "status": "ok",
+  "path": [
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "钱",
+  "py": "qián",
+  "status": "ok",
+  "path": [
+   "钱:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "提",
+  "py": "tí",
+  "status": "ok",
+  "path": [
+   "提:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "我",
+  "py": "wǒ",
+  "status": "ok",
+  "path": [
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字的笔画（6）",
+  "zh": "打",
+  "py": "dǎ",
+  "status": "ok",
+  "path": [
+   "打:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "认识独体字",
+  "zh": "东",
+  "py": "dōng",
+  "status": "ok",
+  "path": [
+   "东:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "认识独体字",
+  "zh": "我",
+  "py": "wǒ",
+  "status": "ok",
+  "path": [
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "认识独体字",
+  "zh": "西",
+  "py": "xī",
+  "status": "ok",
+  "path": [
+   "西:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字结构（1）：独体结构与合体结构",
+  "zh": "人",
+  "py": "rén",
+  "status": "ok",
+  "path": [
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字结构（1）：独体结构与合体结构",
+  "zh": "我",
+  "py": "wǒ",
+  "status": "ok",
+  "path": [
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字结构（1）：独体结构与合体结构",
+  "zh": "中",
+  "py": "zhōng",
+  "status": "ok",
+  "path": [
+   "中:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字结构（1）：独体结构与合体结构",
+  "zh": "你",
+  "py": "nǐ",
+  "status": "ok",
+  "path": [
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "汉字结构（1）：独体结构与合体结构",
+  "zh": "做",
+  "py": "zuò",
+  "status": "ok",
+  "path": [
+   "做:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双人活动",
+  "zh": "你会说汉语吗？",
+  "py": "Nǐ huì shuō Hànyǔ ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "会:ok",
+   "说:ok",
+   "汉语:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双人活动",
+  "zh": "我",
+  "py": "Wǒ",
+  "status": "ok",
+  "path": [
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双人活动",
+  "zh": "你会写汉字吗？",
+  "py": "Nǐ huì xiě Hànzì ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "会:ok",
+   "写:ok",
+   "汉字:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双人活动",
+  "zh": "我",
+  "py": "Wǒ",
+  "status": "ok",
+  "path": [
+   "我:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双人活动",
+  "zh": "你的汉语名字叫什么？",
+  "py": "Nǐ de Hànyǔ míngzi jiào shénme?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "汉语:ok",
+   "名字:ok",
+   "叫:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双人活动",
+  "zh": "我的",
+  "py": "Wǒ de",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "双人活动",
+  "zh": "你会写你的汉语名字吗？",
+  "py": "Nǐ huì xiě nǐ de Hànyǔ míngzi ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "会:ok",
+   "写:ok",
+   "你:ok",
+   "的:ok",
+   "汉语:ok",
+   "名字:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "小组活动",
+  "zh": "英语",
+  "py": "Yīngyǔ",
+  "status": "ok",
+  "path": [
+   "英语:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "小组活动",
+  "zh": "法语",
+  "py": "Fǎyǔ",
+  "status": "ok",
+  "path": [
+   "法语:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "小组活动",
+  "zh": "日语",
+  "py": "Rìyǔ",
+  "status": "ok",
+  "path": [
+   "日语:ok"
+  ]
+ },
+ {
+  "lesson": 6,
+  "where": "小组活动",
+  "zh": "大卫",
+  "py": "Dàwèi",
+  "status": "ok",
+  "path": [
+   "大卫:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "今天是月号，星期。",
+  "py": "Jīntiān shì  yuè  hào, xīngqī .",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "是:ok",
+   "月:ok",
+   "号:ok",
+   "星期:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "今天月号。",
+  "py": "Jīntiān  yuè  hào.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "月:ok",
+   "号:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "22号是，",
+  "py": "Èrshíèr hào shì ,",
+  "status": "ok",
+  "path": [
+   "22:number",
+   "号:ok",
+   "是:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "23号是。",
+  "py": "Èrshísān hào shì .",
+  "status": "ok",
+  "path": [
+   "23:number",
+   "号:ok",
+   "是:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "明天我去看。",
+  "py": "Míngtiān wǒ qù  kàn .",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "我去:ok",
+   "看:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双音节词语的声调搭配（2）：二声和各声调的搭配",
+  "zh": "时间",
+  "py": "shíjiān",
+  "status": "ok",
+  "path": [
+   "时间:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双音节词语的声调搭配（2）：二声和各声调的搭配",
+  "zh": "银行",
+  "py": "yínháng",
+  "status": "ok",
+  "path": [
+   "银行:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双音节词语的声调搭配（2）：二声和各声调的搭配",
+  "zh": "词典",
+  "py": "cídiǎn",
+  "status": "ok",
+  "path": [
+   "词典:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双音节词语的声调搭配（2）：二声和各声调的搭配",
+  "zh": "蓝色",
+  "py": "lánsè",
+  "status": "ok",
+  "path": [
+   "蓝色:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "认识独体字",
+  "zh": "四",
+  "py": "sì",
+  "status": "ok",
+  "path": [
+   "四:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "认识独体字",
+  "zh": "五",
+  "py": "wǔ",
+  "status": "ok",
+  "path": [
+   "五:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "认识独体字",
+  "zh": "书",
+  "py": "shū",
+  "status": "ok",
+  "path": [
+   "书:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "汉字结构（2）：左右结构与左中右结构",
+  "zh": "你",
+  "py": "nǐ",
+  "status": "ok",
+  "path": [
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "汉字结构（2）：左右结构与左中右结构",
+  "zh": "好",
+  "py": "hǎo",
+  "status": "ok",
+  "path": [
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "汉字结构（2）：左右结构与左中右结构",
+  "zh": "谢",
+  "py": "xiè",
+  "status": "ok",
+  "path": [
+   "谢:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "汉字结构（2）：左右结构与左中右结构",
+  "zh": "树",
+  "py": "shù",
+  "status": "ok",
+  "path": [
+   "树:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "汉字偏旁“氵”和“讠”",
+  "zh": "氵",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 7,
+  "where": "汉字偏旁“氵”和“讠”",
+  "zh": "汉",
+  "py": "hàn",
+  "status": "ok",
+  "path": [
+   "汉:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "汉字偏旁“氵”和“讠”",
+  "zh": "没",
+  "py": "méi",
+  "status": "ok",
+  "path": [
+   "没:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "汉字偏旁“氵”和“讠”",
+  "zh": "讠",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 7,
+  "where": "汉字偏旁“氵”和“讠”",
+  "zh": "语",
+  "py": "yǔ",
+  "status": "ok",
+  "path": [
+   "语:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "汉字偏旁“氵”和“讠”",
+  "zh": "谁",
+  "py": "shéi",
+  "status": "ok",
+  "path": [
+   "谁:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双人活动",
+  "zh": "今天是几月几号？",
+  "py": "Jīntiān shì jǐ yuè jǐ hào?",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "是:ok",
+   "几:ok",
+   "月:ok",
+   "几号:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双人活动",
+  "zh": "今天星期几？",
+  "py": "Jīntiān xīngqī jǐ?",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "星期几:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双人活动",
+  "zh": "明天是几月几号？",
+  "py": "Míngtiān shì jǐ yuè jǐ hào?",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "是:ok",
+   "几:ok",
+   "月:ok",
+   "几号:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双人活动",
+  "zh": "明天星期几？",
+  "py": "Míngtiān xīngqī jǐ?",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "星期几:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双人活动",
+  "zh": "明天你做什么？",
+  "py": "Míngtiān nǐ zuò shénme?",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "你:ok",
+   "做:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "双人活动",
+  "zh": "明天我去",
+  "py": "Míngtiān wǒ qù",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "我去:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "小组活动",
+  "zh": "生日",
+  "py": "shēngrì",
+  "status": "ok",
+  "path": [
+   "生日:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "小组活动",
+  "zh": "李月",
+  "py": "Lǐ Yuè",
+  "status": "ok",
+  "path": [
+   "李:ok",
+   "月:ok"
+  ]
+ },
+ {
+  "lesson": 7,
+  "where": "小组活动",
+  "zh": "8月31号",
+  "py": "bā yuè sānshíyī hào",
+  "status": "ok",
+  "path": [
+   "8:number",
+   "月:ok",
+   "31:number",
+   "号:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "明天我想去买。",
+  "py": "Míngtiān  wǒ xiǎng qù  mǎi .",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "我:ok",
+   "想:ok",
+   "去:ok",
+   "买:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "今天我想吃。",
+  "py": "Jīntiān wǒ xiǎng chī .",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "我:ok",
+   "想:ok",
+   "吃:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "下午我想去看。",
+  "py": "Xiàwǔ wǒ xiǎng qù  kàn .",
+  "status": "ok",
+  "path": [
+   "下午:ok",
+   "我:ok",
+   "想:ok",
+   "去:ok",
+   "看:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "你好，请问这个杯子？",
+  "py": "Nǐ hǎo, qǐngwèn zhège bēizi ?",
+  "status": "ok",
+  "path": [
+   "你好:ok",
+   "请问:ok",
+   "这个:ok",
+   "杯子:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "双音节词语的声调搭配（3）：三声和各声调的搭配",
+  "zh": "手机",
+  "py": "shǒujī",
+  "status": "ok",
+  "path": [
+   "手机:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "双音节词语的声调搭配（3）：三声和各声调的搭配",
+  "zh": "手镯",
+  "py": "shǒuzhuó",
+  "status": "ok",
+  "path": [
+   "手镯:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "双音节词语的声调搭配（3）：三声和各声调的搭配",
+  "zh": "手表",
+  "py": "shǒubiǎo",
+  "status": "ok",
+  "path": [
+   "手表:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "双音节词语的声调搭配（3）：三声和各声调的搭配",
+  "zh": "手套",
+  "py": "shǒutào",
+  "status": "ok",
+  "path": [
+   "手套:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "认识独体字",
+  "zh": "少",
+  "py": "shǎo",
+  "status": "ok",
+  "path": [
+   "少:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "认识独体字",
+  "zh": "个",
+  "py": "gè",
+  "status": "ok",
+  "path": [
+   "个:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "汉字结构（3）：上下结构与上中下结构",
+  "zh": "是",
+  "py": "shì",
+  "status": "ok",
+  "path": [
+   "是:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "汉字结构（3）：上下结构与上中下结构",
+  "zh": "爸",
+  "py": "bà",
+  "status": "ok",
+  "path": [
+   "爸:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "汉字结构（3）：上下结构与上中下结构",
+  "zh": "茶",
+  "py": "chá",
+  "status": "ok",
+  "path": [
+   "茶:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "汉字结构（3）：上下结构与上中下结构",
+  "zh": "高",
+  "py": "gāo",
+  "status": "ok",
+  "path": [
+   "高:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "汉字偏旁“钅”和“口”",
+  "zh": "钅",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 8,
+  "where": "汉字偏旁“钅”和“口”",
+  "zh": "钟",
+  "py": "zhōng",
+  "status": "ok",
+  "path": [
+   "钟:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "汉字偏旁“钅”和“口”",
+  "zh": "钱",
+  "py": "qián",
+  "status": "ok",
+  "path": [
+   "钱:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "汉字偏旁“钅”和“口”",
+  "zh": "口",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 8,
+  "where": "汉字偏旁“钅”和“口”",
+  "zh": "吃",
+  "py": "chī",
+  "status": "ok",
+  "path": [
+   "吃:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "汉字偏旁“钅”和“口”",
+  "zh": "喝",
+  "py": "hē",
+  "status": "ok",
+  "path": [
+   "喝:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "双人活动",
+  "zh": "今天下午你想做什么？",
+  "py": "Jīntiān xiàwǔ nǐ xiǎng zuò shénme?",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "下午:ok",
+   "你:ok",
+   "想:ok",
+   "做:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "双人活动",
+  "zh": "明天你想做什么？",
+  "py": "Míngtiān nǐ xiǎng zuò shénme?",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "你:ok",
+   "想:ok",
+   "做:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "双人活动",
+  "zh": "你们班有多少个学生？",
+  "py": "Nǐmen bān yǒu duōshao ge xuésheng?",
+  "status": "ok",
+  "path": [
+   "你们:ok",
+   "班:ok",
+   "有:ok",
+   "多少:ok",
+   "个:neutral",
+   "学生:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "双人活动",
+  "zh": "你们学校有多少个老师？",
+  "py": "Nǐmen xuéxiào yǒu duōshao ge lǎoshī?",
+  "status": "ok",
+  "path": [
+   "你们:ok",
+   "学校:ok",
+   "有:ok",
+   "多少:ok",
+   "个:neutral",
+   "老师:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "小组活动",
+  "zh": "姓名",
+  "py": "H",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 8,
+  "where": "小组活动",
+  "zh": "谢朋",
+  "py": "Xiè Péng",
+  "status": "ok",
+  "path": [
+   "谢:ok",
+   "朋:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "小组活动",
+  "zh": "去学校",
+  "py": "qù xuéxiào",
+  "status": "ok",
+  "path": [
+   "去:ok",
+   "学校:ok"
+  ]
+ },
+ {
+  "lesson": 8,
+  "where": "小组活动",
+  "zh": "去商店",
+  "py": "qù shāngdiàn",
+  "status": "ok",
+  "path": [
+   "去:ok",
+   "商店:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "在。",
+  "py": " zài .",
+  "status": "ok",
+  "path": [
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "在。",
+  "py": " zài .",
+  "status": "ok",
+  "path": [
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我妈妈是，她在。",
+  "py": "Wǒ māma shì , tā zài .",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "妈妈:ok",
+   "是:ok",
+   "她:ok",
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我女儿是，她不。",
+  "py": "Wǒ nǚ'ér shì , tā bù .",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "女儿:ok",
+   "是:ok",
+   "她:ok",
+   "不:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "双音节词语的声调搭配（4）：四声和各声调的搭配",
+  "zh": "面包",
+  "py": "miànbāo",
+  "status": "ok",
+  "path": [
+   "面包:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "双音节词语的声调搭配（4）：四声和各声调的搭配",
+  "zh": "面条",
+  "py": "miàntiáo",
+  "status": "ok",
+  "path": [
+   "面条:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "双音节词语的声调搭配（4）：四声和各声调的搭配",
+  "zh": "电脑",
+  "py": "diànnǎo",
+  "status": "ok",
+  "path": [
+   "电脑:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "双音节词语的声调搭配（4）：四声和各声调的搭配",
+  "zh": "电话",
+  "py": "diànhuà",
+  "status": "ok",
+  "path": [
+   "电话:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "认识独体字",
+  "zh": "在",
+  "py": "zài",
+  "status": "ok",
+  "path": [
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "认识独体字",
+  "zh": "子",
+  "py": "zǐ",
+  "status": "ok",
+  "path": [
+   "子:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "认识独体字",
+  "zh": "工",
+  "py": "gōng",
+  "status": "ok",
+  "path": [
+   "工:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字结构（4）：半包围结构",
+  "zh": "店",
+  "py": "diàn",
+  "status": "ok",
+  "path": [
+   "店:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字结构（4）：半包围结构",
+  "zh": "习",
+  "py": "xí",
+  "status": "ok",
+  "path": [
+   "习:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字结构（4）：半包围结构",
+  "zh": "这",
+  "py": "zhè",
+  "status": "ok",
+  "path": [
+   "这:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字结构（4）：半包围结构",
+  "zh": "同",
+  "py": "tóng",
+  "status": "ok",
+  "path": [
+   "同:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字结构（4）：半包围结构",
+  "zh": "凶",
+  "py": "xiōng",
+  "status": "ok",
+  "path": [
+   "凶:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字结构（4）：半包围结构",
+  "zh": "医",
+  "py": "yī",
+  "status": "ok",
+  "path": [
+   "医:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字偏旁“辶”和“门”",
+  "zh": "辶",
+  "py": "li",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 9,
+  "where": "汉字偏旁“辶”和“门”",
+  "zh": "这",
+  "py": "zhè",
+  "status": "ok",
+  "path": [
+   "这:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字偏旁“辶”和“门”",
+  "zh": "送",
+  "py": "sòng",
+  "status": "ok",
+  "path": [
+   "送:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字偏旁“辶”和“门”",
+  "zh": "门",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 9,
+  "where": "汉字偏旁“辶”和“门”",
+  "zh": "问",
+  "py": "wèn",
+  "status": "ok",
+  "path": [
+   "问:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "汉字偏旁“辶”和“门”",
+  "zh": "间",
+  "py": "jiān",
+  "status": "ok",
+  "path": [
+   "间:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "双人活动",
+  "zh": "B：……在……工作，他/她是……",
+  "py": "……zài……gōngzuò, tā / tā shì……",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 9,
+  "where": "双人活动",
+  "zh": "在哪儿？",
+  "py": "zài nǎr?",
+  "status": "ok",
+  "path": [
+   "在:ok",
+   "哪儿:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "双人活动",
+  "zh": "在",
+  "py": "zài",
+  "status": "ok",
+  "path": [
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "双人活动",
+  "zh": "在哪儿工作？",
+  "py": "zài nǎr gōngzuò?",
+  "status": "ok",
+  "path": [
+   "在:ok",
+   "哪儿:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 9,
+  "where": "小组活动",
+  "zh": "同学",
+  "py": "B",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 9,
+  "where": "小组活动",
+  "zh": "工作",
+  "py": "C",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 9,
+  "where": "小组活动",
+  "zh": "李朋",
+  "py": "Lǐ Péng",
+  "status": "ok",
+  "path": [
+   "李:ok",
+   "朋:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "有。",
+  "py": " yǒu .",
+  "status": "ok",
+  "path": [
+   "有:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "有和。",
+  "py": " yǒu  hé .",
+  "status": "ok",
+  "path": [
+   "有:ok",
+   "和:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我能吗？",
+  "py": "Wǒ néng  ma?",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "能:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他在工作。",
+  "py": "Tā zài  gōngzuò.",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "在:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "选择适当的量词填空",
+  "zh": "我家有三人。",
+  "py": "Wǒ jiā yǒu sān  rén.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "家:ok",
+   "有:ok",
+   "三:ok",
+   "人:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "选择适当的量词填空",
+  "zh": "我买一杯子。",
+  "py": "Wǒ mǎi yī  bēizi.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "买:ok",
+   "一:ok",
+   "杯子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "选择适当的量词填空",
+  "zh": "我有五汉语书。",
+  "py": "Wǒ yǒu wǔ  Hànyǔ shū.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "有:ok",
+   "五:ok",
+   "汉语:ok",
+   "书:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "选择适当的量词填空",
+  "zh": "椅子八十钱。",
+  "py": "Yǐzi bāshí  qián.",
+  "status": "ok",
+  "path": [
+   "椅子:ok",
+   "八十:ok",
+   "钱:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "轻声音节的读法",
+  "zh": "桌子",
+  "py": "zhuōzi",
+  "status": "ok",
+  "path": [
+   "桌子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "轻声音节的读法",
+  "zh": "盘子",
+  "py": "pánzi",
+  "status": "ok",
+  "path": [
+   "盘子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "轻声音节的读法",
+  "zh": "椅子",
+  "py": "yǐzi",
+  "status": "ok",
+  "path": [
+   "椅子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "轻声音节的读法",
+  "zh": "裤子",
+  "py": "kùzi",
+  "status": "ok",
+  "path": [
+   "裤子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "你们",
+  "py": "nǐmen",
+  "status": "ok",
+  "path": [
+   "你们:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "我们",
+  "py": "wǒmen",
+  "status": "ok",
+  "path": [
+   "我们:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "他们",
+  "py": "tāmen",
+  "status": "ok",
+  "path": [
+   "他们:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "人们",
+  "py": "rénmen",
+  "status": "ok",
+  "path": [
+   "人们:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "桌子",
+  "py": "zhuōzi",
+  "status": "ok",
+  "path": [
+   "桌子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "椅子",
+  "py": "yǐzi",
+  "status": "ok",
+  "path": [
+   "椅子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "杯子",
+  "py": "bēizi",
+  "status": "ok",
+  "path": [
+   "杯子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "被子",
+  "py": "bèizi",
+  "status": "ok",
+  "path": [
+   "被子:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "舌头",
+  "py": "shétou",
+  "status": "ok",
+  "path": [
+   "舌头:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "枕头",
+  "py": "zhěntou",
+  "status": "ok",
+  "path": [
+   "枕头:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "石头",
+  "py": "shítou",
+  "status": "ok",
+  "path": [
+   "石头:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "木头",
+  "py": "mùtou",
+  "status": "ok",
+  "path": [
+   "木头:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "前头",
+  "py": "qiántou",
+  "status": "ok",
+  "path": [
+   "前头:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "后头",
+  "py": "hòutou",
+  "status": "ok",
+  "path": [
+   "后头:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "里头",
+  "py": "lǐtou",
+  "status": "ok",
+  "path": [
+   "里头:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "带后缀词的读法：“-们，-子，-头”",
+  "zh": "外头",
+  "py": "wàitou",
+  "status": "ok",
+  "path": [
+   "外头:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "认识独体字",
+  "zh": "上",
+  "py": "shàng",
+  "status": "ok",
+  "path": [
+   "上:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "认识独体字",
+  "zh": "下",
+  "py": "xià",
+  "status": "ok",
+  "path": [
+   "下:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "认识独体字",
+  "zh": "本",
+  "py": "běn",
+  "status": "ok",
+  "path": [
+   "本:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "认识独体字",
+  "zh": "末",
+  "py": "mò",
+  "status": "ok",
+  "path": [
+   "末:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "汉字结构（5）：全包围结构",
+  "zh": "四",
+  "py": "sì",
+  "status": "ok",
+  "path": [
+   "四:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "汉字结构（5）：全包围结构",
+  "zh": "国",
+  "py": "guó",
+  "status": "ok",
+  "path": [
+   "国:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "汉字偏旁“囗”和“礻”",
+  "zh": "囗",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 10,
+  "where": "汉字偏旁“囗”和“礻”",
+  "zh": "国",
+  "py": "guó",
+  "status": "ok",
+  "path": [
+   "国:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "汉字偏旁“囗”和“礻”",
+  "zh": "困",
+  "py": "kùn",
+  "status": "ok",
+  "path": [
+   "困:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "汉字偏旁“囗”和“礻”",
+  "zh": "礻",
+  "py": "là bi",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 10,
+  "where": "汉字偏旁“囗”和“礻”",
+  "zh": "视",
+  "py": "shì",
+  "status": "ok",
+  "path": [
+   "视:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "汉字偏旁“囗”和“礻”",
+  "zh": "祝",
+  "py": "zhù",
+  "status": "ok",
+  "path": [
+   "祝:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "双人活动",
+  "zh": "你的桌子上面有什么？",
+  "py": "Nǐ de zhuōzi shàngmiàn yǒu shénme?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "桌子:ok",
+   "上面:ok",
+   "有:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "双人活动",
+  "zh": "你的椅子下面有什么？",
+  "py": "Nǐ de yǐzi xiàmiàn yǒu shénme?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "的:ok",
+   "椅子:ok",
+   "下面:ok",
+   "有:ok",
+   "什么:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "小组活动",
+  "zh": "后面",
+  "py": "hòumiàn",
+  "status": "ok",
+  "path": [
+   "后:ok",
+   "面:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "小组活动",
+  "zh": "左边",
+  "py": "zuǒbian",
+  "status": "ok",
+  "path": [
+   "左边:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "小组活动",
+  "zh": "右边",
+  "py": "yòubian",
+  "status": "ok",
+  "path": [
+   "右边:ok"
+  ]
+ },
+ {
+  "lesson": 10,
+  "where": "小组活动",
+  "zh": "姓名",
+  "py": "H",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 10,
+  "where": "小组活动",
+  "zh": "位置",
+  "py": "V",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 10,
+  "where": "小组活动",
+  "zh": "大卫",
+  "py": "Dàwèi",
+  "status": "ok",
+  "path": [
+   "大卫:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "她在学校。",
+  "py": "Tā  zài xuéxiào .",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "在:ok",
+   "学校:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "王方中午去商店。",
+  "py": "Wáng Fāng zhōngwǔ  qù shāngdiàn .",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "方:ok",
+   "中午:ok",
+   "去:ok",
+   "商店:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他们很忙，星期六也工作。",
+  "py": "Tāmen hěn máng, xīngqī liù  yě gōngzuò.",
+  "status": "ok",
+  "path": [
+   "他们:ok",
+   "很:ok",
+   "忙:ok",
+   "星期六:ok",
+   "也:ok",
+   "工作:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "她上午不喝茶，下午前喝茶。",
+  "py": "Tā shàngwǔ bù hē chá, xiàwǔ  qián hē chá.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "上午:ok",
+   "不:ok",
+   "喝茶:ok",
+   "下:ok",
+   "午前:ok",
+   "喝茶:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "认识独体字",
+  "zh": "午",
+  "py": "wǔ",
+  "status": "ok",
+  "path": [
+   "午:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "认识独体字",
+  "zh": "电",
+  "py": "diàn",
+  "status": "ok",
+  "path": [
+   "电:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "汉字偏旁“阝”和“亻”",
+  "zh": "阝",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 11,
+  "where": "汉字偏旁“阝”和“亻”",
+  "zh": "院",
+  "py": "yuàn",
+  "status": "ok",
+  "path": [
+   "院:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "汉字偏旁“阝”和“亻”",
+  "zh": "阳",
+  "py": "yáng",
+  "status": "ok",
+  "path": [
+   "阳:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "汉字偏旁“阝”和“亻”",
+  "zh": "亻",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 11,
+  "where": "汉字偏旁“阝”和“亻”",
+  "zh": "你",
+  "py": "nǐ",
+  "status": "ok",
+  "path": [
+   "你:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "汉字偏旁“阝”和“亻”",
+  "zh": "他",
+  "py": "tā",
+  "status": "ok",
+  "path": [
+   "他:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "双人活动",
+  "zh": "现在几点？",
+  "py": "Xiànzài jǐ diǎn?",
+  "status": "ok",
+  "path": [
+   "现在:ok",
+   "几点:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "双人活动",
+  "zh": "现在八点十八分。",
+  "py": "Xiànzài bā diǎn shíbā fēn.",
+  "status": "ok",
+  "path": [
+   "现在:ok",
+   "八:ok",
+   "点:ok",
+   "十八:ok",
+   "分:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "小组活动",
+  "zh": "你几点吃早饭？",
+  "py": "Nǐ jǐ diǎn chī zǎofàn?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "几点:ok",
+   "吃:ok",
+   "早饭:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "小组活动",
+  "zh": "我七点吃早饭。",
+  "py": "Wǒ qī diǎn chī zǎofàn.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "七:ok",
+   "点:ok",
+   "吃:ok",
+   "早饭:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "小组活动",
+  "zh": "小王",
+  "py": "Xiǎo Wáng",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "小组活动",
+  "zh": "吃早饭",
+  "py": "chī zǎofàn",
+  "status": "ok",
+  "path": [
+   "吃:ok",
+   "早饭:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "小组活动",
+  "zh": "来学校",
+  "py": "lái xuéxiào",
+  "status": "ok",
+  "path": [
+   "来:ok",
+   "学校:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "小组活动",
+  "zh": "看书",
+  "py": "kàn shū",
+  "status": "ok",
+  "path": [
+   "看书:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "小组活动",
+  "zh": "回家",
+  "py": "huí jiā",
+  "status": "ok",
+  "path": [
+   "回家:ok"
+  ]
+ },
+ {
+  "lesson": 11,
+  "where": "小组活动",
+  "zh": "看电视",
+  "py": "kàn diànshì",
+  "status": "ok",
+  "path": [
+   "看:ok",
+   "电视:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "妈妈不太好。",
+  "py": "Māma  bú tài hǎo.",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "不太好:sandhi"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "明天天气很好，不会。",
+  "py": "Míngtiān tiānqì hěn hǎo, bú huì .",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "天气:ok",
+   "很:ok",
+   "好:ok",
+   "不会:sandhi"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "王小姐爱吃，不爱吃饭。",
+  "py": "Wáng Xiǎojiě ài chī , bú ài chī fàn.",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "小:ok",
+   "姐:ok",
+   "爱:ok",
+   "吃:ok",
+   "不:sandhi",
+   "爱:ok",
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "今天天气，你多喝水。",
+  "py": "Jīntiān tiānqì , nǐ duō hē shuǐ.",
+  "status": "ok",
+  "path": [
+   "今天:ok",
+   "天气:ok",
+   "你:ok",
+   "多:ok",
+   "喝:ok",
+   "水:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "认识独体字",
+  "zh": "天",
+  "py": "tiān",
+  "status": "ok",
+  "path": [
+   "天:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "认识独体字",
+  "zh": "气",
+  "py": "qì",
+  "status": "ok",
+  "path": [
+   "气:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "认识独体字",
+  "zh": "雨",
+  "py": "yǔ",
+  "status": "ok",
+  "path": [
+   "雨:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "汉字偏旁“女”和“饣”",
+  "zh": "女",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 12,
+  "where": "汉字偏旁“女”和“饣”",
+  "zh": "姐",
+  "py": "jiě",
+  "status": "ok",
+  "path": [
+   "姐:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "汉字偏旁“女”和“饣”",
+  "zh": "妈",
+  "py": "mā",
+  "status": "ok",
+  "path": [
+   "妈:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "汉字偏旁“女”和“饣”",
+  "zh": "饣",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 12,
+  "where": "汉字偏旁“女”和“饣”",
+  "zh": "饭",
+  "py": "fàn",
+  "status": "ok",
+  "path": [
+   "饭:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "汉字偏旁“女”和“饣”",
+  "zh": "饮",
+  "py": "yǐn",
+  "status": "ok",
+  "path": [
+   "饮:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "B：不太好/太好了。",
+  "py": "Bú tài hǎo / Tài hǎo le.",
+  "status": "SKIP-alt"
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "她的汉语怎么样？",
+  "py": "Tā de Hànyǔ zěnmeyàng?",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "的:ok",
+   "汉语:ok",
+   "怎么样:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "北京的天气",
+  "py": "Běijīng de tiānqì",
+  "status": "ok",
+  "path": [
+   "北京:ok",
+   "的:ok",
+   "天气:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "冷",
+  "py": "lěng",
+  "status": "ok",
+  "path": [
+   "冷:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "热",
+  "py": "rè",
+  "status": "ok",
+  "path": [
+   "热:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "中国菜",
+  "py": "Zhōngguó cài",
+  "status": "ok",
+  "path": [
+   "中国菜:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "好吃",
+  "py": "hǎochī",
+  "status": "ok",
+  "path": [
+   "好吃:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "那个电影",
+  "py": "nàge diànyǐng",
+  "status": "ok",
+  "path": [
+   "那个:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "好看",
+  "py": "hǎokàn",
+  "status": "ok",
+  "path": [
+   "好看:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "王老师写的汉字",
+  "py": "Wáng lǎoshī xiě de Hànzì",
+  "status": "ok",
+  "path": [
+   "王:ok",
+   "老师:ok",
+   "写:ok",
+   "的:ok",
+   "汉字:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "双人活动",
+  "zh": "好",
+  "py": "hǎo",
+  "status": "ok",
+  "path": [
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "昨天北京天气好吗？",
+  "py": "Zuótiān Běijīng tiānqì hǎo ma?",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "北京:ok",
+   "天气:ok",
+   "好:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "昨天很好。不冷不热。",
+  "py": "Zuótiān hěn hǎo. Bù lěng bú rè.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "很:ok",
+   "好不:ok",
+   "冷:ok",
+   "不:sandhi",
+   "热:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "明天会下雨吗？",
+  "py": "Míngtiān huì xià yǔ ma?",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "会:ok",
+   "下雨:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "明天不会下雨。",
+  "py": "Míngtiān bú huì xià yǔ.",
+  "status": "ok",
+  "path": [
+   "明天:ok",
+   "不会:sandhi",
+   "下雨:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "地名",
+  "py": "Thành ph",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "昨天天气",
+  "py": "Th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "今天天气",
+  "py": "Th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "明天天气",
+  "py": "Th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "北京",
+  "py": "Běijīng",
+  "status": "ok",
+  "path": [
+   "北京:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "很好",
+  "py": "hěn hǎo",
+  "status": "ok",
+  "path": [
+   "很:ok",
+   "好:ok"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "不太好",
+  "py": "bú tài hǎo",
+  "status": "ok",
+  "path": [
+   "不太好:sandhi"
+  ]
+ },
+ {
+  "lesson": 12,
+  "where": "小组活动",
+  "zh": "很冷",
+  "py": "bù hǎo",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 13,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "安妮在呢。",
+  "py": "Ānni zài  ne.",
+  "status": "ok",
+  "path": [
+   "安妮:neutral",
+   "在:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "妈妈在。",
+  "py": "Māma zài .",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "他没看书，在。",
+  "py": "Tā méi kàn shū, zài .",
+  "status": "ok",
+  "path": [
+   "他:ok",
+   "没:ok",
+   "看书:ok",
+   "在:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "她没工作，呢。",
+  "py": "Tā méi gōngzuò,  ne.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "没:ok",
+   "工作:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "认识独体字",
+  "zh": "日",
+  "py": "rì",
+  "status": "ok",
+  "path": [
+   "日:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "认识独体字",
+  "zh": "目",
+  "py": "mù",
+  "status": "ok",
+  "path": [
+   "目:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "认识独体字",
+  "zh": "习",
+  "py": "xí",
+  "status": "ok",
+  "path": [
+   "习:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "汉字偏旁“日”和“目”",
+  "zh": "日",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 13,
+  "where": "汉字偏旁“日”和“目”",
+  "zh": "明",
+  "py": "míng",
+  "status": "ok",
+  "path": [
+   "明:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "汉字偏旁“日”和“目”",
+  "zh": "时",
+  "py": "shí",
+  "status": "ok",
+  "path": [
+   "时:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "汉字偏旁“日”和“目”",
+  "zh": "目",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 13,
+  "where": "汉字偏旁“日”和“目”",
+  "zh": "眼",
+  "py": "yǎn",
+  "status": "ok",
+  "path": [
+   "眼:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "汉字偏旁“日”和“目”",
+  "zh": "睡",
+  "py": "shuì",
+  "status": "ok",
+  "path": [
+   "睡:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "双人活动",
+  "zh": "昨天下午五点，你在做什么呢？",
+  "py": "Zuótiān xiàwǔ wǔ diǎn, nǐ zài zuò shénme ne?",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "下午:ok",
+   "五:ok",
+   "点:ok",
+   "你:ok",
+   "在:ok",
+   "做:ok",
+   "什么:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "双人活动",
+  "zh": "昨天下午五点，我在学习呢。",
+  "py": "Zuótiān xiàwǔ wǔ diǎn, wǒ zài xuéxí ne.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "下午:ok",
+   "五:ok",
+   "点:ok",
+   "我:ok",
+   "在:ok",
+   "学习:ok",
+   "呢:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "双人活动",
+  "zh": "吃饭",
+  "py": "chī fàn",
+  "status": "ok",
+  "path": [
+   "吃饭:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "双人活动",
+  "zh": "买东西",
+  "py": "mǎi dōngxi",
+  "status": "ok",
+  "path": [
+   "买东西:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "双人活动",
+  "zh": "看电视",
+  "py": "kàn diànshì",
+  "status": "ok",
+  "path": [
+   "看:ok",
+   "电视:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "双人活动",
+  "zh": "打电话",
+  "py": "dǎ diànhuà",
+  "status": "ok",
+  "path": [
+   "打电话:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "双人活动",
+  "zh": "睡觉",
+  "py": "shuì jiào",
+  "status": "ok",
+  "path": [
+   "睡觉:ok"
+  ]
+ },
+ {
+  "lesson": 13,
+  "where": "小组活动",
+  "zh": "姓名",
+  "py": "H",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 13,
+  "where": "小组活动",
+  "zh": "电话",
+  "py": "S",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 13,
+  "where": "小组活动",
+  "zh": "小王",
+  "py": "Xiǎo Wáng",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "妈妈去商店买了。",
+  "py": "Māma qù shāngdiàn mǎile .",
+  "status": "ok",
+  "path": [
+   "妈妈:ok",
+   "去:ok",
+   "商店:ok",
+   "买:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "她下午去学了。",
+  "py": "Tā xiàwǔ qù xué  le.",
+  "status": "ok",
+  "path": [
+   "她:ok",
+   "下午:ok",
+   "去:ok",
+   "学:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "桌子上是张先生的东西。",
+  "py": "Zhuōzi shang  shì Zhāng xiānsheng de dōngxi.",
+  "status": "ok",
+  "path": [
+   "桌子:ok",
+   "上:neutral",
+   "是:ok",
+   "张:ok",
+   "先生:ok",
+   "的:ok",
+   "东西:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "丽丽买了衣服。",
+  "py": "Lìli mǎile  yīfu.",
+  "status": "ok",
+  "path": [
+   "丽丽:neutral",
+   "买:ok",
+   "了:ok",
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "认识独体字",
+  "zh": "开",
+  "py": "kāi",
+  "status": "ok",
+  "path": [
+   "开:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "认识独体字",
+  "zh": "车",
+  "py": "chē",
+  "status": "ok",
+  "path": [
+   "车:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "认识独体字",
+  "zh": "回",
+  "py": "huí",
+  "status": "ok",
+  "path": [
+   "回:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "汉字偏旁“月”和“扌”",
+  "zh": "月",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 14,
+  "where": "汉字偏旁“月”和“扌”",
+  "zh": "服",
+  "py": "fú",
+  "status": "ok",
+  "path": [
+   "服:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "汉字偏旁“月”和“扌”",
+  "zh": "胖",
+  "py": "pàng",
+  "status": "ok",
+  "path": [
+   "胖:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "汉字偏旁“月”和“扌”",
+  "zh": "扌",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 14,
+  "where": "汉字偏旁“月”和“扌”",
+  "zh": "打",
+  "py": "dǎ",
+  "status": "ok",
+  "path": [
+   "打:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "汉字偏旁“月”和“扌”",
+  "zh": "找",
+  "py": "zhǎo",
+  "status": "ok",
+  "path": [
+   "找:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "双人活动",
+  "zh": "你去商店买什么了？",
+  "py": "Nǐ qù shāngdiàn mǎi shénme le?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "去:ok",
+   "商店:ok",
+   "买:ok",
+   "什么:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "双人活动",
+  "zh": "我买了",
+  "py": "Wǒ mǎile",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "买:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "双人活动",
+  "zh": "苹果",
+  "py": "píngguǒ",
+  "status": "ok",
+  "path": [
+   "苹果:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "双人活动",
+  "zh": "衣服",
+  "py": "yīfu",
+  "status": "ok",
+  "path": [
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "双人活动",
+  "zh": "杯子",
+  "py": "bēizi",
+  "status": "ok",
+  "path": [
+   "杯子:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "双人活动",
+  "zh": "桌子",
+  "py": "zhuōzi",
+  "status": "ok",
+  "path": [
+   "桌子:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "双人活动",
+  "zh": "书",
+  "py": "shū",
+  "status": "ok",
+  "path": [
+   "书:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "星期一上午你做什么了？",
+  "py": "Xīngqī yī shàngwǔ nǐ zuò shénme le?",
+  "status": "ok",
+  "path": [
+   "星期一:ok",
+   "上午:ok",
+   "你:ok",
+   "做:ok",
+   "什么:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "我去电影院了。",
+  "py": "Wǒ qù diànyǐngyuàn le.",
+  "status": "ok",
+  "path": [
+   "我去:ok",
+   "电影院:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "你看什么了？",
+  "py": "Nǐ kàn shénme le?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "看:ok",
+   "什么:ok",
+   "了:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "我看了一个中国电影。",
+  "py": "Wǒ kàn le yí ge Zhōngguó diànyǐng.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "看:ok",
+   "了:ok",
+   "一个:sandhi",
+   "中国:ok",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "人名",
+  "py": "T",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "时间",
+  "py": "Th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "做什么",
+  "py": "Ho",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "小王",
+  "py": "Xiǎo Wáng",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "星期一上午",
+  "py": "xīngqī yī shàngwǔ",
+  "status": "ok",
+  "path": [
+   "星期一:ok",
+   "上午:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "电影院",
+  "py": "diànyǐngyuàn",
+  "status": "ok",
+  "path": [
+   "电影院:ok"
+  ]
+ },
+ {
+  "lesson": 14,
+  "where": "小组活动",
+  "zh": "看了一个电影",
+  "py": "kànle yí ge diànyǐng",
+  "status": "ok",
+  "path": [
+   "看:ok",
+   "了:ok",
+   "一个:sandhi",
+   "电影:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我们是在巴黎的。",
+  "py": "Wǒmen shì zài Bālí  de.",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "是:ok",
+   "在:ok",
+   "巴黎:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我没看见李老师，她是什么时候？",
+  "py": "Wǒ méi kànjiàn Lǐ lǎoshī, tā shì shénme shíhou ?",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "没:ok",
+   "看见:ok",
+   "李:ok",
+   "老师:ok",
+   "她:ok",
+   "是:ok",
+   "什么时候:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "这些衣服不今天的，是昨天买的。",
+  "py": "Zhèxiē yīfu bù  jīntiān  de, shì zuótiān mǎi de.",
+  "status": "ok",
+  "path": [
+   "这些:ok",
+   "衣服:ok",
+   "不:ok",
+   "今天:ok",
+   "的:ok",
+   "是:ok",
+   "昨天:ok",
+   "买:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "用本课新学的语言点和词语描述图片",
+  "zh": "我们是一起来的，我不喜欢坐出租车。",
+  "py": "Wǒmen shì yìqǐ  lái de, wǒ bù xǐhuan zuò chūzūchē.",
+  "status": "ok",
+  "path": [
+   "我们:ok",
+   "是:ok",
+   "一起:sandhi",
+   "来:ok",
+   "的:ok",
+   "我:ok",
+   "不:ok",
+   "喜欢:ok",
+   "坐:ok",
+   "出租车:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "认识独体字",
+  "zh": "年",
+  "py": "nián",
+  "status": "ok",
+  "path": [
+   "年:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "认识独体字",
+  "zh": "出",
+  "py": "chū",
+  "status": "ok",
+  "path": [
+   "出:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "认识独体字",
+  "zh": "飞",
+  "py": "fēi",
+  "status": "ok",
+  "path": [
+   "飞:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "汉字偏旁“艹”和“宀”",
+  "zh": "艹",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 15,
+  "where": "汉字偏旁“艹”和“宀”",
+  "zh": "茶",
+  "py": "chá",
+  "status": "ok",
+  "path": [
+   "茶:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "汉字偏旁“艹”和“宀”",
+  "zh": "菜",
+  "py": "cài",
+  "status": "ok",
+  "path": [
+   "菜:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "汉字偏旁“艹”和“宀”",
+  "zh": "宀",
+  "py": "th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 15,
+  "where": "汉字偏旁“艹”和“宀”",
+  "zh": "安",
+  "py": "ān",
+  "status": "ok",
+  "path": [
+   "安:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "汉字偏旁“艹”和“宀”",
+  "zh": "家",
+  "py": "jiā",
+  "status": "ok",
+  "path": [
+   "家:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "双人活动",
+  "zh": "这个是在哪儿买的？",
+  "py": "Zhège shì zài nǎr mǎi de?",
+  "status": "ok",
+  "path": [
+   "这个:ok",
+   "是:ok",
+   "在:ok",
+   "哪儿:ok",
+   "买:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "双人活动",
+  "zh": "在商店买的。",
+  "py": "Zài shāngdiàn mǎi de.",
+  "status": "ok",
+  "path": [
+   "在:ok",
+   "商店:ok",
+   "买:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "双人活动",
+  "zh": "什么时候买的？",
+  "py": "Shénme shíhou mǎi de?",
+  "status": "ok",
+  "path": [
+   "什么时候:ok",
+   "买:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "双人活动",
+  "zh": "昨天买的。",
+  "py": "Zuótiān mǎi de.",
+  "status": "ok",
+  "path": [
+   "昨天:ok",
+   "买:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "双人活动",
+  "zh": "汉语书",
+  "py": "Hànyǔ shū",
+  "status": "ok",
+  "path": [
+   "汉语:ok",
+   "书:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "双人活动",
+  "zh": "衣服",
+  "py": "yīfu",
+  "status": "ok",
+  "path": [
+   "衣服:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "双人活动",
+  "zh": "杯子",
+  "py": "bēizi",
+  "status": "ok",
+  "path": [
+   "杯子:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "双人活动",
+  "zh": "电脑",
+  "py": "diànnǎo",
+  "status": "ok",
+  "path": [
+   "电脑:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "你会说汉语吗？",
+  "py": "Nǐ huì shuō Hànyǔ ma?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "会:ok",
+   "说:ok",
+   "汉语:ok",
+   "吗:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "会。",
+  "py": "Huì.",
+  "status": "ok",
+  "path": [
+   "会:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "你是什么时候开始学汉语的？",
+  "py": "Nǐ shì shénme shíhou kāishǐ xué Hànyǔ de?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "是:ok",
+   "什么时候:ok",
+   "开始:ok",
+   "学:ok",
+   "汉语:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "我是的。",
+  "py": "Wǒ shìde.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "是的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "你是在哪儿学的？",
+  "py": "Nǐ shì zài nǎr xué de?",
+  "status": "ok",
+  "path": [
+   "你:ok",
+   "是:ok",
+   "在:ok",
+   "哪儿:ok",
+   "学:ok",
+   "的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "我是的。",
+  "py": "Wǒ shìde.",
+  "status": "ok",
+  "path": [
+   "我:ok",
+   "是的:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "姓名",
+  "py": "H",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "会做什么",
+  "py": "Nh",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "时间",
+  "py": "Th",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "地方",
+  "py": "N",
+  "status": "NOALIGN"
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "小王",
+  "py": "Xiǎo Wáng",
+  "status": "ok",
+  "path": [
+   "小:ok",
+   "王:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "做中国菜",
+  "py": "zuò Zhōngguó cài",
+  "status": "ok",
+  "path": [
+   "做:ok",
+   "中国菜:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "今年",
+  "py": "jīnnián",
+  "status": "ok",
+  "path": [
+   "今年:ok"
+  ]
+ },
+ {
+  "lesson": 15,
+  "where": "小组活动",
+  "zh": "北京",
+  "py": "Běijīng",
+  "status": "ok",
+  "path": [
+   "北京:ok"
+  ]
+ }
+]

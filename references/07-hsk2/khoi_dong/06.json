@@ -1,0 +1,8 @@
+{"lesson": 6, "sections": [
+ {"kind": "warmup", "page": 55, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [282, 400, 990, 895],
+  "items": [["喝牛奶", "hē niúnǎi", null], ["起床", "qǐ chuáng", null], ["跑步", "pǎo bù", null], ["看报纸", "kàn bàozhǐ", null], ["吃药", "chī yào", null], ["打篮球", "dǎ lánqiú", null]], "tables": []},
+ {"kind": "warmup", "page": 55, "titleZh": "看下面的图片，用汉语说出它们的名字", "titleVi": "Xem các hình dưới đây và cho biết tên của các vật trong hình bằng tiếng Trung Quốc", "crop": [278, 1070, 965, 1405],
+  "items": [], "tables": []},
+ {"kind": "exercise", "page": 59, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [245, 960, 985, 1360],
+  "items": [["这儿的衣服___。（件件）", "Zhèr de yīfu ___. (jiànjiàn)", null], ["女孩儿们___。（个个）", "Nǚháirmen ___. (gègè)", null], ["因为天气很冷，所以我___。", "Yīnwèi tiānqì hěn lěng, suǒyǐ wǒ ___.", null], ["因为___，所以我们在家吃晚饭。", "Yīnwèi ___, suǒyǐ wǒmen zài jiā chī wǎnfàn.", null]], "tables": []}
+]}

@@ -1,0 +1,8 @@
+{"lesson": 4, "sections": [
+ {"kind": "warmup", "page": 39, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [278, 400, 985, 885],
+  "items": [["生日", "shēngrì", null], ["晚上", "wǎnshang", null], ["两个儿子", "liǎng ge érzi", null], ["电话", "diànhuà", null], ["看书", "kàn shū", null], ["工作", "gōngzuò", null]], "tables": []},
+ {"kind": "warmup", "page": 39, "titleZh": "看下面的图片，给这些名词搭配合适的动词", "titleVi": "Xem các hình dưới đây và viết động từ thích hợp trước các danh từ sau", "crop": [272, 1065, 985, 1410],
+  "items": [["___妈妈", "___ māma", null], ["___医生", "___ yīshēng", null], ["___朋友", "___ péngyou", null], ["___电话", "___ diànhuà", null]], "tables": []},
+ {"kind": "exercise", "page": 43, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [245, 975, 985, 1435],
+  "items": [["我在做饭呢，是马丁___的电话。", "Wǒ zài zuò fàn ne, shì Mǎdīng ___ de diànhuà.", null], ["这个工作是王方帮我___的，我想请她吃饭。", "Zhège gōngzuò shì Wáng Fāng bāng wǒ ___ de, wǒ xiǎng qǐng tā chī fàn.", null, "Sách in “xǎng”, đã sửa thành “xiǎng” (想)."], ["这本书是我写的，我是二十岁的___开始写书的。", "Zhè běn shū shì wǒ xiě de, wǒ shì èrshí suì de ___ kāishǐ xiě shū de.", null], ["我是六岁开始打篮球的，我___喜欢打篮球。", "Wǒ shì liù suì kāishǐ dǎ lánqiú de, wǒ ___ xǐhuan dǎ lánqiú.", null]], "tables": []}
+]}

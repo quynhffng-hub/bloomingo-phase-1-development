@@ -1,0 +1,40 @@
+{"lesson":2,"titleZh":"他什么时候回来？","titlePinyin":"Tā shénme shíhou huílai?","titleVi":"Khi nào anh ấy quay về?","page":27,
+"texts":[
+{"n":1,"sceneZh":"下山的路上","sceneVi":"Trên đường xuống núi","page":28,"lines":[
+{"s":"小丽","zh":"休息一下吧。","py":"Xiūxi yíxià ba."},
+{"s":"小刚","zh":"怎么了？","py":"Zěnme le?"},
+{"s":"小丽","zh":"我现在腿也疼，脚也疼。","py":"Wǒ xiànzài tuǐ yě téng, jiǎo yě téng."},
+{"s":"小刚","zh":"好，那边树多，我们过去坐一下吧。","py":"Hǎo, nàbian shù duō, wǒmen guòqu zuò yíxià ba."},
+{"s":"小丽","zh":"上来的时候我怎么没觉得这么累？","py":"Shànglai de shíhou wǒ zěnme méi juéde zhème lèi?"},
+{"s":"小刚","zh":"上山容易下山难，你不知道？","py":"Shàng shān róngyì xià shān nán, nǐ bù zhīdào?"}],
+"words":[["腿","tuǐ","dt.","chân"],["疼","téng","tt.","đau, nhức"],["脚","jiǎo","dt.","bàn chân"],["树","shù","dt.","cây"],["容易","róngyì","tt.","dễ, dễ dàng"],["难","nán","tt.","khó, khó khăn"]]},
+{"n":2,"sceneZh":"在打电话","sceneVi":"Đang gọi điện thoại","page":28,"lines":[
+{"s":"周太太","zh":"喂，你好，请问周明在吗？","py":"Wèi, nǐ hǎo, qǐngwèn Zhōu Míng zài ma?"},
+{"s":"秘书","zh":"周经理出去了，不在办公室。","py":"Zhōu jīnglǐ chūqu le, bú zài bàngōngshì."},
+{"s":"周太太","zh":"他去哪儿了？什么时候回来？","py":"Tā qù nǎr le? Shénme shíhou huílai?"},
+{"s":"秘书","zh":"他出去办事了，下午回来。","py":"Tā chūqu bàn shì le, xiàwǔ huílai."},
+{"s":"周太太","zh":"回来了就让他给我打个电话。","py":"Huílai le jiù ràng tā gěi wǒ dǎ ge diànhuà."},
+{"s":"秘书","zh":"好的，他到了办公室我就告诉他。","py":"Hǎo de, tā dàole bàngōngshì wǒ jiù gàosu tā."}],
+"words":[["*太太","tàitai","dt.","bà"],["*秘书","mìshū","dt.","thư ký"],["经理","jīnglǐ","dt.","giám đốc"],["办公室","bàngōngshì","dt.","văn phòng"]],
+"proper":[["周","Zhōu","Châu (họ)"],["周明","Zhōu Míng","Châu Minh (tên người)"]]},
+{"n":3,"sceneZh":"在楼门口送朋友","sceneVi":"Tiễn bạn ở trước cửa tòa nhà","page":28,"lines":[
+{"s":"小刚","zh":"雨下得真大。你怎么回去？我送你吧。","py":"Yǔ xià de zhēn dà. Nǐ zěnme huíqu? Wǒ sòng nǐ ba."},
+{"s":"小丽","zh":"没事，我出去叫辆出租车就行了。","py":"Méi shì, wǒ chūqu jiào liàng chūzūchē jiù xíng le."},
+{"s":"小刚","zh":"那你等等，我上楼去给你拿把伞。","py":"Nà nǐ děngdeng, wǒ shàng lóu qù gěi nǐ ná bǎ sǎn."},
+{"s":"小丽","zh":"好的。我跟你一起上去吧。","py":"Hǎo de. Wǒ gēn nǐ yìqǐ shàngqu ba."},
+{"s":"小刚","zh":"你在这儿等吧，我拿了伞就下来。","py":"Nǐ zài zhèr děng ba, wǒ nále sǎn jiù xiàlai."}],
+"words":[["辆","liàng","lượng.","(được dùng cho xe cộ) chiếc"],["楼","lóu","dt.","tòa nhà, lầu"],["拿","ná","đgt.","cầm, lấy"],["把","bǎ","lượng.","(được dùng cho vật có cán hoặc tay cầm) con, cây"],["伞","sǎn","dt.","ô (dù)"]]},
+{"n":4,"sceneZh":"在家","sceneVi":"Ở nhà","page":29,"lines":[
+{"s":"周太太","zh":"你看，我这么胖，怎么办呢？","py":"Nǐ kàn, wǒ zhème pàng, zěnme bàn ne?"},
+{"s":"周明","zh":"你每天晚上吃了饭就睡觉，也不出去走走，能不胖吗？","py":"Nǐ měi tiān wǎnshang chīle fàn jiù shuì jiào, yě bù chūqu zǒuzou, néng bú pàng ma?"},
+{"s":"周太太","zh":"其实我每天都运动。","py":"Qíshí wǒ měi tiān dōu yùndòng."},
+{"s":"周明","zh":"但是你一点儿也没瘦！你做什么运动了？","py":"Dànshì nǐ yìdiǎnr yě méi shòu! Nǐ zuò shénme yùndòng le?"},
+{"s":"周太太","zh":"做饭啊。","py":"Zuò fàn a."}],
+"words":[["胖","pàng","tt.","béo"],["其实","qíshí","phó.","thật ra"],["瘦","shòu","tt.","gầy, gầy còm"]]}],
+"notes":[
+{"titleZh":"简单趋向补语","titleVi":"Bổ ngữ chỉ phương hướng đơn giản","page":30,"vi":"Trong tiếng Trung Quốc, “động từ + 来/去” được dùng để chỉ phương hướng của hành động, 来 chỉ hướng tiến về phía người nói còn 去 chỉ hướng rời xa người nói. Các động từ thường dùng nhất là: 上, 下, 进, 出, 回, 过, 起 và một số động từ mà chúng ta đã học như 买, 带, 搬. Nếu tân ngữ là danh từ chỉ nơi chốn thì ta phải đặt tân ngữ trước 来/去. Nếu tân ngữ là danh từ chỉ sự vật thì ta có thể đặt tân ngữ trước hoặc sau 来/去.","examples":[{"zh":"我们在楼上等你呢，你上来吧。（说话的人在楼上）"},{"zh":"谁在外边？你出去看看吧。（“你”在屋里）"},{"zh":"汉语书你带来了吗？"},{"zh":"那边树多，我们过去坐一下吧。"},{"zh":"小狗下楼来了。"},{"zh":"老师进教室来了。"},{"zh":"朋友回家去了。"},{"zh":"我上楼去。"},{"zh":"明天要带作业来。"},{"zh":"帮我买来点儿面包。"},{"zh":"你搬这把椅子去吧。"},{"zh":"这次旅游，我想带去这本书。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["你怎么还没____？我都在楼下等你半小时了。","已经10点半了，快点儿____，别睡了。","明天去朋友家，我想____一些水果。"]}},
+{"titleZh":"两个动作连续发生","titleVi":"Cấu trúc diễn tả hai hành động xảy ra liên tiếp","page":30,"vi":"Trong tiếng Trung Quốc, cấu trúc “động từ 1 + 了……就 + động từ 2……” được dùng để diễn tả hai hành động xảy ra liên tiếp, hành động thứ hai nối tiếp ngay sau hành động thứ nhất. Nếu câu có hai chủ ngữ thì ta đặt chủ ngữ thứ hai trước 就.","examples":[{"zh":"我下了课就吃饭。"},{"zh":"妈妈起了床就做早饭。"},{"zh":"小刚拿了伞就下来。"},{"zh":"你每天晚上吃了饭就睡觉。"},{"zh":"你下了课我们就去书店。"},{"zh":"老师进了教室我们就对她说“生日快乐”。"},{"zh":"爸爸回来了我们就吃饭。"},{"zh":"他到了办公室我就告诉他。"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：你什么时候给妈妈打电话？B：我打算____。（吃晚饭）","A：你怎么____？（到家、睡觉）B：我太累了。","A：你什么时候走？B：他来了____。"]}},
+{"titleZh":"反问的表达：能……吗？","titleVi":"Câu hỏi có cấu trúc: 能……吗？","page":31,"vi":"能……吗 được dùng trong câu hỏi tu từ. Nếu thành phần đứng giữa 能 và 吗 có hình thức khẳng định thì cách diễn đạt này mang nghĩa phủ định, nếu thành phần đứng giữa 能 và 吗 có hình thức phủ định thì cách diễn đạt này mang nghĩa khẳng định.","examples":[{"zh":"A：为什么我的汉语学得不好？"},{"zh":"B：你不做作业，也不练习，能学好吗？（不能学好）"},{"zh":"A：你看我这么胖，怎么办呢？"},{"zh":"B：你每天晚上吃了饭就睡觉，也不出去走走，能不胖吗？（会胖）"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：我怎么这么累啊？B：你今天爬山爬得那么快，____？","A：我病了，头疼。B：天气这么冷，你穿得这么少，____？","A：你怎么打篮球打得这么好？B：我每天都练习，____？"]}}]}

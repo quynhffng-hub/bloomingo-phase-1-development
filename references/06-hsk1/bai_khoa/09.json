@@ -1,0 +1,21 @@
+{"lesson":9,"titleZh":"你儿子在哪儿工作？","titlePinyin":"Nǐ érzi zài nǎr gōngzuò?","titleVi":"Con trai anh làm việc ở đâu?","page":76,
+"texts":[
+ {"n":1,"sceneZh":"在家","sceneVi":"Ở nhà","lines":[{"s":"A","zh":"小猫在哪儿？","py":"Xiǎo māo zài nǎr?","vi":"Con mèo đâu rồi?"},{"s":"B","zh":"小猫在那儿。","py":"Xiǎo māo zài nàr.","vi":"Nó ở đó kìa."},{"s":"A","zh":"小狗在哪儿？","py":"Xiǎo gǒu zài nǎr?","vi":"Còn con chó đâu?"},{"s":"B","zh":"小狗在椅子下面。","py":"Xiǎo gǒu zài yǐzi xiàmiàn.","vi":"Ở dưới ghế dựa."}],
+  "words":[["小","xiǎo","tt.","nhỏ, bé"],["猫","māo","dt.","mèo"],["在","zài","đgt.","ở"],["那儿","nàr","đt.","chỗ đó"],["狗","gǒu","dt.","chó"],["椅子","yǐzi","dt.","ghế dựa"],["下面","xiàmiàn","dt.","bên dưới, phía dưới"]]},
+ {"n":2,"sceneZh":"在车站","sceneVi":"Ở bến xe","lines":[{"s":"A","zh":"你在哪儿工作？","py":"Nǐ zài nǎr gōngzuò?","vi":"Anh làm việc ở đâu?"},{"s":"B","zh":"我在学校工作。","py":"Wǒ zài xuéxiào gōngzuò.","vi":"Tôi làm việc ở trường học."},{"s":"A","zh":"你儿子在哪儿工作？","py":"Nǐ érzi zài nǎr gōngzuò?","vi":"Vậy còn con trai anh?"},{"s":"B","zh":"我儿子在医院工作，他是医生。","py":"Wǒ érzi zài yīyuàn gōngzuò, tā shì yīshēng.","vi":"Con trai tôi làm việc ở bệnh viện, nó là bác sĩ."}],
+  "words":[["在","zài","giới.","ở, vào"],["哪儿","nǎr","đt.","đâu"],["工作","gōngzuò","đgt./dt.","làm việc; công việc"],["儿子","érzi","dt.","con trai"],["医院","yīyuàn","dt.","bệnh viện"],["医生","yīshēng","dt.","bác sĩ"]]},
+ {"n":3,"sceneZh":"打电话","sceneVi":"Gọi điện thoại","lines":[{"s":"A","zh":"你爸爸在家吗？","py":"Nǐ bàba zài jiā ma?","vi":"Cha cô có ở nhà không?"},{"s":"B","zh":"不在家。","py":"Bú zài jiā.","vi":"Không có."},{"s":"A","zh":"他在哪儿呢？","py":"Tā zài nǎr ne?","vi":"Ông ấy đâu rồi?"},{"s":"B","zh":"他在医院。","py":"Tā zài yīyuàn.","vi":"Ông ấy ở bệnh viện."}],
+  "words":[["爸爸","bàba","dt.","cha, bố"]]}
+],
+"notes":[
+ {"titleZh":"动词“在”","titleVi":"Động từ 在","vi":"在 là động từ. 在 và từ ngữ chỉ vị trí kết hợp làm vị ngữ trong câu, diễn tả nơi chốn, vị trí của người và sự vật.",
+  "table":{"head":["Chủ ngữ","在","Từ chỉ vị trí/phương hướng"],"rows":[["我朋友","在","学校。"],["我妈妈","在","家。"],["小狗","在","椅子下面。"]]}},
+ {"titleZh":"疑问代词“哪儿”","titleVi":"Đại từ nghi vấn 哪儿","vi":"Trong câu hỏi, đại từ nghi vấn 哪儿 được dùng để hỏi vị trí của người và sự vật.",
+  "examples":[{"zh":"我的杯子在哪儿？"},{"zh":"你的中国朋友在哪儿？"},{"zh":"小猫在哪儿？"}]},
+ {"titleZh":"介词“在”","titleVi":"Giới từ 在","vi":"在 còn là giới từ. Khi 在 làm giới từ, sau nó sẽ có từ ngữ chỉ vị trí, phương hướng, được dùng để giới thiệu địa điểm, nơi chốn xảy ra hành động.",
+  "table":{"head":["Chủ ngữ","在","Từ chỉ vị trí/phương hướng","Động từ"],"rows":[["我","在","朋友家","喝茶。"],["他们","在","学校","看书。"],["我儿子","在","医院","工作。"]]}},
+ {"titleZh":"疑问助词“呢”(2)","titleVi":"Trợ từ nghi vấn 呢 (2)","vi":"Trợ từ nghi vấn 呢 được dùng ở cuối câu để hỏi về vị trí của người, sự vật.",
+  "examples":[{"zh":"我的小猫呢？"},{"zh":"我的杯子呢？"},{"zh":"他在哪儿呢？"}]}
+],
+"questionsKind":"comprehension",
+"questions":[["小狗在哪儿？","Xiǎo gǒu zài nǎr?"],["他在哪儿工作？","Tā zài nǎr gōngzuò?"],["他儿子在哪儿工作？","Tā érzi zài nǎr gōngzuò?"],["她爸爸在家吗？","Tā bàba zài jiā ma?"],["她爸爸在哪儿呢？","Tā bàba zài nǎr ne?"]]}

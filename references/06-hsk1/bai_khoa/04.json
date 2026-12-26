@@ -1,0 +1,19 @@
+{"lesson":4,"titleZh":"她是我的汉语老师。","titlePinyin":"Tā shì wǒ de Hànyǔ lǎoshī.","titleVi":"Cô ấy là cô giáo dạy tôi tiếng Trung Quốc.","page":34,
+"texts":[
+ {"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","lines":[{"s":"A","zh":"她是谁？","py":"Tā shì shéi?","vi":"Cô ấy là ai vậy?"},{"s":"B","zh":"她是我的汉语老师，她叫李月。","py":"Tā shì wǒ de Hànyǔ lǎoshī, tā jiào Lǐ Yuè.","vi":"Đó là cô giáo dạy tôi tiếng Trung Quốc, cô tên là Lý Nguyệt."}],
+  "words":[["她","tā","đt.","cô ấy, bà ấy..."],["谁","shéi","đt.","ai"],["的","de","trợ.","được dùng sau định ngữ"],["汉语","Hànyǔ","dt.","tiếng Trung Quốc"]]},
+ {"n":2,"sceneZh":"在图书馆","sceneVi":"Ở thư viện","lines":[{"s":"A","zh":"你是哪国人？","py":"Nǐ shì nǎ guó rén?","vi":"Anh là người nước nào vậy?"},{"s":"B","zh":"我是美国人。你呢？","py":"Wǒ shì Měiguó rén. Nǐ ne?","vi":"Tôi là người Mỹ, còn cô?"},{"s":"A","zh":"我是中国人。","py":"Wǒ shì Zhōngguó rén.","vi":"Tôi là người Trung Quốc."}],
+  "words":[["哪","nǎ","đt.","nào"],["国","guó","dt.","quốc gia, đất nước"],["呢","ne","trợ.","được dùng ở cuối câu hỏi"]]},
+ {"n":3,"sceneZh":"看照片","sceneVi":"Xem ảnh","lines":[{"s":"A","zh":"他是谁？","py":"Tā shì shéi?","vi":"Anh ấy là ai thế?"},{"s":"B","zh":"他是我同学。","py":"Tā shì wǒ tóngxué.","vi":"Đó là bạn cùng lớp của tôi."},{"s":"A","zh":"她呢？她是你同学吗？","py":"Tā ne? Tā shì nǐ tóngxué ma?","vi":"Còn cô ấy? Cô ấy cũng là bạn cùng lớp của cô à?"},{"s":"B","zh":"她不是我同学，她是我朋友。","py":"Tā bú shì wǒ tóngxué, tā shì wǒ péngyou.","vi":"Không phải, cô ấy là bạn tôi."}],
+  "words":[["他","tā","đt.","anh ấy, ông ấy..."],["同学","tóngxué","dt.","bạn cùng lớp"],["朋友","péngyou","dt.","bạn"]]}
+],
+"notes":[
+ {"titleZh":"疑问代词“谁”、“哪”","titleVi":"Đại từ nghi vấn 谁 và 哪","vi":"Đại từ nghi vấn 谁 được dùng trong câu hỏi để yêu cầu cho biết thông tin về người nào đó. Đại từ nghi vấn 哪 được dùng trong câu hỏi theo cấu trúc: 哪 + lượng từ/danh từ + danh từ.",
+  "table":{"head":["Chủ ngữ","Động từ","Tân ngữ"],"rows":[["谁","是","李月？"],["她","是","谁？"],["他","是","谁？"]]},
+  "examples":[{"zh":"哪本书？","gloss":[["本","běn","lượng từ dùng cho sách"],["书","shū","sách"]]},{"zh":"哪个人？","gloss":[["个","gè","lượng từ chung"]]},{"zh":"你是哪国人？"}]},
+ {"titleZh":"结构助词“的”","titleVi":"Trợ từ kết cấu 的","vi":"Cấu trúc “danh từ/đại từ + 的 + danh từ” được dùng để chỉ quan hệ sở hữu. Khi danh từ đứng sau 的 là danh từ chỉ người hay chỉ cách xưng hô với người thân thì 的 có thể được lược bỏ.",
+  "examples":[{"zh":"李月是我的老师。"},{"zh":"这是我的书。","gloss":[["这","zhè","đây"],["书","shū","sách"]]},{"zh":"她不是我同学，她是我朋友。"}]},
+ {"titleZh":"疑问助词“呢”(1)","titleVi":"Trợ từ nghi vấn 呢 (1)","vi":"Trợ từ nghi vấn 呢 được dùng sau danh từ hay đại từ để đặt câu hỏi nhằm yêu cầu cho biết thông tin về một đối tượng – thông tin này đã được đề cập trong câu trước đó. Mẫu câu thường gặp là: “A……。B 呢？” (A… B thì sao?).",
+  "examples":[{"zh":"我不是老师，我是学生。你呢？"},{"zh":"她叫李月。他呢？"},{"zh":"我是美国人。你呢？"}]}
+],
+"questions":[["你是哪国人？","Nǐ shì nǎ guó rén?"],["你叫什么名字？","Nǐ jiào shénme míngzi?"],["你的汉语老师是哪国人？","Nǐ de Hànyǔ lǎoshī shì nǎ guó rén?"],["你的汉语老师叫什么名字？","Nǐ de Hànyǔ lǎoshī jiào shénme míngzi?"],["你的中国朋友是谁？","Nǐ de Zhōngguó péngyou shì shéi?"]]}

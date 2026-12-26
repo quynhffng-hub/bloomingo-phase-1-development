@@ -1,0 +1,8 @@
+{"lesson": 9, "sections": [
+ {"kind": "warmup", "page": 79, "titleZh": "给下面的词语选择对应的图片", "titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới", "crop": [282, 405, 990, 890],
+  "items": [["上班", "shàng bān", null], ["唱歌", "chàng gē", null], ["对错", "duì cuò", null], ["问题", "wèntí", null], ["第一", "dì yī", null], ["跳舞", "tiào wǔ", null]], "tables": []},
+ {"kind": "warmup", "page": 79, "titleZh": "给下面的动词加上合适的宾语", "titleVi": "Thêm tân ngữ phù hợp vào sau các động từ dưới đây", "bodyZh": "例如：学汉语", "bodyVi": "Ví dụ: 学汉语 (xué Hànyǔ)",
+  "items": [["看___", "kàn ___", null], ["写___", "xiě ___", null], ["吃___", "chī ___", null], ["喝___", "hē ___", null], ["打___", "dǎ ___", null], ["做___", "zuò ___", null]], "tables": []},
+ {"kind": "exercise", "page": 84, "titleZh": "用本课新学的语言点和词语描述图片", "titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới", "crop": [230, 295, 970, 690],
+  "items": [["衣服你___了没有？", "Yīfu nǐ ___ le méiyǒu?", null], ["作业太多了，我还___。", "Zuòyè tài duō le, wǒ hái ___.", null], ["从八点到十二点她们都在___。", "Cóng bā diǎn dào shí'èr diǎn tāmen dōu zài ___.", null], ["我第一次___。", "Wǒ dì yī cì ___.", null]], "tables": []}
+]}

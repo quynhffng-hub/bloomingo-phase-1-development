@@ -1,0 +1,486 @@
+{
+"lesson": 18,
+"sections": [
+{
+"kind": "warmup",
+"page": 167,
+"titleZh": "给下面的词语选择对应的图片",
+"titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới",
+"crop": [
+167,
+228,
+268,
+775,
+555
+],
+"items": [
+[
+"动物",
+"dòngwù",
+null,
+"Câu 1"
+],
+[
+"国家",
+"guójiā",
+null,
+"Câu 2"
+],
+[
+"同意",
+"tóngyì",
+null,
+"Câu 3"
+],
+[
+"相信",
+"xiāngxìn",
+null,
+"Câu 4"
+],
+[
+"奇怪",
+"qíguài",
+null,
+"Câu 5"
+],
+[
+"万",
+"wàn",
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "warmup",
+"page": 167,
+"titleZh": "连线：把原因和结果连起来",
+"titleVi": "Nối nguyên nhân và kết quả với nhau",
+"bodyVi": "Hai cột in theo đúng thứ tự trong sách; sách không in đáp án.",
+"items": [
+[
+"原因",
+"yuányīn",
+null,
+"Nguyên nhân"
+],
+[
+"穿得很少",
+"chuān de hěn shǎo",
+null
+],
+[
+"起床太晚",
+"qǐ chuáng tài wǎn",
+null
+],
+[
+"不吃早饭",
+"bù chī zǎofàn",
+null
+],
+[
+"不复习",
+"bú fùxí",
+null
+],
+[
+"不来上课",
+"bù lái shàng kè",
+null
+],
+[
+"不刷牙",
+"bù shuā yá",
+null
+],
+[
+"结果",
+"jiéguǒ",
+null,
+"Kết quả"
+],
+[
+"迟到",
+"chídào",
+null
+],
+[
+"老师生气",
+"lǎoshī shēng qì",
+null
+],
+[
+"感冒",
+"gǎnmào",
+null
+],
+[
+"牙疼",
+"yá téng",
+null
+],
+[
+"饿",
+"è",
+null
+],
+[
+"考得不好",
+"kǎo de bù hǎo",
+null
+]
+]
+},
+{
+"kind": "exercise",
+"page": 171,
+"titleZh": "朗读下列短语和句子",
+"titleVi": "Đọc to các cụm từ và các câu sau",
+"items": [
+[
+"动物：一只动物/小动物/喜欢动物/动物和小孩儿一样，都需要人照顾。"
+],
+[
+"同意：不同意/他同意了/他不同意这件事/你家人同意吗？"
+],
+[
+"机会：有机会/工作机会/学习机会/谢谢您给我这个机会。"
+],
+[
+"种：一种文化/这种药/你喜欢喝哪种茶/每种文化都有自己的特点。"
+],
+[
+"地：认真地学习/着急地说/热情地回答/只要经过一段时间，就会慢慢地习惯的。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 171,
+"titleZh": "选择恰当的词语填空",
+"titleVi": "Điền từ ngữ thích hợp vào chỗ trống",
+"bodyZh": "1–5：动物　国家　地　向　而且\n6–10：机会　同意　段　关于　奇怪",
+"items": [
+[
+"你是从哪个____来的？",
+null,
+null,
+"Câu 1"
+],
+[
+"坐火车的时候，我喜欢____外看。",
+null,
+null,
+"Câu 2"
+],
+[
+"你最喜欢什么____？",
+null,
+null,
+"Câu 3"
+],
+[
+"这家饭馆不但菜很好吃，____环境很好。",
+null,
+null,
+"Câu 4"
+],
+[
+"小孩子喜欢快乐____学习。",
+null,
+null,
+"Câu 5"
+],
+[
+"A：你打算现在买房子吗？",
+null,
+null,
+"Câu 6"
+],
+[
+"B：过一____时间以后再说吧。"
+],
+[
+"A：你怎么要去北京了？",
+null,
+null,
+"Câu 7"
+],
+[
+"B：那儿的工作____比较多。"
+],
+[
+"A：真____，桌子上的词典怎么不见了？",
+null,
+null,
+"Câu 8"
+],
+[
+"B：刚才马可拿走了。"
+],
+[
+"A：你给我介绍几个____中国文化的电影吧。",
+null,
+null,
+"Câu 9"
+],
+[
+"B：好，没问题。"
+],
+[
+"A：我觉得这儿的房子挺便宜的，我们在这儿买吧。",
+null,
+null,
+"Câu 10"
+],
+[
+"B：我不____，虽然很便宜，但是离公司太远了。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 172,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới",
+"crop": [
+172,
+200,
+205,
+775,
+828
+],
+"items": [
+[
+"A：最近这____时间，你总是迟到。",
+null,
+null,
+"Hình 1"
+],
+[
+"B：我也不想迟到，但是家太远了。"
+],
+[
+"A：你只要早起一点儿，____。"
+],
+[
+"B：好，我____我会____习惯的。"
+],
+[
+"A：你喜欢看哪种电影？",
+null,
+null,
+"Hình 2"
+],
+[
+"B：只要是____，我就喜欢。"
+],
+[
+"A：我家有很多关于____的电影光盘。"
+],
+[
+"B：太好了，那你借给我一些吧。"
+],
+[
+"A：周末我们去哪儿玩儿？",
+null,
+null,
+"Hình 3"
+],
+[
+"B：____，我们就去爬山。"
+],
+[
+"A：好啊，这____时间太忙了，忙得没有____锻炼。"
+],
+[
+"B：经常爬山对身体好。"
+],
+[
+"A：你还没有吃饱啊？",
+null,
+null,
+"Hình 4"
+],
+[
+"B：只要东西好吃，____。"
+],
+[
+"A：你吃得这么多，小心会____的。"
+],
+[
+"B：____这个问题，我不担心，因为我已经有男朋友了。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 172,
+"titleZh": "根据课文回答问题",
+"titleVi": "Trả lời câu hỏi theo nội dung bài học",
+"items": [
+[
+"朋友为什么要跟周明借钱？",
+null,
+null,
+"Câu 1"
+],
+[
+"小明想买什么？为什么？",
+null,
+null,
+"Câu 2"
+],
+[
+"小明的妈妈同意小明的要求了吗？",
+null,
+null,
+"Câu 3"
+],
+[
+"学生愿意来这个公司工作吗？为什么？",
+null,
+null,
+"Câu 4"
+],
+[
+"经理觉得这个工作怎么样？",
+null,
+null,
+"Câu 5"
+],
+[
+"为什么有的人到了一个新环境会觉得有些奇怪？",
+null,
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "hanzi",
+"page": 173,
+"titleZh": "旧字新词",
+"titleVi": "Cách thành lập từ mới",
+"bodyZh": "读读下面的词语，想想组成的新词是什么意思。",
+"bodyVi": "Đọc các từ ngữ sau và đoán nghĩa của những từ mới được tạo ra.",
+"tables": [
+{
+"head": [
+"Từ đã học",
+"Từ đã học",
+"Từ mới"
+],
+"rows": [
+[
+"动物",
+"公园",
+"动物园"
+],
+[
+"人",
+"名字",
+"人名"
+],
+[
+"自己",
+"相信",
+"自信"
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 173,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp",
+"bodyZh": "两人一组，互相调查对方的情况，完成调查表。",
+"bodyVi": "Hai người ghép thành cặp, một người đặt câu hỏi để tìm hiểu xem người kia có vốn hiểu biết thế nào về đất nước Trung Quốc, sau đó hoàn thành bảng dưới đây.",
+"tables": [
+{
+"head": [
+"",
+"问",
+"答"
+],
+"rows": [
+[
+"1",
+"你了解中国历史吗？",
+"关于中国历史，我了解得不多。"
+],
+[
+"2",
+"你了解中国电影吗？",
+""
+],
+[
+"3",
+"你了解中国音乐吗？",
+""
+],
+[
+"4",
+"你了解中国人的生活习惯吗？",
+""
+],
+[
+"5",
+"你了解中国的节日吗？",
+""
+],
+[
+"6",
+"你了解中国汉字文化吗？",
+""
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 173,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyZh": "3~4人一组，一个人说说自己现在的烦恼，另外几个人帮他出出主意。用“只要……，就……”结构。",
+"bodyVi": "Lập nhóm từ 3 đến 4 người, một người nói về những điều hiện đang khiến mình lo lắng, các thành viên còn lại đưa ra lời khuyên bằng cách dùng cấu trúc 只要……，就…….",
+"items": [
+[
+"A：我现在身体不太好，常常感冒。",
+null,
+null,
+"Ví dụ"
+],
+[
+"B：只要你常去锻炼，身体就会慢慢好的。"
+],
+[
+"C：只要你注意休息，身体就会很好。"
+],
+[
+"D：只要你早睡早起，身体就会好的。"
+]
+]
+},
+{
+"kind": "proverb",
+"page": 174,
+"titleZh": "见怪不怪",
+"titleVi": "Đã thấy nhiều điều lạ nên không còn cảm thấy lạ nữa",
+"items": [
+[
+"见怪不怪",
+"Jiàn guài bú guài",
+null
+]
+],
+"bodyZh": "“见怪不怪”，这里第一个“怪”是名词，意思是奇怪的事物，第二个“怪”是动词，意思是感到奇怪。这句话的意思是奇怪的事物看得多了，习惯了，也就不觉得奇怪了。",
+"bodyVi": "Trong câu 见怪不怪, chữ 怪 thứ nhất là danh từ, có nghĩa là những điều kỳ quái; chữ 怪 thứ hai là động từ, có nghĩa là cảm thấy kỳ lạ. Câu tục ngữ này mang nghĩa là khi người ta đã chứng kiến quá nhiều chuyện lạ lùng thì trở nên quen với những chuyện đó và không còn cảm thấy lạ nữa."
+}
+]
+}

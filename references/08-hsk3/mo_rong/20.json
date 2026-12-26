@@ -1,0 +1,514 @@
+{
+"lesson": 20,
+"sections": [
+{
+"kind": "warmup",
+"page": 184,
+"titleZh": "给下面的词语选择对应的图片",
+"titleVi": "Chọn hình tương ứng với các từ ngữ bên dưới",
+"crop": [
+184,
+215,
+265,
+775,
+528
+],
+"items": [
+[
+"难过",
+"nánguò",
+null,
+"Câu 1"
+],
+[
+"成绩",
+"chéngjì",
+null,
+"Câu 2"
+],
+[
+"照相机",
+"zhàoxiàngjī",
+null,
+"Câu 3"
+],
+[
+"信用卡",
+"xìnyòngkǎ",
+null,
+"Câu 4"
+],
+[
+"碗",
+"wǎn",
+null,
+"Câu 5"
+],
+[
+"东",
+"dōng",
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "warmup",
+"page": 184,
+"titleZh": "连线：把动词和宾语连起来",
+"titleVi": "Nối động từ và tân ngữ với nhau",
+"bodyVi": "Hai cột in theo đúng thứ tự trong sách; sách không in đáp án.",
+"items": [
+[
+"解决",
+"jiějué",
+null,
+"Động từ"
+],
+[
+"影响",
+"yǐngxiǎng",
+null
+],
+[
+"开走",
+"kāi zǒu",
+null
+],
+[
+"花完",
+"huā wán",
+null
+],
+[
+"骑走",
+"qí zǒu",
+null
+],
+[
+"用坏",
+"yòng huài",
+null
+],
+[
+"朋友",
+"péngyou",
+null,
+"Tân ngữ"
+],
+[
+"钱",
+"qián",
+null
+],
+[
+"问题",
+"wèntí",
+null
+],
+[
+"自行车",
+"zìxíngchē",
+null
+],
+[
+"照相机",
+"zhàoxiàngjī",
+null
+],
+[
+"汽车",
+"qìchē",
+null
+]
+]
+},
+{
+"kind": "exercise",
+"page": 188,
+"titleZh": "朗读下列短语和句子",
+"titleVi": "Đọc to các cụm từ và các câu sau",
+"items": [
+[
+"东：东边/东门/中国在东边/公司东门外不就有一个大商场吗？"
+],
+[
+"关心：不关心/关心学生/他一直都很关心我/你怎么突然关心起体育来了？"
+],
+[
+"成绩：数学成绩/考试成绩/你是怎么提高历史成绩的/我的成绩差极了。"
+],
+[
+"解决：容易解决/解决问题/解决的办法/多么难的问题，都会被解决的。"
+],
+[
+"试：试一试/试着说一说/试试看/有些问题得试着做做。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 189,
+"titleZh": "选择恰当的词语填空",
+"titleVi": "Điền từ ngữ thích hợp vào chỗ trống",
+"bodyZh": "1–5：成绩　多么　照相机　信用卡　难过\n6–10：试　只有　碗　东　关心",
+"items": [
+[
+"你每个月花多少钱？你有几张____？",
+null,
+null,
+"Câu 1"
+],
+[
+"这个地方真漂亮，你带____了吗？",
+null,
+null,
+"Câu 2"
+],
+[
+"别____了，手机坏了就再买一个吧。",
+null,
+null,
+"Câu 3"
+],
+[
+"我什么时候能知道这次考试的____？",
+null,
+null,
+"Câu 4"
+],
+[
+"今天的天气____好啊！",
+null,
+null,
+"Câu 5"
+],
+[
+"A：你想要什么结婚礼物？",
+null,
+null,
+"Câu 6"
+],
+[
+"B：你送给我几个漂亮的____吧。"
+],
+[
+"A：他怎么又看篮球比赛了？",
+null,
+null,
+"Câu 7"
+],
+[
+"B：____看球赛，才能让他变得高兴。"
+],
+[
+"A：我的电脑又坏了。",
+null,
+null,
+"Câu 8"
+],
+[
+"B：我____一下，看看有什么问题。"
+],
+[
+"A：你觉得周经理怎么样？",
+null,
+null,
+"Câu 9"
+],
+[
+"B：非常好，很____我们。"
+],
+[
+"A：请问，去中国银行怎么走？",
+null,
+null,
+"Câu 10"
+],
+[
+"B：一直往____走。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 189,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới (hình 1)",
+"crop": [
+189,
+205,
+890,
+770,
+1030
+],
+"items": [
+[
+"A：把你的手机借给我，我玩儿会儿游戏。",
+null,
+null,
+"Hình 1"
+],
+[
+"B：我的手机____。"
+],
+[
+"A：考试以前不能玩儿了吧？"
+],
+[
+"B：是啊。她说只有考得好，____。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 190,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh bên dưới (hình 2–4)",
+"crop": [
+190,
+195,
+145,
+770,
+582
+],
+"items": [
+[
+"A：妈妈，我那件白色的衣服呢？",
+null,
+null,
+"Hình 2"
+],
+[
+"B：刚被我____。你今天要穿吗？"
+],
+[
+"A：是啊，我要去参加晚会，只有那件衣服才让我____。"
+],
+[
+"B：你穿那件红色的也很好看。"
+],
+[
+"A：你的信用卡呢？",
+null,
+null,
+"Hình 3"
+],
+[
+"B：____拿走了。"
+],
+[
+"A：孩子拿走你的信用卡，你不担心啊？"
+],
+[
+"B：信用卡只有大卫拿着，我才____。"
+],
+[
+"A：快到春节了，你不想出去旅游吗？",
+null,
+null,
+"Hình 4"
+],
+[
+"B：想啊，但是只有买到飞机票，____。"
+],
+[
+"A：现在飞机票很贵吧？"
+],
+[
+"B：对。便宜的飞机票都被大家____。"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 190,
+"titleZh": "根据课文回答问题",
+"titleVi": "Trả lời câu hỏi theo nội dung bài học",
+"items": [
+[
+"小丽找不到什么了？",
+null,
+null,
+"Câu 1"
+],
+[
+"小丽现在能买一个新的吗？为什么？",
+null,
+null,
+"Câu 2"
+],
+[
+"小明朋友的成绩为什么很差？",
+null,
+null,
+"Câu 3"
+],
+[
+"大卫和他哥哥有什么相同的地方？",
+null,
+null,
+"Câu 4"
+],
+[
+"年轻人遇到难题时应该怎么办？",
+null,
+null,
+"Câu 5"
+],
+[
+"我们在解决问题时要相信什么？",
+null,
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "hanzi",
+"page": 190,
+"titleZh": "旧字新词",
+"titleVi": "Cách thành lập từ mới",
+"bodyZh": "读读下面的词语，想想组成的新词是什么意思。",
+"bodyVi": "Đọc các từ ngữ sau và đoán nghĩa của những từ mới được tạo ra.",
+"tables": [
+{
+"head": [
+"Từ đã học",
+"Từ đã học",
+"Từ mới"
+],
+"rows": [
+[
+"碗",
+"筷子",
+"碗筷"
+],
+[
+"房间",
+"信用卡",
+"房卡"
+],
+[
+"东",
+"北方",
+"东北"
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 191,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp",
+"bodyZh": "两人一组，讨论下面的比赛，看看班里应该让谁参加。",
+"bodyVi": "Hai người ghép thành cặp, trao đổi về các cuộc thi đấu bên dưới và thảo luận xem nên chọn bạn nào trong lớp tham gia các cuộc thi này.",
+"tables": [
+{
+"head": [
+"比赛",
+"人"
+],
+"rows": [
+[
+"1. 跑步比赛",
+"只有马可参加，红队才能拿第一名。"
+],
+[
+"2. 游泳比赛",
+""
+],
+[
+"3. 汉字比赛",
+""
+],
+[
+"4. 唱歌比赛",
+""
+],
+[
+"5. 跳舞比赛",
+""
+],
+[
+"6. 爬山比赛",
+""
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 191,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyZh": "3~4人一组，各自回忆自己最倒霉的一天，一个人说时其他人记录，最后选出每组最“倒霉”的人。注意用上“被”字句。",
+"bodyVi": "Lập nhóm từ 3 đến 4 người, từng người nói về một ngày rủi ro nhất của mình và các thành viên khác ghi lại. Sau cùng xác định xem ai là người không gặp may nhất. Chú ý sử dụng câu có từ 被. (Sách chú thích: 倒霉 dǎoméi — không may.)",
+"items": [
+[
+"有一天，我去超市买了很多东西，到了家门口，才发现东西被我忘在超市了。",
+null,
+null,
+"Ví dụ"
+]
+],
+"tables": [
+{
+"head": [
+"",
+"谁",
+"倒霉的事"
+],
+"rows": [
+[
+"1",
+"小明",
+"东西被他忘在超市了。"
+],
+[
+"2",
+"",
+""
+],
+[
+"3",
+"",
+""
+],
+[
+"4",
+"",
+""
+]
+]
+}
+]
+},
+{
+"kind": "proverb",
+"page": 192,
+"titleZh": "车到山前必有路",
+"titleVi": "Xe đến trước núi ắt có đường",
+"items": [
+[
+"车到山前必有路",
+"Chē dào shān qián bì yǒu lù",
+null
+]
+],
+"bodyZh": "“车到山前必有路”，这里“必”是“一定”的意思。这句话的意思是，车开到了山下，虽然山拦住了车的去路，但是一定会有办法找到出路的。这句话常用来比喻虽然遇到了问题和困难，但是总会有解决困难的办法。",
+"bodyVi": "Trong câu trên, 必 có nghĩa là chắc chắn. 车到山前必有路 có nghĩa là khi xe chạy đến chân núi, mặc dù đường đi phía trước bị núi chặn ngang nhưng chắc chắn người ta có cách tìm được đường ra. Câu tục ngữ này thường được dùng với hàm ý khuyên chúng ta đừng hoảng sợ trước khó khăn, trở ngại mà mình đối mặt bởi vấn đề nào cũng có cách giải quyết."
+},
+{
+"kind": "culture",
+"page": 193,
+"titleZh": "中国人什么礼物不能送",
+"titleVi": "Những đồ vật không được dùng làm quà tặng ở Trung Quốc",
+"bodyZh": "去别人家做客，要带点儿礼物，但不是什么礼物都能送。在中国，有一些东西不能当作礼物送给别人，比如：伞、鞋、钟表等等。伞的发音跟“散”差不多，送伞就表示分离的意思。“鞋”与“邪”的发音相同，有倒霉的意思。“送钟”与“送终”发音相同，有将去世之人送走的意思。在你们国家，送礼物有什么禁忌吗？",
+"bodyVi": "Khi đến nhà người khác chơi, chúng ta thường mang theo quà. Tuy nhiên, không phải món quà nào cũng được đón nhận. Ở Trung Quốc có một số đồ vật không được dùng làm quà tặng, chẳng hạn ô (dù), giày, đồng hồ... Cách phát âm từ 伞 (ô) gần giống cách phát âm từ 散, vì vậy tặng ô mang nghĩa là chia lìa. Từ 鞋 (giày) được phát âm giống từ 邪 (nghĩa là đen đủi). Cụm từ 送钟 (tặng đồng hồ) được phát âm giống cụm từ 送终 (nghĩa là tiễn đưa người đã qua đời). Ở nước bạn có những điều cấm kỵ gì liên quan đến việc tặng quà không?"
+}
+]
+}

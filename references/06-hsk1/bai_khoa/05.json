@@ -1,0 +1,10 @@
+{"lesson":5,"titleZh":"她女儿今年二十岁。","titlePinyin":"Tā nǚ'ér jīnnián èrshí suì.","titleVi":"Con gái của cô ấy năm nay 20 tuổi.","page":42,
+"missing":"Bản scan thiếu tr. 44–45 (phần Chú thích của bài 5).",
+"texts":[
+ {"n":1,"sceneZh":"在学校","sceneVi":"Ở trường","lines":[{"s":"A","zh":"你家有几口人？","py":"Nǐ jiā yǒu jǐ kǒu rén?","vi":"Nhà anh có mấy người vậy?"},{"s":"B","zh":"我家有三口人。","py":"Wǒ jiā yǒu sān kǒu rén.","vi":"Nhà tôi có ba người."}],
+  "words":[["家","jiā","dt.","nhà"],["有","yǒu","đgt.","có"],["*口","kǒu","lượng.","lượng từ, dùng cho người"]]},
+ {"n":2,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","lines":[{"s":"A","zh":"你女儿几岁了？","py":"Nǐ nǚ'ér jǐ suì le?","vi":"Con gái của cô mấy tuổi rồi?"},{"s":"B","zh":"她今年四岁了。","py":"Tā jīnnián sì suì le.","vi":"Năm nay cháu được bốn tuổi rồi."}],
+  "words":[["女儿","nǚ'ér","dt.","con gái"],["几","jǐ","đt.","mấy"],["岁","suì","lượng.","tuổi"],["了","le","trợ.","được dùng ở giữa hay cuối câu để chỉ sự thay đổi hoặc tình huống mới"],["今年","jīnnián","dt.","năm nay"]]},
+ {"n":3,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","lines":[{"s":"A","zh":"李老师多大了？","py":"Lǐ lǎoshī duō dà le?","vi":"Cô Lý bao nhiêu tuổi rồi?"},{"s":"B","zh":"她今年50岁了。","py":"Tā jīnnián wǔshí suì le.","vi":"Năm nay cô ấy 50 tuổi rồi."},{"s":"A","zh":"她女儿呢？","py":"Tā nǚ'ér ne?","vi":"Còn con gái cô ấy?"},{"s":"B","zh":"她女儿今年20岁。","py":"Tā nǚ'ér jīnnián èrshí suì.","vi":"Con gái cô ấy năm nay 20 tuổi."}],
+  "words":[["多","duō","phó.","chỉ mức độ"],["大","dà","tt.","lớn"]]}
+],"notes":[]}

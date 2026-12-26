@@ -1,0 +1,310 @@
+{
+"lesson": 3,
+"sections": [
+{
+"kind": "exercise",
+"page": 29,
+"titleZh": "用本课新学的语言点和词语描述图片",
+"titleVi": "Sử dụng từ ngữ trong bài để mô tả hình ảnh",
+"bodyVi": "Sách không in đáp án — hãy tự điền dựa vào hình trong sách và bài khóa.",
+"items": [
+[
+"他叫乔丹（Michael Jordan），他是___人。",
+"Tā jiào Qiáodān, tā shì ___ rén.",
+""
+],
+[
+"他叫姚明，他是___人。",
+"Tā jiào Yáo Míng, tā shì ___ rén.",
+""
+],
+[
+"我不是___，我是学生，我是___人。",
+"Wǒ bú shì ___, wǒ shì xuésheng, wǒ shì ___ rén.",
+""
+],
+[
+"我是___，我不是学生，我是___人。",
+"Wǒ shì ___, wǒ bú shì xuésheng, wǒ shì ___ rén.",
+""
+]
+]
+},
+{
+"kind": "phonetics",
+"page": 29,
+"titleZh": "发音辨析：声母j、q、x和z、c、s",
+"titleVi": "Sự khác biệt trong cách phát âm: thanh mẫu j, q, x và z, c, s",
+"bodyVi": "j, q và x là âm mặt lưỡi. Khi phát âm j và q, mặt lưỡi phải tiếp xúc với ngạc (vòm miệng) cứng nhưng với j thì không có luồng hơi mạnh thoát ra còn với q thì có luồng hơi mạnh thoát ra. Khi phát âm x, mặt lưỡi nằm gần nhưng không tiếp xúc với ngạc cứng, nghĩa là giữa mặt lưỡi và ngạc cứng có khe hở.\nz, c và s là âm đầu lưỡi. Khi phát âm z và c, phần đầu lưỡi tiếp xúc với mặt trong của răng cửa hàm trên rồi lập tức mở ra tạo thành khe hở, nhưng với z thì không có luồng hơi mạnh thoát ra còn với c thì có luồng hơi rõ ràng thoát ra. Khi phát âm s, phần đầu lưỡi hoàn toàn không tiếp xúc với mặt trong của răng cửa hàm trên, giữa chúng có khe hở để luồng hơi thoát ra.",
+"tables": [
+{
+"head": [
+"Nghe và đọc theo (j, q, x)",
+"",
+"",
+""
+],
+"rows": [
+[
+"xiūxi",
+"jījí",
+"jīqì",
+"xiǎoqū"
+],
+[
+"xīngqī",
+"xiāngjiāo",
+"xìngqù",
+"jìxù"
+]
+]
+},
+{
+"head": [
+"Nghe và đọc theo (z, c, s)",
+"",
+"",
+""
+],
+"rows": [
+[
+"xǐ zǎo",
+"dǎsǎo",
+"sān cì",
+"zìjǐ"
+],
+[
+"zuótiān",
+"zǎoshang",
+"cāochǎng",
+"Hànzì"
+]
+]
+}
+]
+},
+{
+"kind": "phonetics",
+"page": 30,
+"titleZh": "发音辨析：韵母i、u、ü",
+"titleVi": "Sự khác biệt trong cách phát âm: vận mẫu i, u, ü",
+"bodyVi": "Khi phát âm i và ü, môi có hình dạng khác nhau dù hai vận mẫu này có vị trí phát âm giống nhau. i được phát âm với môi dẹt (không tròn), còn với ü thì bạn phải làm tròn môi. Khi luyện phát âm, bạn có thể phát âm i trước và giữ nguyên vị trí phát âm, sau đó làm tròn môi để phát âm ü.\nu và ü đều là âm tròn môi, nhưng khi phát âm ü, lưỡi được đặt ở phía trước, đầu lưỡi áp chặt vào mặt trong của răng dưới; còn khi phát âm u, lưỡi được đặt ở phía sau, đầu lưỡi không tiếp xúc với mặt trong của răng dưới (để phát âm đúng, bạn phải cố thụt lưỡi về phía sau)."
+},
+{
+"kind": "phonetics",
+"page": 31,
+"titleZh": "“不”的变调",
+"titleVi": "Sự biến đổi thanh điệu của 不",
+"bodyVi": "不 không thay đổi thanh điệu khi đứng trước âm tiết mang thanh 1, 2 hay 3. Khi đứng trước âm tiết mang thanh 4, 不 chuyển sang mang thanh 2.",
+"tables": [
+{
+"head": [
+"Trước thanh 1, 2, 3 (giữ thanh 4)",
+"Nghĩa"
+],
+"rows": [
+[
+"bù chī",
+"không ăn"
+],
+[
+"bù xíng",
+"không được"
+],
+[
+"bù hǎo",
+"không tốt"
+],
+[
+"bù hē",
+"không uống"
+],
+[
+"bù néng",
+"không thể"
+],
+[
+"bù xiǎng",
+"không muốn"
+]
+]
+},
+{
+"head": [
+"Trước thanh 4 (đọc thanh 2)",
+"Nghĩa"
+],
+"rows": [
+[
+"bú huì",
+"không thể"
+],
+[
+"bú shì",
+"không phải"
+],
+[
+"bú kàn",
+"không xem"
+]
+]
+}
+]
+},
+{
+"kind": "phonetics",
+"page": 31,
+"titleZh": "拼音规则（2）：单韵母ü和ü开头的韵母跟j、q、x相拼的规则",
+"titleVi": "Các quy tắc ghép âm (2): vận mẫu đơn ü và các vận mẫu bắt đầu bằng ü với j, q, x",
+"bodyVi": "Khi ü và vận mẫu bắt đầu bằng ü được ghép với thanh mẫu j, q, x thì hai dấu chấm phía trên của ü được lược bỏ (ju, qu, xu); khi được ghép với thanh mẫu l, n thì hai dấu chấm đó được giữ nguyên (lü, nü).",
+"tables": [
+{
+"head": [
+"ü",
+"üe",
+"üan",
+"ün"
+],
+"rows": [
+[
+"ju",
+"jue",
+"juan",
+"jun"
+],
+[
+"qu",
+"que",
+"quan",
+"qun"
+],
+[
+"xu",
+"xue",
+"xuan",
+"xun"
+]
+]
+}
+]
+},
+{
+"kind": "hanzi",
+"page": 32,
+"titleZh": "汉字的笔画（3）：㇆、㇃",
+"titleVi": "Các nét của chữ Hán (3)",
+"tables": [
+{
+"head": [
+"Nét",
+"Tên nét",
+"Chữ ví dụ"
+],
+"rows": [
+[
+"㇆",
+"横折钩 héngzhégōu — ngang gập móc",
+"门 mén (cửa), 月 yuè (mặt trăng)"
+],
+[
+"㇃",
+"卧钩 wògōu — nằm móc",
+"心 xīn (trái tim), 您 nín ((lịch sự) ông, bà)"
+]
+]
+}
+]
+},
+{
+"kind": "hanzi",
+"page": 32,
+"titleZh": "认识独体字",
+"titleVi": "Làm quen với chữ đơn (chữ độc thể)",
+"items": [
+[
+"月",
+"yuè",
+"月 chỉ mặt trăng."
+],
+[
+"心",
+"xīn",
+"心 chỉ trái tim."
+],
+[
+"中",
+"zhōng",
+"中 có nghĩa gốc là lá cờ tung bay, ngày nay được dùng để chỉ vị trí, có nghĩa là ở giữa."
+],
+[
+"人",
+"rén",
+"人 chỉ người đang đứng thẳng."
+]
+]
+},
+{
+"kind": "hanzi",
+"page": 33,
+"titleZh": "汉字的笔顺（1）：先横后竖，先撇后捺",
+"titleVi": "Thứ tự nét viết trong chữ Hán (1): ngang trước sổ sau, phẩy trước mác sau",
+"tables": [
+{
+"head": [
+"Thứ tự nét viết",
+"Chữ ví dụ"
+],
+"rows": [
+[
+"先横后竖 — ngang trước sổ sau",
+"十 shí (mười), 工 gōng (công việc)"
+],
+[
+"先撇后捺 — phẩy trước mác sau",
+"八 bā (tám), 人 rén (người)"
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 33,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp: tự giới thiệu về bản thân",
+"items": [
+[
+"A：我叫李月，我是中国人，我是老师。",
+"Wǒ jiào Lǐ Yuè, wǒ shì Zhōngguó rén, wǒ shì lǎoshī.",
+""
+],
+[
+"B：我叫大卫（David），我是美国人，我是学生。",
+"Wǒ jiào Dàwèi, wǒ shì Měiguó rén, wǒ shì xuésheng.",
+""
+]
+]
+},
+{
+"kind": "application",
+"page": 33,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyVi": "Lập nhóm từ 3 đến 4 người, hỏi tên và quốc tịch của nhau bằng tiếng Trung Quốc, sau đó cử một đại diện trình bày các thông tin này.",
+"tables": [
+{
+"head": [
+"Họ tên",
+"Quốc tịch"
+],
+"rows": [
+[
+"李月 Lǐ Yuè",
+"中国 Zhōngguó"
+]
+]
+}
+]
+}
+]
+}

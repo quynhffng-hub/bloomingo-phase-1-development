@@ -1,0 +1,40 @@
+{"lesson":9,"titleZh":"她的汉语说得跟中国人一样好。","titlePinyin":"Tā de Hànyǔ shuō de gēn Zhōngguórén yíyàng hǎo.","titleVi":"Cô ấy nói tiếng Trung Quốc hay như người Trung Quốc vậy.","page":88,
+"texts":[
+{"n":1,"sceneZh":"在教室","sceneVi":"Trong lớp học","page":89,"lines":[
+{"s":"大山","zh":"马可，你的中文越说越好了！","py":"Mǎkě, nǐ de Zhōngwén yuè shuō yuè hǎo le!"},
+{"s":"马可","zh":"哪里哪里，我们班李静说得更好。","py":"Nǎli nǎli, wǒmen bān Lǐ Jìng shuō de gèng hǎo."},
+{"s":"大山","zh":"怎么好？","py":"Zěnme hǎo?"},
+{"s":"马可","zh":"她的汉语说得跟中国人一样好。","py":"Tā de Hànyǔ shuō de gēn Zhōngguórén yíyàng hǎo."},
+{"s":"大山","zh":"李静？我怎么没听说过这个名字？","py":"Lǐ Jìng? Wǒ zěnme méi tīngshuōguo zhège míngzi?"},
+{"s":"马可","zh":"她是我们的汉语老师。","py":"Tā shì wǒmen de Hànyǔ lǎoshī."}],
+"words":[["中文","Zhōngwén","dt.","tiếng Trung Quốc"],["班","bān","dt.","lớp"],["一样","yíyàng","tt.","giống nhau, như nhau"]],
+"proper":[["大山","Dàshān","Đại Sơn (tên người)"],["李静","Lǐ Jìng","Lý Tịnh (tên người)"]]},
+{"n":2,"sceneZh":"在蛋糕店","sceneVi":"Ở cửa hàng bánh kem","page":89,"lines":[
+{"s":"小丽","zh":"别吃了，你已经吃了三块蛋糕了。","py":"Bié chī le, nǐ yǐjīng chīle sān kuài dàngāo le."},
+{"s":"小刚","zh":"这是最后一块。","py":"Zhè shì zuìhòu yíkuài."},
+{"s":"小丽","zh":"你总是吃甜的东西，会越吃越胖。","py":"Nǐ zǒngshì chī tián de dōngxi, huì yuè chī yuè pàng."},
+{"s":"小刚","zh":"你放心，我一定不会变胖。","py":"Nǐ fàng xīn, wǒ yídìng bú huì biàn pàng."},
+{"s":"小丽","zh":"为什么？","py":"Wèi shénme?"},
+{"s":"小刚","zh":"我们家的人都很瘦，吃不胖。","py":"Wǒmen jiā de rén dōu hěn shòu, chī bú pàng."}],
+"words":[["最后","zuìhòu","dt.","(cái) cuối cùng"],["放心","fàng xīn","đgt.","yên tâm"],["一定","yídìng","phó.","nhất định, chắc chắn"]]},
+{"n":3,"sceneZh":"在山上","sceneVi":"Ở trên núi","page":89,"lines":[
+{"s":"小丽","zh":"我有点儿害怕。","py":"Wǒ yǒudiǎnr hàipà."},
+{"s":"小刚","zh":"怎么了？","py":"Zěnme le?"},
+{"s":"小丽","zh":"山越高，路越难走。我也越爬越冷。","py":"Shān yuè gāo, lù yuè nán zǒu. Wǒ yě yuè pá yuè lěng."},
+{"s":"小刚","zh":"不用担心，有我呢，我对这儿比较了解。","py":"Bú yòng dān xīn, yǒu wǒ ne, wǒ duì zhèr bǐjiào liǎojiě."},
+{"s":"小丽","zh":"那我们先休息一下，一会儿再爬。","py":"Nà wǒmen xiān xiūxi yíxià, yíhuìr zài pá."},
+{"s":"小刚","zh":"好，一会儿我们可以从中间这条路上去。","py":"Hǎo, yíhuìr wǒmen kěyǐ cóng zhōngjiān zhè tiáo lù shàngqu."}],
+"words":[["担心","dān xīn","đgt.","lo lắng"],["比较","bǐjiào","phó.","tương đối, khá"],["了解","liǎojiě","đgt.","hiểu rõ"],["先","xiān","phó.","trước, trước hết"],["中间","zhōngjiān","dt.","giữa, chính giữa"]]},
+{"n":4,"sceneZh":"在小明家","sceneVi":"Tại nhà bạn Minh","page":90,"lines":[
+{"s":"同学","zh":"小明，你的眼睛怎么跟大熊猫一样了？","py":"Xiǎomíng, nǐ de yǎnjing zěnme gēn dà xióngmāo yíyàng le?"},
+{"s":"小明","zh":"我这几天脚疼，没休息好。","py":"Wǒ zhè jǐ tiān jiǎo téng, méi xiūxi hǎo."},
+{"s":"同学","zh":"去医院了吗？医生说什么？","py":"Qù yīyuàn le ma? Yīshēng shuō shénme?"},
+{"s":"小明","zh":"他让我多休息。休息得越多，好得越快。","py":"Tā ràng wǒ duō xiūxi. Xiūxi de yuè duō, hǎo de yuè kuài."},
+{"s":"同学","zh":"下个月的篮球比赛，你能参加吗？","py":"Xià ge yuè de lánqiú bǐsài, nǐ néng cānjiā ma?"},
+{"s":"小明","zh":"一定能参加，一点儿影响也没有。","py":"Yídìng néng cānjiā, yìdiǎnr yǐngxiǎng yě méiyǒu."}],
+"words":[["参加","cānjiā","đgt.","tham gia"],["影响","yǐngxiǎng","dt.","ảnh hưởng"]]}],
+"notes":[
+{"titleZh":"越A越B","titleVi":"Cấu trúc: 越A越B","page":91,"vi":"Cấu trúc “越A越B” diễn tả ý B thay đổi theo sự biến đổi của A.","examples":[{"zh":"雨越下越大。"},{"zh":"你的中文越说越好。"},{"zh":"越往南，天气越热。"},{"zh":"山越高，路越难走。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["这个电影越看____。","我们越聊____。","她____，我越担心。"]}},
+{"titleZh":"比较句1：A跟B一样（+形容词）","titleVi":"Cấu trúc so sánh (1): A 跟 B一样 (+ tính từ)","page":91,"vi":"Cấu trúc “A 跟 B一样” diễn tả ý A và B giống nhau. Nếu muốn chỉ rõ khía cạnh được so sánh, ta thêm tính từ vào sau cấu trúc này, chẳng hạn 一样大 có nghĩa là kích cỡ như nhau. Để có dạng phủ định, ta thêm 不 vào trước 一样.","examples":[{"zh":"这本书跟那本书一样。"},{"zh":"儿子跟爸爸一样高。"},{"zh":"这辆车的颜色跟那辆车不一样。"},{"zh":"她的汉语说得跟中国人一样好。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["我的杯子____。","今天的生词____。","____一样聪明。"]}}]}

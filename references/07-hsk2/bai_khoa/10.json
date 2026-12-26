@@ -1,0 +1,36 @@
+{"lesson":10,"titleZh":"别找了，手机在桌子上呢。","titlePinyin":"Bié zhǎo le, shǒujī zài zhuōzi shang ne.","titleVi":"Đừng tìm nữa, điện thoại di động ở trên bàn kìa.","page":87,
+"texts":[
+{"n":1,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"不要看电视了，明天上午还有汉语课呢。","py":"Búyào kàn diànshì le, míngtiān shàngwǔ hái yǒu Hànyǔ kè ne.","vi":"Đừng xem tivi nữa, sáng mai các con còn có giờ học tiếng Trung Quốc đấy."},
+{"s":"B","zh":"看电视对学汉语有帮助。","py":"Kàn diànshì duì xué Hànyǔ yǒu bāngzhù.","vi":"Xem tivi cũng có ích cho việc học tiếng Trung Quốc mà."},
+{"s":"A","zh":"明天的课你都准备好了吗？","py":"Míngtiān de kè nǐ dōu zhǔnbèi hǎo le ma?","vi":"Các con đã chuẩn bị xong bài ngày mai chưa?"},
+{"s":"B","zh":"都准备好了。","py":"Dōu zhǔnbèi hǎo le.","vi":"Xong rồi ạ."}],
+"words":[["课","kè","dt.","giờ học, môn, bài"],["帮助","bāngzhù","đgt.","giúp ích, giúp đỡ"]]},
+{"n":2,"sceneZh":"在医院","sceneVi":"Trong bệnh viện","lines":[
+{"s":"A","zh":"别看报纸了，医生说你要多休息。","py":"Bié kàn bàozhǐ le, yīshēng shuō nǐ yào duō xiūxi.","vi":"Đừng đọc báo nữa, bác sĩ nói anh cần nghỉ ngơi nhiều hơn."},
+{"s":"B","zh":"好，不看了。给我一杯茶吧。","py":"Hǎo, bú kàn le. Gěi wǒ yì bēi chá ba.","vi":"Được rồi, anh không đọc nữa. Cho anh một ly trà đi."},
+{"s":"A","zh":"医生说吃药后两个小时不要喝茶。","py":"Yīshēng shuō chī yào hòu liǎng ge xiǎoshí búyào hē chá.","vi":"Bác sĩ nói anh không được uống trà trong vòng hai giờ sau khi uống thuốc."},
+{"s":"B","zh":"医生还说什么了？","py":"Yīshēng hái shuō shénme le?","vi":"Bác sĩ còn dặn gì nữa không?"},
+{"s":"A","zh":"医生让你听我的。","py":"Yīshēng ràng nǐ tīng wǒ de.","vi":"Bác sĩ bảo anh nghe lời em."}],
+"words":[["别","bié","phó.","đừng"]]},
+{"n":3,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"你怎么买了这么多东西啊？","py":"Nǐ zěnme mǎile zhème duō dōngxi a?","vi":"Sao anh mua nhiều thứ vậy?"},
+{"s":"B","zh":"哥哥今天中午回来吃饭。","py":"Gēge jīntiān zhōngwǔ huílai chī fàn.","vi":"Trưa nay anh trai về ăn cơm."},
+{"s":"A","zh":"我看看买什么了。羊肉、鸡蛋、面条、西瓜……真不少！妈妈呢？","py":"Wǒ kànkan mǎi shénme le. Yángròu, jīdàn, miàntiáo, xīguā…… zhēn bù shǎo! Māma ne?","vi":"Để em xem anh mua gì nào. Thịt cừu, trứng gà, mì sợi, dưa hấu... Nhiều thật! Mẹ đâu rồi?"},
+{"s":"B","zh":"正在准备午饭呢！","py":"Zhèngzài zhǔnbèi wǔfàn ne!","vi":"Mẹ đang chuẩn bị bữa trưa!"}],
+"words":[["哥哥","gēge","dt.","anh trai"],["鸡蛋","jīdàn","dt.","trứng gà"],["西瓜","xīguā","dt.","dưa hấu"],["正在","zhèngzài","phó.","đang"]]},
+{"n":4,"sceneZh":"在家里","sceneVi":"Ở nhà","lines":[
+{"s":"A","zh":"你在找什么？","py":"Nǐ zài zhǎo shénme?","vi":"Anh đang tìm gì vậy?"},
+{"s":"B","zh":"你看见我的手机了吗？白色的。","py":"Nǐ kànjiàn wǒ de shǒujī le ma? Báisè de.","vi":"Em có thấy điện thoại di động của anh không? Điện thoại màu trắng đó."},
+{"s":"A","zh":"别找了，手机在桌子上呢，电脑旁边。","py":"Bié zhǎo le, shǒujī zài zhuōzi shang ne, diànnǎo pángbiān.","vi":"Đừng tìm nữa, nó ở trên bàn kìa, bên cạnh máy vi tính."},
+{"s":"B","zh":"你看见我的衣服了吗？红色的那件。","py":"Nǐ kànjiàn wǒ de yīfu le ma? Hóngsè de nà jiàn.","vi":"Còn cái áo màu đỏ của anh, em có thấy không vậy?"},
+{"s":"A","zh":"那件衣服我帮你洗了，在外边呢。","py":"Nà jiàn yīfu wǒ bāng nǐ xǐ le, zài wàibian ne.","vi":"Em đã giặt giúp anh rồi, đang để bên ngoài."}],
+"words":[["手机","shǒujī","dt.","điện thoại di động"],["洗","xǐ","đgt.","giặt, rửa"]]}],
+"notes":[
+{"titleZh":"祈使句：不要……了；别……了","titleVi":"Câu cầu khiến: 不要……了/别……了","vi":"Mẫu câu này được dùng để diễn tả ý ngăn cản hay cấm đoán ai làm việc gì.",
+ "table":{"head":["不要","Động từ (+ Tân ngữ)","了"],"rows":[["不要","玩手机","了。"],["不要","做饭","了。"],["不要","看电视","了。"]]},
+ "table2":{"head":["别","Động từ (+ Tân ngữ)","了"],"rows":[["别","睡觉","了。"],["别","看书","了。"],["别","看报纸","了。"]]}},
+{"titleZh":"介词“对”","titleVi":"Giới từ 对","vi":"Giới từ 对 có thể được dùng để chỉ mối tương quan giữa người và người, người và sự vật, sự vật và sự vật.",
+ "table":{"head":["Chủ ngữ","对","Tân ngữ","Động từ/Tính từ"],"rows":[["跑步","对","身体","很好。"],["老师","对","学生","非常好。"],["看电视","对","学汉语","有帮助。"]]}}],
+"questionsKind":"comprehension",
+"questions":[["孩子们正在做什么？","Háizimen zhèngzài zuò shénme?"],["妈妈为什么不让他们看电视了？","Māma wèi shénme bú ràng tāmen kàn diànshì le?"],["吃药以后可以喝茶吗？","Chī yào yǐhòu kěyǐ hē chá ma?"],["他今天都买了什么东西？为什么要买这么多？","Tā jīntiān dōu mǎile shénme dōngxi? Wèi shénme yào mǎi zhème duō?"],["你知道男的正在找什么吗？","Nǐ zhīdào nán de zhèngzài zhǎo shénme ma?"]]}

@@ -1,0 +1,40 @@
+{"lesson":15,"titleZh":"其他都没什么问题。","titlePinyin":"Qítā dōu méi shénme wèntí.","titleVi":"Những câu khác đều không có vấn đề gì.","page":141,
+"texts":[
+{"n":1,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","page":142,"lines":[
+{"s":"大山","zh":"老师，我来中国留学两年了，但是我的汉语水平提高得一点儿也不快啊。","py":"Lǎoshī, wǒ lái Zhōngguó liú xué liǎng nián le, dànshì wǒ de Hànyǔ shuǐpíng tí gāo de yìdiǎnr yě bú kuài a."},
+{"s":"老师","zh":"你每天认真学习，做练习、完成作业，一直不错啊。","py":"Nǐ měi tiān rènzhēn xuéxí, zuò liànxí, wán chéng zuòyè, yìzhí búcuò a."},
+{"s":"大山","zh":"这是我昨天的作业，您帮我看看对不对。","py":"Zhè shì wǒ zuótiān de zuòyè, nín bāng wǒ kànkan duì bu duì."},
+{"s":"老师","zh":"写得不错，除了这个句子意思有些不清楚外，其他都没什么问题。","py":"Xiě de búcuò, chúle zhège jùzi yìsi yǒuxiē bù qīngchu wài, qítā dōu méi shénme wèntí."},
+{"s":"大山","zh":"谢谢老师！","py":"Xièxie lǎoshī!"},
+{"s":"老师","zh":"以后有什么不明白的地方，可以给我打电话或者发电子邮件。","py":"Yǐhòu yǒu shénme bù míngbai de dìfang, kěyǐ gěi wǒ dǎ diànhuà huòzhě fā diànzǐ yóujiàn."}],
+"words":[["留学","liú xué","đgt.","du học"],["水平","shuǐpíng","dt.","trình độ"],["提高","tí gāo","đgt.","nâng cao, tiến bộ"],["练习","liànxí","dt.","bài tập"],["完成","wán chéng","đgt.","hoàn thành"],["句子","jùzi","dt.","câu"],["其他","qítā","dt.","cái khác"],["发","fā","đgt.","gửi, gửi đi"]]},
+{"n":2,"sceneZh":"在教室","sceneVi":"Trong lớp học","page":142,"lines":[
+{"s":"学生","zh":"老师，除了小云，其他人都来了。","py":"Lǎoshī, chúle Xiǎoyún, qítā rén dōu lái le."},
+{"s":"老师","zh":"比赛马上就要开始了，小云怎么还没来？","py":"Bǐsài mǎshàng jiù yào kāishǐ le, Xiǎoyún zěnme hái méi lái?"},
+{"s":"学生","zh":"刚才给她打电话了，她在路上呢。","py":"Gāngcái gěi tā dǎ diànhuà le, tā zài lùshang ne."},
+{"s":"老师","zh":"不等她了，我先给大家讲讲这次比赛的要求和一些需要注意的地方。","py":"Bù děng tā le, wǒ xiān gěi dàjiā jiǎngjiang zhè cì bǐsài de yāoqiú hé yìxiē xūyào zhù yì de dìfang."},
+{"s":"学生","zh":"老师，您放心，今天的比赛我们一定能拿第一。","py":"Lǎoshī, nín fàngxīn, jīntiān de bǐsài wǒmen yídìng néng ná dì yī."}],
+"words":[["要求","yāoqiú","dt.","yêu cầu"],["注意","zhù yì","đgt.","chú ý"]],
+"proper":[["小云","Xiǎoyún","bạn Vân (tên người)"]]},
+{"n":3,"sceneZh":"在休息室","sceneVi":"Trong phòng giải lao","page":142,"lines":[
+{"s":"同事","zh":"现在用电脑上网真方便啊！","py":"Xiànzài yòng diànnǎo shàng wǎng zhēn fāngbiàn a!"},
+{"s":"小刚","zh":"是啊，除了看新闻，人们还可以在网上听歌、看电影、买东西。","py":"Shì a, chúle kàn xīnwén, rénmen hái kěyǐ zài wǎngshang tīng gē, kàn diànyǐng, mǎi dōngxi."},
+{"s":"同事","zh":"对了，你从网上买的那件衣服呢？怎么没见你穿？","py":"Duìle, nǐ cóng wǎngshang mǎi de nà jiàn yīfu ne? Zěnme méi jiàn nǐ chuān?"},
+{"s":"小刚","zh":"那件衣服我穿着有点儿小，给我弟弟了。","py":"Nà jiàn yīfu wǒ chuānzhe yǒudiǎnr xiǎo, gěi wǒ dìdi le."},
+{"s":"同事","zh":"他满意吗？","py":"Tā mǎnyì ma?"},
+{"s":"小刚","zh":"不用花钱，还有新衣服穿，他满意极了。","py":"Búyòng huā qián, hái yǒu xīn yīfu chuān, tā mǎnyì jí le."}],
+"words":[["上网","shàng wǎng","đgt.","lên mạng"],["除了","chúle","giới.","ngoài... ra"],["新闻","xīnwén","dt.","tin tức"],["花","huā","đgt.","tốn, tiêu tốn"],["极(了)","jí (le)","phó.","hết sức, cực kỳ"]]},
+{"n":4,"sceneZh":null,"sceneVi":null,"page":143,"lines":[
+{"s":null,"zh":"除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。","py":"Chúle Chūnjié, Zhōngqiū jié yǐwài, píjiǔ jié yě shì zhèli hěn zhòngyào de yí ge jiérì."},
+{"s":null,"zh":"这个地方每年夏天都要举行一次啤酒节。","py":"Zhège dìfang měi nián xiàtiān dōu yào jǔxíng yí cì píjiǔ jié."},
+{"s":null,"zh":"在啤酒节上，你可以喝到世界上不同地方的啤酒。","py":"Zài píjiǔ jié shang, nǐ kěyǐ hēdào shìjiè shang bùtóng dìfang de píjiǔ."},
+{"s":null,"zh":"除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。","py":"Chúle hē píjiǔ, nǐ hái kěyǐ zài jiēdào liǎng biān kàndào shìjiè shang bùtóng dìfang de gēwǔ."},
+{"s":null,"zh":"你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。","py":"Nǐ xiǎng bu xiǎng liǎojiě shìjiè gègè dìfang de píjiǔ wénhuà? Lái zhèli de píjiǔ jié kànkan ba."}],
+"words":[["节日","jiérì","dt.","ngày lễ"],["*举行","jǔxíng","đgt.","tổ chức (hội họp, thi đấu...)"],["世界","shìjiè","dt.","thế giới"],["街道","jiēdào","dt.","đường, đường phố"],["*各","gè","đt.","mỗi"],["文化","wénhuà","dt.","văn hóa"]]}],
+"notes":[
+{"titleZh":"除了……以外，都/还/也……","titleVi":"Cấu trúc 除了……以外, 都/还/也……","page":144,"vi":"Cấu trúc 除了……以外, 都…… được dùng để cho biết ngoại trừ thành phần được đề cập thì tất cả các phần còn lại trong một phạm vi nào đó đều có đặc điểm giống nhau. 以外 có thể được lược bỏ. Cấu trúc 除了……以外, 还/也…… diễn tả ý vẫn còn có những thành phần khác có đặc điểm giống với thành phần được đề cập trước đó. Trong cấu trúc này, chủ ngữ được đặt ở đầu câu hoặc ở trước 还/也.","examples":[{"zh":"除了这个汉字以外，别的汉字我都认识。"},{"zh":"除了我以外，大家都听懂了。"},{"zh":"除了这个句子意思有些不清楚外，其他都没什么问题。"},{"zh":"除了小云，其他人都来了。"},{"zh":"除了唱歌以外，他还喜欢跳舞。"},{"zh":"除了汉语以外，我还会说英语。"},{"zh":"上网除了看新闻，还可以听音乐。"},{"zh":"除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。"}],
+"practice":{"vi":"Viết lại các câu sau. Ví dụ: 春节很重要，中秋节也是很重要的节日。——除了春节以外，中秋节也是很重要的节日。","items":["我喜欢春天，也喜欢夏天。——____","我们班只有王老师是中国人，其他人都是外国人。——____","我只想吃西瓜，其他水果都不想吃。——____"]}},
+{"titleZh":"疑问代词活用2","titleVi":"Đại từ nghi vấn được sử dụng linh hoạt (2)","page":144,"vi":"Trong tiếng Trung Quốc, 什么 có thể được dùng làm đại từ chỉ thị để thay thế người hay sự vật không xác định, thể hiện sắc thái lịch sự, lễ phép hơn. Nghĩa của câu không thay đổi khi 什么 được lược bỏ.","examples":[{"zh":"这个饭馆有没有什么特别好吃的菜？"},{"zh":"周末你有没有什么打算？"},{"zh":"你写得很好，没什么问题。"},{"zh":"以后有什么不明白的地方，可以给我打电话或者发电子邮件。"}],
+"practice":{"vi":"Hoàn thành các mẫu đối thoại sau.","items":["A：____B：周末我跟朋友打算去爬山。","A：____B：对不起，我很少看电影，不知道哪个好看。","A：____B：没有了，老师，我都懂了。"]}},
+{"titleZh":"程度的表达：极了","titleVi":"Cách diễn tả mức độ: 极了","page":145,"vi":"Cấu trúc “tính từ/động từ chỉ trạng thái tâm lý + 极了” có thể được dùng để diễn tả mức độ cao nhất.","examples":[{"zh":"我的小狗可爱极了。"},{"zh":"今天天气冷极了。"},{"zh":"那件衣服我喜欢极了。"},{"zh":"他满意极了。"}],
+"practice":{"vi":"Hoàn thành các câu sau.","items":["外边____，我们别出去了，在家里休息吧。","我工作了一天，____。","她唱歌____，大家都爱听。"]}}]}

@@ -1,0 +1,35 @@
+{"lesson":6,"titleZh":"你怎么不吃了？","titlePinyin":"Nǐ zěnme bù chī le?","titleVi":"Sao anh không ăn nữa?","page":55,
+"texts":[
+{"n":1,"sceneZh":"在学校","sceneVi":"Ở trường","lines":[
+{"s":"A","zh":"你知道小王今天什么时候来学校吗？","py":"Nǐ zhīdào Xiǎo Wáng jīntiān shénme shíhou lái xuéxiào ma?","vi":"Bạn có biết hôm nay cậu Vương sẽ đến trường khi nào không?"},
+{"s":"B","zh":"他已经来了。","py":"Tā yǐjīng lái le.","vi":"Cậu ấy đã đến rồi."},
+{"s":"A","zh":"你怎么知道他来了？","py":"Nǐ zěnme zhīdào tā lái le?","vi":"Sao bạn biết cậu ấy đã đến?"},
+{"s":"B","zh":"我在门外看见他的自行车了。","py":"Wǒ zài mén wài kànjiàn tā de zìxíngchē le.","vi":"Mình thấy xe đạp của cậu ấy ở ngoài cửa."}],
+"words":[["门","mén","dt.","cửa, cổng"],["外","wài","dt.","bên ngoài"],["*自行车","zìxíngchē","dt.","xe đạp"]]},
+{"n":2,"sceneZh":"在饭馆","sceneVi":"Ở quán ăn","lines":[
+{"s":"A","zh":"今天的羊肉很好吃，你怎么不吃了？","py":"Jīntiān de yángròu hěn hǎochī, nǐ zěnme bù chī le?","vi":"Món thịt cừu hôm nay rất ngon, sao anh không ăn nữa?"},
+{"s":"B","zh":"这个星期天天都吃羊肉，不想吃了。","py":"Zhège xīngqī tiāntiān dōu chī yángròu, bù xiǎng chī le.","vi":"Tuần này ngày nào tôi cũng ăn thịt cừu nên chẳng muốn ăn nữa."},
+{"s":"A","zh":"那你还想吃什么？","py":"Nà nǐ hái xiǎng chī shénme?","vi":"Vậy anh còn muốn ăn món gì?"},
+{"s":"B","zh":"来一点儿面条吧。","py":"Lái yìdiǎnr miàntiáo ba.","vi":"Cho tôi mì sợi đi."}],
+"words":[["羊肉","yángròu","dt.","thịt dê/cừu"],["好吃","hǎochī","tt.","ngon"],["面条","miàntiáo","dt.","mì sợi"]]},
+{"n":3,"sceneZh":"在健身房","sceneVi":"Ở phòng tập thể dục","lines":[
+{"s":"A","zh":"昨天你们怎么都没去打篮球？","py":"Zuótiān nǐmen zěnme dōu méi qù dǎ lánqiú?","vi":"Hôm qua sao các anh không đi chơi bóng rổ?"},
+{"s":"B","zh":"因为昨天下雨，所以我们都没去。我去游泳了。","py":"Yīnwèi zuótiān xià yǔ, suǒyǐ wǒmen dōu méi qù. Wǒ qù yóu yǒng le.","vi":"Chúng tôi không chơi vì hôm qua trời mưa. Nhưng tôi đi bơi."},
+{"s":"A","zh":"你经常游泳吗？","py":"Nǐ jīngcháng yóu yǒng ma?","vi":"Anh có đi bơi thường xuyên không?"},
+{"s":"B","zh":"这个月我天天游泳，我现在七十公斤了。","py":"Zhège yuè wǒ tiāntiān yóu yǒng, wǒ xiànzài qīshí gōngjīn le.","vi":"Tháng này ngày nào tôi cũng đi bơi, hiện giờ tôi đã 70 kg rồi."}],
+"words":[["打篮球","dǎ lánqiú","","chơi bóng rổ"],["因为","yīnwèi","liên.","bởi vì"],["所以","suǒyǐ","liên.","cho nên"],["游泳","yóu yǒng","đgt.","bơi"],["*经常","jīngcháng","phó.","thường xuyên"],["*公斤","gōngjīn","lượng.","kilôgram"]]},
+{"n":4,"sceneZh":"在办公室","sceneVi":"Trong văn phòng","lines":[
+{"s":"A","zh":"这两天怎么没看见小张？","py":"Zhè liǎng tiān zěnme méi kànjiàn Xiǎo Zhāng?","vi":"Mấy ngày nay sao tôi không thấy anh Trương?"},
+{"s":"B","zh":"他去北京了。","py":"Tā qù Běijīng le.","vi":"Anh ấy đi Bắc Kinh rồi."},
+{"s":"A","zh":"去北京了？是去旅游吗？","py":"Qù Běijīng le? Shì qù lǚyóu ma?","vi":"Đi Bắc Kinh à? Có phải đi du lịch không?"},
+{"s":"B","zh":"不是，听说是去看他姐姐。","py":"Bú shì, tīngshuō shì qù kàn tā jiějie.","vi":"Không phải, nghe nói là đi thăm chị của anh ấy."}],
+"words":[["姐姐","jiějie","dt.","chị gái"]]}],
+"notes":[
+{"titleZh":"疑问代词“怎么”","titleVi":"Đại từ nghi vấn 怎么","vi":"Cấu trúc “怎么 + động từ/tính từ” được dùng để hỏi về nguyên nhân của sự việc nào đó và thường diễn tả thái độ ngạc nhiên.",
+ "table":{"head":["Chủ ngữ","怎么","Động từ/Tính từ"],"rows":[["你","怎么","不高兴？"],["今天","怎么","这么热？"],["昨天你们","怎么","都没去打篮球？"]]}},
+{"titleZh":"量词的重叠","titleVi":"Sự lặp lại lượng từ","vi":"Khi được lặp lại, lượng từ có nghĩa là mỗi/mọi. Cách này được dùng để nhấn mạnh rằng mọi thành viên/sự vật trong nhóm nào đó đều có một điểm chung. Sau lượng từ, người ta thường dùng 都.",
+ "table":{"head":["Chủ ngữ","Lượng từ được lặp lại","都……"],"rows":[["同学们","个个","都很高兴。"],["这个商店的衣服","件件","都很漂亮。"],["这个星期（我）","天天","都吃羊肉。"]]}},
+{"titleZh":"关联词“因为……，所以……”","titleVi":"Cấu trúc 因为……，所以……","vi":"Hai liên từ 因为 và 所以 được dùng để nối hai mệnh đề có quan hệ nhân quả, trong đó mệnh đề thứ nhất diễn tả nguyên nhân còn mệnh đề thứ hai diễn tả kết quả. Khi đặt câu, ta có thể dùng cả hai liên từ này hoặc chỉ cần dùng một trong hai liên từ.",
+ "table":{"head":["因为……，","所以……"],"rows":[["因为她生病了，","所以没去学校。"],["因为他每天跑步，","所以身体很好。"],["因为昨天下雨，","所以我们都没去（打篮球）。"]]}}],
+"questionsKind":"comprehension",
+"questions":[["小王今天来学校了吗？","Xiǎo Wáng jīntiān lái xuéxiào le ma?"],["他看见小王了没有？","Tā kànjiàn Xiǎo Wáng le méiyǒu?"],["为什么他今天不想吃羊肉？","Wèi shénme tā jīntiān bù xiǎng chī yángròu?"],["为什么昨天他们都没去打篮球？","Wèi shénme zuótiān tāmen dōu méi qù dǎ lánqiú?"],["小张为什么去北京？","Xiǎo Zhāng wèi shénme qù Běijīng?"]]}
