@@ -5,6 +5,8 @@ import tailwindcss from '@tailwindcss/vite'
 import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
+  // GitHub Pages serves the app under /<repo>/; local dev and preview stay at '/'.
+  base: process.env.GITHUB_PAGES === 'true' ? '/bloomingo-phase-1-development/' : '/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
