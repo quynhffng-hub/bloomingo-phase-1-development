@@ -294,6 +294,11 @@ Chặng 0 đủ 10 đơn vị (25 bài): Pinyin, Thanh điệu, Số đếm, Ch�
 - Bài học: mỗi đơn vị thêm l4 «Khởi động và bài tập», l5 «Chữ Hán, vận dụng, tục ngữ (và văn hóa)»; s3-u20-l6 «Phụ lục: bảng từ vựng». Hàm dựng bảng phụ lục dùng chung cho HSK 2 và HSK 3.
 - Test: thêm `hsk3Appendix.test.tsx` (4), 2 test mới trong `stage3Textbook.test.tsx`; số bài 260 → 301; nới timeout test số thứ tự nét (thêm chữ mới). `npm run check` 582/582, build OK; desktop + iPhone 13 không lỗi console, không tràn ngang.
 
+## Git và GitHub Pages — 2026-12-26
+- Mã nguồn lưu tại GitHub `quynhffng-hub/bloomingo-phase-1-development` (nhánh `main`). PDF/DOCX giáo trình gốc, `dist`, `node_modules`, zip không đưa lên Git.
+- Triển khai: `.github/workflows/deploy.yml` build với `GITHUB_PAGES=true` (base `/bloomingo-phase-1-development/`, router dùng `BASE_URL`, `404.html` cho link sâu). Chạy local không đổi.
+- Cần bật Settings → Pages → Source: GitHub Actions. Địa chỉ: https://quynhffng-hub.github.io/bloomingo-phase-1-development/
+
 ## Not yet implemented
 - s0-u1 (Tiếng Phổ thông là gì?) và s0-u10 (Chào hỏi) — chưa có tài liệu nguồn.
 - Chặng 3: không có đáp án bài tập (trang nhantriviet.com bị chặn mạng); bài khóa không có bản dịch tiếng Việt. Chặng 4 trở đi chưa có nguồn.
