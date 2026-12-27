@@ -308,10 +308,15 @@ Chặng 0 đủ 10 đơn vị (25 bài): Pinyin, Thanh điệu, Số đếm, Ch�
 
 ## Chặng 4: khởi động, bài tập, mở rộng, vận dụng, văn hóa, đáp án, phụ lục — 2026-12-27
 - Chép tay phần còn lại của 10 bài HSK 4 vào `references/09-hsk4/mo_rong/NN.json`: 热身 (13 ảnh cắt từ sách → `public/textbook/hsk4/`, `crop_hsk4.py`), câu hỏi theo bài khóa (chữ Hán, không Pinyin vì sách không in), 复述, 选词填空, 扩展 (同字词 + 做一做; loại mục mới `extension` «Mở rộng»), 运用, 文化.
-- Đáp án cuối sách (tr.151–161) cho 热身1, 选词填空, 扩展·做一做 (`phu_luc/dap_an.json` → trường `answerKey`), hiện ở thẻ «Đáp án» ngay sau bài tập. Đáp án 比一比·做一做 chưa đưa vào.
+- Đáp án cuối sách (tr.151–161) cho 热身1, 选词填空, 扩展·做一做 (`phu_luc/dap_an.json` → trường `answerKey`), hiện ở thẻ «Đáp án» ngay sau bài tập. (Đáp án 比一比·做一做 đã bổ sung — xem mục dưới.)
 - Phụ lục tr.137–150 → `data/hsk4_appendix.json` (`build_hsk4_appendix.py`; schema dùng chung `appendixSchemaFor`): 300 từ mới khớp từng dòng với bài học, 15 danh từ riêng, 9 từ bổ sung, 37 từ 旧字新词, 7 từ 补充 (Pinyin CC-CEDICT).
 - Bài học: s4-uN-l4 (khởi động + bài tập), s4-uN-l5 (mở rộng + vận dụng + văn hóa), s4-u10-l6 (phụ lục) → tổng 352 bài.
 - Test: 38 file, 641 test qua; build qua; đã bấm thử s4-u7-l4/l5, s4-u10-l6 trên trình duyệt, không lỗi.
+
+## Chặng 4: đáp án 比一比 + ảnh văn hóa đủ 10 bài — 2026-12-27
+- Đáp án 比一比·做一做 (tr.151–160) cho cả 10 bài: `phu_luc/dap_an.json` (`compare`) → `practice.answerKey`; câu 1–2 lấy từ mẫu của sách. Thẻ «Đáp án» hiện ngay sau thẻ luyện tập trong bài chú thích (s4-uN-l3).
+- Ảnh văn hóa cho bài 1–5, 9, 10 (bài 3 ghép 2 hình ở hai bên đoạn văn; `crop_hsk4.py` nhận nhiều khung) → 20 ảnh, 1,4 MB.
+- Test: 38 file, 642 test qua; build qua.
 
 ## Not yet implemented
 - s0-u1 (Tiếng Phổ thông là gì?) và s0-u10 (Chào hỏi) — chưa có tài liệu nguồn.

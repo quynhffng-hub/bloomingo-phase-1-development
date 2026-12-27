@@ -22,9 +22,15 @@ for f in sorted(glob.glob(os.path.join(H, 'mo_rong', '*.json'))):
     for s in d['sections']:
         if 'crop' not in s: continue
         k += 1
-        p, x0, y0, x1, y1 = s['crop']
-        im = page(p); sc = im.width / 1075
-        c = im.crop((int(x0 * sc), int(y0 * sc), int(x1 * sc), int(y1 * sc)))
+        # one rect [page, x0, y0, x1, y1], or several rects on one page joined side by side (bài 3: two pictures around a paragraph)
+        rects = s['crop'] if isinstance(s['crop'][0], list) else [s['crop']]
+        parts = []
+        for p, x0, y0, x1, y1 in rects:
+            im = page(p); sc = im.width / 1075
+            parts.append(im.crop((int(x0 * sc), int(y0 * sc), int(x1 * sc), int(y1 * sc))))
+        c = Image.new('RGB', (sum(x.width for x in parts), max(x.height for x in parts)), 'white')
+        x = 0
+        for part in parts: c.paste(part, (x, 0)); x += part.width
         if c.width > 900: c = c.resize((900, round(c.height * 900 / c.width)), Image.LANCZOS)
         c.save(f'{OUT}/gtc-l{d["lesson"]:02d}-{k}.jpg', quality=78, optimize=True)
 print('ok')

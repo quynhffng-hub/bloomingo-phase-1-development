@@ -12,10 +12,10 @@
   "translation": "Sách không in bản dịch tiếng Việt của bài khóa (chỉ dịch từ mới, đầu đề, chú thích). Dòng bài khóa để vi = null; app không tự dịch. Đầu đề chú thích không có bản dịch nên titleVi = titleZh.",
   "review": {
    "status": "pinyin-aligned-with-cc-cedict",
-   "note": "Pinyin chép từ khung «拼音课文 Phiên âm» của sách. 656 cặp chữ Hán–Pinyin (đầu đề, tình huống, câu bài khóa, từ mới) căn theo từng chữ với CC-CEDICT: 655 khớp, 0 sai; 1 mục giữ như sách: bài 9 bài khóa 5 «1%…100%» (aligner không đọc ký hiệu %). Ví dụ chú thích không in Pinyin — app chỉ hiện Pinyin khi câu trùng một câu bài khóa. Phần 练一练 (trong chú thích) không có đáp án — app để dạng tự luyện."
+   "note": "Pinyin chép từ khung «拼音课文 Phiên âm» của sách. 656 cặp chữ Hán–Pinyin (đầu đề, tình huống, câu bài khóa, từ mới) căn theo từng chữ với CC-CEDICT: 655 khớp, 0 sai; 1 mục giữ như sách: bài 9 bài khóa 5 «1%…100%» (aligner không đọc ký hiệu %). Ví dụ chú thích không in Pinyin — app chỉ hiện Pinyin khi câu trùng một câu bài khóa. Phần 练一练 (trong chú thích) không có đáp án — app để dạng tự luyện; phần 比一比·做一做 có đáp án ở cuối sách (câu 1–2 là mẫu của sách)."
   },
-  "sections": "Khởi động (热身), bài tập (练习: câu hỏi theo bài khóa, 复述, 选词填空), mở rộng (扩展: 同字词 + 做一做), vận dụng (运用) và văn hóa (文化) chép từ sách (references/09-hsk4/mo_rong/). Câu hỏi theo bài khóa không in Pinyin nên chỉ hiện chữ Hán. Pinyin chỉ ghi ở chỗ sách in (từ khởi động): căn với CC-CEDICT, khớp; 1 chỗ sách in lệch thứ tự âm tiết (bài 1, 《西雅图夜未眠》) đã sắp lại theo chữ và ghi chú. Đáp án 热身1, 选词填空 và 扩展·做一做 lấy từ phần «Đáp án phần bài tập từng bài» cuối sách (tr.151–161). Ảnh minh họa cắt từ trang sách (public/textbook/hsk4/).",
-  "missing": "Bài khóa không có bản dịch tiếng Việt trong sách. Đáp án phần 比一比·做一做 (thuộc chú thích ngữ pháp, tr.151–161) chưa đưa vào app. Phụ lục từ vựng ở data/hsk4_appendix.json."
+  "sections": "Khởi động (热身), bài tập (练习: câu hỏi theo bài khóa, 复述, 选词填空), mở rộng (扩展: 同字词 + 做一做), vận dụng (运用) và văn hóa (文化) chép từ sách (references/09-hsk4/mo_rong/). Câu hỏi theo bài khóa không in Pinyin nên chỉ hiện chữ Hán. Pinyin chỉ ghi ở chỗ sách in (từ khởi động): căn với CC-CEDICT, khớp; 1 chỗ sách in lệch thứ tự âm tiết (bài 1, 《西雅图夜未眠》) đã sắp lại theo chữ và ghi chú. Đáp án 热身1, 比一比·做一做, 选词填空 và 扩展·做一做 lấy từ phần «Đáp án phần bài tập từng bài» cuối sách (tr.151–161). Ảnh minh họa cắt từ trang sách (public/textbook/hsk4/).",
+  "missing": "Bài khóa không có bản dịch tiếng Việt trong sách. Phụ lục từ vựng ở data/hsk4_appendix.json."
  },
  "lessons": [
   {
@@ -640,7 +640,17 @@
        "你____不在办公室，我把东西给你同事了。",
        "不好意思，____我太忙了，没时间跟你说话。",
        "我____搬来一个星期，对这儿的环境还不太熟悉。"
-      ]
+      ],
+      "answerKey": {
+       "page": 151,
+       "items": [
+        "刚/刚才",
+        "刚",
+        "刚才",
+        "刚才",
+        "刚"
+       ]
+      }
      }
     },
     {
@@ -1221,6 +1231,10 @@
      "titleVi": "Ngày lễ Tình nhân của Trung Quốc – Ngày lễ Thất tịch",
      "bodyVi": "Mồng bảy tháng bảy âm lịch hằng năm là ngày lễ Thất tịch – ngày lễ truyền thống của dân tộc Hán ở Trung Quốc. Những người tham gia các hoạt động trong ngày hôm đó chủ yếu là các thiếu nữ và mục đích của những hoạt động ấy chủ yếu là để cầu xin ban tài khéo léo (xe chỉ luồn kim, làm các đồ vật nhỏ, trưng bày trái cây), vì vậy ngày này còn được gọi là ngày lễ Khất xảo (ngày lễ cầu xin ban tài khéo léo), ngày lễ thiếu nữ hoặc ngày lễ nữ nhi. Bắt nguồn từ câu chuyện tình yêu của Ngưu Lang và Chức Nữ, ngày lễ Thất tịch có sắc thái lãng mạn nhất trong số các ngày lễ truyền thống của Trung Quốc và cũng được xem là ngày lễ Tình nhân của Trung Quốc.",
      "bodyZh": "每年农历七月初七这一天是中国汉族的传统节日“七夕节”。因为当天活动的主要参加者是少女，而节日活动的内容又是以“乞巧（穿针引线、做些小物品、摆上些瓜果）”为主，所以人们称这天为“乞巧节”或“少女节”、“女儿节”。“七夕节”来源于牛郎和织女的爱情故事，是中国传统节日中最具浪漫色彩的节日，也被认为是“中国的情人节”。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l01-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 1: Ngày lễ Tình nhân của Trung Quốc – Ngày lễ Thất tịch"
+     },
      "items": [],
      "tables": []
     }
@@ -1812,7 +1826,17 @@
        "今天早上起床晚了，上课____迟到了。",
        "我的房间跟这个教室____大。",
        "要不是你给我打电话，我____忘了咱俩见面的事。"
-      ]
+      ],
+      "answerKey": {
+       "page": 152,
+       "items": [
+        "差不多/几乎",
+        "差不多",
+        "几乎",
+        "差不多",
+        "几乎"
+       ]
+      }
      }
     },
     {
@@ -2415,6 +2439,10 @@
      "titleVi": "Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè.",
      "bodyVi": "Người Trung Quốc có câu tục ngữ: Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè. Trong cuộc sống, bạn bè vô cùng quan trọng. Kết bạn là văn hóa, là tri thức. Quan điểm kết bạn của người Trung Quốc được thể hiện qua tám chữ: có phúc cùng hưởng, có họa cùng chia. Khi có chuyện vui hoặc tốt đẹp, bạn chia sẻ với bạn bè; khi gặp khó khăn, bạn nói ra và cùng bạn bè nghĩ cách giải quyết. Nếu nghĩ đến người khác nhiều hơn và đặt mình vào hoàn cảnh của họ để xem xét vấn đề thì bạn sẽ càng dễ có được tình bạn.",
      "bodyZh": "中国有句俗话叫“在家靠父母，出门靠朋友”。朋友在我们的生活中非常重要。交朋友是一种文化，也是一种学问。中国人的交友观可以用八个字来形容，那就是“有福同享，有难同当”，你有什么高兴或者好的事情，说出来与朋友分享；你有什么难处，说出来与朋友一起想解决的办法。多为他人想想，站在别人的立场上想问题更容易获得一份友谊。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l02-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 2: Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè."
+     },
      "items": [],
      "tables": []
     }
@@ -3031,7 +3059,17 @@
        "上个月经理去上海参加了____的一个重要会议。",
        "等一会儿吧，我先看看菜单。____，给我来杯绿茶。",
        "衬衫没问题，但是裤子颜色不太好，你____换一条吧。"
-      ]
+      ],
+      "answerKey": {
+       "page": 153,
+       "items": [
+        "另外/另",
+        "另外",
+        "另外",
+        "另外",
+        "另外/另"
+       ]
+      }
      }
     },
     {
@@ -3616,6 +3654,10 @@
      "titleVi": "Kiểu áo Tôn Trung Sơn và xường xám",
      "bodyVi": "Kiểu áo Tôn Trung Sơn và xường xám là trang phục truyền thống trang trọng của đàn ông và phụ nữ Trung Quốc. Kiểu áo Tôn Trung Sơn là trang phục do ông Tôn Trung Sơn (nhà lãnh đạo cách mạng dân chủ Trung Quốc) thiết kế bằng cách kết hợp các đặc điểm của trang phục kiểu Tây và trang phục kiểu Trung Quốc. Cổ áo lật đứng của trang phục này tượng trưng cho tư tưởng trị quốc nghiêm khắc của Tôn Trung Sơn, bốn chiếc túi áo tượng trưng cho bốn giá trị tư tưởng đạo đức truyền thống của Trung Quốc: lễ, nghĩa, liêm, sỉ. Ngày nay, xường xám được giới thời trang quốc tế ca ngợi là đại diện cho trang phục của phụ nữ phương Đông. Kiểu dáng của xường xám – với đường nét đơn giản, đẹp và trang nhã – rất phù hợp với vóc dáng của phụ nữ. Xường xám thường xuất hiện trên phim, truyền hình và các cuộc trình diễn thời trang. Đối với phụ nữ ngày nay, mặc xường xám đã trở thành mốt.",
      "bodyZh": "中山装和旗袍分别是中国男士和女士的传统正式服装。“中山装”是中国民主革命的开拓者孙中山先生综合了西式服装与中式服装的特点设计出来的。它的直翻领代表孙中山严谨的治国理念，四个口袋代表中国四种传统的道德思想，即礼、义、廉、耻。旗袍，被当代国际服装界誉为“东方女装的代表”，旗袍的造型与妇女的体态相适合，线条简单，优美大方。在电影、电视、时装展中经常会看到，现在女人穿旗袍已经成了一种时尚。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l03-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 3: Kiểu áo Tôn Trung Sơn và xường xám"
+     },
      "items": [],
      "tables": []
     }
@@ -4157,7 +4199,17 @@
        "____我大学是学中文专业的，只是后来当了律师。",
        "我____星期二就能回来，但是公司让我再调查一下，所以我就留下继续工作了。",
        "我在后面叫她，可她一直没回头。等到了她身边，才发现____我认错人了。"
-      ]
+      ],
+      "answerKey": {
+       "page": 154,
+       "items": [
+        "原来/本来",
+        "原来",
+        "原来/本来",
+        "本来",
+        "原来"
+       ]
+      }
      }
     },
     {
@@ -4727,6 +4779,10 @@
      "titleVi": "Cho con cá không bằng dạy bắt cá.",
      "bodyVi": "Người Trung Quốc có câu: Cho con cá không bằng dạy bắt cá. Câu này có nghĩa là truyền dạy cho người khác phương pháp học được kiến thức, làm ra của cải sẽ tốt hơn việc trao cho họ kiến thức hoặc của cải có sẵn. Chân lý đằng sau câu nói trên rất đơn giản: cá là mục đích, bắt cá là phương pháp, nếu muốn có cá ăn lâu dài thì ta phải học cách bắt cá. Trong công việc cũng vậy, nếu ai đó gặp khó khăn thì giải pháp tốt nhất không phải là hoàn thành công việc thay họ mà là hướng dẫn họ cách giải quyết vấn đề và khắc phục khó khăn.",
      "bodyZh": "中国有句话叫“授人以鱼不如授人以渔（shòu rén yǐ yú bùrú shòu rén yǐ yú）”，意思是说传授给人既有知识或财富等，不如传授给人学习知识或获得财富的方法。这句话道理其实很简单，“鱼”是目的，“渔（钓鱼）”是方法，如果想永远有鱼吃，那就要学会钓鱼的方法。在工作中也是这样，如果别人遇到困难，最好的办法不是替他完成工作，而是教给他解决问题、克服困难的方法。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l04-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 4: Cho con cá không bằng dạy bắt cá."
+     },
      "items": [],
      "tables": []
     }
@@ -5358,7 +5414,17 @@
        "这家饭馆的面味道很____，在当地非常受欢迎。",
        "她换上了新买的那双鞋，穿了一条裙子，看上去____好看，又说又笑，好像变了一个人。",
        "现在对历史感兴趣的人越来越少了，所以我写了几本书，希望能引起人们的注意，____年轻人。"
-      ]
+      ],
+      "answerKey": {
+       "page": 155,
+       "items": [
+        "尤其/特别",
+        "特别",
+        "特别",
+        "特别",
+        "尤其"
+       ]
+      }
      }
     }
    ],
@@ -5857,6 +5923,10 @@
      "titleVi": "Thói quen mua sắm của người Trung Quốc",
      "bodyVi": "Mua sắm gần như là việc xảy ra hằng ngày trong cuộc sống của chúng ta. Ngày nay, nhiều trung tâm thương mại không chỉ là nơi mua sắm mà còn có khu vui chơi, giải trí, ăn uống, do đó có thể thỏa mãn nhu cầu của mọi thành viên trong một gia đình. Với nhiều người, đi dạo tại các trung tâm mua sắm đã trở thành một phần của cuộc sống gia đình. Khi mua hàng ở một số cửa hàng nhỏ, bạn có thể mặc cả; và nếu biết cách mặc cả, bạn có thể mua được thứ mình muốn với giá rẻ hơn. Ngoài ra, việc mua sắm qua mạng cũng ngày càng phổ biến. Có thể thấy là ngày nay, phương thức mua sắm của mọi người đã trở nên đa dạng hơn.",
      "bodyZh": "购物是我们生活中几乎每天都要发生的事情。目前很多商场集购物、休闲、娱乐、餐饮等多种功能于一体，可以满足一个家庭所有成员的需求。逛商场已经成为人们家庭生活的一部分。在一些小店里买东西还可以砍价，如果掌握一些砍价的方法，你就可以用更低的价格买到你想要的东西。另外，现在网上购物也越来越流行了。总之，人们购物的方式越来越丰富了。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l05-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 5: Thói quen mua sắm của người Trung Quốc"
+     },
      "items": [],
      "tables": []
     }
@@ -6425,7 +6495,17 @@
        "这瓶葡萄酒____一千块。",
        "这个问题____大家注意。",
        "一件毛衣不____花两千块。"
-      ]
+      ],
+      "answerKey": {
+       "page": 156,
+       "items": [
+        "值得/值",
+        "值得",
+        "值",
+        "值得",
+        "值得"
+       ]
+      }
      }
     },
     {
@@ -7549,7 +7629,17 @@
        "已经这么晚了，老师____休息了，你别打电话了。",
        "我看这是不____的事情，网上的消息可不能全信。",
        "你看，那个人最____想做什么？"
-      ]
+      ],
+      "answerKey": {
+       "page": 157,
+       "items": [
+        "估计/可能",
+        "估计",
+        "估计/可能",
+        "可能",
+        "可能"
+       ]
+      }
      }
     },
     {
@@ -8803,7 +8893,17 @@
        "那个饭馆的菜不仅好吃，而且价格不贵，以后咱们可以____去。",
        "这个工作____要加班，几乎没时间陪孩子，这个让我受不了。",
        "很多30岁左右的年轻人，平时工作紧张，他们____是饿了才吃饭，渴了才喝水。"
-      ]
+      ],
+      "answerKey": {
+       "page": 158,
+       "items": [
+        "往往/经常",
+        "经常",
+        "经常",
+        "经常",
+        "往往/经常"
+       ]
+      }
      }
     }
    ],
@@ -9903,7 +10003,17 @@
        "我不了解这件事情的____，你问问其他人吧。",
        "____这段时间的学习，他的汉语水平提高了不少。",
        "有些人____节食的方法来减肥，虽然有效，但是时间长了对身体没有好处。"
-      ]
+      ],
+      "answerKey": {
+       "page": 159,
+       "items": [
+        "通过/经过",
+        "通过",
+        "经过",
+        "通过/经过",
+        "通过"
+       ]
+      }
      }
     },
     {
@@ -10486,6 +10596,10 @@
      "titleVi": "Bí quyết của sự thành công",
      "bodyVi": "Tục ngữ Trung Quốc có câu: Đường đi nghìn dặm bắt đầu từ bước đầu tiên. Câu này nói với chúng ta rằng nếu muốn thành công thì phải bắt đầu làm từ việc nhỏ và phải kiên trì. Kiên trì là việc dễ nhất mà cũng là việc khó nhất trong cuộc đời này. Nói đó là việc dễ vì bất kỳ ai cũng có thể làm được nếu họ muốn, nói đó là việc khó vì số người thật sự làm được như vậy là rất ít. Bí quyết của thành công chính là lòng kiên trì chứ chẳng phải là điều gì thần bí. Do vậy, trong lúc nỗ lực thực hiện công việc nào đó, nếu gặp khó khăn thì bạn đừng bỏ cuộc.",
      "bodyZh": "中国有句俗话，叫作“千里之行，始于足下”。它告诉我们，要想成功必须从小事做起，并且懂得坚持。世间最容易的事是坚持，最难的事也是坚持。说它容易，是因为只要愿意做，人人能做到；说它难，是因为真正能做到的，终究只是少数人。成功在于坚持，这是一个并不神秘的秘诀。如果在努力的过程中遇到困难，也不要放弃。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l09-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 9: Bí quyết của sự thành công"
+     },
      "items": [],
      "tables": []
     }
@@ -10999,7 +11113,17 @@
        "大部分人每天晚上至少应该睡7个小时，____这个标准并不适合每一个人。",
        "对不起，先生，我们店的刷卡机坏了，只能用现金。____商场附近有家银行，您出了门右转，走到头儿就能看到。",
        "这次亲戚来北京____住两三天，就让他来家里住吧，不用住宾馆了。"
-      ]
+      ],
+      "answerKey": {
+       "page": 160,
+       "items": [
+        "不过/但是",
+        "不过",
+        "不过/但是",
+        "不过",
+        "不过"
+       ]
+      }
      }
     },
     {
@@ -11599,6 +11723,10 @@
      "titleVi": "Tri túc thường lạc",
      "bodyVi": "Thành ngữ Trung Quốc có câu 知足常乐 (Tri túc thường lạc). Nói theo cách đơn giản, câu này có nghĩa là nếu hài lòng với những gì mình có thì bạn sẽ thấy vui vẻ. Đích đến của đời người là giữ được tâm trạng vui vẻ. Tiền bạc không phải là mục tiêu duy nhất để theo đuổi; cuộc đời còn có những thứ khác quan trọng hơn, chẳng hạn một cơ thể khỏe mạnh, một người yêu biết cảm thông chia sẻ, một gia đình đầm ấm hạnh phúc, một công việc yêu thích – đây là những thứ không thể mua được bằng tiền. Nếu bạn hài lòng với những gì mình có thì cuộc sống của bạn mỗi ngày đều ngập tràn niềm vui.",
      "bodyZh": "中国有个成语叫“知足常乐”。简单地说就是知道满足，才会快乐。人生的最高境界是心情愉快，金钱并不是唯一追求的目标，还有其他更重要的东西。比如，你有一个健康的身体、一个知心的爱人、一个温暖幸福的家庭、一份自己喜爱的工作，这些都不是用金钱能买到的。知足常乐，可以使你的生活每天都阳光灿烂，春暖花开。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l10-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 10: Tri túc thường lạc"
+     },
      "items": [],
      "tables": []
     }

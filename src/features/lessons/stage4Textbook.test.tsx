@@ -122,6 +122,23 @@ describe('HSK 4 warm-up, exercises, extension, application, culture', () => {
   })
 })
 
+describe('HSK 4 比一比 answers and culture pictures', () => {
+  it('each 比一比 practice has five answers (two worked samples + the printed key) on a card after the exercise', () => {
+    for (const l of hsk4Textbook) {
+      const compare = l.notes.filter((n) => n.titleZh.startsWith('比一比'))
+      expect(compare.length, `bài ${l.lesson}`).toBe(1)
+      expect(compare[0]!.practice!.answerKey!.items).toHaveLength(5)
+      expect(l.sections.find((s) => s.kind === 'culture')!.image, `bài ${l.lesson}`).toBeDefined()
+    }
+    const cards = resolveCards({ kind: 'hsk1Grammar', lesson: 1, book: 4 })
+    const i = cards.findIndex((c) => c.id.endsWith('-answers'))
+    expect(cards[i - 1]!.id).toBe(cards[i]!.id.replace('-answers', '-practice'))
+    expect(cards[i]).toMatchObject({ kind: 'table', columns: ['Câu', 'Đáp án'], sources: ['GTC-HSK4 tr.151'] })
+    const key = cards[i]!
+    expect(key.kind === 'table' && key.rows.map((r) => r[1])).toEqual(['刚/刚才', '刚', '刚才', '刚才', '刚'])
+  })
+})
+
 describe('HSK 4 appendix', () => {
   it('lists all 300 new words by page, proper names, supplementary words with levels and related words', () => {
     const main = hsk4Textbook.flatMap((l) => l.texts.flatMap((t) => t.words.filter((w) => !w.supplementary).map((w) => `${w.hanzi}|${w.pinyin}|${l.lesson}`)))

@@ -1,23 +1,399 @@
-{"lesson":2,"sections":[
-{"kind":"warmup","page":22,"titleZh":"给下边的词语选择对应的图片","titleVi":"Chọn hình tương ứng với từ ngữ bên dưới.","crop":[22,248,358,952,688],
- "items":[["聚会","jùhuì",null,"Câu 1"],["购物","gòu wù",null,"Câu 2"],["运动","yùndòng",null,"Câu 3"],["学习","xuéxí",null,"Câu 4"],["聊天儿","liáo tiānr",null,"Câu 5"],["旅行","lǚxíng",null,"Câu 6"]]},
-{"kind":"warmup","page":22,"titleZh":"你跟朋友是怎么认识的？你们常常一起做什么？","titleVi":"Bạn quen biết bạn mình như thế nào? Thường thì các bạn cùng làm những việc gì?",
- "tables":[{"head":["朋友的名字","第一次见面的时间","第一次见面的地方","常常一起做的事情"],"rows":[["","","",""],["","","",""],["","","",""],["","","",""]]}]},
-{"kind":"exercise","page":28,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).","questions":[1,2,3]},
-{"kind":"exercise","page":31,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).","questions":[4,5]},
-{"kind":"exercise","page":31,"titleZh":"复述","titleVi":"Thuật lại nội dung bài học.",
- "items":[["课文1：马克的语气：我叫马克，我来中国快一年了。……"],["课文2：小林的语气：小李打电话告诉我星期天同学聚会，……"],["课文3：孙月的语气：今天我看了王静上大学时的照片，……"]]},
-{"kind":"exercise","page":31,"titleZh":"选择合适的词语填空","titleVi":"Điền từ thích hợp vào chỗ trống.","bodyZh":"1–5：周围　理解　无聊　适应　镜子\n6–10：好像　麻烦　联系　平时　陪",
- "items":[["每个人对幸福都有不同的____。",null,null,"Câu 1"],["我喜欢现在住的地方，很方便。不像以前住的地方，____一个超市都没有。",null,null,"Câu 2"],["生活就像____，你对它笑，它也对你笑；如果你对它哭，它也对你哭。",null,null,"Câu 3"],["周末总是一个人在家太____了，你应该找朋友出去逛逛街、看看电影、吃吃饭。",null,null,"Câu 4"],["我刚来这儿的时候很不____，后来慢慢习惯了，也交到了很多朋友，我越来越喜欢这儿的生活了。",null,null,"Câu 5"],
-  ["A：上车吧，我送你。",null,null,"Câu 6"],["B：不____你了，我坐出租车回去。"],["A：周末的同学聚会你参加吗？",null,null,"Câu 7"],["B：当然，有几个同学毕业后就没____了，正好借这个机会见见。"],["A：都九点了，你怎么还不起床？",null,null,"Câu 8"],["B：昨晚看足球比赛看到两点半，这不是周六吗？____哪能睡到九点？"],["A：小李，那个女孩儿是谁啊？你认识？",null,null,"Câu 9"],["B：应该不认识，但是____在哪儿见过。"],["A：经理，我丈夫生病了。我想请一天假，____他去医院看看。",null,null,"Câu 10"],["B：好，你先把家里照顾好，工作的事别担心。"]]},
-{"kind":"extension","page":32,"titleZh":"同字词","titleVi":"Những từ có chữ giống nhau","bodyZh":"系：联系、关系、没关系",
- "items":[["A：喂，喂，你在哪儿呢？怎么听不清楚你说话？ B：我现在在火车站，人太多了，过会儿我再跟你联系吧。"],["A：你和她关系那么好，能帮我介绍一下吗？ B：没问题，下次我们学校开舞会时我叫你来。"],["A：你怎么了？是不是太累了？ B：我可能有点儿发烧，没关系，休息一下就好了。"]]},
-{"kind":"extension","page":32,"titleZh":"做一做","titleVi":"Thực hành: Điền từ thích hợp vào chỗ trống.","bodyZh":"联系　关系　没关系",
- "items":[["A：奇怪，我记得这条街上有一个咖啡馆的。",null,null,"Câu 1"],["B：____，我们找个地方坐坐就行。"],["A：你好，请问小李在家吗？",null,null,"Câu 2"],["B：他不在家，他游泳去了。"],["A：好的，那我过一会儿再____他吧，谢谢，再见。"],["A：你们两个的____很不错？",null,null,"Câu 3"],["B：是，在我们班里，她是我最好的朋友。"]]},
-{"kind":"application","page":33,"titleZh":"双人活动","titleVi":"Hoạt động theo cặp","bodyVi":"Hai người ghép thành từng cặp, hỏi nhau thông tin về việc kết bạn và hoàn thành bảng câu hỏi bên dưới.","bodyZh":"互相了解对方的交友情况，完成调查表。",
- "tables":[{"head":["","问","答"],"rows":[["1","你有中国朋友吗？（如果没有，请做第5、6题）",""],["2","你们是怎么认识的？",""],["3","他/她的性格怎么样？",""],["4","你们经常一起做什么？",""],["5","你最好的朋友是什么样的？",""],["6","如果你想交中国朋友，你打算怎么做？",""]]}]},
-{"kind":"application","page":33,"titleZh":"小组活动","titleVi":"Hoạt động nhóm","bodyVi":"Giới thiệu về người bạn tốt nhất của bạn với các thành viên trong nhóm. Sử dụng ít nhất bốn cấu trúc dưới đây.","bodyZh":"向小组成员介绍一下你最好的朋友。（请最少用四个下面的结构）",
- "items":[["共同的爱好和习惯",null,null,"a"],["想起过去那段快乐的日子",null,null,"b"],["我们还是经常联系的",null,null,"c"],["我们已经好久没联系了",null,null,"d"],["当我遇到困难的时候",null,null,"e"],["当我无聊或者难过的时候",null,null,"f"],["及时给我帮助",null,null,"g"],["真正的友谊",null,null,"h"]]},
-{"kind":"culture","page":33,"titleZh":"在家靠父母，出门靠朋友。","titleVi":"Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè.","bodyZh":"中国有句俗话叫“在家靠父母，出门靠朋友”。朋友在我们的生活中非常重要。交朋友是一种文化，也是一种学问。中国人的交友观可以用八个字来形容，那就是“有福同享，有难同当”，你有什么高兴或者好的事情，说出来与朋友分享；你有什么难处，说出来与朋友一起想解决的办法。多为他人想想，站在别人的立场上想问题更容易获得一份友谊。",
- "bodyVi":"Người Trung Quốc có câu tục ngữ: Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè. Trong cuộc sống, bạn bè vô cùng quan trọng. Kết bạn là văn hóa, là tri thức. Quan điểm kết bạn của người Trung Quốc được thể hiện qua tám chữ: có phúc cùng hưởng, có họa cùng chia. Khi có chuyện vui hoặc tốt đẹp, bạn chia sẻ với bạn bè; khi gặp khó khăn, bạn nói ra và cùng bạn bè nghĩ cách giải quyết. Nếu nghĩ đến người khác nhiều hơn và đặt mình vào hoàn cảnh của họ để xem xét vấn đề thì bạn sẽ càng dễ có được tình bạn."}
-]}
+{
+ "lesson": 2,
+ "sections": [
+  {
+   "kind": "warmup",
+   "page": 22,
+   "titleZh": "给下边的词语选择对应的图片",
+   "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+   "crop": [
+    22,
+    248,
+    358,
+    952,
+    688
+   ],
+   "items": [
+    [
+     "聚会",
+     "jùhuì",
+     null,
+     "Câu 1"
+    ],
+    [
+     "购物",
+     "gòu wù",
+     null,
+     "Câu 2"
+    ],
+    [
+     "运动",
+     "yùndòng",
+     null,
+     "Câu 3"
+    ],
+    [
+     "学习",
+     "xuéxí",
+     null,
+     "Câu 4"
+    ],
+    [
+     "聊天儿",
+     "liáo tiānr",
+     null,
+     "Câu 5"
+    ],
+    [
+     "旅行",
+     "lǚxíng",
+     null,
+     "Câu 6"
+    ]
+   ]
+  },
+  {
+   "kind": "warmup",
+   "page": 22,
+   "titleZh": "你跟朋友是怎么认识的？你们常常一起做什么？",
+   "titleVi": "Bạn quen biết bạn mình như thế nào? Thường thì các bạn cùng làm những việc gì?",
+   "tables": [
+    {
+     "head": [
+      "朋友的名字",
+      "第一次见面的时间",
+      "第一次见面的地方",
+      "常常一起做的事情"
+     ],
+     "rows": [
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 28,
+   "titleZh": "根据课文内容回答问题",
+   "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+   "questions": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 31,
+   "titleZh": "根据课文内容回答问题",
+   "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+   "questions": [
+    4,
+    5
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 31,
+   "titleZh": "复述",
+   "titleVi": "Thuật lại nội dung bài học.",
+   "items": [
+    [
+     "课文1：马克的语气：我叫马克，我来中国快一年了。……"
+    ],
+    [
+     "课文2：小林的语气：小李打电话告诉我星期天同学聚会，……"
+    ],
+    [
+     "课文3：孙月的语气：今天我看了王静上大学时的照片，……"
+    ]
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 31,
+   "titleZh": "选择合适的词语填空",
+   "titleVi": "Điền từ thích hợp vào chỗ trống.",
+   "bodyZh": "1–5：周围　理解　无聊　适应　镜子\n6–10：好像　麻烦　联系　平时　陪",
+   "items": [
+    [
+     "每个人对幸福都有不同的____。",
+     null,
+     null,
+     "Câu 1"
+    ],
+    [
+     "我喜欢现在住的地方，很方便。不像以前住的地方，____一个超市都没有。",
+     null,
+     null,
+     "Câu 2"
+    ],
+    [
+     "生活就像____，你对它笑，它也对你笑；如果你对它哭，它也对你哭。",
+     null,
+     null,
+     "Câu 3"
+    ],
+    [
+     "周末总是一个人在家太____了，你应该找朋友出去逛逛街、看看电影、吃吃饭。",
+     null,
+     null,
+     "Câu 4"
+    ],
+    [
+     "我刚来这儿的时候很不____，后来慢慢习惯了，也交到了很多朋友，我越来越喜欢这儿的生活了。",
+     null,
+     null,
+     "Câu 5"
+    ],
+    [
+     "A：上车吧，我送你。",
+     null,
+     null,
+     "Câu 6"
+    ],
+    [
+     "B：不____你了，我坐出租车回去。"
+    ],
+    [
+     "A：周末的同学聚会你参加吗？",
+     null,
+     null,
+     "Câu 7"
+    ],
+    [
+     "B：当然，有几个同学毕业后就没____了，正好借这个机会见见。"
+    ],
+    [
+     "A：都九点了，你怎么还不起床？",
+     null,
+     null,
+     "Câu 8"
+    ],
+    [
+     "B：昨晚看足球比赛看到两点半，这不是周六吗？____哪能睡到九点？"
+    ],
+    [
+     "A：小李，那个女孩儿是谁啊？你认识？",
+     null,
+     null,
+     "Câu 9"
+    ],
+    [
+     "B：应该不认识，但是____在哪儿见过。"
+    ],
+    [
+     "A：经理，我丈夫生病了。我想请一天假，____他去医院看看。",
+     null,
+     null,
+     "Câu 10"
+    ],
+    [
+     "B：好，你先把家里照顾好，工作的事别担心。"
+    ]
+   ]
+  },
+  {
+   "kind": "extension",
+   "page": 32,
+   "titleZh": "同字词",
+   "titleVi": "Những từ có chữ giống nhau",
+   "bodyZh": "系：联系、关系、没关系",
+   "items": [
+    [
+     "A：喂，喂，你在哪儿呢？怎么听不清楚你说话？ B：我现在在火车站，人太多了，过会儿我再跟你联系吧。"
+    ],
+    [
+     "A：你和她关系那么好，能帮我介绍一下吗？ B：没问题，下次我们学校开舞会时我叫你来。"
+    ],
+    [
+     "A：你怎么了？是不是太累了？ B：我可能有点儿发烧，没关系，休息一下就好了。"
+    ]
+   ]
+  },
+  {
+   "kind": "extension",
+   "page": 32,
+   "titleZh": "做一做",
+   "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+   "bodyZh": "联系　关系　没关系",
+   "items": [
+    [
+     "A：奇怪，我记得这条街上有一个咖啡馆的。",
+     null,
+     null,
+     "Câu 1"
+    ],
+    [
+     "B：____，我们找个地方坐坐就行。"
+    ],
+    [
+     "A：你好，请问小李在家吗？",
+     null,
+     null,
+     "Câu 2"
+    ],
+    [
+     "B：他不在家，他游泳去了。"
+    ],
+    [
+     "A：好的，那我过一会儿再____他吧，谢谢，再见。"
+    ],
+    [
+     "A：你们两个的____很不错？",
+     null,
+     null,
+     "Câu 3"
+    ],
+    [
+     "B：是，在我们班里，她是我最好的朋友。"
+    ]
+   ]
+  },
+  {
+   "kind": "application",
+   "page": 33,
+   "titleZh": "双人活动",
+   "titleVi": "Hoạt động theo cặp",
+   "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau thông tin về việc kết bạn và hoàn thành bảng câu hỏi bên dưới.",
+   "bodyZh": "互相了解对方的交友情况，完成调查表。",
+   "tables": [
+    {
+     "head": [
+      "",
+      "问",
+      "答"
+     ],
+     "rows": [
+      [
+       "1",
+       "你有中国朋友吗？（如果没有，请做第5、6题）",
+       ""
+      ],
+      [
+       "2",
+       "你们是怎么认识的？",
+       ""
+      ],
+      [
+       "3",
+       "他/她的性格怎么样？",
+       ""
+      ],
+      [
+       "4",
+       "你们经常一起做什么？",
+       ""
+      ],
+      [
+       "5",
+       "你最好的朋友是什么样的？",
+       ""
+      ],
+      [
+       "6",
+       "如果你想交中国朋友，你打算怎么做？",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "application",
+   "page": 33,
+   "titleZh": "小组活动",
+   "titleVi": "Hoạt động nhóm",
+   "bodyVi": "Giới thiệu về người bạn tốt nhất của bạn với các thành viên trong nhóm. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+   "bodyZh": "向小组成员介绍一下你最好的朋友。（请最少用四个下面的结构）",
+   "items": [
+    [
+     "共同的爱好和习惯",
+     null,
+     null,
+     "a"
+    ],
+    [
+     "想起过去那段快乐的日子",
+     null,
+     null,
+     "b"
+    ],
+    [
+     "我们还是经常联系的",
+     null,
+     null,
+     "c"
+    ],
+    [
+     "我们已经好久没联系了",
+     null,
+     null,
+     "d"
+    ],
+    [
+     "当我遇到困难的时候",
+     null,
+     null,
+     "e"
+    ],
+    [
+     "当我无聊或者难过的时候",
+     null,
+     null,
+     "f"
+    ],
+    [
+     "及时给我帮助",
+     null,
+     null,
+     "g"
+    ],
+    [
+     "真正的友谊",
+     null,
+     null,
+     "h"
+    ]
+   ]
+  },
+  {
+   "kind": "culture",
+   "page": 33,
+   "titleZh": "在家靠父母，出门靠朋友。",
+   "titleVi": "Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè.",
+   "bodyZh": "中国有句俗话叫“在家靠父母，出门靠朋友”。朋友在我们的生活中非常重要。交朋友是一种文化，也是一种学问。中国人的交友观可以用八个字来形容，那就是“有福同享，有难同当”，你有什么高兴或者好的事情，说出来与朋友分享；你有什么难处，说出来与朋友一起想解决的办法。多为他人想想，站在别人的立场上想问题更容易获得一份友谊。",
+   "bodyVi": "Người Trung Quốc có câu tục ngữ: Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè. Trong cuộc sống, bạn bè vô cùng quan trọng. Kết bạn là văn hóa, là tri thức. Quan điểm kết bạn của người Trung Quốc được thể hiện qua tám chữ: có phúc cùng hưởng, có họa cùng chia. Khi có chuyện vui hoặc tốt đẹp, bạn chia sẻ với bạn bè; khi gặp khó khăn, bạn nói ra và cùng bạn bè nghĩ cách giải quyết. Nếu nghĩ đến người khác nhiều hơn và đặt mình vào hoàn cảnh của họ để xem xét vấn đề thì bạn sẽ càng dễ có được tình bạn.",
+   "crop": [
+    33,
+    678,
+    1158,
+    1050,
+    1405
+   ]
+  }
+ ]
+}

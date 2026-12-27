@@ -55,8 +55,16 @@ const lessonSchema = z.object({
       examples: z.array(z.object({ zh: z.string().min(1) })),
       tables: z.array(tableSchema),
       glossary: z.array(entrySchema),
-      /** 练一练: sentences to complete ("____" marks the blank); the book prints no answers. */
-      practice: z.object({ vi: z.string().min(1), items: z.array(z.string().min(1)).min(1) }).optional(),
+      /** 练一练: sentences to complete ("____" marks the blank); the book prints no answers (except HSK 4 比一比). */
+      practice: z
+        .object({
+          vi: z.string().min(1),
+          items: z.array(z.string().min(1)).min(1),
+          /** HSK 4 比一比: printed answers, one per item (items 1–2 are the book's worked samples). */
+          answerKey: z.object({ page: z.number().int().positive(), items: z.array(z.string().min(1)).min(1) }).optional(),
+        })
+        .refine((p) => !p.answerKey || p.answerKey.items.length === p.items.length, { message: 'one answer per practice item' })
+        .optional(),
     }),
   ),
   readingList: z.array(z.object({ zh: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1) })),

@@ -1,23 +1,387 @@
-{"lesson":9,"sections":[
-{"kind":"warmup","page":110,"titleZh":"给下面的词语选择对应的图片","titleVi":"Chọn hình tương ứng với từ ngữ bên dưới.","crop":[110,262,350,965,680],
- "items":[["轻松","qīngsōng",null,"Câu 1"],["网球","wǎngqiú",null,"Câu 2"],["作家","zuòjiā",null,"Câu 3"],["勇敢","yǒnggǎn",null,"Câu 4"],["饼干","bǐnggān",null,"Câu 5"],["爱迪生","Àidíshēng",null,"Câu 6"]]},
-{"kind":"warmup","page":110,"titleZh":"什么是成功？","titleVi":"Cho biết suy nghĩ của bạn về thành công.",
- "tables":[{"head":["你眼中成功的人","年龄","你认为他/她成功的原因","你认为成功是什么样的"],"rows":[["商业名人 shāngyè míngrén","20岁以下","做自己喜欢的事情","工作好"],["历史名人","21–30岁","特别努力","家庭幸福 jiātíng xìngfú"],["明星 míngxīng","31–40岁","运气好 yùnqi hǎo","有进步 yǒu jìnbù"],["身边的人：","40岁以上","其他：","其他："]]}]},
-{"kind":"exercise","page":116,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).","questions":[1,2,3]},
-{"kind":"exercise","page":119,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).","questions":[4,5]},
-{"kind":"exercise","page":120,"titleZh":"复述","titleVi":"Thuật lại nội dung bài học.",
- "items":[["课文1：孙月的语气：我今天买了很多饼干和巧克力。……"],["课文2：李进的语气：张远网球打得特别好，……"],["课文3：王红的语气：我毕业后放弃了律师的工作，……"]]},
-{"kind":"exercise","page":120,"titleZh":"选择合适的词语填空","titleVi":"Điền từ thích hợp vào chỗ trống.","bodyZh":"1–5：过程　至少　区别　正确　暂时\n6–10：汗　得（děi）　取　理想　放弃",
- "items":[["我住的地方离地铁站有点儿远，走路____要三十分钟。",null,null,"Câu 1"],["所有的困难都是____的，要有信心，我相信你一定会成功。",null,null,"Câu 2"],["“爱”和“喜欢”有什么____？我认为“爱”比“喜欢”的感情更深。",null,null,"Câu 3"],["其实，只要我们真正努力过了，就不需要太关心结果。因为不管最后是成功还是失败，在努力的____中，我们已经学到了很多东西。",null,null,"Câu 4"],["减肥不只是为了瘦，更是为了健康。____的减肥方法是按时吃饭，多吃水果，多运动，而不是饿肚子。",null,null,"Câu 5"],
-  ["A：师傅，麻烦您快点儿行吗？我____在九点之前到大使馆。",null,null,"Câu 6"],["B：不用担心，保证按时把您送到。"],["A：你哥不是说三点到吗？都过去半个小时了，怎么还没出来？",null,null,"Câu 7"],["B：他还得去____行李箱，您别担心，我打个电话问问。"],["A：外面热吗？你怎么满头大____？",null,null,"Câu 8"],["B：电梯坏了，我爬楼梯上来的。"],["A：你考虑清楚了？真的要____这次机会？",null,null,"Câu 9"],["B：是的，我妈妈身体不太好，我决定留下来照顾她。"],["A：你研究生考试考得怎么样？",null,null,"Câu 10"],["B：数学可能考得不太____。"]]},
-{"kind":"extension","page":121,"titleZh":"同字词","titleVi":"Những từ có chữ giống nhau","bodyZh":"果：如果、结果、效果",
- "items":[["现在朋友之间流行发各种幽默短信，这给我们的生活带来一些快乐。但是如果同样的短信你收到了三四遍，再幽默的短信你也笑不出来了。"],["A：没有你的帮助，我肯定不能按时完成任务，真是太谢谢你了！ B：你太客气了，我不过是说了一点儿想法，这一切都是你自己辛苦努力的结果。"],["尽管很辛苦，但他还是坚持每天做运动，几个月下来，减肥的效果很不错。"]]},
-{"kind":"extension","page":121,"titleZh":"做一做","titleVi":"Thực hành: Điền từ thích hợp vào chỗ trống.","bodyZh":"如果　结果　效果",
- "items":[["做事情，不要一开始就考虑过多：会不会很难，____会怎么样……这些其实都不重要，关键是要勇敢地去做，只有去做，一切才有可能。",null,null,"Câu 1"],["春天天气时冷时热，容易感冒，医生提醒人们要注意室内空气质量，早上起床后应该打开窗户换换空气。____感冒了，要及时去医院。",null,null,"Câu 2"],["水果减肥法是指通过每天只吃水果而不再吃别的东西来减肥的一种方法。这样减肥虽然有一定的____，却很不健康。",null,null,"Câu 3"]]},
-{"kind":"application","page":122,"titleZh":"双人活动","titleVi":"Hoạt động theo cặp","bodyVi":"Hai người ghép thành từng cặp, hỏi nhau quan điểm về sự thành công và hoàn thành bảng câu hỏi bên dưới.","bodyZh":"互相了解对方关于成功的看法，完成调查表。",
- "tables":[{"head":["","问","答"],"rows":[["1","对你来说，成功的标准是什么？",""],["2","你认为怎样才能取得成功？",""],["3","如果失败了，你打算怎么办？",""],["4","你做过的最成功的事情是什么？",""],["5","你眼中成功的人都有谁？",""],["6","你认为成功的人有哪些好的习惯？",""]]}]},
-{"kind":"application","page":122,"titleZh":"小组活动","titleVi":"Hoạt động nhóm","bodyVi":"“Không ai có thể thành công một cách dễ dàng”, bạn có đồng ý với câu nói này không? Theo bạn thì ai là người thành công. Người đó đạt được thành công bằng cách nào? Hãy kể với các thành viên trong nhóm của bạn về câu chuyện của người đó. Sử dụng ít nhất bốn cấu trúc dưới đây.","bodyZh":"“没有人能随随便便成功”，这句话你同意吗？你认为谁是成功的？他是怎么取得成功的？请向小组成员介绍一下他的故事。（请最少用四个下面的结构）",
- "items":[["从来没有休息过一天",null,null,"a"],["成功前留下的汗水",null,null,"b"],["通过努力",null,null,"c"],["向所有人证明",null,null,"d"],["为了自己的理想",null,null,"e"],["只有学会放弃",null,null,"f"],["不要担心结果",null,null,"g"],["阳光总在风雨后",null,null,"h"]]},
-{"kind":"culture","page":123,"titleZh":"成功的秘诀","titleVi":"Bí quyết của sự thành công","bodyZh":"中国有句俗话，叫作“千里之行，始于足下”。它告诉我们，要想成功必须从小事做起，并且懂得坚持。世间最容易的事是坚持，最难的事也是坚持。说它容易，是因为只要愿意做，人人能做到；说它难，是因为真正能做到的，终究只是少数人。成功在于坚持，这是一个并不神秘的秘诀。如果在努力的过程中遇到困难，也不要放弃。",
- "bodyVi":"Tục ngữ Trung Quốc có câu: Đường đi nghìn dặm bắt đầu từ bước đầu tiên. Câu này nói với chúng ta rằng nếu muốn thành công thì phải bắt đầu làm từ việc nhỏ và phải kiên trì. Kiên trì là việc dễ nhất mà cũng là việc khó nhất trong cuộc đời này. Nói đó là việc dễ vì bất kỳ ai cũng có thể làm được nếu họ muốn, nói đó là việc khó vì số người thật sự làm được như vậy là rất ít. Bí quyết của thành công chính là lòng kiên trì chứ chẳng phải là điều gì thần bí. Do vậy, trong lúc nỗ lực thực hiện công việc nào đó, nếu gặp khó khăn thì bạn đừng bỏ cuộc."}
-]}
+{
+ "lesson": 9,
+ "sections": [
+  {
+   "kind": "warmup",
+   "page": 110,
+   "titleZh": "给下面的词语选择对应的图片",
+   "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+   "crop": [
+    110,
+    262,
+    350,
+    965,
+    680
+   ],
+   "items": [
+    [
+     "轻松",
+     "qīngsōng",
+     null,
+     "Câu 1"
+    ],
+    [
+     "网球",
+     "wǎngqiú",
+     null,
+     "Câu 2"
+    ],
+    [
+     "作家",
+     "zuòjiā",
+     null,
+     "Câu 3"
+    ],
+    [
+     "勇敢",
+     "yǒnggǎn",
+     null,
+     "Câu 4"
+    ],
+    [
+     "饼干",
+     "bǐnggān",
+     null,
+     "Câu 5"
+    ],
+    [
+     "爱迪生",
+     "Àidíshēng",
+     null,
+     "Câu 6"
+    ]
+   ]
+  },
+  {
+   "kind": "warmup",
+   "page": 110,
+   "titleZh": "什么是成功？",
+   "titleVi": "Cho biết suy nghĩ của bạn về thành công.",
+   "tables": [
+    {
+     "head": [
+      "你眼中成功的人",
+      "年龄",
+      "你认为他/她成功的原因",
+      "你认为成功是什么样的"
+     ],
+     "rows": [
+      [
+       "商业名人 shāngyè míngrén",
+       "20岁以下",
+       "做自己喜欢的事情",
+       "工作好"
+      ],
+      [
+       "历史名人",
+       "21–30岁",
+       "特别努力",
+       "家庭幸福 jiātíng xìngfú"
+      ],
+      [
+       "明星 míngxīng",
+       "31–40岁",
+       "运气好 yùnqi hǎo",
+       "有进步 yǒu jìnbù"
+      ],
+      [
+       "身边的人：",
+       "40岁以上",
+       "其他：",
+       "其他："
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 116,
+   "titleZh": "根据课文内容回答问题",
+   "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+   "questions": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 119,
+   "titleZh": "根据课文内容回答问题",
+   "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+   "questions": [
+    4,
+    5
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 120,
+   "titleZh": "复述",
+   "titleVi": "Thuật lại nội dung bài học.",
+   "items": [
+    [
+     "课文1：孙月的语气：我今天买了很多饼干和巧克力。……"
+    ],
+    [
+     "课文2：李进的语气：张远网球打得特别好，……"
+    ],
+    [
+     "课文3：王红的语气：我毕业后放弃了律师的工作，……"
+    ]
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 120,
+   "titleZh": "选择合适的词语填空",
+   "titleVi": "Điền từ thích hợp vào chỗ trống.",
+   "bodyZh": "1–5：过程　至少　区别　正确　暂时\n6–10：汗　得（děi）　取　理想　放弃",
+   "items": [
+    [
+     "我住的地方离地铁站有点儿远，走路____要三十分钟。",
+     null,
+     null,
+     "Câu 1"
+    ],
+    [
+     "所有的困难都是____的，要有信心，我相信你一定会成功。",
+     null,
+     null,
+     "Câu 2"
+    ],
+    [
+     "“爱”和“喜欢”有什么____？我认为“爱”比“喜欢”的感情更深。",
+     null,
+     null,
+     "Câu 3"
+    ],
+    [
+     "其实，只要我们真正努力过了，就不需要太关心结果。因为不管最后是成功还是失败，在努力的____中，我们已经学到了很多东西。",
+     null,
+     null,
+     "Câu 4"
+    ],
+    [
+     "减肥不只是为了瘦，更是为了健康。____的减肥方法是按时吃饭，多吃水果，多运动，而不是饿肚子。",
+     null,
+     null,
+     "Câu 5"
+    ],
+    [
+     "A：师傅，麻烦您快点儿行吗？我____在九点之前到大使馆。",
+     null,
+     null,
+     "Câu 6"
+    ],
+    [
+     "B：不用担心，保证按时把您送到。"
+    ],
+    [
+     "A：你哥不是说三点到吗？都过去半个小时了，怎么还没出来？",
+     null,
+     null,
+     "Câu 7"
+    ],
+    [
+     "B：他还得去____行李箱，您别担心，我打个电话问问。"
+    ],
+    [
+     "A：外面热吗？你怎么满头大____？",
+     null,
+     null,
+     "Câu 8"
+    ],
+    [
+     "B：电梯坏了，我爬楼梯上来的。"
+    ],
+    [
+     "A：你考虑清楚了？真的要____这次机会？",
+     null,
+     null,
+     "Câu 9"
+    ],
+    [
+     "B：是的，我妈妈身体不太好，我决定留下来照顾她。"
+    ],
+    [
+     "A：你研究生考试考得怎么样？",
+     null,
+     null,
+     "Câu 10"
+    ],
+    [
+     "B：数学可能考得不太____。"
+    ]
+   ]
+  },
+  {
+   "kind": "extension",
+   "page": 121,
+   "titleZh": "同字词",
+   "titleVi": "Những từ có chữ giống nhau",
+   "bodyZh": "果：如果、结果、效果",
+   "items": [
+    [
+     "现在朋友之间流行发各种幽默短信，这给我们的生活带来一些快乐。但是如果同样的短信你收到了三四遍，再幽默的短信你也笑不出来了。"
+    ],
+    [
+     "A：没有你的帮助，我肯定不能按时完成任务，真是太谢谢你了！ B：你太客气了，我不过是说了一点儿想法，这一切都是你自己辛苦努力的结果。"
+    ],
+    [
+     "尽管很辛苦，但他还是坚持每天做运动，几个月下来，减肥的效果很不错。"
+    ]
+   ]
+  },
+  {
+   "kind": "extension",
+   "page": 121,
+   "titleZh": "做一做",
+   "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+   "bodyZh": "如果　结果　效果",
+   "items": [
+    [
+     "做事情，不要一开始就考虑过多：会不会很难，____会怎么样……这些其实都不重要，关键是要勇敢地去做，只有去做，一切才有可能。",
+     null,
+     null,
+     "Câu 1"
+    ],
+    [
+     "春天天气时冷时热，容易感冒，医生提醒人们要注意室内空气质量，早上起床后应该打开窗户换换空气。____感冒了，要及时去医院。",
+     null,
+     null,
+     "Câu 2"
+    ],
+    [
+     "水果减肥法是指通过每天只吃水果而不再吃别的东西来减肥的一种方法。这样减肥虽然有一定的____，却很不健康。",
+     null,
+     null,
+     "Câu 3"
+    ]
+   ]
+  },
+  {
+   "kind": "application",
+   "page": 122,
+   "titleZh": "双人活动",
+   "titleVi": "Hoạt động theo cặp",
+   "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau quan điểm về sự thành công và hoàn thành bảng câu hỏi bên dưới.",
+   "bodyZh": "互相了解对方关于成功的看法，完成调查表。",
+   "tables": [
+    {
+     "head": [
+      "",
+      "问",
+      "答"
+     ],
+     "rows": [
+      [
+       "1",
+       "对你来说，成功的标准是什么？",
+       ""
+      ],
+      [
+       "2",
+       "你认为怎样才能取得成功？",
+       ""
+      ],
+      [
+       "3",
+       "如果失败了，你打算怎么办？",
+       ""
+      ],
+      [
+       "4",
+       "你做过的最成功的事情是什么？",
+       ""
+      ],
+      [
+       "5",
+       "你眼中成功的人都有谁？",
+       ""
+      ],
+      [
+       "6",
+       "你认为成功的人有哪些好的习惯？",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "application",
+   "page": 122,
+   "titleZh": "小组活动",
+   "titleVi": "Hoạt động nhóm",
+   "bodyVi": "“Không ai có thể thành công một cách dễ dàng”, bạn có đồng ý với câu nói này không? Theo bạn thì ai là người thành công. Người đó đạt được thành công bằng cách nào? Hãy kể với các thành viên trong nhóm của bạn về câu chuyện của người đó. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+   "bodyZh": "“没有人能随随便便成功”，这句话你同意吗？你认为谁是成功的？他是怎么取得成功的？请向小组成员介绍一下他的故事。（请最少用四个下面的结构）",
+   "items": [
+    [
+     "从来没有休息过一天",
+     null,
+     null,
+     "a"
+    ],
+    [
+     "成功前留下的汗水",
+     null,
+     null,
+     "b"
+    ],
+    [
+     "通过努力",
+     null,
+     null,
+     "c"
+    ],
+    [
+     "向所有人证明",
+     null,
+     null,
+     "d"
+    ],
+    [
+     "为了自己的理想",
+     null,
+     null,
+     "e"
+    ],
+    [
+     "只有学会放弃",
+     null,
+     null,
+     "f"
+    ],
+    [
+     "不要担心结果",
+     null,
+     null,
+     "g"
+    ],
+    [
+     "阳光总在风雨后",
+     null,
+     null,
+     "h"
+    ]
+   ]
+  },
+  {
+   "kind": "culture",
+   "page": 123,
+   "titleZh": "成功的秘诀",
+   "titleVi": "Bí quyết của sự thành công",
+   "bodyZh": "中国有句俗话，叫作“千里之行，始于足下”。它告诉我们，要想成功必须从小事做起，并且懂得坚持。世间最容易的事是坚持，最难的事也是坚持。说它容易，是因为只要愿意做，人人能做到；说它难，是因为真正能做到的，终究只是少数人。成功在于坚持，这是一个并不神秘的秘诀。如果在努力的过程中遇到困难，也不要放弃。",
+   "bodyVi": "Tục ngữ Trung Quốc có câu: Đường đi nghìn dặm bắt đầu từ bước đầu tiên. Câu này nói với chúng ta rằng nếu muốn thành công thì phải bắt đầu làm từ việc nhỏ và phải kiên trì. Kiên trì là việc dễ nhất mà cũng là việc khó nhất trong cuộc đời này. Nói đó là việc dễ vì bất kỳ ai cũng có thể làm được nếu họ muốn, nói đó là việc khó vì số người thật sự làm được như vậy là rất ít. Bí quyết của thành công chính là lòng kiên trì chứ chẳng phải là điều gì thần bí. Do vậy, trong lúc nỗ lực thực hiện công việc nào đó, nếu gặp khó khăn thì bạn đừng bỏ cuộc.",
+   "crop": [
+    123,
+    25,
+    780,
+    1050,
+    1405
+   ]
+  }
+ ]
+}

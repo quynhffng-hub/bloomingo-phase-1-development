@@ -1,23 +1,377 @@
-{"lesson":4,"sections":[
-{"kind":"warmup","page":48,"titleZh":"给下面的词语选择对应的图片","titleVi":"Chọn hình tương ứng với từ ngữ bên dưới.","crop":[48,260,355,962,684],
- "items":[["感谢","gǎnxiè",null,"Câu 1"],["谈生意","tán shēngyi",null,"Câu 2"],["知识","zhīshi",null,"Câu 3"],["按时","ànshí",null,"Câu 4"],["赚钱","zhuàn qián",null,"Câu 5"],["手忙脚乱","shǒumáng-jiǎoluàn",null,"Câu 6"]]},
-{"kind":"warmup","page":48,"titleZh":"你觉得下面四种工作哪个最容易完成？哪个最难？说说为什么。","titleVi":"Theo bạn, trong bốn công việc dưới đây, công việc nào dễ hoàn thành nhất và công việc nào khó nhất. Hãy giải thích tại sao.",
- "items":[["用一个星期的时间调查（diàochá）1000个人换工作的原因。",null,null,"Câu 1"],["一个人用一天时间写一份公司全年的工作计划。",null,null,"Câu 2"],["每天提前（tíqián）半个小时到公司。",null,null,"Câu 3"],["用一个月时间把自己的工作经验（jīngyàn）教给新来的同事。",null,null,"Câu 4"]]},
-{"kind":"exercise","page":54,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).","questions":[1,2,3]},
-{"kind":"exercise","page":57,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).","questions":[4,5]},
-{"kind":"exercise","page":57,"titleZh":"复述","titleVi":"Thuật lại nội dung bài học.",
- "items":[["课文1：小李的语气：今年我已经换了三次工作了，……"],["课文2：王经理的语气：那份调查这么快就能做完，……"],["课文3：马经理的语气：我们和那个公司的生意终于谈成了，……"]]},
-{"kind":"exercise","page":57,"titleZh":"选择合适的词语填空","titleVi":"Điền từ thích hợp vào chỗ trống.","bodyZh":"1–5：完全　责任　顺利　按时　不得不\n6–10：提前　一切　积累　提醒　保证",
- "items":[["飞机10点____起飞，请大家不要着急。",null,null,"Câu 1"],["她们虽然是姐妹，但是性格____不一样。",null,null,"Câu 2"],["我本来以为这件事会很____，没想到遇到这么多困难。",null,null,"Câu 3"],["没想到那天突然下起了大雨，所以他____又在这里住了一晚上。",null,null,"Câu 4"],["两个人在一起生活，都要对家有____感。",null,null,"Câu 5"],
-  ["A：希望我们的工作能让您满意。",null,null,"Câu 6"],["B：我非常满意，____都安排得很好。"],["A：这份调查明天上午交，你写好了吗？",null,null,"Câu 7"],["B：还差一点儿，您放心，我____明天9点前给您。"],["A：今天下午的会议____一个小时，改在两点开。",null,null,"Câu 8"],["B：我已经看到通知了，谢谢你。"],["A：听说你大学二年级的时候就开始在这个公司工作了。",null,null,"Câu 9"],["B：是的，这让我____了很多工作经验。"],["A：今天是王红的生日，记得给她打个电话。",null,null,"Câu 10"],["B：谢谢你的____，我差点儿忘记了。"]]},
-{"kind":"extension","page":58,"titleZh":"同字词","titleVi":"Những từ có chữ giống nhau","bodyZh":"法：办法、法律、方法",
- "items":[["要想完全解决这个难题，还需要找更好的办法。"],["我希望能够用法律来帮助别人，所以上大学的时候，我选择了法律专业。"],["在工作中，应该根据不同的人、不同的事选择不同的方法。"]]},
-{"kind":"extension","page":58,"titleZh":"做一做","titleVi":"Thực hành: Điền từ thích hợp vào chỗ trống.","bodyZh":"办法　法律　方法",
- "items":[["如果你在____上有什么问题，我可以给你介绍一位律师。",null,null,"Câu 1"],["关于这件事情，你有没有去问问叔叔？可能他有好____。",null,null,"Câu 2"],["要了解每个人的脾气、性格、能力等，这样才能在他们出错时选择合适的____帮助他们解决问题。",null,null,"Câu 3"]]},
-{"kind":"application","page":58,"titleZh":"双人活动","titleVi":"Hoạt động theo cặp","bodyVi":"Hai người ghép thành từng cặp, hỏi nhau về thái độ đối với công việc và hoàn thành bảng câu hỏi bên dưới.","bodyZh":"互相了解对方工作的态度，完成调查表。",
- "tables":[{"head":["","问","答"],"rows":[["1","你最希望做哪种工作？",""],["2","你想自己开公司还是想找工作？（如果想找工作，请做第4、5、6题）",""],["3","你觉得做生意容易吗？为什么？",""],["4","你认为找工作时什么最重要？",""],["5","如果工资比较低，你会换工作吗？",""],["6","你觉得常常换工作的人没有责任心吗？",""]]}]},
-{"kind":"application","page":59,"titleZh":"小组活动","titleVi":"Hoạt động nhóm","bodyVi":"Bạn vừa tìm được công việc mới, công việc này rất khác với chuyên ngành của bạn. Hãy giới thiệu với các thành viên trong nhóm về những gì bạn sẽ thực hiện. Sử dụng ít nhất bốn cấu trúc dưới đây.","bodyZh":"最近你刚找到一个新工作，这个工作和你的专业非常不一样。向小组成员介绍一下你会怎么做。（请最少用四个下面的结构）",
- "items":[["成功解决问题",null,null,"a"],["万事开头难",null,null,"b"],["一切都会好的",null,null,"c"],["顺利完成工作",null,null,"d"],["原来以为很简单",null,null,"e"],["不得不去做",null,null,"f"],["积累专业知识",null,null,"g"],["手忙脚乱",null,null,"h"]]},
-{"kind":"culture","page":59,"titleZh":"授人以鱼不如授人以渔。","titleVi":"Cho con cá không bằng dạy bắt cá.","bodyZh":"中国有句话叫“授人以鱼不如授人以渔（shòu rén yǐ yú bùrú shòu rén yǐ yú）”，意思是说传授给人既有知识或财富等，不如传授给人学习知识或获得财富的方法。这句话道理其实很简单，“鱼”是目的，“渔（钓鱼）”是方法，如果想永远有鱼吃，那就要学会钓鱼的方法。在工作中也是这样，如果别人遇到困难，最好的办法不是替他完成工作，而是教给他解决问题、克服困难的方法。",
- "bodyVi":"Người Trung Quốc có câu: Cho con cá không bằng dạy bắt cá. Câu này có nghĩa là truyền dạy cho người khác phương pháp học được kiến thức, làm ra của cải sẽ tốt hơn việc trao cho họ kiến thức hoặc của cải có sẵn. Chân lý đằng sau câu nói trên rất đơn giản: cá là mục đích, bắt cá là phương pháp, nếu muốn có cá ăn lâu dài thì ta phải học cách bắt cá. Trong công việc cũng vậy, nếu ai đó gặp khó khăn thì giải pháp tốt nhất không phải là hoàn thành công việc thay họ mà là hướng dẫn họ cách giải quyết vấn đề và khắc phục khó khăn."}
-]}
+{
+ "lesson": 4,
+ "sections": [
+  {
+   "kind": "warmup",
+   "page": 48,
+   "titleZh": "给下面的词语选择对应的图片",
+   "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+   "crop": [
+    48,
+    260,
+    355,
+    962,
+    684
+   ],
+   "items": [
+    [
+     "感谢",
+     "gǎnxiè",
+     null,
+     "Câu 1"
+    ],
+    [
+     "谈生意",
+     "tán shēngyi",
+     null,
+     "Câu 2"
+    ],
+    [
+     "知识",
+     "zhīshi",
+     null,
+     "Câu 3"
+    ],
+    [
+     "按时",
+     "ànshí",
+     null,
+     "Câu 4"
+    ],
+    [
+     "赚钱",
+     "zhuàn qián",
+     null,
+     "Câu 5"
+    ],
+    [
+     "手忙脚乱",
+     "shǒumáng-jiǎoluàn",
+     null,
+     "Câu 6"
+    ]
+   ]
+  },
+  {
+   "kind": "warmup",
+   "page": 48,
+   "titleZh": "你觉得下面四种工作哪个最容易完成？哪个最难？说说为什么。",
+   "titleVi": "Theo bạn, trong bốn công việc dưới đây, công việc nào dễ hoàn thành nhất và công việc nào khó nhất. Hãy giải thích tại sao.",
+   "items": [
+    [
+     "用一个星期的时间调查（diàochá）1000个人换工作的原因。",
+     null,
+     null,
+     "Câu 1"
+    ],
+    [
+     "一个人用一天时间写一份公司全年的工作计划。",
+     null,
+     null,
+     "Câu 2"
+    ],
+    [
+     "每天提前（tíqián）半个小时到公司。",
+     null,
+     null,
+     "Câu 3"
+    ],
+    [
+     "用一个月时间把自己的工作经验（jīngyàn）教给新来的同事。",
+     null,
+     null,
+     "Câu 4"
+    ]
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 54,
+   "titleZh": "根据课文内容回答问题",
+   "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+   "questions": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 57,
+   "titleZh": "根据课文内容回答问题",
+   "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+   "questions": [
+    4,
+    5
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 57,
+   "titleZh": "复述",
+   "titleVi": "Thuật lại nội dung bài học.",
+   "items": [
+    [
+     "课文1：小李的语气：今年我已经换了三次工作了，……"
+    ],
+    [
+     "课文2：王经理的语气：那份调查这么快就能做完，……"
+    ],
+    [
+     "课文3：马经理的语气：我们和那个公司的生意终于谈成了，……"
+    ]
+   ]
+  },
+  {
+   "kind": "exercise",
+   "page": 57,
+   "titleZh": "选择合适的词语填空",
+   "titleVi": "Điền từ thích hợp vào chỗ trống.",
+   "bodyZh": "1–5：完全　责任　顺利　按时　不得不\n6–10：提前　一切　积累　提醒　保证",
+   "items": [
+    [
+     "飞机10点____起飞，请大家不要着急。",
+     null,
+     null,
+     "Câu 1"
+    ],
+    [
+     "她们虽然是姐妹，但是性格____不一样。",
+     null,
+     null,
+     "Câu 2"
+    ],
+    [
+     "我本来以为这件事会很____，没想到遇到这么多困难。",
+     null,
+     null,
+     "Câu 3"
+    ],
+    [
+     "没想到那天突然下起了大雨，所以他____又在这里住了一晚上。",
+     null,
+     null,
+     "Câu 4"
+    ],
+    [
+     "两个人在一起生活，都要对家有____感。",
+     null,
+     null,
+     "Câu 5"
+    ],
+    [
+     "A：希望我们的工作能让您满意。",
+     null,
+     null,
+     "Câu 6"
+    ],
+    [
+     "B：我非常满意，____都安排得很好。"
+    ],
+    [
+     "A：这份调查明天上午交，你写好了吗？",
+     null,
+     null,
+     "Câu 7"
+    ],
+    [
+     "B：还差一点儿，您放心，我____明天9点前给您。"
+    ],
+    [
+     "A：今天下午的会议____一个小时，改在两点开。",
+     null,
+     null,
+     "Câu 8"
+    ],
+    [
+     "B：我已经看到通知了，谢谢你。"
+    ],
+    [
+     "A：听说你大学二年级的时候就开始在这个公司工作了。",
+     null,
+     null,
+     "Câu 9"
+    ],
+    [
+     "B：是的，这让我____了很多工作经验。"
+    ],
+    [
+     "A：今天是王红的生日，记得给她打个电话。",
+     null,
+     null,
+     "Câu 10"
+    ],
+    [
+     "B：谢谢你的____，我差点儿忘记了。"
+    ]
+   ]
+  },
+  {
+   "kind": "extension",
+   "page": 58,
+   "titleZh": "同字词",
+   "titleVi": "Những từ có chữ giống nhau",
+   "bodyZh": "法：办法、法律、方法",
+   "items": [
+    [
+     "要想完全解决这个难题，还需要找更好的办法。"
+    ],
+    [
+     "我希望能够用法律来帮助别人，所以上大学的时候，我选择了法律专业。"
+    ],
+    [
+     "在工作中，应该根据不同的人、不同的事选择不同的方法。"
+    ]
+   ]
+  },
+  {
+   "kind": "extension",
+   "page": 58,
+   "titleZh": "做一做",
+   "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+   "bodyZh": "办法　法律　方法",
+   "items": [
+    [
+     "如果你在____上有什么问题，我可以给你介绍一位律师。",
+     null,
+     null,
+     "Câu 1"
+    ],
+    [
+     "关于这件事情，你有没有去问问叔叔？可能他有好____。",
+     null,
+     null,
+     "Câu 2"
+    ],
+    [
+     "要了解每个人的脾气、性格、能力等，这样才能在他们出错时选择合适的____帮助他们解决问题。",
+     null,
+     null,
+     "Câu 3"
+    ]
+   ]
+  },
+  {
+   "kind": "application",
+   "page": 58,
+   "titleZh": "双人活动",
+   "titleVi": "Hoạt động theo cặp",
+   "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau về thái độ đối với công việc và hoàn thành bảng câu hỏi bên dưới.",
+   "bodyZh": "互相了解对方工作的态度，完成调查表。",
+   "tables": [
+    {
+     "head": [
+      "",
+      "问",
+      "答"
+     ],
+     "rows": [
+      [
+       "1",
+       "你最希望做哪种工作？",
+       ""
+      ],
+      [
+       "2",
+       "你想自己开公司还是想找工作？（如果想找工作，请做第4、5、6题）",
+       ""
+      ],
+      [
+       "3",
+       "你觉得做生意容易吗？为什么？",
+       ""
+      ],
+      [
+       "4",
+       "你认为找工作时什么最重要？",
+       ""
+      ],
+      [
+       "5",
+       "如果工资比较低，你会换工作吗？",
+       ""
+      ],
+      [
+       "6",
+       "你觉得常常换工作的人没有责任心吗？",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "application",
+   "page": 59,
+   "titleZh": "小组活动",
+   "titleVi": "Hoạt động nhóm",
+   "bodyVi": "Bạn vừa tìm được công việc mới, công việc này rất khác với chuyên ngành của bạn. Hãy giới thiệu với các thành viên trong nhóm về những gì bạn sẽ thực hiện. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+   "bodyZh": "最近你刚找到一个新工作，这个工作和你的专业非常不一样。向小组成员介绍一下你会怎么做。（请最少用四个下面的结构）",
+   "items": [
+    [
+     "成功解决问题",
+     null,
+     null,
+     "a"
+    ],
+    [
+     "万事开头难",
+     null,
+     null,
+     "b"
+    ],
+    [
+     "一切都会好的",
+     null,
+     null,
+     "c"
+    ],
+    [
+     "顺利完成工作",
+     null,
+     null,
+     "d"
+    ],
+    [
+     "原来以为很简单",
+     null,
+     null,
+     "e"
+    ],
+    [
+     "不得不去做",
+     null,
+     null,
+     "f"
+    ],
+    [
+     "积累专业知识",
+     null,
+     null,
+     "g"
+    ],
+    [
+     "手忙脚乱",
+     null,
+     null,
+     "h"
+    ]
+   ]
+  },
+  {
+   "kind": "culture",
+   "page": 59,
+   "titleZh": "授人以鱼不如授人以渔。",
+   "titleVi": "Cho con cá không bằng dạy bắt cá.",
+   "bodyZh": "中国有句话叫“授人以鱼不如授人以渔（shòu rén yǐ yú bùrú shòu rén yǐ yú）”，意思是说传授给人既有知识或财富等，不如传授给人学习知识或获得财富的方法。这句话道理其实很简单，“鱼”是目的，“渔（钓鱼）”是方法，如果想永远有鱼吃，那就要学会钓鱼的方法。在工作中也是这样，如果别人遇到困难，最好的办法不是替他完成工作，而是教给他解决问题、克服困难的方法。",
+   "bodyVi": "Người Trung Quốc có câu: Cho con cá không bằng dạy bắt cá. Câu này có nghĩa là truyền dạy cho người khác phương pháp học được kiến thức, làm ra của cải sẽ tốt hơn việc trao cho họ kiến thức hoặc của cải có sẵn. Chân lý đằng sau câu nói trên rất đơn giản: cá là mục đích, bắt cá là phương pháp, nếu muốn có cá ăn lâu dài thì ta phải học cách bắt cá. Trong công việc cũng vậy, nếu ai đó gặp khó khăn thì giải pháp tốt nhất không phải là hoàn thành công việc thay họ mà là hướng dẫn họ cách giải quyết vấn đề và khắc phục khó khăn.",
+   "crop": [
+    59,
+    102,
+    527,
+    967,
+    910
+   ]
+  }
+ ]
+}

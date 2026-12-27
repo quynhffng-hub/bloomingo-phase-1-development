@@ -13,6 +13,6 @@
   - Bài 1 热身: Pinyin tên phim 《西雅图夜未眠》 sách in «Xīyǎtú Wèi Mián Yè» (lệch thứ tự âm tiết) — sắp lại theo chữ, có ghi chú.
   - Bài 3 热身 2: chữ trong bảng in mờ («和朋友一样», «一样», «有一点儿关系» trải 2 hàng, «一点儿不一样»).
   - Bài 5 小组活动: sách in nhãn thứ 5 là «c», ghi «e».
-  - Chỉ cắt ảnh văn hóa bài 6, 7, 8; các bài khác chỉ chép chữ.
-- `phu_luc/dap_an.json`: đáp án 热身1, 练习2, 扩展·做一做 (tr.151–161); số đáp án khớp số câu (build kiểm tra). Phần 比一比·做一做 chưa đưa vào.
+  - Ảnh văn hóa cắt đủ 10 bài; bài 3 là 2 khung ghép ngang (`crop` dạng danh sách khung).
+- `phu_luc/dap_an.json`: đáp án 热身1, 比一比·做一做 (`compare`: câu 3–5; câu 1–2 là mẫu sách ghi trong `practice.vi`), 练习2, 扩展·做一做 (tr.151–161); số đáp án khớp số câu (build kiểm tra).
 - Phụ lục: `phu_luc/words.txt` (trang + từ theo thứ tự sách), `related.tsv` (旧字新词), `extra.tsv` (补充) → `python3 references/09-hsk4/build_hsk4_appendix.py` → `data/hsk4_appendix.json`. 300 từ mới, 15 danh từ riêng, 9 từ bổ sung khớp bài học (từ loại 其次/首先/咱们 xem lại ở 300 dpi: «đt.»).

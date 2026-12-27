@@ -704,17 +704,29 @@ function hsk1GrammarCards(n: number, book: TextbookBook = 1): LessonCard[] {
         sources: src,
       }),
     )
-    // 练一练: the book prints no answers — self-practice, nothing is checked.
-    if (note.practice)
+    // 练一练: the book prints no answers — self-practice, nothing is checked. HSK 4 比一比 has printed answers, shown on the next card.
+    if (note.practice) {
+      const key = note.practice.answerKey
       cards.push({
         kind: 'table',
         id: `${pre}-note-${i + 1}-practice`,
-        title: `Luyện tập (tự luyện, sách không in đáp án): ${note.practice.vi}`,
+        title: `Luyện tập (${key ? 'tự làm trước, đáp án ở thẻ tiếp theo' : 'tự luyện, sách không in đáp án'}): ${note.practice.vi}`,
         columns: ['Câu', 'Đề bài'],
         rows: note.practice.items.map((x, j) => [String(j + 1), x]),
         zhColumns: [1],
         sources: src,
       })
+      if (key)
+        cards.push({
+          kind: 'table',
+          id: `${pre}-note-${i + 1}-answers`,
+          title: `Đáp án · ${note.titleZh} (câu 1–2 là mẫu của sách)`,
+          columns: ['Câu', 'Đáp án'],
+          rows: key.items.map((a, j) => [String(j + 1), a]),
+          zhColumns: [1],
+          sources: [bookRef(key.page, book)],
+        })
+    }
   })
   if (l.questions.length)
     cards.push({
