@@ -38,8 +38,8 @@ describe('lesson catalogue', () => {
       expect(screens[0]?.kind).toBe('intro')
       // Topic reviews ("Ôn tập: …") are quiz-only; every other lesson teaches with cards first.
       if (!lesson.title.startsWith('Ôn tập')) expect(screens.filter((s) => s.kind === 'card').length).toBeGreaterThan(0)
-      // Textbook self-practice lessons (the book prints no answer key) and the HSK 2 / HSK 3 appendices teach with cards only.
-      const selfPractice = lesson.steps.every((st) => st.type === 'cards' && (st.selector.kind === 'hsk1Practice' || st.selector.kind === 'hsk2Appendix' || st.selector.kind === 'hsk3Appendix'))
+      // Textbook self-practice lessons (the book prints no answer key) and the HSK 2–4 appendices teach with cards only.
+      const selfPractice = lesson.steps.every((st) => st.type === 'cards' && (st.selector.kind === 'hsk1Practice' || st.selector.kind === 'hsk2Appendix' || st.selector.kind === 'hsk3Appendix' || st.selector.kind === 'hsk4Appendix'))
       expect(screens.filter((s) => s.kind === 'question').length > 0).toBe(!selfPractice)
     }
   })

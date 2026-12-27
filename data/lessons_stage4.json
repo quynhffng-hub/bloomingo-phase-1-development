@@ -3,7 +3,7 @@
   "title": "Bloomingo — Bài học Chặng 4 (Giáo trình chuẩn HSK 4, Tập 1)",
   "version": 1,
   "xpPerFirstCompletion": 10,
-  "note": "s4-u1…u10 ứng với bài 1–10 của Giáo trình chuẩn HSK 4 Tập 1 (data/hsk4_textbook.json; từ mới qua thư viện từ vựng; mỗi bài khóa có file nghe public/audio/hsk4/). Sách không in bản dịch tiếng Việt của bài khóa nên không có quiz nghĩa câu (dialogue-meaning). Khởi động, bài tập, mở rộng, vận dụng, văn hóa chưa chép."
+  "note": "s4-u1…u10 ứng với bài 1–10 của Giáo trình chuẩn HSK 4 Tập 1 (data/hsk4_textbook.json; từ mới qua thư viện từ vựng; mỗi bài khóa có file nghe public/audio/hsk4/). Sách không in bản dịch tiếng Việt của bài khóa nên không có quiz nghĩa câu (dialogue-meaning). Bài 4 mỗi đơn vị: khởi động + bài tập (có đáp án của sách cho 热身1 và 选词填空); bài 5: mở rộng + vận dụng + văn hóa; s4-u10-l6: phụ lục từ vựng (data/hsk4_appendix.json)."
  },
  "lessons": [
   {
@@ -89,6 +89,51 @@
      "count": 4,
      "lesson": 1,
      "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u1-l4",
+   "unitId": "s4-u1",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 1, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 1,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u1-l5",
+   "unitId": "s4-u1",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Ngày lễ Tình nhân của Trung Quốc – Ngày lễ Thất tịch» của bài 1.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 1,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
     }
    ]
   },
@@ -179,6 +224,51 @@
    ]
   },
   {
+   "id": "s4-u2-l4",
+   "unitId": "s4-u2",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 2, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 2,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u2-l5",
+   "unitId": "s4-u2",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè.» của bài 2.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 2,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "s4-u3-l1",
    "unitId": "s4-u3",
    "order": 1,
@@ -261,6 +351,51 @@
      "count": 4,
      "lesson": 3,
      "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u3-l4",
+   "unitId": "s4-u3",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 3, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 3,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u3-l5",
+   "unitId": "s4-u3",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Kiểu áo Tôn Trung Sơn và xường xám» của bài 3.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 3,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
     }
    ]
   },
@@ -351,6 +486,51 @@
    ]
   },
   {
+   "id": "s4-u4-l4",
+   "unitId": "s4-u4",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 4, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 4,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u4-l5",
+   "unitId": "s4-u4",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Cho con cá không bằng dạy bắt cá.» của bài 4.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 4,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "s4-u5-l1",
    "unitId": "s4-u5",
    "order": 1,
@@ -433,6 +613,51 @@
      "count": 4,
      "lesson": 5,
      "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u5-l4",
+   "unitId": "s4-u5",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 5, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 5,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u5-l5",
+   "unitId": "s4-u5",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Thói quen mua sắm của người Trung Quốc» của bài 5.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 5,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
     }
    ]
   },
@@ -523,6 +748,51 @@
    ]
   },
   {
+   "id": "s4-u6-l4",
+   "unitId": "s4-u6",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 6, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 6,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u6-l5",
+   "unitId": "s4-u6",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Thực phẩm xanh» của bài 6.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 6,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "s4-u7-l1",
    "unitId": "s4-u7",
    "order": 1,
@@ -605,6 +875,51 @@
      "count": 4,
      "lesson": 7,
      "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u7-l4",
+   "unitId": "s4-u7",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 7, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 7,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u7-l5",
+   "unitId": "s4-u7",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Thái cực và Thái cực quyền» của bài 7.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 7,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
     }
    ]
   },
@@ -695,6 +1010,51 @@
    ]
   },
   {
+   "id": "s4-u8-l4",
+   "unitId": "s4-u8",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 8, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 8,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u8-l5",
+   "unitId": "s4-u8",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Màu đỏ và màu trắng trong mắt người Trung Quốc» của bài 8.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 8,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "s4-u9-l1",
    "unitId": "s4-u9",
    "order": 1,
@@ -781,6 +1141,51 @@
    ]
   },
   {
+   "id": "s4-u9-l4",
+   "unitId": "s4-u9",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 9, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 9,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u9-l5",
+   "unitId": "s4-u9",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Bí quyết của sự thành công» của bài 9.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 9,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "s4-u10-l1",
    "unitId": "s4-u10",
    "order": 1,
@@ -863,6 +1268,67 @@
      "count": 4,
      "lesson": 10,
      "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u10-l4",
+   "unitId": "s4-u10",
+   "order": 4,
+   "title": "Khởi động và bài tập",
+   "objectiveVi": "Khởi động với hình và từ ngữ của bài 10, trả lời câu hỏi theo bài khóa, thuật lại bài và điền từ; xem đáp án của sách sau khi tự làm.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 10,
+      "book": 4,
+      "kinds": [
+       "warmup",
+       "exercise"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u10-l5",
+   "unitId": "s4-u10",
+   "order": 5,
+   "title": "Mở rộng, vận dụng, văn hóa",
+   "objectiveVi": "Học nhóm từ có chữ giống nhau, hoạt động theo cặp và nhóm, đọc mục văn hóa «Tri túc thường lạc» của bài 10.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Practice",
+      "lesson": 10,
+      "book": 4,
+      "kinds": [
+       "extension",
+       "application",
+       "culture"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4-u10-l6",
+   "unitId": "s4-u10",
+   "order": 6,
+   "title": "Phụ lục: bảng từ vựng",
+   "objectiveVi": "Ôn toàn bộ từ mới, danh từ riêng, từ vựng bổ sung và từ liên quan của Giáo trình chuẩn HSK 4 (Tập 1) theo bảng phụ lục cuối sách.",
+   "estimatedMinutes": 15,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk4Appendix"
+     }
     }
    ]
   }

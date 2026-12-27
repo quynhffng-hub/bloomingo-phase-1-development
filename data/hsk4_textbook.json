@@ -12,9 +12,10 @@
   "translation": "Sách không in bản dịch tiếng Việt của bài khóa (chỉ dịch từ mới, đầu đề, chú thích). Dòng bài khóa để vi = null; app không tự dịch. Đầu đề chú thích không có bản dịch nên titleVi = titleZh.",
   "review": {
    "status": "pinyin-aligned-with-cc-cedict",
-   "note": "Pinyin chép từ khung «拼音课文 Phiên âm» của sách. 656 cặp chữ Hán–Pinyin (đầu đề, tình huống, câu bài khóa, từ mới) căn theo từng chữ với CC-CEDICT: 655 khớp, 0 sai; 1 mục giữ như sách: bài 9 bài khóa 5 «1%…100%» (aligner không đọc ký hiệu %). Ví dụ chú thích không in Pinyin — app chỉ hiện Pinyin khi câu trùng một câu bài khóa. Phần 练一练/做一做 không có đáp án — app để dạng tự luyện."
+   "note": "Pinyin chép từ khung «拼音课文 Phiên âm» của sách. 656 cặp chữ Hán–Pinyin (đầu đề, tình huống, câu bài khóa, từ mới) căn theo từng chữ với CC-CEDICT: 655 khớp, 0 sai; 1 mục giữ như sách: bài 9 bài khóa 5 «1%…100%» (aligner không đọc ký hiệu %). Ví dụ chú thích không in Pinyin — app chỉ hiện Pinyin khi câu trùng một câu bài khóa. Phần 练一练 (trong chú thích) không có đáp án — app để dạng tự luyện."
   },
-  "missing": "Chưa chép: 热身, 练习, 扩展, 运用, 文化 và bảng từ vựng tổng (tr.137–161). Câu hỏi 根据课文内容回答问题 không có Pinyin trong sách nên chưa đưa vào app. Bài khóa không có bản dịch tiếng Việt trong sách."
+  "sections": "Khởi động (热身), bài tập (练习: câu hỏi theo bài khóa, 复述, 选词填空), mở rộng (扩展: 同字词 + 做一做), vận dụng (运用) và văn hóa (文化) chép từ sách (references/09-hsk4/mo_rong/). Câu hỏi theo bài khóa không in Pinyin nên chỉ hiện chữ Hán. Pinyin chỉ ghi ở chỗ sách in (từ khởi động): căn với CC-CEDICT, khớp; 1 chỗ sách in lệch thứ tự âm tiết (bài 1, 《西雅图夜未眠》) đã sắp lại theo chữ và ghi chú. Đáp án 热身1, 选词填空 và 扩展·做一做 lấy từ phần «Đáp án phần bài tập từng bài» cuối sách (tr.151–161). Ảnh minh họa cắt từ trang sách (public/textbook/hsk4/).",
+  "missing": "Bài khóa không có bản dịch tiếng Việt trong sách. Đáp án phần 比一比·做一做 (thuộc chú thích ngữ pháp, tr.151–161) chưa đưa vào app. Phụ lục từ vựng ở data/hsk4_appendix.json."
  },
  "lessons": [
   {
@@ -699,7 +700,531 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 10,
+     "titleZh": "给下列电影名字选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với tên phim bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l01-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 1: Chọn hình tương ứng với tên phim bên dưới."
+     },
+     "items": [
+      {
+       "zh": "《西雅图夜未眠》",
+       "pinyin": "Xīyǎtú Yè Wèi Mián",
+       "vi": null,
+       "label": "Câu 1",
+       "note": "Sách in Pinyin «Xīyǎtú Wèi Mián Yè» (thứ tự âm tiết không khớp chữ Hán); đã sắp lại theo chữ."
+      },
+      {
+       "zh": "《诺丁山》",
+       "pinyin": "Nuòdīngshān",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "《当男人爱上女人》",
+       "pinyin": "Dāng Nánrén Àishang Nǚrén",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "《罗马假日》",
+       "pinyin": "Luómǎ Jiàrì",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "《罗密欧与朱丽叶》",
+       "pinyin": "Luómì'ōu Yǔ Zhūlìyè",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "《泰坦尼克号》",
+       "pinyin": "Tàitǎnníkè Hào",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 151,
+      "items": [
+       "D",
+       "E",
+       "B",
+       "A",
+       "F",
+       "C"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 10,
+     "titleZh": "你理想中的男/女朋友是什么样的？为什么？",
+     "titleVi": "Bạn trai/bạn gái lý tưởng của bạn là người thế nào? Tại sao?",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "身高",
+        "体重",
+        "头发",
+        "眼睛",
+        "性格 xìnggé",
+        "爱好"
+       ],
+       "rows": [
+        [
+         "<160cm",
+         "<50kg",
+         "长发",
+         "大眼睛",
+         "幽默 yōumò",
+         "运动"
+        ],
+        [
+         "160–170cm",
+         "50–60kg",
+         "短发",
+         "小眼睛",
+         "可爱",
+         "看电影"
+        ],
+        [
+         "170–180cm",
+         "60–70kg",
+         "直发",
+         "单眼皮 dān yǎnpí",
+         "安静",
+         "音乐"
+        ],
+        [
+         ">180cm",
+         ">70kg",
+         "卷发 juǎn fà",
+         "双眼皮",
+         "认真",
+         "做菜"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 15,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "王静跟李进是怎么认识的？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "王静为什么喜欢李进？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "王静什么时候结婚？她跟李进认识多长时间了？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "王静和李进有哪些共同的爱好？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "李老师和爱人的关系怎么样？高老师呢？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "丈夫和妻子两个人怎样才能很好地生活在一起？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 18,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "关于浪漫，年轻人、中年人、老年人有什么不同的看法？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "什么样的爱情让人感动？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "爱情跟结婚是什么关系？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "“我”的丈夫是个什么样的人？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 19,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：王静的语气：我叫王静，我的男朋友叫李进。……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：王静的语气：我下个月5号就要结婚了，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：高老师的语气：我和丈夫刚结婚的时候，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 19,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：印象　接受　熟悉　共同　吸引\n6–10：脾气　从来　感动　羡慕　开玩笑",
+     "items": [
+      {
+       "zh": "他们两个人____努力，终于完成了工作。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "那个地方特别漂亮，每年都会____很多国内外的游客。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "在我的____中，他一直是个很幽默的人。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "我是一个南方人，很难____每天吃面条。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "这个事你最好先问一下李老师，这方面他比我____。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：下个星期的游泳比赛你参加吗？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：你别跟我____了，我没学过游泳，怎么参加比赛啊？",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：小李这个人怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：他虽然____很大，但工作很认真。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：真____你，找了个那么漂亮的女朋友！",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：她不仅长得漂亮，也很聪明。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：都这么晚了，他怎么还没到？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：他以前____不迟到，今天是怎么了？",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：这个电影讲了一个爱情故事，很浪漫，让人特别____。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：你们女孩子就是喜欢看这种电影。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 151,
+      "items": [
+       "共同",
+       "吸引",
+       "印象",
+       "接受",
+       "熟悉",
+       "开玩笑",
+       "脾气",
+       "羡慕",
+       "从来",
+       "感动"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 20,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "感：感到、感动、感冒、感兴趣",
+     "items": [
+      {
+       "zh": "他的话让我感到事情有点儿不对。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "这部电影讲的是一个浪漫的爱情故事，很多人都被感动得哭了。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：怎么了？生病了？ B：有点儿发烧，还有点儿头疼，可能是感冒了。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "很多留学生到中国学习汉语，是因为他们对中国文化感兴趣。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 20,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "感到　感动　感冒　感兴趣",
+     "items": [
+      {
+       "zh": "A：我____了，明天想请一天假。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "B：没问题。你最好去医院看一下。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "张老师上课的时候经常讲一些有趣的故事，让这些一年级的学生们对历史越来越____了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "等车的时候，我随便买了张报纸，看了没几页，就看到一个小故事，虽然不长，但是让我很____。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "当你帮助别人时，不但会让别人____被关心，你自己也会更快乐。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 151,
+      "items": [
+       "感冒",
+       "感兴趣",
+       "感动",
+       "感到"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 20,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau thông tin về mối quan hệ yêu đương và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方的恋爱情况，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "你有男/女朋友吗？（如果没有，请做第5、6题）",
+         ""
+        ],
+        [
+         "2",
+         "你们俩是怎么认识的？",
+         ""
+        ],
+        [
+         "3",
+         "你们在一起多长时间了？",
+         ""
+        ],
+        [
+         "4",
+         "你为什么喜欢他/她？",
+         ""
+        ],
+        [
+         "5",
+         "你理想中的男/女朋友是什么样的？",
+         ""
+        ],
+        [
+         "6",
+         "如果你喜欢一个人，你打算怎么做？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 21,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Kể với các thành viên trong nhóm về một câu chuyện tình mà bạn biết. Đó có thể là chuyện của chính bạn hoặc câu chuyện trong phim/tiểu thuyết. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "向小组成员说说你知道的一个爱情故事。可以是自己的，也可以是电影或小说中的。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "对他/她印象很深",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "而且性格也不错",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "从来没有这么快乐过",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "共同的兴趣和爱好",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "接受他/她的缺点",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "羡慕浪漫的爱情",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "在性格上互相吸引",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "最大的幸福",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 21,
+     "titleZh": "中国的情人节——七夕节",
+     "titleVi": "Ngày lễ Tình nhân của Trung Quốc – Ngày lễ Thất tịch",
+     "bodyVi": "Mồng bảy tháng bảy âm lịch hằng năm là ngày lễ Thất tịch – ngày lễ truyền thống của dân tộc Hán ở Trung Quốc. Những người tham gia các hoạt động trong ngày hôm đó chủ yếu là các thiếu nữ và mục đích của những hoạt động ấy chủ yếu là để cầu xin ban tài khéo léo (xe chỉ luồn kim, làm các đồ vật nhỏ, trưng bày trái cây), vì vậy ngày này còn được gọi là ngày lễ Khất xảo (ngày lễ cầu xin ban tài khéo léo), ngày lễ thiếu nữ hoặc ngày lễ nữ nhi. Bắt nguồn từ câu chuyện tình yêu của Ngưu Lang và Chức Nữ, ngày lễ Thất tịch có sắc thái lãng mạn nhất trong số các ngày lễ truyền thống của Trung Quốc và cũng được xem là ngày lễ Tình nhân của Trung Quốc.",
+     "bodyZh": "每年农历七月初七这一天是中国汉族的传统节日“七夕节”。因为当天活动的主要参加者是少女，而节日活动的内容又是以“乞巧（穿针引线、做些小物品、摆上些瓜果）”为主，所以人们称这天为“乞巧节”或“少女节”、“女儿节”。“七夕节”来源于牛郎和织女的爱情故事，是中国传统节日中最具浪漫色彩的节日，也被认为是“中国的情人节”。",
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 2,
@@ -1377,7 +1902,523 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 22,
+     "titleZh": "给下边的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l02-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 2: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "聚会",
+       "pinyin": "jùhuì",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "购物",
+       "pinyin": "gòu wù",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "运动",
+       "pinyin": "yùndòng",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "学习",
+       "pinyin": "xuéxí",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "聊天儿",
+       "pinyin": "liáo tiānr",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "旅行",
+       "pinyin": "lǚxíng",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 152,
+      "items": [
+       "F",
+       "C",
+       "E",
+       "A",
+       "B",
+       "D"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 22,
+     "titleZh": "你跟朋友是怎么认识的？你们常常一起做什么？",
+     "titleVi": "Bạn quen biết bạn mình như thế nào? Thường thì các bạn cùng làm những việc gì?",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "朋友的名字",
+        "第一次见面的时间",
+        "第一次见面的地方",
+        "常常一起做的事情"
+       ],
+       "rows": [
+        [
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 28,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "马克刚来中国的时候适应这儿的生活吗？现在呢？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "马克新交的中国朋友怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "小李为什么给小林打电话？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "他们什么时候聚会？在哪儿聚会？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "王静看到上大学时的照片会想起什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "毕业以后，孙月跟她上大学时最好的朋友还经常联系吗？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 31,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "如果没有朋友，我们的生活会怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "怎样才能交到更多的朋友？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "什么是真正的朋友？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "关于朋友，你的理解是什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 31,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：马克的语气：我叫马克，我来中国快一年了。……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：小林的语气：小李打电话告诉我星期天同学聚会，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：孙月的语气：今天我看了王静上大学时的照片，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 31,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：周围　理解　无聊　适应　镜子\n6–10：好像　麻烦　联系　平时　陪",
+     "items": [
+      {
+       "zh": "每个人对幸福都有不同的____。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "我喜欢现在住的地方，很方便。不像以前住的地方，____一个超市都没有。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "生活就像____，你对它笑，它也对你笑；如果你对它哭，它也对你哭。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "周末总是一个人在家太____了，你应该找朋友出去逛逛街、看看电影、吃吃饭。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "我刚来这儿的时候很不____，后来慢慢习惯了，也交到了很多朋友，我越来越喜欢这儿的生活了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：上车吧，我送你。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：不____你了，我坐出租车回去。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：周末的同学聚会你参加吗？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：当然，有几个同学毕业后就没____了，正好借这个机会见见。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：都九点了，你怎么还不起床？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：昨晚看足球比赛看到两点半，这不是周六吗？____哪能睡到九点？",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：小李，那个女孩儿是谁啊？你认识？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：应该不认识，但是____在哪儿见过。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：经理，我丈夫生病了。我想请一天假，____他去医院看看。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：好，你先把家里照顾好，工作的事别担心。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 152,
+      "items": [
+       "理解",
+       "周围",
+       "镜子",
+       "无聊",
+       "适应",
+       "麻烦",
+       "联系",
+       "平时",
+       "好像",
+       "陪"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 32,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "系：联系、关系、没关系",
+     "items": [
+      {
+       "zh": "A：喂，喂，你在哪儿呢？怎么听不清楚你说话？ B：我现在在火车站，人太多了，过会儿我再跟你联系吧。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你和她关系那么好，能帮我介绍一下吗？ B：没问题，下次我们学校开舞会时我叫你来。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你怎么了？是不是太累了？ B：我可能有点儿发烧，没关系，休息一下就好了。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 32,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "联系　关系　没关系",
+     "items": [
+      {
+       "zh": "A：奇怪，我记得这条街上有一个咖啡馆的。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "B：____，我们找个地方坐坐就行。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你好，请问小李在家吗？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "B：他不在家，他游泳去了。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：好的，那我过一会儿再____他吧，谢谢，再见。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你们两个的____很不错？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "B：是，在我们班里，她是我最好的朋友。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 152,
+      "items": [
+       "没关系",
+       "联系",
+       "关系"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 33,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau thông tin về việc kết bạn và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方的交友情况，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "你有中国朋友吗？（如果没有，请做第5、6题）",
+         ""
+        ],
+        [
+         "2",
+         "你们是怎么认识的？",
+         ""
+        ],
+        [
+         "3",
+         "他/她的性格怎么样？",
+         ""
+        ],
+        [
+         "4",
+         "你们经常一起做什么？",
+         ""
+        ],
+        [
+         "5",
+         "你最好的朋友是什么样的？",
+         ""
+        ],
+        [
+         "6",
+         "如果你想交中国朋友，你打算怎么做？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 33,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Giới thiệu về người bạn tốt nhất của bạn với các thành viên trong nhóm. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "向小组成员介绍一下你最好的朋友。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "共同的爱好和习惯",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "想起过去那段快乐的日子",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "我们还是经常联系的",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "我们已经好久没联系了",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "当我遇到困难的时候",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "当我无聊或者难过的时候",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "及时给我帮助",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "真正的友谊",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 33,
+     "titleZh": "在家靠父母，出门靠朋友。",
+     "titleVi": "Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè.",
+     "bodyVi": "Người Trung Quốc có câu tục ngữ: Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè. Trong cuộc sống, bạn bè vô cùng quan trọng. Kết bạn là văn hóa, là tri thức. Quan điểm kết bạn của người Trung Quốc được thể hiện qua tám chữ: có phúc cùng hưởng, có họa cùng chia. Khi có chuyện vui hoặc tốt đẹp, bạn chia sẻ với bạn bè; khi gặp khó khăn, bạn nói ra và cùng bạn bè nghĩ cách giải quyết. Nếu nghĩ đến người khác nhiều hơn và đặt mình vào hoàn cảnh của họ để xem xét vấn đề thì bạn sẽ càng dễ có được tình bạn.",
+     "bodyZh": "中国有句俗话叫“在家靠父母，出门靠朋友”。朋友在我们的生活中非常重要。交朋友是一种文化，也是一种学问。中国人的交友观可以用八个字来形容，那就是“有福同享，有难同当”，你有什么高兴或者好的事情，说出来与朋友分享；你有什么难处，说出来与朋友一起想解决的办法。多为他人想想，站在别人的立场上想问题更容易获得一份友谊。",
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 3,
@@ -2053,7 +3094,532 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 34,
+     "titleZh": "给下面的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l03-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 3: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "紧张",
+       "pinyin": "jǐnzhāng",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "面试",
+       "pinyin": "miànshì",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "律师",
+       "pinyin": "lǜshī",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "笔试",
+       "pinyin": "bǐshì",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "应聘",
+       "pinyin": "yìngpìn",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "通知",
+       "pinyin": "tōngzhī",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 153,
+      "items": [
+       "F",
+       "D",
+       "A",
+       "E",
+       "C",
+       "B"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 34,
+     "titleZh": "你理想中的工作是什么样的？为什么？",
+     "titleVi": "Công việc lý tưởng của bạn là công việc thế nào? Tại sao?",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "月收入 yuè shōurù",
+        "同事",
+        "交通 jiāotōng",
+        "上班时间",
+        "和学的专业 zhuānyè"
+       ],
+       "rows": [
+        [
+         "<5千",
+         "和朋友一样",
+         "地铁",
+         "8:00–16:00",
+         "一样"
+        ],
+        [
+         "5千–1万",
+         "不常聊天儿",
+         "公共汽车",
+         "9:00–17:00",
+         "有一点儿关系"
+        ],
+        [
+         "1万–2万",
+         "性格不一样",
+         "骑车",
+         "10:00–18:00",
+         ""
+        ],
+        [
+         ">2万",
+         "爱好差不多",
+         "走路",
+         "不用坐班",
+         "一点儿不一样"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 40,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "小雨面试时紧张吗？面试时应该怎样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "体育馆的招聘会是在什么时候？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "谁负责过这次招聘工作？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "参加应聘的两个人适合不适合这个工作？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "王静为什么很喜欢她现在的工作？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "王静这次来北京是为了参加同学聚会吗？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 43,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "面试时如果穿正式的衣服，会给人带来什么好处？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "回答问题时应该注意哪些问题？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "第一印象是什么意思？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "你给别人的第一印象对你有哪些影响？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 44,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：小雨的语气：今天上午我参加了一个面试，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：小林的语气：这次招聘本来是小李负责的，可是……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：王静的语气：我一毕业就去上海当律师了，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 44,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：紧张　提供　符合　安排　判断\n6–10：感觉　材料　咱们　准时　留",
+     "items": [
+      {
+       "zh": "他们这次招聘的要求虽然高，但是那些要求你都____，你应该去试试。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "看一个人怎么说话，常可以比较容易地____出他是一个什么样的人。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "第一次跟女朋友见面的时候，他____得脸和耳朵都红了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "她想借这次机会去长城（Chángchéng, Trường Thành）看看，可是公司的事情很多，时间____得很紧张。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "这里____的工作机会是最多的，每天都有很多公司在上面发招聘通知。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：走，____一起去跑步吧，锻炼锻炼身体。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：好主意，我很久没去运动了。你等我几分钟，我去换双运动鞋。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：这次工作虽然时间非常紧张，但是____不是很难。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：一开始还担心完不成呢，现在好了，可以休息一下了。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：校长，这份____我已经按照您的要求改好了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：好的，先放我办公桌上吧，你再帮我发一份电子邮件。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你不是去打篮球了吗？怎么还在上网？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：外面刮大风了，现在只好____在家里上网了。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：王老师真是一个特别____的人。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：对，我还从来没见他迟到过呢。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 153,
+      "items": [
+       "符合",
+       "判断",
+       "紧张",
+       "安排",
+       "提供",
+       "咱们",
+       "感觉",
+       "材料",
+       "留",
+       "准时"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 45,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "时：时候、时间、及时、平时、准时",
+     "items": [
+      {
+       "zh": "他特别幽默，跟他在一起的时候，总是感觉时间过得很快。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "真不好意思，我和同学约好了去看电影，咱们换个时间吧。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "在你遇到困难的时候，真正的朋友会站出来，及时给你帮助。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "平时安娜总是在学校上课，学习很紧张，很少有时间出去玩儿。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "明天上午8点50我们在学校西门见，大家可以准备点儿吃的东西和饮料，9点咱们准时出发。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 45,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "时候　时间　及时　平时　准时",
+     "items": [
+      {
+       "zh": "午饭后不要马上睡午觉，另外，午睡的____太长也会影响健康。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "____我骑自行车上下班，可是今天起晚了，所以就打车来公司了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "当你想发脾气的____，试试在心里数数。从1数到10，之后你会发现自己没有那么生气了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "每个人都有缺点，但我们应该努力发现自己的缺点，____去改。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "上个星期去北京，飞机不仅____起飞，而且还早到了十分钟。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 153,
+      "items": [
+       "时间",
+       "平时",
+       "时候",
+       "及时",
+       "准时"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 46,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau thông tin liên quan đến chuyện xin việc làm và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方应聘工作的情况，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "你找过工作吗？（如果没有，请做第5、6题）",
+         ""
+        ],
+        [
+         "2",
+         "你应聘的是什么工作？",
+         ""
+        ],
+        [
+         "3",
+         "那份工作有什么招聘要求？",
+         ""
+        ],
+        [
+         "4",
+         "你在面试时紧张吗？为什么？",
+         ""
+        ],
+        [
+         "5",
+         "你认为自己适合什么工作？",
+         ""
+        ],
+        [
+         "6",
+         "你觉得面试时应该注意什么问题？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 46,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Giới thiệu với các thành viên trong nhóm về người đã để lại cho bạn ấn tượng đầu tiên sâu đậm nhất và giải thích tại sao. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "向小组成员介绍一下谁给你的第一印象最深，说说为什么。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "留下的印象",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "对自己有信心",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "挺容易的",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "借这次机会",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "安排得很紧张",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "最重要的是",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "穿正式的衣服",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "感觉和判断",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 47,
+     "titleZh": "中山装和旗袍",
+     "titleVi": "Kiểu áo Tôn Trung Sơn và xường xám",
+     "bodyVi": "Kiểu áo Tôn Trung Sơn và xường xám là trang phục truyền thống trang trọng của đàn ông và phụ nữ Trung Quốc. Kiểu áo Tôn Trung Sơn là trang phục do ông Tôn Trung Sơn (nhà lãnh đạo cách mạng dân chủ Trung Quốc) thiết kế bằng cách kết hợp các đặc điểm của trang phục kiểu Tây và trang phục kiểu Trung Quốc. Cổ áo lật đứng của trang phục này tượng trưng cho tư tưởng trị quốc nghiêm khắc của Tôn Trung Sơn, bốn chiếc túi áo tượng trưng cho bốn giá trị tư tưởng đạo đức truyền thống của Trung Quốc: lễ, nghĩa, liêm, sỉ. Ngày nay, xường xám được giới thời trang quốc tế ca ngợi là đại diện cho trang phục của phụ nữ phương Đông. Kiểu dáng của xường xám – với đường nét đơn giản, đẹp và trang nhã – rất phù hợp với vóc dáng của phụ nữ. Xường xám thường xuất hiện trên phim, truyền hình và các cuộc trình diễn thời trang. Đối với phụ nữ ngày nay, mặc xường xám đã trở thành mốt.",
+     "bodyZh": "中山装和旗袍分别是中国男士和女士的传统正式服装。“中山装”是中国民主革命的开拓者孙中山先生综合了西式服装与中式服装的特点设计出来的。它的直翻领代表孙中山严谨的治国理念，四个口袋代表中国四种传统的道德思想，即礼、义、廉、耻。旗袍，被当代国际服装界誉为“东方女装的代表”，旗袍的造型与妇女的体态相适合，线条简单，优美大方。在电影、电视、时装展中经常会看到，现在女人穿旗袍已经成了一种时尚。",
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 4,
@@ -2678,7 +4244,493 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 48,
+     "titleZh": "给下面的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l04-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 4: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "感谢",
+       "pinyin": "gǎnxiè",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "谈生意",
+       "pinyin": "tán shēngyi",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "知识",
+       "pinyin": "zhīshi",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "按时",
+       "pinyin": "ànshí",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "赚钱",
+       "pinyin": "zhuàn qián",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "手忙脚乱",
+       "pinyin": "shǒumáng-jiǎoluàn",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 154,
+      "items": [
+       "D",
+       "F",
+       "E",
+       "A",
+       "B",
+       "C"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 48,
+     "titleZh": "你觉得下面四种工作哪个最容易完成？哪个最难？说说为什么。",
+     "titleVi": "Theo bạn, trong bốn công việc dưới đây, công việc nào dễ hoàn thành nhất và công việc nào khó nhất. Hãy giải thích tại sao.",
+     "items": [
+      {
+       "zh": "用一个星期的时间调查（diàochá）1000个人换工作的原因。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "一个人用一天时间写一份公司全年的工作计划。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "每天提前（tíqián）半个小时到公司。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "用一个月时间把自己的工作经验（jīngyàn）教给新来的同事。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 54,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "你觉得小李为什么总是换工作？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "“如果认为新工作不适合你，就应该马上换。”这句话对吗？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "那份调查的完成时间有什么变化？最晚什么时候可以完成？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "每天把计划要做的事情记下来有什么好处？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "马经理觉得做生意容易吗？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "“万事开头难”是什么意思？你会在什么时候用这句话？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 57,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "他们今年工作的完成情况怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "公司用什么方法来感谢大家的努力工作？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "刚开始工作的时候，什么最重要？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "我们遇到不愿意做的工作时应该怎么办？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 57,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：小李的语气：今年我已经换了三次工作了，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：王经理的语气：那份调查这么快就能做完，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：马经理的语气：我们和那个公司的生意终于谈成了，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 57,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：完全　责任　顺利　按时　不得不\n6–10：提前　一切　积累　提醒　保证",
+     "items": [
+      {
+       "zh": "飞机10点____起飞，请大家不要着急。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "她们虽然是姐妹，但是性格____不一样。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "我本来以为这件事会很____，没想到遇到这么多困难。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "没想到那天突然下起了大雨，所以他____又在这里住了一晚上。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "两个人在一起生活，都要对家有____感。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：希望我们的工作能让您满意。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：我非常满意，____都安排得很好。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：这份调查明天上午交，你写好了吗？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：还差一点儿，您放心，我____明天9点前给您。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：今天下午的会议____一个小时，改在两点开。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：我已经看到通知了，谢谢你。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：听说你大学二年级的时候就开始在这个公司工作了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：是的，这让我____了很多工作经验。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：今天是王红的生日，记得给她打个电话。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：谢谢你的____，我差点儿忘记了。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 154,
+      "items": [
+       "按时",
+       "完全",
+       "顺利",
+       "不得不",
+       "责任",
+       "一切",
+       "保证",
+       "提前",
+       "积累",
+       "提醒"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 58,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "法：办法、法律、方法",
+     "items": [
+      {
+       "zh": "要想完全解决这个难题，还需要找更好的办法。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "我希望能够用法律来帮助别人，所以上大学的时候，我选择了法律专业。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "在工作中，应该根据不同的人、不同的事选择不同的方法。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 58,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "办法　法律　方法",
+     "items": [
+      {
+       "zh": "如果你在____上有什么问题，我可以给你介绍一位律师。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "关于这件事情，你有没有去问问叔叔？可能他有好____。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "要了解每个人的脾气、性格、能力等，这样才能在他们出错时选择合适的____帮助他们解决问题。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 154,
+      "items": [
+       "法律",
+       "办法",
+       "方法"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 58,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau về thái độ đối với công việc và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方工作的态度，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "你最希望做哪种工作？",
+         ""
+        ],
+        [
+         "2",
+         "你想自己开公司还是想找工作？（如果想找工作，请做第4、5、6题）",
+         ""
+        ],
+        [
+         "3",
+         "你觉得做生意容易吗？为什么？",
+         ""
+        ],
+        [
+         "4",
+         "你认为找工作时什么最重要？",
+         ""
+        ],
+        [
+         "5",
+         "如果工资比较低，你会换工作吗？",
+         ""
+        ],
+        [
+         "6",
+         "你觉得常常换工作的人没有责任心吗？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 59,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Bạn vừa tìm được công việc mới, công việc này rất khác với chuyên ngành của bạn. Hãy giới thiệu với các thành viên trong nhóm về những gì bạn sẽ thực hiện. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "最近你刚找到一个新工作，这个工作和你的专业非常不一样。向小组成员介绍一下你会怎么做。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "成功解决问题",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "万事开头难",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "一切都会好的",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "顺利完成工作",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "原来以为很简单",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "不得不去做",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "积累专业知识",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "手忙脚乱",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 59,
+     "titleZh": "授人以鱼不如授人以渔。",
+     "titleVi": "Cho con cá không bằng dạy bắt cá.",
+     "bodyVi": "Người Trung Quốc có câu: Cho con cá không bằng dạy bắt cá. Câu này có nghĩa là truyền dạy cho người khác phương pháp học được kiến thức, làm ra của cải sẽ tốt hơn việc trao cho họ kiến thức hoặc của cải có sẵn. Chân lý đằng sau câu nói trên rất đơn giản: cá là mục đích, bắt cá là phương pháp, nếu muốn có cá ăn lâu dài thì ta phải học cách bắt cá. Trong công việc cũng vậy, nếu ai đó gặp khó khăn thì giải pháp tốt nhất không phải là hoàn thành công việc thay họ mà là hướng dẫn họ cách giải quyết vấn đề và khắc phục khó khăn.",
+     "bodyZh": "中国有句话叫“授人以鱼不如授人以渔（shòu rén yǐ yú bùrú shòu rén yǐ yú）”，意思是说传授给人既有知识或财富等，不如传授给人学习知识或获得财富的方法。这句话道理其实很简单，“鱼”是目的，“渔（钓鱼）”是方法，如果想永远有鱼吃，那就要学会钓鱼的方法。在工作中也是这样，如果别人遇到困难，最好的办法不是替他完成工作，而是教给他解决问题、克服困难的方法。",
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 5,
@@ -3312,7 +5364,503 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 60,
+     "titleZh": "给下面的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l05-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 5: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "葡萄酒",
+       "pinyin": "pútao jiǔ",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "现金",
+       "pinyin": "xiànjīn",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "打折",
+       "pinyin": "dǎ zhé",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "信用卡",
+       "pinyin": "xìnyòngkǎ",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "沙发",
+       "pinyin": "shāfā",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "广告",
+       "pinyin": "guǎnggào",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 155,
+      "items": [
+       "F",
+       "A",
+       "D",
+       "C",
+       "B",
+       "E"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 60,
+     "titleZh": "你一般在网上买什么？这些东西怎么样？",
+     "titleVi": "Bạn thường mua gì trên mạng? Những thứ này như thế nào?",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "买的东西",
+        "质量 zhìliàng",
+        "价格 jiàgé",
+        "评价 píngjià"
+       ],
+       "rows": [
+        [
+         "日用品 rìyòngpǐn",
+         "很好",
+         "太贵了",
+         "很满意"
+        ],
+        [
+         "衣服",
+         "还可以",
+         "合适",
+         "一般"
+        ],
+        [
+         "电器",
+         "不太好",
+         "比较便宜",
+         "不太满意"
+        ],
+        [
+         "书",
+         "很差",
+         "非常便宜",
+         "不满意"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 65,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "沙发的价格和质量怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "王静决定买哪个沙发？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "王静为什么想买冰箱？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "李进开始为什么不同意买冰箱？后来为什么又同意了？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "王静和李进打算给李老师买什么礼物？王静为什么觉得“这种”不错？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "为什么不能完全相信广告？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 69,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "买衣服要考虑什么？“我”买衣服的标准是什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "“我”不能理解什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "在网上可以买哪些东西？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "人们为什么喜欢在网上购物？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 70,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：王静的语气：今天我去买沙发了。……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：李进的语气：我们家的冰箱太旧了，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：王静的语气：李老师邀请我们夫妻俩去他家做客，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 70,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：受到　邀请　考虑　效果　任何\n6–10：顺便　打折　流行　台　家具",
+     "items": [
+      {
+       "zh": "____别人吃饭，最好提前几天联系。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "女儿喜欢在电脑上看电影，可我还是更愿意去电影院看，因为我觉得电影院的____更好，那儿更吸引我。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "调查发现：购买我们电脑的人中，有75%是因为____我们广告的影响，有11%的人从来没看过我们的广告。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "我把我的手机号写给你，以后遇到____问题，你都可以和我联系，我会想办法帮你解决。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "我认真____了一个晚上，最后还是决定不去那家公司了。我想留在北京，看看还有没有别的机会。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：这条红裙子你穿着挺好看的。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：不过今年不怎么____这个颜色。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：小王，又去逛街了？买什么东西了？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：现在正是换季，好多商店都在____，你看，这些东西都比平时便宜了一半还多。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：我想换____笔记本电脑，你知道哪种好吗？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：我也不太清楚，你先上网看看吧，多比较比较，然后再做决定。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：今天是小王请客？他有什么高兴事呀？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：他搬新家了，晚上请老同学们去家里吃饭，____看看他的新房子。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：咱们这些____都旧了，这次搬家，我们换新的。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：沙发换颜色亮一点儿的，现在这个颜色太深。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 155,
+      "items": [
+       "邀请",
+       "效果",
+       "受到",
+       "任何",
+       "考虑",
+       "流行",
+       "打折",
+       "台",
+       "顺便",
+       "家具"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 71,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "准：准时、准备、标准",
+     "items": [
+      {
+       "zh": "A：明天早上八点半在东门见，别迟到啊！ B：放心吧，我一定准时到。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "同学们正在教室里学习，准备下星期的考试。班长跑进来大声说：“告诉大家一个好消息和一个坏消息。好消息是下星期不考试了！坏消息是下星期的考试，改到今天了。”",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "幸福的标准是不同的。有人觉得有房子和汽车就是幸福，有人认为找到真正的爱情就是幸福。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 71,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "准时　准备　标准",
+     "items": [
+      {
+       "zh": "美女的____一直在变，但是不管什么时候，最重要的都是健康。如果没有了健康，也就没有了美。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "现在有个通知，十一月七日上午八点在图书馆三楼会议室开会，希望大家____参加。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "各位乘客，前方到站是西直门。西直门是换乘车站，换乘车站乘客较多，请下车的乘客提前做好____。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 155,
+      "items": [
+       "标准",
+       "准时",
+       "准备"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 72,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau thông tin liên quan đến việc mua sắm và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方的购物情况，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "你经常购物吗？",
+         ""
+        ],
+        [
+         "2",
+         "你一般在哪儿购物？",
+         ""
+        ],
+        [
+         "3",
+         "你在网上买过东西吗？",
+         ""
+        ],
+        [
+         "4",
+         "你认为哪些东西适合在网上买？",
+         ""
+        ],
+        [
+         "5",
+         "你喜欢在商场购物还是在网上购物？",
+         ""
+        ],
+        [
+         "6",
+         "你买衣服的标准是什么？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 72,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Mua sắm là một phần không thể thiếu trong cuộc sống của chúng ta. Việc này có thể mang đến cho ta niềm vui nhưng cũng có thể khiến ta gặp những chuyện không vui. Hãy giới thiệu với các thành viên trong nhóm về một trải nghiệm khó quên khi bạn đi mua sắm. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "购物在我们的生活中是必不可少的。购物时可能很快乐，也可能会发生不愉快的事情。请向小组成员介绍你的一次难忘的购物经历。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "正好打折",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "是今年最流行的",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "看起来不错",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "带的现金不够",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "经常有它的广告",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "并不像广告上说的那么好",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "只买对的，不买贵的",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "对我来说",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 73,
+     "titleZh": "中国人的购物习惯",
+     "titleVi": "Thói quen mua sắm của người Trung Quốc",
+     "bodyVi": "Mua sắm gần như là việc xảy ra hằng ngày trong cuộc sống của chúng ta. Ngày nay, nhiều trung tâm thương mại không chỉ là nơi mua sắm mà còn có khu vui chơi, giải trí, ăn uống, do đó có thể thỏa mãn nhu cầu của mọi thành viên trong một gia đình. Với nhiều người, đi dạo tại các trung tâm mua sắm đã trở thành một phần của cuộc sống gia đình. Khi mua hàng ở một số cửa hàng nhỏ, bạn có thể mặc cả; và nếu biết cách mặc cả, bạn có thể mua được thứ mình muốn với giá rẻ hơn. Ngoài ra, việc mua sắm qua mạng cũng ngày càng phổ biến. Có thể thấy là ngày nay, phương thức mua sắm của mọi người đã trở nên đa dạng hơn.",
+     "bodyZh": "购物是我们生活中几乎每天都要发生的事情。目前很多商场集购物、休闲、娱乐、餐饮等多种功能于一体，可以满足一个家庭所有成员的需求。逛商场已经成为人们家庭生活的一部分。在一些小店里买东西还可以砍价，如果掌握一些砍价的方法，你就可以用更低的价格买到你想要的东西。另外，现在网上购物也越来越流行了。总之，人们购物的方式越来越丰富了。",
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 6,
@@ -3937,7 +6485,531 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 74,
+     "titleZh": "给下面的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l06-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 6: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "裤子",
+       "pinyin": "kùzi",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "果汁",
+       "pinyin": "guǒzhī",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "西红柿",
+       "pinyin": "xīhóngshì",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "衬衫",
+       "pinyin": "chènshān",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "袜子",
+       "pinyin": "wàzi",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "行李箱",
+       "pinyin": "xínglixiāng",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 156,
+      "items": [
+       "B",
+       "A",
+       "D",
+       "F",
+       "C",
+       "E"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 74,
+     "titleZh": "你一般在哪儿买衣服？你有哪些好的购物经验？",
+     "titleVi": "Bạn thường mua quần áo ở đâu? Về việc mua sắm, bạn có kinh nghiệm nào hay không?",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "购物地点 gòuwù dìdiǎn",
+        "质量",
+        "价格",
+        "评价 píngjià"
+       ],
+       "rows": [
+        [
+         "商场",
+         "很好",
+         "太贵了",
+         "很满意"
+        ],
+        [
+         "市场",
+         "还可以",
+         "合适",
+         "一般"
+        ],
+        [
+         "小店",
+         "不太好",
+         "比较便宜",
+         "不太满意"
+        ],
+        [
+         "网上",
+         "很差",
+         "非常便宜",
+         "不满意"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 79,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "昨天晚上李进为什么没接张远的电话？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "李进夫妻俩都买什么了？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "昨天西红柿多少钱一斤？今天呢？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "王静买的西红柿怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "李进想买什么样的行李箱？花了多少钱买的？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "这个店的售后服务怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 82,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "书店今天有什么活动？请介绍一下。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "怎么才能免费办会员卡？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "“一分钱一分货”是什么意思？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "一般什么时候商场会降价？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 82,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：李进的语气：昨天晚上妻子让我陪她去超市买果汁。……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：王静的语气：今天我买了两斤西红柿，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：李进的语气：我想买个轻一点儿的行李箱，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 83,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：支持　打扰　皮肤　百分之　售货员\n6–10：轻　内　尝　满　各",
+     "items": [
+      {
+       "zh": "喂，孙阿姨吗？我是小周。不好意思这么晚____您。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "谢谢大家这一年来对我的____和帮助，能和大家一起工作，我感到非常高兴。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "王小姐在商场买裙子。她从试衣间出来后，____说：“您穿这条裙子有点儿大。”",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "我们调查的近七千名上班族中，有____六十四的人经常加班。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "这种水不仅很好喝，用它来洗脸对____也很有好处，所以价格要比其他水贵一些。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：你____了吗？这次蛋糕做得怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：很好吃，没想到你水平提高了这么多。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：计划书你看了没？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：看了，____方面都介绍得挺不错。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：这个纸箱里面是酒，麻烦您搬的时候____一点儿。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：好的，我会注意的。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：现在买沙发，能免费送货上门吗？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：可以，我们三日____给您送到。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：今天购物____四百元的顾客可以免费获得一份小礼物。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：咱们已经买了三百八十多了，再买两双袜子就够了。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 156,
+      "items": [
+       "打扰",
+       "支持",
+       "售货员",
+       "百分之",
+       "皮肤",
+       "尝",
+       "各",
+       "轻",
+       "内",
+       "满"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 83,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "其：其次、其中、其实、其他、尤其",
+     "items": [
+      {
+       "zh": "A：能谈谈你为什么会选择这份工作吗？ B：首先，我对这份工作很感兴趣，其次，我学的也是这个专业，比较熟悉。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "这个电影讲的是一个浪漫的爱情故事，但是我觉得其中人与动物之间的友谊更感人，给我的印象更深。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "生活中有这样两种人：一种总是看别人怎么生活，另一种喜欢生活给别人看。其实，各人有各人的生活，不用羡慕别人。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：饭店的工作，我想请你来负责，你看有问题没？ B：对不起，我最近在忙另一件事，您还是考虑其他人吧。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "不管做什么事情，都要注意方法，学习尤其是这样。如果方法对了，就会取得很好的效果；如果方法错了，不管你怎么努力，也很难取得成功。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 84,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "其次　其中　其实　其他　尤其",
+     "items": [
+      {
+       "zh": "小时候，大家都说我长得像我妈，____是眼睛和鼻子。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "他和弟弟虽然是同一天出生的，但是他们俩除了长得很像外，几乎再找不到____共同点。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "为了找到最美丽的地方，有些人总是不停地去找，却从不注意身边的地方。____，如果他能停下来，也许就会发现最美的地方就在身边。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "大学毕业前找工作时，首先，要知道自己想干什么；____，还要知道自己能干什么。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "8小时内，共有1620个女人经过这面镜子，____1/3的人花很短的时间看镜子中的自己；而经过镜子的600个男人，差不多每个人都会照镜子，大多数还会看看四周，看有没有被人注意。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 156,
+      "items": [
+       "尤其",
+       "其他",
+       "其实",
+       "其次",
+       "其中"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 84,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau về thói quen mua sắm và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方的购物习惯，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "你会货比三家吗？",
+         ""
+        ],
+        [
+         "2",
+         "你喜欢自己选还是售货员为你介绍？",
+         ""
+        ],
+        [
+         "3",
+         "你只看自己想买的吗？",
+         ""
+        ],
+        [
+         "4",
+         "你相信“一分钱一分货”吗？为什么？",
+         ""
+        ],
+        [
+         "5",
+         "你喜欢“购物送好礼”还是打折活动？",
+         ""
+        ],
+        [
+         "6",
+         "价格、服务、质量，哪个最重要？为什么？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 85,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Hãy kể với các thành viên trong nhóm về thói quen mua sắm của chính bạn hoặc của một người bạn nào đó. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "向小组成员说说你的购物习惯。可以是自己的，也可以是朋友的。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "售货员热情地为我介绍",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "不希望被别人打扰",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "从价格方面看",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "从质量上看",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "值得考虑",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "负责免费修理",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "免费办会员卡",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "一分钱一分货",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 85,
+     "titleZh": "绿色食品",
+     "titleVi": "Thực phẩm xanh",
+     "bodyVi": "Thực phẩm xanh chủ yếu chỉ những thực phẩm không có sự ô nhiễm nào trong toàn bộ quá trình sản xuất, an toàn khi ăn. Thực phẩm xanh của Trung Quốc được đưa ra thị trường lần đầu tiên vào năm 1990 – thời gian diễn ra Đại hội thể thao châu Á ở Bắc Kinh. Loại thực phẩm này ngay lập tức đã được đông đảo người dân thành phố đón nhận. Mặc dù thường có giá cao hơn so với thực phẩm thông thường nhưng thực phẩm xanh có lợi cho sức khỏe và có ý nghĩa to lớn đối với việc bảo vệ môi trường.",
+     "bodyZh": "绿色食品主要是指那种在整个生产过程中都没有污染的、食用安全的食品。中国的第一批绿色食品是在1990年北京亚运会期间上市的。它一出现就受到了广大市民的欢迎。绿色食品的价格一般高于普通食品，但是绿色食品对身体有好处，而且对于保护环境有着巨大的意义。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l06-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 6: Thực phẩm xanh"
+     },
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 7,
@@ -4591,7 +7663,539 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 86,
+     "titleZh": "给下边的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l07-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 7: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "流血",
+       "pinyin": "liú xiě",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "咳嗽",
+       "pinyin": "késou",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "减肥",
+       "pinyin": "jiǎn féi",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "抽烟",
+       "pinyin": "chōu yān",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "植物",
+       "pinyin": "zhíwù",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "烦恼",
+       "pinyin": "fánnǎo",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 157,
+      "items": [
+       "E",
+       "C",
+       "F",
+       "A",
+       "B",
+       "D"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 86,
+     "titleZh": "说说你的运动情况",
+     "titleVi": "Nói về việc chơi thể thao của bạn.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "爱好",
+        "次数",
+        "每次时间",
+        "目的 mùdì",
+        "效果"
+       ],
+       "rows": [
+        [
+         "跑步",
+         "每周3–4次",
+         "半个小时",
+         "锻炼身体",
+         "不容易生病了"
+        ],
+        [
+         "游泳",
+         "每周1–2次",
+         "1个小时",
+         "减肥",
+         "变瘦了"
+        ],
+        [
+         "打篮球",
+         "每月1–2次",
+         "",
+         "",
+         ""
+        ],
+        [
+         "踢足球",
+         "几乎不",
+         "1个小时以上",
+         "认识朋友",
+         "长高了"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 92,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "小林可能是中国哪里人？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "春天的时候怎么才能少感冒？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "小雨为什么喜欢抽烟？你同意小雨的想法吗？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "如果你有抽烟的朋友，你想对他/她说些什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "长时间坐在电脑前面工作好不好？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "要是你需要长时间用电脑工作，你会怎么保证自己的身体健康？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 94,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "过去和现在的人们对健康的认识有哪些不同？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "那位教授用什么方法说明健康是非常重要的？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "“我”是怎么理解“最好的运动是散步”这句话的？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "晚饭后和家人一起去散散步有哪几个方面的好处？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 94,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：小林的语气：昨天我的鼻子又流血了，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：小雨的语气：医生让我以后别抽烟了，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：小林的语气：长时间坐在电脑前面工作，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 95,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：后悔　擦　反对　动作　指\n6–10：严重　研究　辛苦　超过　出现",
+     "items": [
+      {
+       "zh": "经理让服务员把所有桌子都____干净。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "第一印象是____在第一次见面时给别人留下的印象。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "生气时不要急着做决定，因为这个时候做的决定可能让你____。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "他对自己的要求很高，希望比赛的时候把每个____都做好。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "我本来以为她会____我这么做，没想到她竟然支持我。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：你的腿怎么了？快坐下休息一会儿吧。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：没事儿，大夫说不____。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你看一下，现在有多少人同意这个计划？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：一共有十五个人，____了三分之二。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：今天的晚饭怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：特别好吃，____你了，一会儿我来洗碗。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你觉得老孙这个人怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：老孙是个非常热情的人，他总是能在第一时间____，帮助大家解决问题。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你毕业后有什么打算？留北京还是回江西（Jiāngxī, Giang Tây）？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：还没决定，我在考虑要不要读____生。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 157,
+      "items": [
+       "擦",
+       "指",
+       "后悔",
+       "动作",
+       "反对",
+       "严重",
+       "超过",
+       "辛苦",
+       "出现",
+       "研究"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 95,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "气：生气、脾气、空气、气候",
+     "items": [
+      {
+       "zh": "别生气了，我刚才真的是跟你开玩笑的。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "他不但能力强，而且脾气好，毕业后一定能找到一份好工作。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "因为太高，这里空气比别的地方少，刚到这里的人会感觉身体不舒服。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "这次活动是从2007年开始的，它使人们更加关心世界气候变化的问题了。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 96,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "生气　脾气　空气　气候",
+     "items": [
+      {
+       "zh": "A：听说你去丽江（Lìjiāng, Lệ Giang）玩儿了？那儿怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "B：那里特别美，____也很新鲜。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：为什么有的孩子喜欢发____呢？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "B：他们主要是想从爸妈那里得到一些好处。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：来北方好几年了吧？你觉得北方和南方的____一样吗？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "B：夏天差不多，但是冬天北方比较干。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你怎么还没到啊！我已经等了你一个小时了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "B：别____，我马上就到门口了。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 157,
+      "items": [
+       "空气",
+       "脾气",
+       "气候",
+       "生气"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 96,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau về khả năng thích nghi với khí hậu và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方对气候的适应情况，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "你对现在生活的地方的气候习惯吗？（如果不习惯，请做第4、5题）",
+         ""
+        ],
+        [
+         "2",
+         "说说这里的气候有什么特点。",
+         ""
+        ],
+        [
+         "3",
+         "要是有重新选择的机会，你会选择在什么样气候的地方生活？为什么？",
+         ""
+        ],
+        [
+         "4",
+         "这个地方气候的哪些方面你还不适应？",
+         ""
+        ],
+        [
+         "5",
+         "这里的气候对你的身体和生活有什么影响？你是怎么解决这些问题的？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 96,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Có rất nhiều cách tập thể dục. Hãy giới thiệu với các thành viên trong nhóm về một/các môn thể thao bạn thích nhất. Sử dụng ít nhất bốn cấu trúc sau.",
+     "bodyZh": "运动的方法有很多种，向小组成员介绍一下你最喜欢哪（几）种运动。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "天气时冷时热",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "身体出现问题",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "动作看上去很帅",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "影响身体健康",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "最简单的锻炼方法",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "理解得不深",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "等身体出问题了",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "烦恼都跑掉了",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 97,
+     "titleZh": "太极和太极拳",
+     "titleVi": "Thái cực và Thái cực quyền",
+     "bodyVi": "Thái cực là khái niệm cơ bản và quan trọng trong tư tưởng triết học cổ đại của Trung Quốc, nói đến nguồn gốc của vũ trụ. Thái cực quyền là môn võ tay không lấy âm dương, thái cực làm khái niệm cơ bản, kết hợp các lý thuyết của nghệ thuật, Đông y... Các động tác của Thái cực quyền mềm mại, được thực hiện với tốc độ khá chậm và dễ học, do đó rất phù hợp với người trung niên và người cao tuổi. Tùy vào tình trạng sức khỏe mà mỗi người có thể chọn mức độ thích hợp để tập luyện. Việc luyện tập Thái cực quyền thường xuyên không những giúp cơ thể khỏe mạnh mà còn có thể nâng cao đời sống tinh thần của con người.",
+     "bodyZh": "太极是中国古代哲学思想中重要的基本概念，指宇宙的本原。太极拳是一种以太极阴阳为基本理念，结合艺术、中医等理论的一种武术拳法。太极拳动作柔和，速度比较慢，而且学起来也不难，尤其适合中老年人练习。每个人可以根据自己的身体情况，选择合适的运动量。经常练习太极拳，不仅可以保持身体健康，而且还能提高人的修养。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l07-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 7: Thái cực và Thái cực quyền"
+     },
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 8,
@@ -5205,7 +8809,539 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 98,
+     "titleZh": "给下边的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l08-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 8: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "大使馆",
+       "pinyin": "dàshǐguǎn",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "师傅",
+       "pinyin": "shīfu",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "景色",
+       "pinyin": "jǐngsè",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "生命",
+       "pinyin": "shēngmìng",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "巧克力",
+       "pinyin": "qiǎokèlì",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "堵车",
+       "pinyin": "dǔ chē",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 158,
+      "items": [
+       "E",
+       "F",
+       "B",
+       "D",
+       "A",
+       "C"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 98,
+     "titleZh": "生活中的礼物",
+     "titleVi": "Hãy nói về việc tặng quà trong cuộc sống của bạn.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "什么时候送礼物",
+        "价格",
+        "什么时候看礼物",
+        "怎么送礼物"
+       ],
+       "rows": [
+        [
+         "生日",
+         "越贵越好",
+         "马上打开看",
+         "当面送"
+        ],
+        [
+         "结婚",
+         "不能太贵",
+         "回家自己看",
+         "邮寄"
+        ],
+        [
+         "回国",
+         "",
+         "",
+         ""
+        ],
+        [
+         "朋友心情不好",
+         "价格没关系",
+         "先放一段时间",
+         "让朋友帮我送"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 102,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "说一说为什么很多人在考试前喜欢吃巧克力。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "吃巧克力对人的心情有哪些影响？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "马克可能因为什么原因带小夏去看那里的景色？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "小夏认为上次足球比赛他们踢得怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "出租车司机走错路了吗？为什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "堵车是一件很麻烦的事情，遇到堵车，你会做什么让自己心情变好？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 106,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "怎么理解“生活中的美到处都是”这句话？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "说一说“选择站在哪个窗户前”里的“窗户”指的是什么。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "从课文可以知道，哪种方法可以让我们了解一个人的性格？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "如果你觉得紧张，眼睛一直跳，你可以做什么让自己放松一下？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 107,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：高老师的语气：这是我女儿从国外带回来的巧克力，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：小夏的语气：这段时间我一直在回忆那次比赛，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：出租车司机的语气：前面有点儿堵车，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 107,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：伤心　放松　只要　积极　证明\n6–10：耐心　愉快　到处　缺少　发生",
+     "items": [
+      {
+       "zh": "有的人认为，心情____、身体健康才是真正的幸福。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "她听到这个消息后____地哭了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "这次招聘会提供了差不多1000个工作机会，请同学们____参加。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "很多小孩子觉得所有东西____一哭就能得到。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "他现在已经成为一个有名的律师，终于向所有人____自己的选择是对的。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：终于爬上来了，累死我了，这山太高了！",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：看来你真的是____锻炼，以后每天跟我一块儿跑步吧。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你今天的面试怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：经理说会认真考虑一下，让我别着急，____等消息。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：不管遇到什么问题、____什么事情，都不要着急。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：谢谢您的关心，我记住了。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你喜欢听什么样的歌？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：我喜欢那些比较慢，听着让人感觉很浪漫，心情____的歌。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你的东西怎么____乱放呢？快去打扫一下！",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：知道了，我一会儿就去。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 158,
+      "items": [
+       "放松",
+       "伤心",
+       "积极",
+       "只要",
+       "证明",
+       "缺少",
+       "耐心",
+       "发生",
+       "愉快",
+       "到处"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 108,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "要：重要、主要、只要、要是",
+     "items": [
+      {
+       "zh": "年轻人最重要的是要对自己有信心。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "这本书主要介绍了中国的文化和历史。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "只要你打开电视，总能看到那么多的广告，真是浪费时间。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "那个电视节目特别有意思，你要是有时间也看看吧。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 108,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "重要　主要　只要　要是",
+     "items": [
+      {
+       "zh": "A：我正想找你呢，你说让他学什么专业好？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "B：这____还得看孩子自己的想法。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：上次的事太谢谢你了，____别人，估计就办不成了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "B：你太客气了，以后有什么需要帮忙的尽管告诉我。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：明天的面试很____，你最好早点儿出门。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "B：我知道，你别担心了，我一定会准时到的。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：真让人羡慕！我本来也想学法律专业的，但是最后没考上。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "B：其实做什么工作都一样，____用心，都能做好。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 158,
+      "items": [
+       "主要",
+       "要是",
+       "重要",
+       "只要"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 108,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau suy nghĩ về màu sắc và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方关于颜色的想法，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "你什么颜色的衣服最多？",
+         ""
+        ],
+        [
+         "2",
+         "你最喜欢什么颜色？为什么？",
+         ""
+        ],
+        [
+         "3",
+         "你最不喜欢什么颜色？为什么？",
+         ""
+        ],
+        [
+         "4",
+         "你觉得你的生活是什么“颜色”的？为什么？",
+         ""
+        ],
+        [
+         "5",
+         "你认为一年四季是什么“颜色”的？为什么？",
+         ""
+        ],
+        [
+         "6",
+         "如果世界上只能有一种颜色，你希望是哪种？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 109,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Ai cũng có lúc cảm thấy không vui. Những lúc như thế, bạn có cách nào để thay đổi tâm trạng theo hướng tích cực không? Hãy giới thiệu cách đó với các thành viên trong nhóm. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "每个人都有心情不好的时候。在你心情不好时，你有什么好方法让自己心情变好呢？向小组成员介绍一下。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "试着改变自己",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "遇到烦恼事",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "影响人的心情",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "不同的感情变化",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "事情已经发生",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "尤其是女性",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "选对生活的态度",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "生活中的美到处都是",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 109,
+     "titleZh": "中国人眼中的“红”与“白”",
+     "titleVi": "Màu đỏ và màu trắng trong mắt người Trung Quốc",
+     "bodyVi": "Màu đỏ và màu trắng có ý nghĩa khác nhau trong văn hóa của Trung Quốc và phương Tây. Người Trung Quốc thích màu đỏ vì màu này tượng trưng cho sự may mắn, vui mừng, mang ý nghĩa là cuộc sống tốt đẹp, phát đạt. Khi người ta kết hôn thì màu đỏ hiện diện ở khắp nơi trong nhà, vì vậy đám cưới còn được gọi là “việc đỏ”. Ở Trung Quốc, màu trắng không chỉ có ý nghĩa là sạch sẽ và thuần khiết mà còn tượng trưng cho sự đau khổ và chết chóc. Nếu bạn nhìn thấy trong nhà của người nào đó đâu đâu cũng có hoa và vải trắng thì điều này cho thấy nhà họ đang có “việc trắng”: có người qua đời.",
+     "bodyZh": "红色和白色在中西方文化中有不同的意义。中国人喜欢红色，因为它象征着吉祥、喜庆，代表生活红红火火，特别是人们结婚时，家里到处都是红色，所以结婚又称为“红事儿”；白色在中国除了表示干净、纯洁的意思以外，还象征着悲伤、死亡。要是你看到有人家里到处是白色的花和布时，这说明他们家有“白事儿”，家里一定是有人去世了。",
+     "image": {
+      "src": "textbook/hsk4/gtc-l08-2.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 8: Màu đỏ và màu trắng trong mắt người Trung Quốc"
+     },
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 9,
@@ -5857,7 +9993,503 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 110,
+     "titleZh": "给下面的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l09-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 9: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "轻松",
+       "pinyin": "qīngsōng",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "网球",
+       "pinyin": "wǎngqiú",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "作家",
+       "pinyin": "zuòjiā",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "勇敢",
+       "pinyin": "yǒnggǎn",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "饼干",
+       "pinyin": "bǐnggān",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "爱迪生",
+       "pinyin": "Àidíshēng",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 159,
+      "items": [
+       "B",
+       "D",
+       "F",
+       "C",
+       "A",
+       "E"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 110,
+     "titleZh": "什么是成功？",
+     "titleVi": "Cho biết suy nghĩ của bạn về thành công.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "你眼中成功的人",
+        "年龄",
+        "你认为他/她成功的原因",
+        "你认为成功是什么样的"
+       ],
+       "rows": [
+        [
+         "商业名人 shāngyè míngrén",
+         "20岁以下",
+         "做自己喜欢的事情",
+         "工作好"
+        ],
+        [
+         "历史名人",
+         "21–30岁",
+         "特别努力",
+         "家庭幸福 jiātíng xìngfú"
+        ],
+        [
+         "明星 míngxīng",
+         "31–40岁",
+         "运气好 yùnqi hǎo",
+         "有进步 yǒu jìnbù"
+        ],
+        [
+         "身边的人：",
+         "40岁以上",
+         "其他：",
+         "其他："
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 116,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "孙月买了些什么？她为什么不想减肥了？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "怎样减肥才能有效果？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "张远的网球为什么打得那么好？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "为什么说没有人能随随便便成功？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "王红是干什么的？她是怎样获得成功的？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "为什么说有时候放弃是一种聪明的选择？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 119,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "过程和结果，哪个更重要？要是太看重结果会怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "为什么说失败了也没关系？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "人们对困难的态度有什么不同？在这一点上，取得成功的人和普通人的区别是什么？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "爱迪生是怎样成功发明电灯的？“阳光总在风雨后”是什么意思？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 120,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：孙月的语气：我今天买了很多饼干和巧克力。……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：李进的语气：张远网球打得特别好，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：王红的语气：我毕业后放弃了律师的工作，……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 120,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：过程　至少　区别　正确　暂时\n6–10：汗　得（děi）　取　理想　放弃",
+     "items": [
+      {
+       "zh": "我住的地方离地铁站有点儿远，走路____要三十分钟。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "所有的困难都是____的，要有信心，我相信你一定会成功。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "“爱”和“喜欢”有什么____？我认为“爱”比“喜欢”的感情更深。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "其实，只要我们真正努力过了，就不需要太关心结果。因为不管最后是成功还是失败，在努力的____中，我们已经学到了很多东西。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "减肥不只是为了瘦，更是为了健康。____的减肥方法是按时吃饭，多吃水果，多运动，而不是饿肚子。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：师傅，麻烦您快点儿行吗？我____在九点之前到大使馆。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：不用担心，保证按时把您送到。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你哥不是说三点到吗？都过去半个小时了，怎么还没出来？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：他还得去____行李箱，您别担心，我打个电话问问。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：外面热吗？你怎么满头大____？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：电梯坏了，我爬楼梯上来的。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你考虑清楚了？真的要____这次机会？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：是的，我妈妈身体不太好，我决定留下来照顾她。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：你研究生考试考得怎么样？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：数学可能考得不太____。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 159,
+      "items": [
+       "至少",
+       "暂时",
+       "区别",
+       "过程",
+       "正确",
+       "得",
+       "取",
+       "汗",
+       "放弃",
+       "理想"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 121,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "果：如果、结果、效果",
+     "items": [
+      {
+       "zh": "现在朋友之间流行发各种幽默短信，这给我们的生活带来一些快乐。但是如果同样的短信你收到了三四遍，再幽默的短信你也笑不出来了。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：没有你的帮助，我肯定不能按时完成任务，真是太谢谢你了！ B：你太客气了，我不过是说了一点儿想法，这一切都是你自己辛苦努力的结果。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "尽管很辛苦，但他还是坚持每天做运动，几个月下来，减肥的效果很不错。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 121,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "如果　结果　效果",
+     "items": [
+      {
+       "zh": "做事情，不要一开始就考虑过多：会不会很难，____会怎么样……这些其实都不重要，关键是要勇敢地去做，只有去做，一切才有可能。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "春天天气时冷时热，容易感冒，医生提醒人们要注意室内空气质量，早上起床后应该打开窗户换换空气。____感冒了，要及时去医院。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "水果减肥法是指通过每天只吃水果而不再吃别的东西来减肥的一种方法。这样减肥虽然有一定的____，却很不健康。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 159,
+      "items": [
+       "结果",
+       "如果",
+       "效果"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 122,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau quan điểm về sự thành công và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方关于成功的看法，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "对你来说，成功的标准是什么？",
+         ""
+        ],
+        [
+         "2",
+         "你认为怎样才能取得成功？",
+         ""
+        ],
+        [
+         "3",
+         "如果失败了，你打算怎么办？",
+         ""
+        ],
+        [
+         "4",
+         "你做过的最成功的事情是什么？",
+         ""
+        ],
+        [
+         "5",
+         "你眼中成功的人都有谁？",
+         ""
+        ],
+        [
+         "6",
+         "你认为成功的人有哪些好的习惯？",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 122,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "“Không ai có thể thành công một cách dễ dàng”, bạn có đồng ý với câu nói này không? Theo bạn thì ai là người thành công. Người đó đạt được thành công bằng cách nào? Hãy kể với các thành viên trong nhóm của bạn về câu chuyện của người đó. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "“没有人能随随便便成功”，这句话你同意吗？你认为谁是成功的？他是怎么取得成功的？请向小组成员介绍一下他的故事。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "从来没有休息过一天",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "成功前留下的汗水",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "通过努力",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "向所有人证明",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "为了自己的理想",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "只有学会放弃",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "不要担心结果",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "阳光总在风雨后",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 123,
+     "titleZh": "成功的秘诀",
+     "titleVi": "Bí quyết của sự thành công",
+     "bodyVi": "Tục ngữ Trung Quốc có câu: Đường đi nghìn dặm bắt đầu từ bước đầu tiên. Câu này nói với chúng ta rằng nếu muốn thành công thì phải bắt đầu làm từ việc nhỏ và phải kiên trì. Kiên trì là việc dễ nhất mà cũng là việc khó nhất trong cuộc đời này. Nói đó là việc dễ vì bất kỳ ai cũng có thể làm được nếu họ muốn, nói đó là việc khó vì số người thật sự làm được như vậy là rất ít. Bí quyết của thành công chính là lòng kiên trì chứ chẳng phải là điều gì thần bí. Do vậy, trong lúc nỗ lực thực hiện công việc nào đó, nếu gặp khó khăn thì bạn đừng bỏ cuộc.",
+     "bodyZh": "中国有句俗话，叫作“千里之行，始于足下”。它告诉我们，要想成功必须从小事做起，并且懂得坚持。世间最容易的事是坚持，最难的事也是坚持。说它容易，是因为只要愿意做，人人能做到；说它难，是因为真正能做到的，终究只是少数人。成功在于坚持，这是一个并不神秘的秘诀。如果在努力的过程中遇到困难，也不要放弃。",
+     "items": [],
+     "tables": []
+    }
+   ]
   },
   {
    "lesson": 10,
@@ -6484,7 +11116,493 @@
    ],
    "readingList": [],
    "questions": [],
-   "sections": []
+   "sections": [
+    {
+     "kind": "warmup",
+     "page": 124,
+     "titleZh": "给下面的词语选择对应的图片",
+     "titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+     "image": {
+      "src": "textbook/hsk4/gtc-l10-1.jpg",
+      "alt": "Hình trong Giáo trình chuẩn HSK 4 (Tập 1), bài 10: Chọn hình tương ứng với từ ngữ bên dưới."
+     },
+     "items": [
+      {
+       "zh": "兴奋",
+       "pinyin": "xīngfèn",
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "硕士",
+       "pinyin": "shuòshì",
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "困",
+       "pinyin": "kùn",
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "翻译",
+       "pinyin": "fānyì",
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "拉",
+       "pinyin": "lā",
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "躺",
+       "pinyin": "tǎng",
+       "vi": null,
+       "label": "Câu 6"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 160,
+      "items": [
+       "F",
+       "A",
+       "E",
+       "B",
+       "D",
+       "C"
+      ]
+     }
+    },
+    {
+     "kind": "warmup",
+     "page": 124,
+     "titleZh": "什么是幸福？",
+     "titleVi": "Cho biết suy nghĩ của bạn về hạnh phúc.",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "你认为什么是幸福？",
+        "现在你感到幸福吗？",
+        "什么会影响你的幸福感？"
+       ],
+       "rows": [
+        [
+         "工作好、收入高",
+         "很幸福",
+         "身体"
+        ],
+        [
+         "有很多朋友",
+         "比较幸福",
+         "工作"
+        ],
+        [
+         "家人互相关心",
+         "说不清楚",
+         "家庭 jiātíng"
+        ],
+        [
+         "其他：",
+         "不幸福",
+         "其他："
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "exercise",
+     "page": 130,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+     "items": [
+      {
+       "zh": "孙月让王静陪她去做什么？王静为什么去不了？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "王静为什么很辛苦？她为什么也觉得很幸福？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 1"
+      },
+      {
+       "zh": "高老师为什么羡慕王老师？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "为什么说高老师在别人眼中也是很幸福的？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 2"
+      },
+      {
+       "zh": "小雨对选择职业有什么建议？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      },
+      {
+       "zh": "在小雨看来，什么是幸福？小夏呢？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 3"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 133,
+     "titleZh": "根据课文内容回答问题",
+     "titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+     "items": [
+      {
+       "zh": "为什么说有钱不一定幸福？哪些东西是不能用钱买到的？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "为什么说没钱也很难过得幸福？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 4"
+      },
+      {
+       "zh": "关于幸福，人们有哪些不同的看法？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      },
+      {
+       "zh": "怎样才算是真正的幸福？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Bài khóa 5"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 133,
+     "titleZh": "复述",
+     "titleVi": "Thuật lại nội dung bài học.",
+     "items": [
+      {
+       "zh": "课文1：王静的语气：孙月让我礼拜天陪她去逛街，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文2：高老师的语气：王老师刚来这儿工作三年就当了教授，……",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "课文3：小雨的语气：在选择职业时，将来的发展比收入更重要。……",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "exercise",
+     "page": 134,
+     "titleZh": "选择合适的词语填空",
+     "titleVi": "Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "1–5：低　困　拉　永远　建议\n6–10：空儿　答案　礼拜天　关键　躺",
+     "items": [
+      {
+       "zh": "一个不知道自己缺点的人，____都不会想要去改变。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "他们两个人打球的水平差不多，很难分出高____。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "我刚学会开车，水平一般，还经常走错路。朋友____我平时多开车出去走走，熟悉一下道路情况，这样慢慢就好了。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      },
+      {
+       "zh": "解决问题时，一个人的知识常常是不够的，所以人与人之间需要交流。在交流过程中，一方面，丰富了知识，提高了能力，另一方面，又____近了人们之间的距离。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 4"
+      },
+      {
+       "zh": "人比动物聪明，但动物仍然有很多值得人学习的地方。拿狮子来说，它们____的时候才睡觉，饿的时候才吃东西，永远不为昨天的事烦恼，也不为明天的事担心。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 5"
+      },
+      {
+       "zh": "A：你最近忙吗？哪天有____？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 6"
+      },
+      {
+       "zh": "B：干什么？又想让我陪你去逛街呀？",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：____我们去学校的体育馆打网球吧？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 7"
+      },
+      {
+       "zh": "B：好啊，不过周末人会不会很多？",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：房间里这么暗，怎么不开灯呀？你身体不舒服？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 8"
+      },
+      {
+       "zh": "B：没有，我本来____在沙发上看书，结果睡着了。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：很多女孩子都希望找一个个子高的男朋友，你呢？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 9"
+      },
+      {
+       "zh": "B：高矮没太大关系，____是我得喜欢他、爱他。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "A：怎么了？什么事这么不高兴？",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 10"
+      },
+      {
+       "zh": "B：别提了，今天考试写____写到最后，发现少了一个，又来不及改了。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 160,
+      "items": [
+       "永远",
+       "低",
+       "建议",
+       "拉",
+       "困",
+       "空儿",
+       "礼拜天",
+       "躺",
+       "关键",
+       "答案"
+      ]
+     }
+    },
+    {
+     "kind": "extension",
+     "page": 135,
+     "titleZh": "同字词",
+     "titleVi": "Những từ có chữ giống nhau",
+     "bodyZh": "经：经济、经验、经历",
+     "items": [
+      {
+       "zh": "每个人在工作、学习、经济上都或多或少会有压力。有压力不一定是坏事，关键是要知道怎样做才能给自己减压。看电影、听音乐，还有跟朋友一起聊天儿、散步等，都是非常有效的办法。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "有家广告公司正在招聘高级经理，要求是艺术专业毕业，有两年以上工作经验。我觉得你的条件挺适合的，可以去试试。",
+       "pinyin": null,
+       "vi": null
+      },
+      {
+       "zh": "人一生中会遇到很多事情，或者愉快，或者伤心，都只能由自己去经历。生活是自己在过，别人说什么不重要，自己感觉快乐就行了。",
+       "pinyin": null,
+       "vi": null
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "extension",
+     "page": 135,
+     "titleZh": "做一做",
+     "titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+     "bodyZh": "经济　经验　经历",
+     "items": [
+      {
+       "zh": "取得成功的人都____过许多失败，他们和普通人的区别是，他们坚持了下来，正是这种坚持，使他们从失败走向了成功。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 1"
+      },
+      {
+       "zh": "我哥哥今年26岁，现在正在读硕士研究生，学的是____法专业。我觉得他不但能力强，而且脾气好，将来一定能找到一份很好的工作。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 2"
+      },
+      {
+       "zh": "我们长大的过程，就是解决一个又一个问题，在失败中慢慢积累____，在成功中慢慢获得信心的过程。",
+       "pinyin": null,
+       "vi": null,
+       "label": "Câu 3"
+      }
+     ],
+     "tables": [],
+     "answerKey": {
+      "page": 161,
+      "items": [
+       "经历",
+       "经济",
+       "经验"
+      ]
+     }
+    },
+    {
+     "kind": "application",
+     "page": 135,
+     "titleZh": "双人活动",
+     "titleVi": "Hoạt động theo cặp",
+     "bodyVi": "Hai người ghép thành từng cặp, hỏi nhau suy nghĩ về hạnh phúc và hoàn thành bảng câu hỏi bên dưới.",
+     "bodyZh": "互相了解对方关于幸福的看法，完成调查表。",
+     "items": [],
+     "tables": [
+      {
+       "head": [
+        "",
+        "问",
+        "答"
+       ],
+       "rows": [
+        [
+         "1",
+         "对你来说，幸福的标准是什么？",
+         ""
+        ],
+        [
+         "2",
+         "你认为怎样才能获得幸福？",
+         ""
+        ],
+        [
+         "3",
+         "你羡慕谁？羡慕他/她什么？",
+         ""
+        ],
+        [
+         "4",
+         "你什么时候会感到幸福？",
+         ""
+        ],
+        [
+         "5",
+         "猜猜“身在福中不知福”是什么意思。",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "application",
+     "page": 136,
+     "titleZh": "小组活动",
+     "titleVi": "Hoạt động nhóm",
+     "bodyVi": "Hạnh phúc là một cảm giác và mỗi người có cách lý giải khác nhau về hạnh phúc. Hãy kể với các thành viên trong nhóm về một người mà bạn cho là hạnh phúc hoặc một việc làm cho bạn cảm thấy hạnh phúc. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+     "bodyZh": "幸福是一种感觉，每个人对幸福都有不同的理解。向小组成员介绍一个你认为幸福的人或者一件让你感到幸福的事。（请最少用四个下面的结构）",
+     "items": [
+      {
+       "zh": "上有老，下有小",
+       "pinyin": null,
+       "vi": null,
+       "label": "a"
+      },
+      {
+       "zh": "努力的方向",
+       "pinyin": null,
+       "vi": null,
+       "label": "b"
+      },
+      {
+       "zh": "真让人羡慕",
+       "pinyin": null,
+       "vi": null,
+       "label": "c"
+      },
+      {
+       "zh": "确实不错",
+       "pinyin": null,
+       "vi": null,
+       "label": "d"
+      },
+      {
+       "zh": "在我看来",
+       "pinyin": null,
+       "vi": null,
+       "label": "e"
+      },
+      {
+       "zh": "其实很简单",
+       "pinyin": null,
+       "vi": null,
+       "label": "f"
+      },
+      {
+       "zh": "有钱不一定幸福",
+       "pinyin": null,
+       "vi": null,
+       "label": "g"
+      },
+      {
+       "zh": "并没有一个标准答案",
+       "pinyin": null,
+       "vi": null,
+       "label": "h"
+      }
+     ],
+     "tables": []
+    },
+    {
+     "kind": "culture",
+     "page": 136,
+     "titleZh": "知足常乐",
+     "titleVi": "Tri túc thường lạc",
+     "bodyVi": "Thành ngữ Trung Quốc có câu 知足常乐 (Tri túc thường lạc). Nói theo cách đơn giản, câu này có nghĩa là nếu hài lòng với những gì mình có thì bạn sẽ thấy vui vẻ. Đích đến của đời người là giữ được tâm trạng vui vẻ. Tiền bạc không phải là mục tiêu duy nhất để theo đuổi; cuộc đời còn có những thứ khác quan trọng hơn, chẳng hạn một cơ thể khỏe mạnh, một người yêu biết cảm thông chia sẻ, một gia đình đầm ấm hạnh phúc, một công việc yêu thích – đây là những thứ không thể mua được bằng tiền. Nếu bạn hài lòng với những gì mình có thì cuộc sống của bạn mỗi ngày đều ngập tràn niềm vui.",
+     "bodyZh": "中国有个成语叫“知足常乐”。简单地说就是知道满足，才会快乐。人生的最高境界是心情愉快，金钱并不是唯一追求的目标，还有其他更重要的东西。比如，你有一个健康的身体、一个知心的爱人、一个温暖幸福的家庭、一份自己喜爱的工作，这些都不是用金钱能买到的。知足常乐，可以使你的生活每天都阳光灿烂，春暖花开。",
+     "items": [],
+     "tables": []
+    }
+   ]
   }
  ]
 }

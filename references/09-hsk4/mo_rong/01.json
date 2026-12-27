@@ -1,0 +1,23 @@
+{"lesson":1,"sections":[
+{"kind":"warmup","page":10,"titleZh":"给下列电影名字选择对应的图片","titleVi":"Chọn hình tương ứng với tên phim bên dưới.","crop":[10,255,330,880,760],
+ "items":[["《西雅图夜未眠》","Xīyǎtú Yè Wèi Mián",null,"Câu 1","Sách in Pinyin «Xīyǎtú Wèi Mián Yè» (thứ tự âm tiết không khớp chữ Hán); đã sắp lại theo chữ."],["《诺丁山》","Nuòdīngshān",null,"Câu 2"],["《当男人爱上女人》","Dāng Nánrén Àishang Nǚrén",null,"Câu 3"],["《罗马假日》","Luómǎ Jiàrì",null,"Câu 4"],["《罗密欧与朱丽叶》","Luómì'ōu Yǔ Zhūlìyè",null,"Câu 5"],["《泰坦尼克号》","Tàitǎnníkè Hào",null,"Câu 6"]]},
+{"kind":"warmup","page":10,"titleZh":"你理想中的男/女朋友是什么样的？为什么？","titleVi":"Bạn trai/bạn gái lý tưởng của bạn là người thế nào? Tại sao?",
+ "tables":[{"head":["身高","体重","头发","眼睛","性格 xìnggé","爱好"],"rows":[["<160cm","<50kg","长发","大眼睛","幽默 yōumò","运动"],["160–170cm","50–60kg","短发","小眼睛","可爱","看电影"],["170–180cm","60–70kg","直发","单眼皮 dān yǎnpí","安静","音乐"],[">180cm",">70kg","卷发 juǎn fà","双眼皮","认真","做菜"]]}]},
+{"kind":"exercise","page":15,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).","questions":[1,2,3]},
+{"kind":"exercise","page":18,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).","questions":[4,5]},
+{"kind":"exercise","page":19,"titleZh":"复述","titleVi":"Thuật lại nội dung bài học.",
+ "items":[["课文1：王静的语气：我叫王静，我的男朋友叫李进。……"],["课文2：王静的语气：我下个月5号就要结婚了，……"],["课文3：高老师的语气：我和丈夫刚结婚的时候，……"]]},
+{"kind":"exercise","page":19,"titleZh":"选择合适的词语填空","titleVi":"Điền từ thích hợp vào chỗ trống.","bodyZh":"1–5：印象　接受　熟悉　共同　吸引\n6–10：脾气　从来　感动　羡慕　开玩笑",
+ "items":[["他们两个人____努力，终于完成了工作。",null,null,"Câu 1"],["那个地方特别漂亮，每年都会____很多国内外的游客。",null,null,"Câu 2"],["在我的____中，他一直是个很幽默的人。",null,null,"Câu 3"],["我是一个南方人，很难____每天吃面条。",null,null,"Câu 4"],["这个事你最好先问一下李老师，这方面他比我____。",null,null,"Câu 5"],
+  ["A：下个星期的游泳比赛你参加吗？",null,null,"Câu 6"],["B：你别跟我____了，我没学过游泳，怎么参加比赛啊？"],["A：小李这个人怎么样？",null,null,"Câu 7"],["B：他虽然____很大，但工作很认真。"],["A：真____你，找了个那么漂亮的女朋友！",null,null,"Câu 8"],["B：她不仅长得漂亮，也很聪明。"],["A：都这么晚了，他怎么还没到？",null,null,"Câu 9"],["B：他以前____不迟到，今天是怎么了？"],["A：这个电影讲了一个爱情故事，很浪漫，让人特别____。",null,null,"Câu 10"],["B：你们女孩子就是喜欢看这种电影。"]]},
+{"kind":"extension","page":20,"titleZh":"同字词","titleVi":"Những từ có chữ giống nhau","bodyZh":"感：感到、感动、感冒、感兴趣",
+ "items":[["他的话让我感到事情有点儿不对。"],["这部电影讲的是一个浪漫的爱情故事，很多人都被感动得哭了。"],["A：怎么了？生病了？ B：有点儿发烧，还有点儿头疼，可能是感冒了。"],["很多留学生到中国学习汉语，是因为他们对中国文化感兴趣。"]]},
+{"kind":"extension","page":20,"titleZh":"做一做","titleVi":"Thực hành: Điền từ thích hợp vào chỗ trống.","bodyZh":"感到　感动　感冒　感兴趣",
+ "items":[["A：我____了，明天想请一天假。",null,null,"Câu 1"],["B：没问题。你最好去医院看一下。"],["张老师上课的时候经常讲一些有趣的故事，让这些一年级的学生们对历史越来越____了。",null,null,"Câu 2"],["等车的时候，我随便买了张报纸，看了没几页，就看到一个小故事，虽然不长，但是让我很____。",null,null,"Câu 3"],["当你帮助别人时，不但会让别人____被关心，你自己也会更快乐。",null,null,"Câu 4"]]},
+{"kind":"application","page":20,"titleZh":"双人活动","titleVi":"Hoạt động theo cặp","bodyVi":"Hai người ghép thành từng cặp, hỏi nhau thông tin về mối quan hệ yêu đương và hoàn thành bảng câu hỏi bên dưới.","bodyZh":"互相了解对方的恋爱情况，完成调查表。",
+ "tables":[{"head":["","问","答"],"rows":[["1","你有男/女朋友吗？（如果没有，请做第5、6题）",""],["2","你们俩是怎么认识的？",""],["3","你们在一起多长时间了？",""],["4","你为什么喜欢他/她？",""],["5","你理想中的男/女朋友是什么样的？",""],["6","如果你喜欢一个人，你打算怎么做？",""]]}]},
+{"kind":"application","page":21,"titleZh":"小组活动","titleVi":"Hoạt động nhóm","bodyVi":"Kể với các thành viên trong nhóm về một câu chuyện tình mà bạn biết. Đó có thể là chuyện của chính bạn hoặc câu chuyện trong phim/tiểu thuyết. Sử dụng ít nhất bốn cấu trúc dưới đây.","bodyZh":"向小组成员说说你知道的一个爱情故事。可以是自己的，也可以是电影或小说中的。（请最少用四个下面的结构）",
+ "items":[["对他/她印象很深",null,null,"a"],["而且性格也不错",null,null,"b"],["从来没有这么快乐过",null,null,"c"],["共同的兴趣和爱好",null,null,"d"],["接受他/她的缺点",null,null,"e"],["羡慕浪漫的爱情",null,null,"f"],["在性格上互相吸引",null,null,"g"],["最大的幸福",null,null,"h"]]},
+{"kind":"culture","page":21,"titleZh":"中国的情人节——七夕节","titleVi":"Ngày lễ Tình nhân của Trung Quốc – Ngày lễ Thất tịch","bodyZh":"每年农历七月初七这一天是中国汉族的传统节日“七夕节”。因为当天活动的主要参加者是少女，而节日活动的内容又是以“乞巧（穿针引线、做些小物品、摆上些瓜果）”为主，所以人们称这天为“乞巧节”或“少女节”、“女儿节”。“七夕节”来源于牛郎和织女的爱情故事，是中国传统节日中最具浪漫色彩的节日，也被认为是“中国的情人节”。",
+ "bodyVi":"Mồng bảy tháng bảy âm lịch hằng năm là ngày lễ Thất tịch – ngày lễ truyền thống của dân tộc Hán ở Trung Quốc. Những người tham gia các hoạt động trong ngày hôm đó chủ yếu là các thiếu nữ và mục đích của những hoạt động ấy chủ yếu là để cầu xin ban tài khéo léo (xe chỉ luồn kim, làm các đồ vật nhỏ, trưng bày trái cây), vì vậy ngày này còn được gọi là ngày lễ Khất xảo (ngày lễ cầu xin ban tài khéo léo), ngày lễ thiếu nữ hoặc ngày lễ nữ nhi. Bắt nguồn từ câu chuyện tình yêu của Ngưu Lang và Chức Nữ, ngày lễ Thất tịch có sắc thái lãng mạn nhất trong số các ngày lễ truyền thống của Trung Quốc và cũng được xem là ngày lễ Tình nhân của Trung Quốc."}
+]}

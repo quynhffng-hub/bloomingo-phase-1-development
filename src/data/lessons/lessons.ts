@@ -42,6 +42,7 @@ const selectorSchema = z.discriminatedUnion('kind', [
   /** Giáo trình chuẩn HSK 2 appendix (data/hsk2_appendix.json): word list, supplementary words, characters and radicals. */
   z.object({ kind: z.literal('hsk2Appendix') }),
   z.object({ kind: z.literal('hsk3Appendix') }),
+  z.object({ kind: z.literal('hsk4Appendix') }),
   /** Chặng 2: the unit's HSK 2 words and sentences (data/stage2_phrases.json). */
   z.object({ kind: z.literal('stage2Phrases'), unit: z.string().regex(/^s2-u\d+$/) }),
   /** Chặng 2: the unit's question → answer pairs. */

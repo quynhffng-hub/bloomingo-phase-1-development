@@ -1,0 +1,370 @@
+{
+"lesson": 10,
+"sections": [
+{
+"kind": "warmup",
+"page": 124,
+"titleZh": "给下面的词语选择对应的图片",
+"titleVi": "Chọn hình tương ứng với từ ngữ bên dưới.",
+"crop": [
+124,
+255,
+355,
+962,
+690
+],
+"items": [
+[
+"兴奋",
+"xīngfèn",
+null,
+"Câu 1"
+],
+[
+"硕士",
+"shuòshì",
+null,
+"Câu 2"
+],
+[
+"困",
+"kùn",
+null,
+"Câu 3"
+],
+[
+"翻译",
+"fānyì",
+null,
+"Câu 4"
+],
+[
+"拉",
+"lā",
+null,
+"Câu 5"
+],
+[
+"躺",
+"tǎng",
+null,
+"Câu 6"
+]
+]
+},
+{
+"kind": "warmup",
+"page": 124,
+"titleZh": "什么是幸福？",
+"titleVi": "Cho biết suy nghĩ của bạn về hạnh phúc.",
+"tables": [
+{
+"head": [
+"你认为什么是幸福？",
+"现在你感到幸福吗？",
+"什么会影响你的幸福感？"
+],
+"rows": [
+[
+"工作好、收入高",
+"很幸福",
+"身体"
+],
+[
+"有很多朋友",
+"比较幸福",
+"工作"
+],
+[
+"家人互相关心",
+"说不清楚",
+"家庭 jiātíng"
+],
+[
+"其他：",
+"不幸福",
+"其他："
+]
+]
+}
+]
+},
+{
+"kind": "exercise",
+"page": 130,
+"titleZh": "根据课文内容回答问题",
+"titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).",
+"questions": [
+1,
+2,
+3
+]
+},
+{
+"kind": "exercise",
+"page": 133,
+"titleZh": "根据课文内容回答问题",
+"titleVi": "Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).",
+"questions": [
+4,
+5
+]
+},
+{
+"kind": "exercise",
+"page": 133,
+"titleZh": "复述",
+"titleVi": "Thuật lại nội dung bài học.",
+"items": [
+[
+"课文1：王静的语气：孙月让我礼拜天陪她去逛街，……"
+],
+[
+"课文2：高老师的语气：王老师刚来这儿工作三年就当了教授，……"
+],
+[
+"课文3：小雨的语气：在选择职业时，将来的发展比收入更重要。……"
+]
+]
+},
+{
+"kind": "exercise",
+"page": 134,
+"titleZh": "选择合适的词语填空",
+"titleVi": "Điền từ thích hợp vào chỗ trống.",
+"bodyZh": "1–5：低　困　拉　永远　建议\n6–10：空儿　答案　礼拜天　关键　躺",
+"items": [
+[
+"一个不知道自己缺点的人，____都不会想要去改变。",
+null,
+null,
+"Câu 1"
+],
+[
+"他们两个人打球的水平差不多，很难分出高____。",
+null,
+null,
+"Câu 2"
+],
+[
+"我刚学会开车，水平一般，还经常走错路。朋友____我平时多开车出去走走，熟悉一下道路情况，这样慢慢就好了。",
+null,
+null,
+"Câu 3"
+],
+[
+"解决问题时，一个人的知识常常是不够的，所以人与人之间需要交流。在交流过程中，一方面，丰富了知识，提高了能力，另一方面，又____近了人们之间的距离。",
+null,
+null,
+"Câu 4"
+],
+[
+"人比动物聪明，但动物仍然有很多值得人学习的地方。拿狮子来说，它们____的时候才睡觉，饿的时候才吃东西，永远不为昨天的事烦恼，也不为明天的事担心。",
+null,
+null,
+"Câu 5"
+],
+[
+"A：你最近忙吗？哪天有____？",
+null,
+null,
+"Câu 6"
+],
+[
+"B：干什么？又想让我陪你去逛街呀？"
+],
+[
+"A：____我们去学校的体育馆打网球吧？",
+null,
+null,
+"Câu 7"
+],
+[
+"B：好啊，不过周末人会不会很多？"
+],
+[
+"A：房间里这么暗，怎么不开灯呀？你身体不舒服？",
+null,
+null,
+"Câu 8"
+],
+[
+"B：没有，我本来____在沙发上看书，结果睡着了。"
+],
+[
+"A：很多女孩子都希望找一个个子高的男朋友，你呢？",
+null,
+null,
+"Câu 9"
+],
+[
+"B：高矮没太大关系，____是我得喜欢他、爱他。"
+],
+[
+"A：怎么了？什么事这么不高兴？",
+null,
+null,
+"Câu 10"
+],
+[
+"B：别提了，今天考试写____写到最后，发现少了一个，又来不及改了。"
+]
+]
+},
+{
+"kind": "extension",
+"page": 135,
+"titleZh": "同字词",
+"titleVi": "Những từ có chữ giống nhau",
+"bodyZh": "经：经济、经验、经历",
+"items": [
+[
+"每个人在工作、学习、经济上都或多或少会有压力。有压力不一定是坏事，关键是要知道怎样做才能给自己减压。看电影、听音乐，还有跟朋友一起聊天儿、散步等，都是非常有效的办法。"
+],
+[
+"有家广告公司正在招聘高级经理，要求是艺术专业毕业，有两年以上工作经验。我觉得你的条件挺适合的，可以去试试。"
+],
+[
+"人一生中会遇到很多事情，或者愉快，或者伤心，都只能由自己去经历。生活是自己在过，别人说什么不重要，自己感觉快乐就行了。"
+]
+]
+},
+{
+"kind": "extension",
+"page": 135,
+"titleZh": "做一做",
+"titleVi": "Thực hành: Điền từ thích hợp vào chỗ trống.",
+"bodyZh": "经济　经验　经历",
+"items": [
+[
+"取得成功的人都____过许多失败，他们和普通人的区别是，他们坚持了下来，正是这种坚持，使他们从失败走向了成功。",
+null,
+null,
+"Câu 1"
+],
+[
+"我哥哥今年26岁，现在正在读硕士研究生，学的是____法专业。我觉得他不但能力强，而且脾气好，将来一定能找到一份很好的工作。",
+null,
+null,
+"Câu 2"
+],
+[
+"我们长大的过程，就是解决一个又一个问题，在失败中慢慢积累____，在成功中慢慢获得信心的过程。",
+null,
+null,
+"Câu 3"
+]
+]
+},
+{
+"kind": "application",
+"page": 135,
+"titleZh": "双人活动",
+"titleVi": "Hoạt động theo cặp",
+"bodyVi": "Hai người ghép thành từng cặp, hỏi nhau suy nghĩ về hạnh phúc và hoàn thành bảng câu hỏi bên dưới.",
+"bodyZh": "互相了解对方关于幸福的看法，完成调查表。",
+"tables": [
+{
+"head": [
+"",
+"问",
+"答"
+],
+"rows": [
+[
+"1",
+"对你来说，幸福的标准是什么？",
+""
+],
+[
+"2",
+"你认为怎样才能获得幸福？",
+""
+],
+[
+"3",
+"你羡慕谁？羡慕他/她什么？",
+""
+],
+[
+"4",
+"你什么时候会感到幸福？",
+""
+],
+[
+"5",
+"猜猜“身在福中不知福”是什么意思。",
+""
+]
+]
+}
+]
+},
+{
+"kind": "application",
+"page": 136,
+"titleZh": "小组活动",
+"titleVi": "Hoạt động nhóm",
+"bodyVi": "Hạnh phúc là một cảm giác và mỗi người có cách lý giải khác nhau về hạnh phúc. Hãy kể với các thành viên trong nhóm về một người mà bạn cho là hạnh phúc hoặc một việc làm cho bạn cảm thấy hạnh phúc. Sử dụng ít nhất bốn cấu trúc dưới đây.",
+"bodyZh": "幸福是一种感觉，每个人对幸福都有不同的理解。向小组成员介绍一个你认为幸福的人或者一件让你感到幸福的事。（请最少用四个下面的结构）",
+"items": [
+[
+"上有老，下有小",
+null,
+null,
+"a"
+],
+[
+"努力的方向",
+null,
+null,
+"b"
+],
+[
+"真让人羡慕",
+null,
+null,
+"c"
+],
+[
+"确实不错",
+null,
+null,
+"d"
+],
+[
+"在我看来",
+null,
+null,
+"e"
+],
+[
+"其实很简单",
+null,
+null,
+"f"
+],
+[
+"有钱不一定幸福",
+null,
+null,
+"g"
+],
+[
+"并没有一个标准答案",
+null,
+null,
+"h"
+]
+]
+},
+{
+"kind": "culture",
+"page": 136,
+"titleZh": "知足常乐",
+"titleVi": "Tri túc thường lạc",
+"bodyZh": "中国有个成语叫“知足常乐”。简单地说就是知道满足，才会快乐。人生的最高境界是心情愉快，金钱并不是唯一追求的目标，还有其他更重要的东西。比如，你有一个健康的身体、一个知心的爱人、一个温暖幸福的家庭、一份自己喜爱的工作，这些都不是用金钱能买到的。知足常乐，可以使你的生活每天都阳光灿烂，春暖花开。",
+"bodyVi": "Thành ngữ Trung Quốc có câu 知足常乐 (Tri túc thường lạc). Nói theo cách đơn giản, câu này có nghĩa là nếu hài lòng với những gì mình có thì bạn sẽ thấy vui vẻ. Đích đến của đời người là giữ được tâm trạng vui vẻ. Tiền bạc không phải là mục tiêu duy nhất để theo đuổi; cuộc đời còn có những thứ khác quan trọng hơn, chẳng hạn một cơ thể khỏe mạnh, một người yêu biết cảm thông chia sẻ, một gia đình đầm ấm hạnh phúc, một công việc yêu thích – đây là những thứ không thể mua được bằng tiền. Nếu bạn hài lòng với những gì mình có thì cuộc sống của bạn mỗi ngày đều ngập tràn niềm vui."
+}
+]
+}

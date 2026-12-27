@@ -303,8 +303,15 @@ Chặng 0 đủ 10 đơn vị (25 bài): Pinyin, Thanh điệu, Số đếm, Ch�
 - Chép tay 10 bài (tr.10–136) từ ảnh trang: 5 bài khóa/bài (Pinyin chép từ khung «拼音课文», căn CC-CEDICT 655/656 khớp, 0 sai; câu «1%…100%» giữ như sách), 309 từ mới, 60 chú thích (gồm 比一比) + 练一练/做一做 tự luyện. Nguồn `references/09-hsk4/bai_khoa/` → `build_hsk4.py` → `data/hsk4_textbook.json`.
 - 50 file nghe của sách nén 48 kbps vào `public/audio/hsk4/NN-K.mp3`; thẻ bài khóa có trình phát (`TextRecording` trong `LessonCards.tsx`), tải khi bấm phát.
 - Chặng 4: s4-u1…u10 × 3 bài (từ mới, bài khóa, chú thích) = 30 bài (`data/lessons_stage4.json`; tổng 331). Thêm HSK 4 vào thư viện từ vựng, Đọc, Ngữ pháp, Viết.
-- Không dịch bài khóa (sách không in); câu hỏi đọc hiểu chưa đưa vào (sách không in Pinyin). Chưa chép: 热身, 练习, 扩展, 运用, 文化, bảng từ tổng (tr.137–161).
+- Không dịch bài khóa (sách không in). (Phần còn lại đã chép — xem mục dưới.)
 - Test: 38 file, 617 test qua (thêm `stage4Textbook.test.tsx`); build qua.
+
+## Chặng 4: khởi động, bài tập, mở rộng, vận dụng, văn hóa, đáp án, phụ lục — 2026-12-27
+- Chép tay phần còn lại của 10 bài HSK 4 vào `references/09-hsk4/mo_rong/NN.json`: 热身 (13 ảnh cắt từ sách → `public/textbook/hsk4/`, `crop_hsk4.py`), câu hỏi theo bài khóa (chữ Hán, không Pinyin vì sách không in), 复述, 选词填空, 扩展 (同字词 + 做一做; loại mục mới `extension` «Mở rộng»), 运用, 文化.
+- Đáp án cuối sách (tr.151–161) cho 热身1, 选词填空, 扩展·做一做 (`phu_luc/dap_an.json` → trường `answerKey`), hiện ở thẻ «Đáp án» ngay sau bài tập. Đáp án 比一比·做一做 chưa đưa vào.
+- Phụ lục tr.137–150 → `data/hsk4_appendix.json` (`build_hsk4_appendix.py`; schema dùng chung `appendixSchemaFor`): 300 từ mới khớp từng dòng với bài học, 15 danh từ riêng, 9 từ bổ sung, 37 từ 旧字新词, 7 từ 补充 (Pinyin CC-CEDICT).
+- Bài học: s4-uN-l4 (khởi động + bài tập), s4-uN-l5 (mở rộng + vận dụng + văn hóa), s4-u10-l6 (phụ lục) → tổng 352 bài.
+- Test: 38 file, 641 test qua; build qua; đã bấm thử s4-u7-l4/l5, s4-u10-l6 trên trình duyệt, không lỗi.
 
 ## Not yet implemented
 - s0-u1 (Tiếng Phổ thông là gì?) và s0-u10 (Chào hỏi) — chưa có tài liệu nguồn.

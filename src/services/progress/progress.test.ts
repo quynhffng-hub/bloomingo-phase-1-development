@@ -45,12 +45,12 @@ describe('computeProgressOverview', () => {
 
   it('recommends the first learnable lesson of the real curriculum, skipping units without source content', () => {
     const overview = computeProgressOverview(curriculumStages, createEmptyProgress())
-    expect(overview.availableLessons).toBe(331)
+    expect(overview.availableLessons).toBe(352)
     expect(overview.nextUnit?.unit.id).toBe('s0-u1')
     expect(overview.nextLessonId).toBe('s0-u1-l1')
     const after = computeProgressOverview(curriculumStages, withLessons(['s0-u1-l1']))
     expect(after.nextLessonId).toBe('s0-u2-l1')
-    // 1 of 331 lessons rounds to 0 %; 3 of 331 rounds to 1 %.
+    // 1 of 352 lessons rounds to 0 %; 3 of 352 rounds to 1 %.
     expect(after.percent).toBe(0)
     expect(computeProgressOverview(curriculumStages, withLessons(['s0-u1-l1', 's0-u2-l1', 's0-u3-l1'])).percent).toBe(1)
   })

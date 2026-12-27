@@ -1,0 +1,23 @@
+{"lesson":5,"sections":[
+{"kind":"warmup","page":60,"titleZh":"给下面的词语选择对应的图片","titleVi":"Chọn hình tương ứng với từ ngữ bên dưới.","crop":[60,258,355,960,684],
+ "items":[["葡萄酒","pútao jiǔ",null,"Câu 1"],["现金","xiànjīn",null,"Câu 2"],["打折","dǎ zhé",null,"Câu 3"],["信用卡","xìnyòngkǎ",null,"Câu 4"],["沙发","shāfā",null,"Câu 5"],["广告","guǎnggào",null,"Câu 6"]]},
+{"kind":"warmup","page":60,"titleZh":"你一般在网上买什么？这些东西怎么样？","titleVi":"Bạn thường mua gì trên mạng? Những thứ này như thế nào?",
+ "tables":[{"head":["买的东西","质量 zhìliàng","价格 jiàgé","评价 píngjià"],"rows":[["日用品 rìyòngpǐn","很好","太贵了","很满意"],["衣服","还可以","合适","一般"],["电器","不太好","比较便宜","不太满意"],["书","很差","非常便宜","不满意"]]}]},
+{"kind":"exercise","page":65,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).","questions":[1,2,3]},
+{"kind":"exercise","page":69,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).","questions":[4,5]},
+{"kind":"exercise","page":70,"titleZh":"复述","titleVi":"Thuật lại nội dung bài học.",
+ "items":[["课文1：王静的语气：今天我去买沙发了。……"],["课文2：李进的语气：我们家的冰箱太旧了，……"],["课文3：王静的语气：李老师邀请我们夫妻俩去他家做客，……"]]},
+{"kind":"exercise","page":70,"titleZh":"选择合适的词语填空","titleVi":"Điền từ thích hợp vào chỗ trống.","bodyZh":"1–5：受到　邀请　考虑　效果　任何\n6–10：顺便　打折　流行　台　家具",
+ "items":[["____别人吃饭，最好提前几天联系。",null,null,"Câu 1"],["女儿喜欢在电脑上看电影，可我还是更愿意去电影院看，因为我觉得电影院的____更好，那儿更吸引我。",null,null,"Câu 2"],["调查发现：购买我们电脑的人中，有75%是因为____我们广告的影响，有11%的人从来没看过我们的广告。",null,null,"Câu 3"],["我把我的手机号写给你，以后遇到____问题，你都可以和我联系，我会想办法帮你解决。",null,null,"Câu 4"],["我认真____了一个晚上，最后还是决定不去那家公司了。我想留在北京，看看还有没有别的机会。",null,null,"Câu 5"],
+  ["A：这条红裙子你穿着挺好看的。",null,null,"Câu 6"],["B：不过今年不怎么____这个颜色。"],["A：小王，又去逛街了？买什么东西了？",null,null,"Câu 7"],["B：现在正是换季，好多商店都在____，你看，这些东西都比平时便宜了一半还多。"],["A：我想换____笔记本电脑，你知道哪种好吗？",null,null,"Câu 8"],["B：我也不太清楚，你先上网看看吧，多比较比较，然后再做决定。"],["A：今天是小王请客？他有什么高兴事呀？",null,null,"Câu 9"],["B：他搬新家了，晚上请老同学们去家里吃饭，____看看他的新房子。"],["A：咱们这些____都旧了，这次搬家，我们换新的。",null,null,"Câu 10"],["B：沙发换颜色亮一点儿的，现在这个颜色太深。"]]},
+{"kind":"extension","page":71,"titleZh":"同字词","titleVi":"Những từ có chữ giống nhau","bodyZh":"准：准时、准备、标准",
+ "items":[["A：明天早上八点半在东门见，别迟到啊！ B：放心吧，我一定准时到。"],["同学们正在教室里学习，准备下星期的考试。班长跑进来大声说：“告诉大家一个好消息和一个坏消息。好消息是下星期不考试了！坏消息是下星期的考试，改到今天了。”"],["幸福的标准是不同的。有人觉得有房子和汽车就是幸福，有人认为找到真正的爱情就是幸福。"]]},
+{"kind":"extension","page":71,"titleZh":"做一做","titleVi":"Thực hành: Điền từ thích hợp vào chỗ trống.","bodyZh":"准时　准备　标准",
+ "items":[["美女的____一直在变，但是不管什么时候，最重要的都是健康。如果没有了健康，也就没有了美。",null,null,"Câu 1"],["现在有个通知，十一月七日上午八点在图书馆三楼会议室开会，希望大家____参加。",null,null,"Câu 2"],["各位乘客，前方到站是西直门。西直门是换乘车站，换乘车站乘客较多，请下车的乘客提前做好____。",null,null,"Câu 3"]]},
+{"kind":"application","page":72,"titleZh":"双人活动","titleVi":"Hoạt động theo cặp","bodyVi":"Hai người ghép thành từng cặp, hỏi nhau thông tin liên quan đến việc mua sắm và hoàn thành bảng câu hỏi bên dưới.","bodyZh":"互相了解对方的购物情况，完成调查表。",
+ "tables":[{"head":["","问","答"],"rows":[["1","你经常购物吗？",""],["2","你一般在哪儿购物？",""],["3","你在网上买过东西吗？",""],["4","你认为哪些东西适合在网上买？",""],["5","你喜欢在商场购物还是在网上购物？",""],["6","你买衣服的标准是什么？",""]]}]},
+{"kind":"application","page":72,"titleZh":"小组活动","titleVi":"Hoạt động nhóm","bodyVi":"Mua sắm là một phần không thể thiếu trong cuộc sống của chúng ta. Việc này có thể mang đến cho ta niềm vui nhưng cũng có thể khiến ta gặp những chuyện không vui. Hãy giới thiệu với các thành viên trong nhóm về một trải nghiệm khó quên khi bạn đi mua sắm. Sử dụng ít nhất bốn cấu trúc dưới đây.","bodyZh":"购物在我们的生活中是必不可少的。购物时可能很快乐，也可能会发生不愉快的事情。请向小组成员介绍你的一次难忘的购物经历。（请最少用四个下面的结构）",
+ "items":[["正好打折",null,null,"a"],["是今年最流行的",null,null,"b"],["看起来不错",null,null,"c"],["带的现金不够",null,null,"d"],["经常有它的广告",null,null,"e"],["并不像广告上说的那么好",null,null,"f"],["只买对的，不买贵的",null,null,"g"],["对我来说",null,null,"h"]]},
+{"kind":"culture","page":73,"titleZh":"中国人的购物习惯","titleVi":"Thói quen mua sắm của người Trung Quốc","bodyZh":"购物是我们生活中几乎每天都要发生的事情。目前很多商场集购物、休闲、娱乐、餐饮等多种功能于一体，可以满足一个家庭所有成员的需求。逛商场已经成为人们家庭生活的一部分。在一些小店里买东西还可以砍价，如果掌握一些砍价的方法，你就可以用更低的价格买到你想要的东西。另外，现在网上购物也越来越流行了。总之，人们购物的方式越来越丰富了。",
+ "bodyVi":"Mua sắm gần như là việc xảy ra hằng ngày trong cuộc sống của chúng ta. Ngày nay, nhiều trung tâm thương mại không chỉ là nơi mua sắm mà còn có khu vui chơi, giải trí, ăn uống, do đó có thể thỏa mãn nhu cầu của mọi thành viên trong một gia đình. Với nhiều người, đi dạo tại các trung tâm mua sắm đã trở thành một phần của cuộc sống gia đình. Khi mua hàng ở một số cửa hàng nhỏ, bạn có thể mặc cả; và nếu biết cách mặc cả, bạn có thể mua được thứ mình muốn với giá rẻ hơn. Ngoài ra, việc mua sắm qua mạng cũng ngày càng phổ biến. Có thể thấy là ngày nay, phương thức mua sắm của mọi người đã trở nên đa dạng hơn."}
+]}

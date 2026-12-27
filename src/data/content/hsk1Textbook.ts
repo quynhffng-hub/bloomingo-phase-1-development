@@ -13,7 +13,7 @@ import textbook4Json from '../../../data/hsk4_textbook.json'
  * HSK 4 (Tập 1, data/hsk4_textbook.json): 10 lessons, no line translations either; each text links its recording (public/audio/hsk4/).
  */
 /** warmup = 热身; workbook = Sách bài tập (cited as SBT-HSK2). */
-export const SECTION_KINDS = ['phonetics', 'classroom', 'hanzi', 'exercise', 'application', 'culture', 'warmup', 'workbook', 'proverb'] as const
+export const SECTION_KINDS = ['phonetics', 'classroom', 'hanzi', 'exercise', 'application', 'culture', 'warmup', 'workbook', 'proverb', 'extension'] as const
 const sectionKind = z.enum(SECTION_KINDS)
 const entrySchema = z.object({ hanzi: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1) })
 const tableSchema = z.object({ head: z.array(z.string()).min(1), rows: z.array(z.array(z.string())).min(1) })
@@ -86,6 +86,8 @@ const lessonSchema = z.object({
         }),
       ),
       tables: z.array(tableSchema),
+      /** Printed answers ("Câu N" items in order), from the book's answer pages (HSK 4). */
+      answerKey: z.object({ page: z.number().int().positive(), items: z.array(z.string().min(1)).min(1) }).optional(),
     }),
   ),
 }).refine((l) => (l.questions.length > 0) === (l.questionsKind !== undefined), { message: 'questionsKind is required exactly when the lesson has questions' })

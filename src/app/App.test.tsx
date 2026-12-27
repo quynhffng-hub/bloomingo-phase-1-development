@@ -98,7 +98,7 @@ describe('home page', () => {
     const user = userEvent.setup()
     const router = renderAt('/')
     expect(screen.getByRole('progressbar', { name: 'Tỉ lệ bài học đã hoàn thành' })).toHaveAttribute('aria-valuenow', '0')
-    expect(screen.getByText(/Bạn đã hoàn thành 0\/331 bài học hiện có/)).toBeInTheDocument()
+    expect(screen.getByText(/Bạn đã hoàn thành 0\/352 bài học hiện có/)).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'Từ khóa đầu tiên: tiếng Phổ thông, Pinyin, chữ Hán' })).toBeInTheDocument()
     await user.click(screen.getByRole('link', { name: /Học ngay/ }))
     expect(router.state.location.pathname).toBe('/bai-hoc/s0-u1-l1')

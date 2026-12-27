@@ -1,0 +1,23 @@
+{"lesson":7,"sections":[
+{"kind":"warmup","page":86,"titleZh":"给下边的词语选择对应的图片","titleVi":"Chọn hình tương ứng với từ ngữ bên dưới.","crop":[86,255,355,958,684],
+ "items":[["流血","liú xiě",null,"Câu 1"],["咳嗽","késou",null,"Câu 2"],["减肥","jiǎn féi",null,"Câu 3"],["抽烟","chōu yān",null,"Câu 4"],["植物","zhíwù",null,"Câu 5"],["烦恼","fánnǎo",null,"Câu 6"]]},
+{"kind":"warmup","page":86,"titleZh":"说说你的运动情况","titleVi":"Nói về việc chơi thể thao của bạn.",
+ "tables":[{"head":["爱好","次数","每次时间","目的 mùdì","效果"],"rows":[["跑步","每周3–4次","半个小时","锻炼身体","不容易生病了"],["游泳","每周1–2次","1个小时","减肥","变瘦了"],["打篮球","每月1–2次","","",""],["踢足球","几乎不","1个小时以上","认识朋友","长高了"]]}]},
+{"kind":"exercise","page":92,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 1–3).","questions":[1,2,3]},
+{"kind":"exercise","page":94,"titleZh":"根据课文内容回答问题","titleVi":"Trả lời câu hỏi theo nội dung bài học (bài khóa 4–5).","questions":[4,5]},
+{"kind":"exercise","page":94,"titleZh":"复述","titleVi":"Thuật lại nội dung bài học.",
+ "items":[["课文1：小林的语气：昨天我的鼻子又流血了，……"],["课文2：小雨的语气：医生让我以后别抽烟了，……"],["课文3：小林的语气：长时间坐在电脑前面工作，……"]]},
+{"kind":"exercise","page":95,"titleZh":"选择合适的词语填空","titleVi":"Điền từ thích hợp vào chỗ trống.","bodyZh":"1–5：后悔　擦　反对　动作　指\n6–10：严重　研究　辛苦　超过　出现",
+ "items":[["经理让服务员把所有桌子都____干净。",null,null,"Câu 1"],["第一印象是____在第一次见面时给别人留下的印象。",null,null,"Câu 2"],["生气时不要急着做决定，因为这个时候做的决定可能让你____。",null,null,"Câu 3"],["他对自己的要求很高，希望比赛的时候把每个____都做好。",null,null,"Câu 4"],["我本来以为她会____我这么做，没想到她竟然支持我。",null,null,"Câu 5"],
+  ["A：你的腿怎么了？快坐下休息一会儿吧。",null,null,"Câu 6"],["B：没事儿，大夫说不____。"],["A：你看一下，现在有多少人同意这个计划？",null,null,"Câu 7"],["B：一共有十五个人，____了三分之二。"],["A：今天的晚饭怎么样？",null,null,"Câu 8"],["B：特别好吃，____你了，一会儿我来洗碗。"],["A：你觉得老孙这个人怎么样？",null,null,"Câu 9"],["B：老孙是个非常热情的人，他总是能在第一时间____，帮助大家解决问题。"],["A：你毕业后有什么打算？留北京还是回江西（Jiāngxī, Giang Tây）？",null,null,"Câu 10"],["B：还没决定，我在考虑要不要读____生。"]]},
+{"kind":"extension","page":95,"titleZh":"同字词","titleVi":"Những từ có chữ giống nhau","bodyZh":"气：生气、脾气、空气、气候",
+ "items":[["别生气了，我刚才真的是跟你开玩笑的。"],["他不但能力强，而且脾气好，毕业后一定能找到一份好工作。"],["因为太高，这里空气比别的地方少，刚到这里的人会感觉身体不舒服。"],["这次活动是从2007年开始的，它使人们更加关心世界气候变化的问题了。"]]},
+{"kind":"extension","page":96,"titleZh":"做一做","titleVi":"Thực hành: Điền từ thích hợp vào chỗ trống.","bodyZh":"生气　脾气　空气　气候",
+ "items":[["A：听说你去丽江（Lìjiāng, Lệ Giang）玩儿了？那儿怎么样？",null,null,"Câu 1"],["B：那里特别美，____也很新鲜。"],["A：为什么有的孩子喜欢发____呢？",null,null,"Câu 2"],["B：他们主要是想从爸妈那里得到一些好处。"],["A：来北方好几年了吧？你觉得北方和南方的____一样吗？",null,null,"Câu 3"],["B：夏天差不多，但是冬天北方比较干。"],["A：你怎么还没到啊！我已经等了你一个小时了。",null,null,"Câu 4"],["B：别____，我马上就到门口了。"]]},
+{"kind":"application","page":96,"titleZh":"双人活动","titleVi":"Hoạt động theo cặp","bodyVi":"Hai người ghép thành từng cặp, hỏi nhau về khả năng thích nghi với khí hậu và hoàn thành bảng câu hỏi bên dưới.","bodyZh":"互相了解对方对气候的适应情况，完成调查表。",
+ "tables":[{"head":["","问","答"],"rows":[["1","你对现在生活的地方的气候习惯吗？（如果不习惯，请做第4、5题）",""],["2","说说这里的气候有什么特点。",""],["3","要是有重新选择的机会，你会选择在什么样气候的地方生活？为什么？",""],["4","这个地方气候的哪些方面你还不适应？",""],["5","这里的气候对你的身体和生活有什么影响？你是怎么解决这些问题的？",""]]}]},
+{"kind":"application","page":96,"titleZh":"小组活动","titleVi":"Hoạt động nhóm","bodyVi":"Có rất nhiều cách tập thể dục. Hãy giới thiệu với các thành viên trong nhóm về một/các môn thể thao bạn thích nhất. Sử dụng ít nhất bốn cấu trúc sau.","bodyZh":"运动的方法有很多种，向小组成员介绍一下你最喜欢哪（几）种运动。（请最少用四个下面的结构）",
+ "items":[["天气时冷时热",null,null,"a"],["身体出现问题",null,null,"b"],["动作看上去很帅",null,null,"c"],["影响身体健康",null,null,"d"],["最简单的锻炼方法",null,null,"e"],["理解得不深",null,null,"f"],["等身体出问题了",null,null,"g"],["烦恼都跑掉了",null,null,"h"]]},
+{"kind":"culture","page":97,"titleZh":"太极和太极拳","titleVi":"Thái cực và Thái cực quyền","crop":[97,110,445,965,912],"bodyZh":"太极是中国古代哲学思想中重要的基本概念，指宇宙的本原。太极拳是一种以太极阴阳为基本理念，结合艺术、中医等理论的一种武术拳法。太极拳动作柔和，速度比较慢，而且学起来也不难，尤其适合中老年人练习。每个人可以根据自己的身体情况，选择合适的运动量。经常练习太极拳，不仅可以保持身体健康，而且还能提高人的修养。",
+ "bodyVi":"Thái cực là khái niệm cơ bản và quan trọng trong tư tưởng triết học cổ đại của Trung Quốc, nói đến nguồn gốc của vũ trụ. Thái cực quyền là môn võ tay không lấy âm dương, thái cực làm khái niệm cơ bản, kết hợp các lý thuyết của nghệ thuật, Đông y... Các động tác của Thái cực quyền mềm mại, được thực hiện với tốc độ khá chậm và dễ học, do đó rất phù hợp với người trung niên và người cao tuổi. Tùy vào tình trạng sức khỏe mà mỗi người có thể chọn mức độ thích hợp để tập luyện. Việc luyện tập Thái cực quyền thường xuyên không những giúp cơ thể khỏe mạnh mà còn có thể nâng cao đời sống tinh thần của con người."}
+]}

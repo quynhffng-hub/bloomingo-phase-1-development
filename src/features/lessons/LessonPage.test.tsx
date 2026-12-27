@@ -93,7 +93,7 @@ describe('lesson player', () => {
 
     // Home and roadmap reflect the stored result after a reload.
     load('/')
-    expect(await screen.findByText(/Bạn đã hoàn thành 1\/331 bài học hiện có/)).toBeInTheDocument()
+    expect(await screen.findByText(/Bạn đã hoàn thành 1\/352 bài học hiện có/)).toBeInTheDocument()
     expect(screen.getAllByText('10').length).toBeGreaterThan(0)
   }, 15_000)
 

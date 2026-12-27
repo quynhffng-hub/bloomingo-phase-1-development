@@ -5,6 +5,7 @@ import { verifiedVocabulary } from '@/data/content/vocabulary'
 import { findDialogueLine, textbookLesson, type TextbookBook, type TextbookSection } from '@/data/content/hsk1Textbook'
 import { hsk2Appendix } from '@/data/content/hsk2Appendix'
 import { hsk3Appendix } from '@/data/content/hsk3Appendix'
+import { hsk4Appendix } from '@/data/content/hsk4Appendix'
 import { findPhrase, phrasePairsOfUnit, phrasesOfUnit, stage2Unit, type PhraseLine } from '@/data/content/stage2Phrases'
 import { vocabLibrary } from '@/features/vocabulary/library'
 import { toneLabel } from '@/utils/pinyin'
@@ -552,6 +553,8 @@ export function resolveCards(selector: CardSelector): LessonCard[] {
       return hsk2AppendixCards()
     case 'hsk3Appendix':
       return hsk3AppendixCards()
+    case 'hsk4Appendix':
+      return appendixCards(hsk4Appendix, 4, hsk4Appendix.meta.sectionPages, '超纲词 Từ vựng bổ sung (ngoài đề cương HSK 4; cột cuối là cấp độ sách ghi, gạch ngang để trống)')
     case 'stage2Phrases':
       return stage2PhraseCards(selector.unit)
     case 'stage2Dialogues':
@@ -737,9 +740,11 @@ const SECTION_LABEL: Record<TextbookSection['kind'], string> = {
   warmup: 'Khởi động',
   workbook: 'Sách bài tập',
   proverb: 'Tục ngữ',
+  extension: 'Mở rộng',
 }
 const SELF_PRACTICE = new Set<TextbookSection['kind']>(['exercise', 'application', 'warmup', 'workbook'])
 export const NO_ANSWER_KEY = 'Sách không in đáp án — đây là phần tự luyện, không chấm điểm.'
+export const ANSWER_KEY_NEXT = 'Tự làm trước, rồi xem đáp án của sách ở thẻ tiếp theo (không chấm điểm).'
 
 /** Extra textbook sections: one rule card (text + Chinese items) and one table card per printed table. */
 function hsk1PracticeCards(n: number, book: TextbookBook = 1, kinds?: readonly TextbookSection['kind'][]): LessonCard[] {
@@ -755,7 +760,8 @@ function hsk1PracticeCards(n: number, book: TextbookBook = 1, kinds?: readonly T
       const note = [m ? `Người nói ${m[1]}` : undefined, it.label, it.note].filter(Boolean).join(' · ')
       return { hanzi: m ? m[2]! : it.zh, pinyin: it.pinyin, meaningVi: it.vi, ...(note ? { note } : {}) }
     })
-    const body = [s.bodyZh, s.bodyVi, SELF_PRACTICE.has(s.kind) ? NO_ANSWER_KEY : undefined].filter(Boolean).join('\n')
+    const practiceNote = s.answerKey ? ANSWER_KEY_NEXT : SELF_PRACTICE.has(s.kind) ? NO_ANSWER_KEY : undefined
+    const body = [s.bodyZh, s.bodyVi, practiceNote].filter(Boolean).join('\n')
     const cards: LessonCard[] = []
     if (body || examples.length || s.image) cards.push({ kind: 'rule', id, title, body, examples, sources: src, ...(s.image ? { image: s.image } : {}) })
     s.tables.forEach((t, j) =>
@@ -769,11 +775,21 @@ function hsk1PracticeCards(n: number, book: TextbookBook = 1, kinds?: readonly T
         sources: src,
       }),
     )
+    if (s.answerKey)
+      cards.push({
+        kind: 'table',
+        id: `${id}-answers`,
+        title: `Đáp án · ${s.titleZh} — ${s.titleVi}`,
+        columns: ['Câu', 'Đáp án'],
+        rows: s.answerKey.items.map((a, j) => [String(j + 1), a]),
+        zhColumns: [1],
+        sources: [bookRef(s.answerKey.page, book)],
+      })
     return cards
   })
 }
 
-// ---------- Giáo trình chuẩn HSK 2 / HSK 3: phụ lục (data/hsk2_appendix.json, data/hsk3_appendix.json) ----------
+// ---------- Giáo trình chuẩn HSK 2 / HSK 3 / HSK 4: phụ lục (data/hsk2_appendix.json, data/hsk3_appendix.json) ----------
 type AppendixWord = { hanzi: string; pinyin: string; pos: string | null; vi: string; lesson: number }
 type Appendix = {
   posAbbreviations: { zh: string; vi: string; abbr: string }[]
