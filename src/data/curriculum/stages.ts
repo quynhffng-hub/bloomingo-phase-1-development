@@ -1,6 +1,6 @@
 import { z } from 'zod'
 import { lessonIdsForUnit } from '@/data/lessons/lessons'
-import { hsk1Textbook, hsk2Textbook, hsk3Textbook } from '@/data/content/hsk1Textbook'
+import { hsk1Textbook, hsk2Textbook, hsk3Textbook, hsk4Textbook } from '@/data/content/hsk1Textbook'
 import { stage2Units } from '@/data/content/stage2Phrases'
 import { curriculumStageSchema, type CurriculumStage } from './schema'
 
@@ -109,8 +109,17 @@ const rawStages: CurriculumStage[] = [
     approxLevel: 'Nền tảng tương đương khoảng HSK 4',
     goal: 'Bày tỏ ý kiến, giải thích sự việc và theo kịp các cuộc hội thoại dài hơn.',
     topics: ['Giáo dục, công nghệ, xã hội', 'Liên từ phức', 'Câu chữ 把 và 被', 'Tóm tắt và thuyết trình ngắn'],
-    checkpoint: 'Tóm tắt một đoạn văn, giải thích quan điểm và hiểu nội dung hằng ngày dài hơn.',
-    units: [],
+    checkpoint: 'Hiểu và đọc được các bài khóa của 10 bài Giáo trình chuẩn HSK 4 (Tập 1), dùng đúng từ mới và các điểm ngữ pháp của từng bài.',
+    // s4-u1…u10: one unit per lesson of Giáo trình chuẩn HSK 4 Tập 1 (data/hsk4_textbook.json).
+    units: hsk4Textbook.map((l) => ({
+      id: `s4-u${l.lesson}`,
+      order: l.lesson,
+      title: l.titleVi,
+      termZh: l.titleZh,
+      termPinyin: l.titlePinyin,
+      description: `Bài ${l.lesson} – Giáo trình chuẩn HSK 4 (Tập 1): ${l.texts.length} bài khóa có file nghe.`,
+      lessonIds: [],
+    })),
   },
   {
     id: 'stage-5',

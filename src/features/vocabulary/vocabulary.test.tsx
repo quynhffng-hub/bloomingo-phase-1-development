@@ -31,7 +31,7 @@ describe('shared vocabulary library (index over sourced data)', () => {
       // A reference page, a user approval, ≥2 dictionary sources (verified Stage 0 vocabulary),
       // or a Giáo trình chuẩn HSK 1/2/3 word list plus at least one dictionary.
       const dict = v.sources.filter((s) => /^(HSK|CC-CEDICT|UNIHAN)/.test(s)).length
-      const textbook = v.sources.some((s) => /^GTC-HSK[123]\b/.test(s)) && dict >= 1
+      const textbook = v.sources.some((s) => /^GTC-HSK[1234]\b/.test(s)) && dict >= 1
       expect(v.sources.some((s) => /^REF-[PTNH]\b|^Người dùng duyệt/.test(s)) || dict >= 2 || textbook, v.hanzi).toBe(true)
     }
   })

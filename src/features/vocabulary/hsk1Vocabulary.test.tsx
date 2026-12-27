@@ -38,9 +38,9 @@ describe('Giáo trình chuẩn HSK 1 vocabulary', () => {
   })
   it('is merged into the shared library without duplicates; textbook character names stay out', () => {
     expect(new Set(vocabLibrary.map((v) => v.id)).size).toBe(vocabLibrary.length)
-    // Written forms with two readings, each with its own entry: HSK 2 长 cháng / zhǎng; HSK 3 adds 只 zhǐ / zhī, 还 huán (HSK 2 hái), 地 de (REF dì), 张 zhāng (measure word; HSK 1 张 Zhāng is a surname).
+    // Written forms with two readings, each with its own entry: HSK 2 长 cháng / zhǎng; HSK 3 adds 只 zhǐ / zhī, 还 huán (HSK 2 hái), 地 de (REF dì), 张 zhāng (measure word; HSK 1 张 Zhāng is a surname); HSK 4 adds 得 děi (HSK 2 得 de).
     const twice = vocabLibrary.filter((v) => vocabLibrary.some((x) => x !== v && x.hanzi === v.hanzi))
-    expect(twice.map((v) => `${v.hanzi} ${v.pinyin}`).sort()).toEqual(['只 zhī', '只 zhǐ', '地 de', '地 dì', '还 hái', '还 huán', '长 cháng', '长 zhǎng', '张 Zhāng', '张 zhāng'].sort())
+    expect(twice.map((v) => `${v.hanzi} ${v.pinyin}`).sort()).toEqual(['只 zhī', '只 zhǐ', '地 de', '地 dì', '还 hái', '还 huán', '长 cháng', '长 zhǎng', '张 Zhāng', '张 zhāng', '得 de', '得 děi'].sort())
     for (const v of hsk1Vocabulary) expect(vocabLibrary.find((x) => x.hanzi === v.hanzi)?.hsk1Lesson, v.hanzi).toBe(v.lesson)
     expect(vocabLibrary.some((v) => v.hanzi === '李月')).toBe(false)
     expect(hsk1LessonVocab(1).map((v) => v.hanzi).sort()).toEqual(['你', '好', '对不起', '没关系'].sort())

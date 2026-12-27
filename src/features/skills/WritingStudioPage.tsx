@@ -21,7 +21,7 @@ export function WritingStudioPage() {
   return (
     <SkillPage
       title="Viết"
-      description="Luyện viết các chữ trong từ mới của từng bài Giáo trình chuẩn HSK 1, HSK 2 và HSK 3. Chữ có dữ liệu nét được kiểm tra từng nét theo thứ tự viết; chữ còn lại tô theo mẫu và tự đánh giá."
+      description="Luyện viết các chữ trong từ mới của từng bài Giáo trình chuẩn HSK 1, HSK 2, HSK 3 và HSK 4 (Tập 1). Chữ có dữ liệu nét được kiểm tra từng nét theo thứ tự viết; chữ còn lại tô theo mẫu và tự đánh giá."
     >
       {writing ? (
         <Card>

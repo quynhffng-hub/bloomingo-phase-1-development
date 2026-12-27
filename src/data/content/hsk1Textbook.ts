@@ -2,6 +2,7 @@ import { z } from 'zod'
 import textbookJson from '../../../data/hsk1_textbook.json'
 import textbook2Json from '../../../data/hsk2_textbook.json'
 import textbook3Json from '../../../data/hsk3_textbook.json'
+import textbook4Json from '../../../data/hsk4_textbook.json'
 
 /**
  * Giáo trình chuẩn HSK 1 (data/hsk1_textbook.json), HSK 2 (data/hsk2_textbook.json) and HSK 3 (data/hsk3_textbook.json): dialogues, grammar notes, questions and the
@@ -9,6 +10,7 @@ import textbook3Json from '../../../data/hsk3_textbook.json'
  * Transcribed from the textbook scan; every Pinyin line was aligned character by character with CC-CEDICT.
  * HSK 3: the book prints no Vietnamese translation of the texts, so line `vi` is null there; text 4 of lessons 11–20 is a
  * narrative paragraph (speaker null).
+ * HSK 4 (Tập 1, data/hsk4_textbook.json): 10 lessons, no line translations either; each text links its recording (public/audio/hsk4/).
  */
 /** warmup = 热身; workbook = Sách bài tập (cited as SBT-HSK2). */
 export const SECTION_KINDS = ['phonetics', 'classroom', 'hanzi', 'exercise', 'application', 'culture', 'warmup', 'workbook', 'proverb'] as const
@@ -33,6 +35,10 @@ const lessonSchema = z.object({
         note: z.string().min(1).optional(),
         sceneZh: z.string().optional(),
         sceneVi: z.string().optional(),
+        /** Pinyin of the scene line, as printed (HSK 4). */
+        scenePinyin: z.string().min(1).optional(),
+        /** Recording of the whole text, a path under public/ (HSK 4). */
+        audio: z.string().regex(/^audio\/[\w/-]+\.mp3$/).optional(),
         lines: z.array(z.object({ speaker: z.string().min(1).nullable(), zh: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1).nullable() })).min(1),
         words: z.array(z.object({ hanzi: z.string().min(1), pinyin: z.string().min(1), pos: z.string().nullable(), vi: z.string().min(1), supplementary: z.boolean() })),
         proper: z.array(entrySchema),
@@ -84,7 +90,7 @@ const lessonSchema = z.object({
   ),
 }).refine((l) => (l.questions.length > 0) === (l.questionsKind !== undefined), { message: 'questionsKind is required exactly when the lesson has questions' })
 
-const fileSchema = (id: 'GTC-HSK1' | 'GTC-HSK2' | 'GTC-HSK3', count = 15) =>
+const fileSchema = (id: 'GTC-HSK1' | 'GTC-HSK2' | 'GTC-HSK3' | 'GTC-HSK4', count = 15) =>
   z.object({
     meta: z.object({ title: z.string(), updatedAt: z.string(), source: z.object({ id: z.literal(id) }).passthrough(), missing: z.string() }).passthrough(),
     lessons: z.array(lessonSchema).length(count),
@@ -92,23 +98,27 @@ const fileSchema = (id: 'GTC-HSK1' | 'GTC-HSK2' | 'GTC-HSK3', count = 15) =>
 const parsed = fileSchema('GTC-HSK1').parse(textbookJson)
 const parsed2 = fileSchema('GTC-HSK2').parse(textbook2Json)
 const parsed3 = fileSchema('GTC-HSK3', 20).parse(textbook3Json)
+const parsed4 = fileSchema('GTC-HSK4', 10).parse(textbook4Json)
 
 export type TextbookLesson = z.infer<typeof lessonSchema>
 export type TextbookSection = TextbookLesson['sections'][number]
 export type DialogueLine = TextbookLesson['texts'][number]['lines'][number]
-/** Which Giáo trình chuẩn: 1 = HSK 1 (Chặng 1), 2 = HSK 2 (Chặng 2), 3 = HSK 3 (Chặng 3). */
-export type TextbookBook = 1 | 2 | 3
+/** Which Giáo trình chuẩn: 1 = HSK 1 (Chặng 1), 2 = HSK 2 (Chặng 2), 3 = HSK 3 (Chặng 3), 4 = HSK 4 Tập 1 (Chặng 4). */
+export type TextbookBook = 1 | 2 | 3 | 4
 export const hsk1Textbook: TextbookLesson[] = parsed.lessons
 export const hsk1TextbookMeta = parsed.meta
 export const hsk2Textbook: TextbookLesson[] = parsed2.lessons
 export const hsk2TextbookMeta = parsed2.meta
 export const hsk3Textbook: TextbookLesson[] = parsed3.lessons
 export const hsk3TextbookMeta = parsed3.meta
-export const textbookOf = (book: TextbookBook = 1) => (book === 3 ? hsk3Textbook : book === 2 ? hsk2Textbook : hsk1Textbook)
+export const hsk4Textbook: TextbookLesson[] = parsed4.lessons
+export const hsk4TextbookMeta = parsed4.meta
+const BOOKS = { 1: hsk1Textbook, 2: hsk2Textbook, 3: hsk3Textbook, 4: hsk4Textbook }
+export const textbookOf = (book: TextbookBook = 1) => BOOKS[book]
 export const textbookLesson = (n: number, book: TextbookBook = 1) => textbookOf(book).find((l) => l.lesson === n)
 
 const norm = (s: string) => s.replace(/[\s，。！？、：；,.!?:;“”"]/g, '')
 const indexOf = (book: TextbookLesson[]) => new Map(book.flatMap((l) => l.texts.flatMap((t) => t.lines.map((line) => [norm(line.zh), line] as const))))
-const lineIndex = { 1: indexOf(hsk1Textbook), 2: indexOf(hsk2Textbook), 3: indexOf(hsk3Textbook) }
+const lineIndex = { 1: indexOf(hsk1Textbook), 2: indexOf(hsk2Textbook), 3: indexOf(hsk3Textbook), 4: indexOf(hsk4Textbook) }
 /** A dialogue line of the same book with exactly this Chinese text (punctuation ignored), so a note example can borrow its Pinyin. */
 export const findDialogueLine = (zh: string, book: TextbookBook = 1) => lineIndex[book].get(norm(zh)) ?? null

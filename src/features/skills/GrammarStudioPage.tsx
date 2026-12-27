@@ -30,7 +30,7 @@ export function GrammarStudioPage() {
   return (
     <SkillPage
       title="Ngữ pháp"
-      description={`${grammarNotes.length} điểm ngữ pháp của Giáo trình chuẩn HSK 1, HSK 2 và HSK 3 — lời giải thích tiếng Việt, ví dụ và bảng của sách. Luyện tập nằm trong bài «Chú thích và luyện tập» của từng bài.`}
+      description={`${grammarNotes.length} điểm ngữ pháp của Giáo trình chuẩn HSK 1, HSK 2, HSK 3 và HSK 4 (Tập 1) — lời giải thích tiếng Việt, ví dụ và bảng của sách. Luyện tập nằm trong bài «Chú thích và luyện tập» của từng bài.`}
     >
       <Card className="flex flex-col gap-4">
         <label className="relative block">

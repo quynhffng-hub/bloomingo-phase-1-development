@@ -1,0 +1,870 @@
+{
+ "meta": {
+  "title": "Bloomingo — Bài học Chặng 4 (Giáo trình chuẩn HSK 4, Tập 1)",
+  "version": 1,
+  "xpPerFirstCompletion": 10,
+  "note": "s4-u1…u10 ứng với bài 1–10 của Giáo trình chuẩn HSK 4 Tập 1 (data/hsk4_textbook.json; từ mới qua thư viện từ vựng; mỗi bài khóa có file nghe public/audio/hsk4/). Sách không in bản dịch tiếng Việt của bài khóa nên không có quiz nghĩa câu (dialogue-meaning). Khởi động, bài tập, mở rộng, vận dụng, văn hóa chưa chép."
+ },
+ "lessons": [
+  {
+   "id": "s4-u1-l1",
+   "unitId": "s4-u1",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 32 từ mới của bài 1 «简单的爱情»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u1"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u1"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u1"
+    }
+   ]
+  },
+  {
+   "id": "s4-u1-l2",
+   "unitId": "s4-u1",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 1; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 1,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 1,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 1,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u1-l3",
+   "unitId": "s4-u1",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 1 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 1,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 1,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u2-l1",
+   "unitId": "s4-u2",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 30 từ mới của bài 2 «真正的朋友»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u2"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u2"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u2"
+    }
+   ]
+  },
+  {
+   "id": "s4-u2-l2",
+   "unitId": "s4-u2",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 2; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 2,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 2,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 2,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u2-l3",
+   "unitId": "s4-u2",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 2 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 2,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 2,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u3-l1",
+   "unitId": "s4-u3",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 31 từ mới của bài 3 «经理对我印象不错。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u3"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u3"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u3"
+    }
+   ]
+  },
+  {
+   "id": "s4-u3-l2",
+   "unitId": "s4-u3",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 3; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 3,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 3,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 3,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u3-l3",
+   "unitId": "s4-u3",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 3 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 3,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 3,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u4-l1",
+   "unitId": "s4-u4",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 31 từ mới của bài 4 «不要太着急赚钱。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u4"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u4"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u4"
+    }
+   ]
+  },
+  {
+   "id": "s4-u4-l2",
+   "unitId": "s4-u4",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 4; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 4,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 4,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 4,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u4-l3",
+   "unitId": "s4-u4",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 4 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 4,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 4,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u5-l1",
+   "unitId": "s4-u5",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 31 từ mới của bài 5 «只买对的，不买贵的。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u5"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u5"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u5"
+    }
+   ]
+  },
+  {
+   "id": "s4-u5-l2",
+   "unitId": "s4-u5",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 5; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 5,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 5,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 5,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u5-l3",
+   "unitId": "s4-u5",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 5 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 5,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 5,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u6-l1",
+   "unitId": "s4-u6",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 31 từ mới của bài 6 «一分钱一分货。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u6"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u6"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u6"
+    }
+   ]
+  },
+  {
+   "id": "s4-u6-l2",
+   "unitId": "s4-u6",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 6; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 6,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 6,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 6,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u6-l3",
+   "unitId": "s4-u6",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 6 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 6,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 6,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u7-l1",
+   "unitId": "s4-u7",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 33 từ mới của bài 7 «最好的医生是自己。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u7"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u7"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u7"
+    }
+   ]
+  },
+  {
+   "id": "s4-u7-l2",
+   "unitId": "s4-u7",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 7; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 7,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 7,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 7,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u7-l3",
+   "unitId": "s4-u7",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 7 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 7,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 7,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u8-l1",
+   "unitId": "s4-u8",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 29 từ mới của bài 8 «生活中不缺少美。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u8"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u8"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u8"
+    }
+   ]
+  },
+  {
+   "id": "s4-u8-l2",
+   "unitId": "s4-u8",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 8; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 8,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 8,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 8,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u8-l3",
+   "unitId": "s4-u8",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 8 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 8,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 8,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u9-l1",
+   "unitId": "s4-u9",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 31 từ mới của bài 9 «阳光总在风雨后。»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u9"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u9"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u9"
+    }
+   ]
+  },
+  {
+   "id": "s4-u9-l2",
+   "unitId": "s4-u9",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 9; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 9,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 9,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 9,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u9-l3",
+   "unitId": "s4-u9",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 9 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 9,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 9,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u10-l1",
+   "unitId": "s4-u10",
+   "order": 1,
+   "title": "Từ mới",
+   "objectiveVi": "Nhận biết 30 từ mới của bài 10 «幸福的标准»: chữ Hán, Pinyin và nghĩa.",
+   "estimatedMinutes": 8,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "vocabulary",
+      "unit": "s4-u10"
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "vocab-meaning",
+     "count": 6,
+     "unit": "s4-u10"
+    },
+    {
+     "type": "quiz",
+     "generator": "meaning-vocab",
+     "count": 4,
+     "unit": "s4-u10"
+    }
+   ]
+  },
+  {
+   "id": "s4-u10-l2",
+   "unitId": "s4-u10",
+   "order": 2,
+   "title": "Bài khóa",
+   "objectiveVi": "Nghe file ghi âm và đọc 5 bài khóa của bài 10; sách không in bản dịch nên xem nghĩa qua từ mới.",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Dialogue",
+      "lesson": 10,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-reply",
+     "count": 3,
+     "lesson": 10,
+     "book": 4
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-listen",
+     "count": 3,
+     "lesson": 10,
+     "book": 4
+    }
+   ]
+  },
+  {
+   "id": "s4-u10-l3",
+   "unitId": "s4-u10",
+   "order": 3,
+   "title": "Chú thích và luyện tập",
+   "objectiveVi": "Học 6 mục chú thích của bài 10 (gồm phần 比一比) và tự làm phần 练一练/做一做 (sách không in đáp án).",
+   "estimatedMinutes": 12,
+   "steps": [
+    {
+     "type": "cards",
+     "selector": {
+      "kind": "hsk1Grammar",
+      "lesson": 10,
+      "book": 4
+     }
+    },
+    {
+     "type": "quiz",
+     "generator": "dialogue-pinyin",
+     "count": 4,
+     "lesson": 10,
+     "book": 4
+    }
+   ]
+  }
+ ]
+}

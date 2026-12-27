@@ -5,21 +5,22 @@ import { toneOf } from '@/utils/pinyin'
 
 /**
  * Skill modules (Đọc, Ngữ pháp, Viết) built only from content already in the app:
- * Giáo trình chuẩn HSK 1 (Chặng 1), HSK 2 (Chặng 2) and HSK 3 (Chặng 3). Nothing here adds Chinese text of its own.
+ * Giáo trình chuẩn HSK 1 (Chặng 1), HSK 2 (Chặng 2), HSK 3 (Chặng 3) and HSK 4 Tập 1 (Chặng 4). Nothing here adds Chinese text of its own.
  */
 export const BOOKS: Array<{ book: TextbookBook; label: string; stage: string }> = [
   { book: 1, label: 'Giáo trình chuẩn HSK 1', stage: 'Chặng 1' },
   { book: 2, label: 'Giáo trình chuẩn HSK 2', stage: 'Chặng 2' },
   { book: 3, label: 'Giáo trình chuẩn HSK 3', stage: 'Chặng 3' },
+  { book: 4, label: 'Giáo trình chuẩn HSK 4 (Tập 1)', stage: 'Chặng 4' },
 ]
 
-export const parseBook = (v: string | null): TextbookBook => (v === '2' ? 2 : v === '3' ? 3 : 1)
-/** A lesson number that exists in the book (HSK 1/2: 1–15, HSK 3: 1–20); anything else falls back to 1. */
+export const parseBook = (v: string | null): TextbookBook => (v === '2' ? 2 : v === '3' ? 3 : v === '4' ? 4 : 1)
+/** A lesson number that exists in the book (HSK 1/2: 1–15, HSK 3: 1–20, HSK 4 Tập 1: 1–10); anything else falls back to 1. */
 export const parseLesson = (v: string | null, book: TextbookBook = 1): number => {
   const n = Number(v)
   return Number.isInteger(n) && textbookOf(book).some((l) => l.lesson === n) ? n : 1
 }
-/** Whether the book prints a Vietnamese translation of its dialogue lines (Giáo trình chuẩn HSK 3 does not). */
+/** Whether the book prints a Vietnamese translation of its dialogue lines (Giáo trình chuẩn HSK 3 and HSK 4 do not). */
 export const hasLineTranslations = (book: TextbookBook) => textbookOf(book).some((l) => l.texts.some((t) => t.lines.some((x) => x.vi)))
 export const lessonLabel = (l: TextbookLesson) => `Bài ${l.lesson}: ${l.titleZh}${l.titleVi ? ` — ${l.titleVi}` : ''}`
 

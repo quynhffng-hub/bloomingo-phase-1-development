@@ -1,6 +1,6 @@
 import { hanziData, numbersData, pinyinData } from '@/data/content/foundations'
 import { hsk1Vocabulary, verifiedSampleIds, verifiedVocabulary, vocabulary as projectSample, type VocabItem } from '@/data/content/vocabulary'
-import { hsk2Textbook, hsk3Textbook } from '@/data/content/hsk1Textbook'
+import { hsk2Textbook, hsk3Textbook, hsk4Textbook } from '@/data/content/hsk1Textbook'
 import { beginnerCharacters } from '@/features/hanzi/characters'
 
 /**
@@ -15,6 +15,7 @@ import { beginnerCharacters } from '@/features/hanzi/characters'
  *  - Giáo trình chuẩn HSK 1 vocabulary (data/vocabulary_hsk1.json): textbook table, Pinyin cross-checked with CC-CEDICT / HSK 3.1.
  *  - Giáo trình chuẩn HSK 2 new words (data/hsk2_textbook.json, 生词 of each text; Pinyin aligned with CC-CEDICT), unit `s2-uN`.
  *  - Giáo trình chuẩn HSK 3 new words (data/hsk3_textbook.json, same rules), unit `s3-uN`. Printed forms are kept, e.g. 南(方).
+ *  - Giáo trình chuẩn HSK 4 Tập 1 new words (data/hsk4_textbook.json, same rules), unit `s4-uN`.
  * hsk1_sample items that were not verified stay out of flashcards, quizzes and review (`unverifiedSample`).
  */
 export type VocabCategory = 'character' | 'word' | 'number-phrase'
@@ -37,6 +38,8 @@ export interface VocabEntry {
   hsk2Lesson?: number
   /** Lesson (1–20) of Giáo trình chuẩn HSK 3 that introduces this word. */
   hsk3Lesson?: number
+  /** Lesson (1–10) of Giáo trình chuẩn HSK 4 Tập 1 that introduces this word. */
+  hsk4Lesson?: number
   /** Word class as abbreviated in the textbook (dt., đgt., …). */
   partOfSpeech?: string
 }
@@ -133,14 +136,14 @@ function buildLibrary(): VocabEntry[] {
       })
     }
   }
-  // Giáo trình chuẩn HSK 2 / HSK 3: new words printed under each text (proper names are left out).
+  // Giáo trình chuẩn HSK 2 / HSK 3 / HSK 4: new words printed under each text (proper names are left out).
   const toneless = (p: string) => p.replace(/\s+/g, '').toLowerCase()
   // Case matters: a capitalised reading is a proper name (HSK 1 张 Zhāng, a surname) and never absorbs a common word (HSK 3 张 zhāng, measure word).
   const sameReading = (a: string, b: string) => a.replace(/\s+/g, '') === b.replace(/\s+/g, '')
-  for (const [book, textbook] of [[2, hsk2Textbook], [3, hsk3Textbook]] as const)
+  for (const [book, textbook] of [[2, hsk2Textbook], [3, hsk3Textbook], [4, hsk4Textbook]] as const)
     for (const l of textbook) {
       const unitId = `s${book}-u${l.lesson}`
-      const lessonKey = book === 2 ? 'hsk2Lesson' : 'hsk3Lesson'
+      const lessonKey = (['hsk2Lesson', 'hsk3Lesson', 'hsk4Lesson'] as const)[book - 2]!
       for (const t of l.texts)
         for (const w of t.words) {
           const source = `GTC-HSK${book} tr.${t.page ?? l.bookPage}`

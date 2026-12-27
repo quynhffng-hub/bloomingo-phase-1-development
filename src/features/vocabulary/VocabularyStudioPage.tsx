@@ -150,6 +150,7 @@ function LibraryTab() {
                   {v.hsk1Lesson && <Tag className="bg-lilac-100 text-lilac-700">HSK 1 · Bài {v.hsk1Lesson}</Tag>}
                   {v.hsk2Lesson && <Tag className="bg-lilac-100 text-lilac-700">HSK 2 · Bài {v.hsk2Lesson}</Tag>}
                   {v.hsk3Lesson && <Tag className="bg-lilac-100 text-lilac-700">HSK 3 · Bài {v.hsk3Lesson}</Tag>}
+                  {v.hsk4Lesson && <Tag className="bg-lilac-100 text-lilac-700">HSK 4 · Bài {v.hsk4Lesson}</Tag>}
                   {v.partOfSpeech && <span>{v.partOfSpeech}</span>}
                   {progress.learnedWordIds.includes(v.id) && <Tag className="bg-mint-100 text-mint-700">Đã nhớ</Tag>}
                   <span>{formatSource(v.sources[0] ?? '')}</span>

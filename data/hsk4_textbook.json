@@ -1,0 +1,6490 @@
+{
+ "meta": {
+  "title": "Giáo trình chuẩn HSK 4 (Tập 1) — bài khóa, từ mới, chú thích và luyện tập chú thích",
+  "updatedAt": "2026-12-27",
+  "source": {
+   "id": "GTC-HSK4",
+   "title": "Giáo trình chuẩn HSK 4 (Tập 1) — bản Học Bá HSK",
+   "file": "references/09-hsk4/Giao_trinh_chuan_HSK4_thuong.pdf"
+  },
+  "usage": "Dùng cá nhân, phi thương mại, theo quyết định của chủ dự án (2026-12-07).",
+  "audio": "File nghe đi kèm sách (bài NN, bài khóa K → public/audio/hsk4/NN-K.mp3), nén lại 48 kbps mono.",
+  "translation": "Sách không in bản dịch tiếng Việt của bài khóa (chỉ dịch từ mới, đầu đề, chú thích). Dòng bài khóa để vi = null; app không tự dịch. Đầu đề chú thích không có bản dịch nên titleVi = titleZh.",
+  "review": {
+   "status": "pinyin-aligned-with-cc-cedict",
+   "note": "Pinyin chép từ khung «拼音课文 Phiên âm» của sách. 656 cặp chữ Hán–Pinyin (đầu đề, tình huống, câu bài khóa, từ mới) căn theo từng chữ với CC-CEDICT: 655 khớp, 0 sai; 1 mục giữ như sách: bài 9 bài khóa 5 «1%…100%» (aligner không đọc ký hiệu %). Ví dụ chú thích không in Pinyin — app chỉ hiện Pinyin khi câu trùng một câu bài khóa. Phần 练一练/做一做 không có đáp án — app để dạng tự luyện."
+  },
+  "missing": "Chưa chép: 热身, 练习, 扩展, 运用, 文化 và bảng từ vựng tổng (tr.137–161). Câu hỏi 根据课文内容回答问题 không có Pinyin trong sách nên chưa đưa vào app. Bài khóa không có bản dịch tiếng Việt trong sách."
+ },
+ "lessons": [
+  {
+   "lesson": 1,
+   "titleZh": "简单的爱情",
+   "titlePinyin": "Jiǎndān de àiqíng",
+   "titleVi": "Tình yêu đơn giản",
+   "bookPage": 10,
+   "texts": [
+    {
+     "n": 1,
+     "page": 11,
+     "sceneZh": "孙月和王静聊王静的男朋友",
+     "scenePinyin": "Sūn Yuè hé Wáng Jìng liáo Wáng Jìng de nánpéngyou",
+     "audio": "audio/hsk4/01-1.mp3",
+     "lines": [
+      {
+       "speaker": "孙月",
+       "zh": "听说你男朋友李进跟你是一个学校的，是你同学吗？",
+       "pinyin": "Tīngshuō nǐ nánpéngyou Lǐ Jìn gēn nǐ shì yí ge xuéxiào de, shì nǐ tóngxué ma?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "是的，他学的是新闻，我学的是法律，我和他不是一个班。",
+       "pinyin": "Shì de, tā xué de shì xīnwén, wǒ xué de shì fǎlǜ, wǒ hé tā bú shì yí ge bān.",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "那你们俩是怎么认识的？",
+       "pinyin": "Nà nǐmen liǎ shì zěnme rènshi de?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "我们是在一次足球比赛中认识的。我们班跟他们班比赛，他一个人踢进两个球，我对他印象很深，后来就慢慢熟悉了。",
+       "pinyin": "Wǒmen shì zài yí cì zúqiú bǐsài zhōng rènshi de. Wǒmen bān gēn tāmen bān bǐsài, tā yí ge rén tījìn liǎng ge qiú, wǒ duì tā yìnxiàng hěn shēn, hòulái jiù mànmàn shúxi le.",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "你为什么喜欢他？",
+       "pinyin": "Nǐ wèi shénme xǐhuan tā?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "他不仅足球踢得好，性格也不错。",
+       "pinyin": "Tā bùjǐn zúqiú tī de hǎo, xìnggé yě búcuò.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "法律",
+       "pinyin": "fǎlǜ",
+       "pos": "dt.",
+       "vi": "pháp luật, luật",
+       "supplementary": false
+      },
+      {
+       "hanzi": "俩",
+       "pinyin": "liǎ",
+       "pos": "sl.",
+       "vi": "hai",
+       "supplementary": false
+      },
+      {
+       "hanzi": "印象",
+       "pinyin": "yìnxiàng",
+       "pos": "dt.",
+       "vi": "ấn tượng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "深",
+       "pinyin": "shēn",
+       "pos": "tt.",
+       "vi": "sâu sắc",
+       "supplementary": false
+      },
+      {
+       "hanzi": "熟悉",
+       "pinyin": "shúxi",
+       "pos": "đgt.",
+       "vi": "hiểu rõ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "不仅",
+       "pinyin": "bùjǐn",
+       "pos": "liên.",
+       "vi": "không những, chẳng những",
+       "supplementary": false
+      },
+      {
+       "hanzi": "性格",
+       "pinyin": "xìnggé",
+       "pos": "dt.",
+       "vi": "tính cách, tính nết",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "孙月",
+       "pinyin": "Sūn Yuè",
+       "vi": "Tôn Nguyệt (tên người)"
+      },
+      {
+       "hanzi": "王静",
+       "pinyin": "Wáng Jìng",
+       "vi": "Vương Tịnh (tên người)"
+      },
+      {
+       "hanzi": "李进",
+       "pinyin": "Lǐ Jìn",
+       "vi": "Lý Tiến (tên người)"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "page": 11,
+     "sceneZh": "王静跟李老师聊她要结婚的事情",
+     "scenePinyin": "Wáng Jìng gēn Lǐ lǎoshī liáo tā yào jié hūn de shìqing",
+     "audio": "audio/hsk4/01-2.mp3",
+     "lines": [
+      {
+       "speaker": "王静",
+       "zh": "李老师，我下个月5号就要结婚了。",
+       "pinyin": "Lǐ lǎoshī, wǒ xià ge yuè wǔ hào jiù yào jié hūn le.",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "你是在开玩笑吧？你们不是才认识一个月？",
+       "pinyin": "Nǐ shì zài kāi wánxiào ba? Nǐmen bú shì cái rènshi yí ge yuè?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "虽然我们认识的时间不长，但我从来没这么快乐过。",
+       "pinyin": "Suīrán wǒmen rènshi de shíjiān bù cháng, dàn wǒ cónglái méi zhème kuàilè guo.",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "两个人在一起，最好能有共同的兴趣和爱好。",
+       "pinyin": "Liǎng ge rén zài yìqǐ, zuìhǎo néng yǒu gòngtóng de xìngqù hé àihào.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "我们有很多共同的爱好，经常一起打球、唱歌、做菜。",
+       "pinyin": "Wǒmen yǒu hěn duō gòngtóng de àihào, jīngcháng yìqǐ dǎ qiú, chàng gē, zuò cài.",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "看来你真的找到适合你的人了。祝你们幸福！",
+       "pinyin": "Kànlái nǐ zhēn de zhǎodào shìhé nǐ de rén le. Zhù nǐmen xìngfú!",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "开玩笑",
+       "pinyin": "kāi wánxiào",
+       "pos": null,
+       "vi": "nói đùa, đùa",
+       "supplementary": false
+      },
+      {
+       "hanzi": "从来",
+       "pinyin": "cónglái",
+       "pos": "phó.",
+       "vi": "từ trước đến nay, từ trước đến giờ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "最好",
+       "pinyin": "zuìhǎo",
+       "pos": "phó.",
+       "vi": "tốt nhất",
+       "supplementary": false
+      },
+      {
+       "hanzi": "共同",
+       "pinyin": "gòngtóng",
+       "pos": "tt.",
+       "vi": "chung, cùng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "适合",
+       "pinyin": "shìhé",
+       "pos": "đgt.",
+       "vi": "phù hợp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "幸福",
+       "pinyin": "xìngfú",
+       "pos": "tt.",
+       "vi": "hạnh phúc",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "李",
+       "pinyin": "Lǐ",
+       "vi": "Lý (họ)"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "page": 12,
+     "sceneZh": "高老师和李老师聊结婚后的生活",
+     "scenePinyin": "Gāo lǎoshī hé Lǐ lǎoshī liáo jié hūn hòu de shēnghuó",
+     "audio": "audio/hsk4/01-3.mp3",
+     "lines": [
+      {
+       "speaker": "高老师",
+       "zh": "听说您跟妻子结婚快二十年了？",
+       "pinyin": "Tīngshuō nín gēn qīzi jié hūn kuài èrshí nián le?",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "到6月9号，我们就结婚二十年了。这么多年，我们的生活一直挺幸福的。",
+       "pinyin": "Dào liùyuè jiǔ hào, wǒmen jiù jié hūn èrshí nián le. Zhème duō nián, wǒmen de shēnghuó yìzhí tǐng xìngfú de.",
+       "vi": null
+      },
+      {
+       "speaker": "高老师",
+       "zh": "我和丈夫刚结婚的时候，每天都觉得很新鲜，在一起有说不完的话。但是现在……",
+       "pinyin": "Wǒ hé zhàngfu gāng jié hūn de shíhou, měi tiān dōu juéde hěn xīnxiān, zài yìqǐ yǒu shuō bu wán de huà. Dànshì xiànzài……",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "两个人共同生活，只有浪漫和新鲜感是不够的。",
+       "pinyin": "Liǎng ge rén gòngtóng shēnghuó, zhǐ yǒu làngmàn hé xīnxiāngǎn shì bú gòu de.",
+       "vi": null
+      },
+      {
+       "speaker": "高老师",
+       "zh": "您说得对！我现在每天看到的都是他的缺点。",
+       "pinyin": "Nín shuō de duì! Wǒ xiànzài měi tiān kàndào de dōu shì tā de quēdiǎn.",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "两个人在一起时间长了，就会有很多问题。只有接受了他的缺点，你们才能更好地一起生活。",
+       "pinyin": "Liǎng ge rén zài yìqǐ shíjiān cháng le, jiù huì yǒu hěn duō wèntí. Zhǐyǒu jiēshòule tā de quēdiǎn, nǐmen cái néng gèng hǎo de yìqǐ shēnghuó.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "生活",
+       "pinyin": "shēnghuó",
+       "pos": "dt./đgt.",
+       "vi": "cuộc sống; sống",
+       "supplementary": false
+      },
+      {
+       "hanzi": "刚",
+       "pinyin": "gāng",
+       "pos": "phó.",
+       "vi": "vừa, vừa mới",
+       "supplementary": false
+      },
+      {
+       "hanzi": "浪漫",
+       "pinyin": "làngmàn",
+       "pos": "tt.",
+       "vi": "lãng mạn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "够",
+       "pinyin": "gòu",
+       "pos": "đgt.",
+       "vi": "đủ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "缺点",
+       "pinyin": "quēdiǎn",
+       "pos": "dt.",
+       "vi": "khuyết điểm, thiếu sót",
+       "supplementary": false
+      },
+      {
+       "hanzi": "接受",
+       "pinyin": "jiēshòu",
+       "pos": "đgt.",
+       "vi": "chấp nhận",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "高",
+       "pinyin": "Gāo",
+       "vi": "Cao (họ)"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "page": 16,
+     "audio": "audio/hsk4/01-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "很多女孩子羡慕浪漫的爱情。",
+       "pinyin": "Hěn duō nǚháizi xiànmù làngmàn de àiqíng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "那什么是浪漫呢？",
+       "pinyin": "Nà shénme shì làngmàn ne?",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "年轻人说：浪漫是她想要月亮时，你不会给她星星；",
+       "pinyin": "Niánqīng rén shuō: Làngmàn shì tā xiǎng yào yuèliang shí, nǐ bú huì gěi tā xīngxing;",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "中年人说：浪漫是即使晚上加班到零点，到家时，自己家里也还亮着灯；",
+       "pinyin": "zhōngnián rén shuō: Làngmàn shì jíshǐ wǎnshang jiā bān dào líng diǎn, dào jiā shí, zìjǐ jiā li yě hái liàngzhe dēng;",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "老年人说：浪漫其实就像歌中唱的那样，“我能想到最浪漫的事，就是和你一起慢慢变老。”",
+       "pinyin": "lǎonián rén shuō: Làngmàn qíshí jiù xiàng gē zhōng chàng de nàyàng, “Wǒ néng xiǎngdào zuì làngmàn de shì, jiù shì hé nǐ yìqǐ mànmàn biàn lǎo.”",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "其实，让我们感动的，就是生活中简单的爱情。",
+       "pinyin": "Qíshí, ràng wǒmen gǎndòng de, jiù shì shēnghuó zhōng jiǎndān de àiqíng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "有时候，简单就是最大的幸福。",
+       "pinyin": "Yǒu shíhou, jiǎndān jiù shì zuì dà de xìngfú.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "羡慕",
+       "pinyin": "xiànmù",
+       "pos": "đgt.",
+       "vi": "ước ao, ngưỡng mộ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "爱情",
+       "pinyin": "àiqíng",
+       "pos": "dt.",
+       "vi": "tình yêu (giữa nam và nữ)",
+       "supplementary": false
+      },
+      {
+       "hanzi": "星星",
+       "pinyin": "xīngxing",
+       "pos": "dt.",
+       "vi": "ngôi sao",
+       "supplementary": true
+      },
+      {
+       "hanzi": "即使",
+       "pinyin": "jíshǐ",
+       "pos": "liên.",
+       "vi": "cho dù",
+       "supplementary": false
+      },
+      {
+       "hanzi": "加班",
+       "pinyin": "jiā bān",
+       "pos": "đgt.",
+       "vi": "tăng ca, làm thêm giờ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "亮",
+       "pinyin": "liàng",
+       "pos": "đgt.",
+       "vi": "chiếu sáng, tỏa sáng",
+       "supplementary": true
+      },
+      {
+       "hanzi": "感动",
+       "pinyin": "gǎndòng",
+       "pos": "đgt.",
+       "vi": "cảm động, làm xúc động",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 16,
+     "audio": "audio/hsk4/01-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "说到结婚，人们就会很自然地想起爱情。",
+       "pinyin": "Shuōdào jié hūn, rénmen jiù huì hěn zìrán de xiǎngqǐ àiqíng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "爱情是结婚的重要原因，但两个人共同生活，不仅需要浪漫的爱情，更需要性格上互相吸引。",
+       "pinyin": "Àiqíng shì jié hūn de zhòngyào yuányīn, dàn liǎng ge rén gòngtóng shēnghuó, bùjǐn xūyào làngmàn de àiqíng, gèng xūyào xìnggé shang hùxiāng xīyǐn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "我丈夫是个很幽默的人。",
+       "pinyin": "Wǒ zhàngfu shì ge hěn yōumò de rén.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "即使是很普通的事情，从他嘴里说出来也会变得很有意思。",
+       "pinyin": "Jíshǐ shì hěn pǔtōng de shìqing, cóng tā zuǐ li shuō chulai yě huì biàn de hěn yǒu yìsi.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "在我难过的时候，他总是有办法让我高兴起来。",
+       "pinyin": "Zài wǒ nánguò de shíhou, tā zǒngshì yǒu bànfǎ ràng wǒ gāoxìng qilai.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "而且他的脾气也不错，结婚快十年了，我们俩几乎没因为什么事红过脸，很多人都特别羡慕我们。",
+       "pinyin": "Érqiě tā de píqi yě búcuò, jié hūn kuài shí nián le, wǒmen liǎ jīhū méi yīnwèi shénme shì hóngguo liǎn, hěn duō rén dōu tèbié xiànmù wǒmen.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "自然",
+       "pinyin": "zìrán",
+       "pos": "phó.",
+       "vi": "đương nhiên, hiển nhiên",
+       "supplementary": false
+      },
+      {
+       "hanzi": "原因",
+       "pinyin": "yuányīn",
+       "pos": "dt.",
+       "vi": "nguyên nhân",
+       "supplementary": false
+      },
+      {
+       "hanzi": "互相",
+       "pinyin": "hùxiāng",
+       "pos": "phó.",
+       "vi": "lẫn nhau, qua lại",
+       "supplementary": false
+      },
+      {
+       "hanzi": "吸引",
+       "pinyin": "xīyǐn",
+       "pos": "đgt.",
+       "vi": "hấp dẫn, thu hút",
+       "supplementary": false
+      },
+      {
+       "hanzi": "幽默",
+       "pinyin": "yōumò",
+       "pos": "tt.",
+       "vi": "hóm hỉnh, khôi hài",
+       "supplementary": false
+      },
+      {
+       "hanzi": "脾气",
+       "pinyin": "píqi",
+       "pos": "dt.",
+       "vi": "tính tình, tính khí",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "不仅……也/还/而且……",
+     "titleVi": "不仅……也/还/而且……",
+     "page": 13,
+     "bodyVi": "Liên từ 不仅 được dùng trong vế câu thứ nhất, 也/还/而且 thường được dùng trong vế câu thứ hai để diễn tả thông tin bổ sung bên cạnh thông tin đã được đề cập ở vế câu thứ nhất. Khi chủ ngữ của hai vế câu giống nhau, 不仅 được đặt sau chủ ngữ; khi chủ ngữ của hai vế câu khác nhau, 不仅 được đặt trước chủ ngữ.",
+     "examples": [
+      {
+       "zh": "他不仅足球踢得好，性格也不错。"
+      },
+      {
+       "zh": "小时候，他经常生病，所以每天都去跑步锻炼身体。谁也没有想到，长大以后，他不仅身体健康，还成了一名长跑运动员。"
+      },
+      {
+       "zh": "我打算去云南（Yúnnán, Vân Nam, tên một tỉnh của Trung Quốc）玩儿，听说那边不仅很美，而且人也非常热情。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "李老师不仅喜欢看电影，____。（也）",
+       "他____，还喜欢游泳。（不仅）",
+       "不仅我会做中国菜，____。（而且）"
+      ]
+     }
+    },
+    {
+     "titleZh": "从来",
+     "titleVi": "从来",
+     "page": 13,
+     "bodyVi": "Phó từ 从来 thường được dùng trong câu phủ định để diễn tả rằng sự vật/sự việc nào đó luôn có tính chất, đặc điểm như vậy từ trước đến nay.",
+     "examples": [
+      {
+       "zh": "老张这个人开会从来不迟到。今天到现在还没来，可能是有什么事情，你打个电话问问他吧。"
+      },
+      {
+       "zh": "虽然我们认识的时间不长，但我从来没这么快乐过。"
+      },
+      {
+       "zh": "这家面馆从来只卖一种东西：牛肉面。因为面做得很好吃，而且不贵。很多新客人变成了老客人，老客人又带来更多新客人。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "很多人一回家就把门一关，____，住了几年还不知道邻居姓什么。（从来不）",
+       "我经常在电梯里遇到她，可能她也在这座大楼里上班。但是我们____。（从来没）",
+       "A: 你丈夫说话真有意思！ B: ____。（从来都）"
+      ]
+     }
+    },
+    {
+     "titleZh": "刚",
+     "titleVi": "刚",
+     "page": 14,
+     "bodyVi": "Phó từ 刚 chỉ hành động hay tình huống xảy ra cách đây không lâu, được dùng sau chủ ngữ và trước động từ.",
+     "examples": [
+      {
+       "zh": "我上午刚借的那本书，怎么找不到了？"
+      },
+      {
+       "zh": "A：我刚从会议室过来，怎么一个人也没有？B：对不起，今天的会议改到明天上午了。"
+      },
+      {
+       "zh": "我和丈夫刚结婚的时候，每天都觉得很新鲜，在一起有说不完的话。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 你们俩认识很久了吧？ B: ____。（刚）",
+       "A: 你对这儿的生活习惯了吗？ B: ____，现在好多了。（刚）",
+       "A: 他汉语说得怎么样？ B: ____。（刚）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：刚—刚才",
+     "titleVi": "比一比：刚—刚才",
+     "page": 14,
+     "bodyVi": "Điểm giống nhau: 刚 và 刚才 đều chỉ hành động hay tình huống xảy ra cách đây không lâu, đều có thể làm trạng ngữ (★).\nĐiểm khác nhau:\n1. Trong trường hợp ★, 刚 là phó từ, chỉ đứng sau chủ ngữ và trước động từ; còn 刚才 là danh từ chỉ thời gian, có thể đứng trước hoặc sau chủ ngữ.\n2. Ta có thể dùng từ ngữ chỉ thời gian trước 刚 nhưng không được dùng trước 刚才.\n3. Ta có thể dùng từ ngữ chỉ thời lượng sau động từ trong câu có 刚 nhưng không được dùng trong câu có 刚才.\n4. Ta có thể dùng từ phủ định sau 刚才 nhưng không được dùng sau 刚.",
+     "examples": [
+      {
+       "zh": "你叔叔刚/刚才打电话来说给你发了个电子邮件。"
+      },
+      {
+       "zh": "我刚看了邮箱，没有新邮件。"
+      },
+      {
+       "zh": "我刚才去洗手间了，你给我打电话了？"
+      },
+      {
+       "zh": "刚才我去洗手间了，你给我打电话了？"
+      },
+      {
+       "zh": "我上个月刚结婚，正准备和我先生一起出去旅游。"
+      },
+      {
+       "zh": "他刚来一会儿。"
+      },
+      {
+       "zh": "你为什么刚才不说，现在才说？"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (刚/刚才) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 刚.",
+      "items": [
+       "我____给妈妈打了一个电话。",
+       "我昨天____到，有点儿累，想休息休息。",
+       "你____不在办公室，我把东西给你同事了。",
+       "不好意思，____我太忙了，没时间跟你说话。",
+       "我____搬来一个星期，对这儿的环境还不太熟悉。"
+      ]
+     }
+    },
+    {
+     "titleZh": "即使……也……",
+     "titleVi": "即使……也……",
+     "page": 17,
+     "bodyVi": "Liên từ 即使 được dùng trong vế câu thứ nhất, thường kết hợp với 也 trong vế câu thứ hai. Cấu trúc này thường chỉ mối quan hệ nhượng bộ có tính chất giả thuyết và cũng có thể chỉ sự việc đã tồn tại hoặc xảy ra. 即使 có thể đứng trước hay sau chủ ngữ của vế câu thứ nhất.",
+     "examples": [
+      {
+       "zh": "你应该多回家看看老人，即使只是跟他们吃吃饭、聊聊天，他们也会觉得很幸福。"
+      },
+      {
+       "zh": "大部分人每天晚上最少应该睡7个小时，但有些人即使只睡5个小时也没问题。"
+      },
+      {
+       "zh": "浪漫是即使晚上加班到零点，到家时，自己家里也还亮着灯。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 你丈夫工作真忙！ B: 是啊！他即使星期天，____。（也）",
+       "A: 你身体怎么这么好啊？ B: ____，也会每天锻炼身体。（即使）",
+       "A: 你一定要跟他结婚吗？ B: 当然！____。（即使……也……）"
+      ]
+     }
+    },
+    {
+     "titleZh": "（在）……上",
+     "titleVi": "（在）……上",
+     "page": 18,
+     "bodyVi": "Danh từ chỉ phương vị 上 được dùng sau danh từ khác; 上 diễn tả ý trên bề mặt của vật nào đó, ngoài ra từ này còn có nghĩa là trong phạm vi nào đó, xét về khía cạnh nào đó.",
+     "examples": [
+      {
+       "zh": "今天的作业是复习生词，明天课上听写。"
+      },
+      {
+       "zh": "来北方好几年了吧？你觉得北方和南方在饮食上有什么不同？"
+      },
+      {
+       "zh": "两个人共同生活，不仅需要浪漫的爱情，更需要性格上互相吸引。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 你在这儿学习、生活都还好吧？ B: ____。（……上）",
+       "A: 你觉得这件事情应该怎么解决？ B: ____。（……上）",
+       "A: 老张这个人怎么样？ B: ____。（……上）"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 2,
+   "titleZh": "真正的朋友",
+   "titlePinyin": "Zhēnzhèng de péngyou",
+   "titleVi": "Người bạn chân chính",
+   "bookPage": 22,
+   "texts": [
+    {
+     "n": 1,
+     "page": 23,
+     "sceneZh": "小夏和马克聊马克的中国朋友",
+     "scenePinyin": "Xiǎo Xià hé Mǎkè liáo Mǎkè de Zhōngguó péngyou",
+     "audio": "audio/hsk4/02-1.mp3",
+     "lines": [
+      {
+       "speaker": "小夏",
+       "zh": "来中国快一年了，你适应这儿的生活了吗？",
+       "pinyin": "Lái Zhōngguó kuài yì nián le, nǐ shìyìng zhèr de shēnghuó le ma?",
+       "vi": null
+      },
+      {
+       "speaker": "马克",
+       "zh": "开始有点儿不习惯，后来就慢慢适应了，最近我还交了一个中国朋友。",
+       "pinyin": "Kāishǐ yǒudiǎnr bù xíguàn, hòulái jiù mànmàn shìyìng le, zuìjìn wǒ hái jiāole yí ge Zhōngguó péngyou.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "那就好，快给我讲讲你新交的中国朋友。",
+       "pinyin": "Nà jiù hǎo, kuài gěi wǒ jiǎngjiang nǐ xīn jiāo de Zhōngguó péngyou.",
+       "vi": null
+      },
+      {
+       "speaker": "马克",
+       "zh": "我们是在图书馆认识的。平时我们常常一起看书、逛街、踢足球。有时候他还给我发一些幽默短信。",
+       "pinyin": "Wǒmen shì zài túshūguǎn rènshi de. Píngshí wǒmen chángcháng yìqǐ kàn shū, guàng jiē, tī zúqiú. Yǒu shíhou tā hái gěi wǒ fā yìxiē yōumò duǎnxìn.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "你的这个朋友真不错！下次介绍我们认识认识，怎么样？",
+       "pinyin": "Nǐ de zhège péngyou zhēn búcuò! Xià cì jièshào wǒmen rènshi rènshi, zěnmeyàng?",
+       "vi": null
+      },
+      {
+       "speaker": "马克",
+       "zh": "没问题！我们下午要去踢足球，正好一起去吧。",
+       "pinyin": "Méi wèntí! Wǒmen xiàwǔ yào qù tī zúqiú, zhènghǎo yìqǐ qù ba.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "适应",
+       "pinyin": "shìyìng",
+       "pos": "đgt.",
+       "vi": "thích nghi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "交",
+       "pinyin": "jiāo",
+       "pos": "đgt.",
+       "vi": "kết giao",
+       "supplementary": false
+      },
+      {
+       "hanzi": "平时",
+       "pinyin": "píngshí",
+       "pos": "dt.",
+       "vi": "lúc thường, ngày thường",
+       "supplementary": false
+      },
+      {
+       "hanzi": "逛",
+       "pinyin": "guàng",
+       "pos": "đgt.",
+       "vi": "đi dạo",
+       "supplementary": false
+      },
+      {
+       "hanzi": "短信",
+       "pinyin": "duǎnxìn",
+       "pos": "dt.",
+       "vi": "tin nhắn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "正好",
+       "pinyin": "zhènghǎo",
+       "pos": "phó.",
+       "vi": "đúng lúc, được dịp, gặp dịp",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "夏",
+       "pinyin": "Xià",
+       "vi": "Hạ (họ)"
+      },
+      {
+       "hanzi": "马克",
+       "pinyin": "Mǎkè",
+       "vi": "Mark"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "page": 23,
+     "sceneZh": "小李和小林聊同学聚会的事情",
+     "scenePinyin": "Xiǎo Lǐ hé Xiǎo Lín liáo tóngxué jùhuì de shìqing",
+     "audio": "audio/hsk4/02-2.mp3",
+     "lines": [
+      {
+       "speaker": "小李",
+       "zh": "星期天同学聚会，你能来吗？",
+       "pinyin": "Xīngqītiān tóngxué jùhuì, nǐ néng lái ma?",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "能来。班里同学你联系得怎么样了？来多少人？",
+       "pinyin": "Néng lái. Bān li tóngxué nǐ liánxì de zěnmeyàng le? Lái duōshao rén?",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "差不多一半儿吧，张远还专门从国外飞回来呢。",
+       "pinyin": "Chàbuduō yíbànr ba, Zhāng Yuǎn hái zhuānmén cóng guówài fēi huilai ne.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "是吗？毕业都快十年了，真想大家啊！对了，今天早上，我在地铁站遇到了王静，她毕业后就去上海工作了，她这次是来旅游的。",
+       "pinyin": "Shì ma? Bì yè dōu kuài shí nián le, zhēn xiǎng dàjiā a! Duìle, jīntiān zǎoshang, wǒ zài dìtiě zhàn yùdàole Wáng Jìng, tā bì yè hòu jiù qù Shànghǎi gōngzuò le, tā zhè cì shì lái lǚyóu de.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "那太好了！麻烦你跟她联系一下，请她一起来参加同学聚会。聚会就在学校门口那个饭店，六点半。别迟到啊！",
+       "pinyin": "Nà tài hǎo le! Máfan nǐ gēn tā liánxì yíxià, qǐng tā yìqǐ lái cānjiā tóngxué jùhuì. Jùhuì jiù zài xuéxiào ménkǒu nàge fàndiàn, liù diǎn bàn. Bié chídào a!",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "放心吧。星期天六点半见！",
+       "pinyin": "Fàng xīn ba. Xīngqītiān liù diǎn bàn jiàn!",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "聚会",
+       "pinyin": "jùhuì",
+       "pos": "đgt./dt.",
+       "vi": "gặp gỡ; cuộc họp mặt",
+       "supplementary": false
+      },
+      {
+       "hanzi": "联系",
+       "pinyin": "liánxì",
+       "pos": "đgt.",
+       "vi": "liên hệ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "差不多",
+       "pinyin": "chàbuduō",
+       "pos": "phó.",
+       "vi": "gần như, hầu như",
+       "supplementary": false
+      },
+      {
+       "hanzi": "专门",
+       "pinyin": "zhuānmén",
+       "pos": "phó.",
+       "vi": "đặc biệt, riêng biệt",
+       "supplementary": false
+      },
+      {
+       "hanzi": "毕业",
+       "pinyin": "bì yè",
+       "pos": "đgt.",
+       "vi": "tốt nghiệp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "麻烦",
+       "pinyin": "máfan",
+       "pos": "đgt.",
+       "vi": "làm phiền",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "林",
+       "pinyin": "Lín",
+       "vi": "Lâm (họ)"
+      },
+      {
+       "hanzi": "张远",
+       "pinyin": "Zhāng Yuǎn",
+       "vi": "Trương Viễn (tên người)"
+      },
+      {
+       "hanzi": "上海",
+       "pinyin": "Shànghǎi",
+       "vi": "Thượng Hải (một thành phố của Trung Quốc)"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "page": 24,
+     "sceneZh": "孙月和王静聊她们的朋友",
+     "scenePinyin": "Sūn Yuè hé Wáng Jìng liáo tāmen de péngyou",
+     "audio": "audio/hsk4/02-3.mp3",
+     "lines": [
+      {
+       "speaker": "孙月",
+       "zh": "这是什么时候的照片？你真年轻！",
+       "pinyin": "Zhè shì shénme shíhou de zhàopiàn? Nǐ zhēn niánqīng!",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "这是上大学时的照片。一看到这张照片，我就想起过去那段快乐的日子，好像重新回到了校园。",
+       "pinyin": "Zhè shì shàng dàxué shí de zhàopiàn. Yí kàndào zhè zhāng zhàopiàn, wǒ jiù xiǎngqǐ guòqù nà duàn kuàilè de rìzi, hǎoxiàng chóngxīn huídàole xiàoyuán.",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "旁边这个人一定是你的好朋友吧？你们现在还联系吗？",
+       "pinyin": "Pángbiān zhège rén yídìng shì nǐ de hǎo péngyou ba? Nǐmen xiànzài hái liánxì ma?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "当然了，尽管已经毕业这么多年，我们还是经常联系的，每次都有说不完的话。",
+       "pinyin": "Dāngrán le, jǐnguǎn yǐjīng bì yè zhème duō nián, wǒmen hái shì jīngcháng liánxì de, měi cì dōu yǒu shuō bu wán de huà.",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "真羡慕你！我上大学时最好的朋友去了南方工作，我们俩已经好久没联系了。我一会儿就给她打个电话。",
+       "pinyin": "Zhēn xiànmù nǐ! Wǒ shàng dàxué shí zuì hǎo de péngyou qùle nánfāng gōngzuò, wǒmen liǎ yǐjīng hǎojiǔ méi liánxì le. Wǒ yíhuìr jiù gěi tā dǎ ge diànhuà.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "对。要知道，能有一个真正的朋友，有一段真正的友谊，是多么不容易！",
+       "pinyin": "Duì. Yào zhīdào, néng yǒu yí ge zhēnzhèng de péngyou, yǒu yí duàn zhēnzhèng de yǒuyì, shì duōme bù róngyì!",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "好像",
+       "pinyin": "hǎoxiàng",
+       "pos": "phó.",
+       "vi": "giống như, dường như",
+       "supplementary": false
+      },
+      {
+       "hanzi": "重新",
+       "pinyin": "chóngxīn",
+       "pos": "phó.",
+       "vi": "lần nữa, lại một lần nữa",
+       "supplementary": false
+      },
+      {
+       "hanzi": "尽管",
+       "pinyin": "jǐnguǎn",
+       "pos": "liên.",
+       "vi": "cho dù, mặc dù",
+       "supplementary": false
+      },
+      {
+       "hanzi": "真正",
+       "pinyin": "zhēnzhèng",
+       "pos": "tt.",
+       "vi": "chân chính, thật sự",
+       "supplementary": false
+      },
+      {
+       "hanzi": "友谊",
+       "pinyin": "yǒuyì",
+       "pos": "dt.",
+       "vi": "tình bạn",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 4,
+     "page": 28,
+     "audio": "audio/hsk4/02-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "每个人都需要朋友，朋友可以丰富我们的生活。",
+       "pinyin": "Měi ge rén dōu xūyào péngyou, péngyou kěyǐ fēngfù wǒmen de shēnghuó.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "离开朋友，我们的生活一定会非常无聊。",
+       "pinyin": "Líkāi péngyou, wǒmen de shēnghuó yídìng huì fēicháng wúliáo.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "那么，怎样才能交到更多的朋友呢？",
+       "pinyin": "Nàme, zěnyàng cái néng jiāodào gèng duō de péngyou ne?",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "当然，要有好脾气。",
+       "pinyin": "Dāngrán, yào yǒu hǎo píqi.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "一个脾气不好的人虽然不一定让人讨厌，但是却很难跟人交朋友。",
+       "pinyin": "Yí ge píqi bù hǎo de rén suīrán bùyídìng ràng rén tǎoyàn, dànshì què hěn nán gēn rén jiāo péngyou.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "因为没有人会喜欢跟一个总是容易生气的人在一起。",
+       "pinyin": "Yīnwèi méiyǒu rén huì xǐhuan gēn yí ge zǒngshì róngyì shēng qì de rén zài yìqǐ.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "我们还要经常跟周围的人交流。",
+       "pinyin": "Wǒmen hái yào jīngcháng gēn zhōuwéi de rén jiāoliú.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "交流能让人们互相了解，如果有共同的兴趣、爱好或者习惯，就更容易成为朋友了。",
+       "pinyin": "Jiāoliú néng ràng rénmen hùxiāng liǎojiě, rúguǒ yǒu gòngtóng de xìngqù, àihào huòzhě xíguàn, jiù gèng róngyì chéngwéi péngyou le.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "丰富",
+       "pinyin": "fēngfù",
+       "pos": "đgt.",
+       "vi": "làm phong phú",
+       "supplementary": false
+      },
+      {
+       "hanzi": "无聊",
+       "pinyin": "wúliáo",
+       "pos": "tt.",
+       "vi": "vô vị, nhàm chán",
+       "supplementary": false
+      },
+      {
+       "hanzi": "讨厌",
+       "pinyin": "tǎoyàn",
+       "pos": "đgt.",
+       "vi": "ghét, không thích",
+       "supplementary": false
+      },
+      {
+       "hanzi": "却",
+       "pinyin": "què",
+       "pos": "phó.",
+       "vi": "lại, nhưng mà",
+       "supplementary": false
+      },
+      {
+       "hanzi": "周围",
+       "pinyin": "zhōuwéi",
+       "pos": "dt.",
+       "vi": "xung quanh",
+       "supplementary": false
+      },
+      {
+       "hanzi": "交流",
+       "pinyin": "jiāoliú",
+       "pos": "đgt.",
+       "vi": "giao lưu, trao đổi",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 29,
+     "audio": "audio/hsk4/02-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "人的一生可以什么也没有，但不能没有朋友，而且必须要有自己真正的朋友。",
+       "pinyin": "Rén de yìshēng kěyǐ shénme yě méiyǒu, dàn bù néng méiyǒu péngyou, érqiě bìxū yào yǒu zìjǐ zhēnzhèng de péngyou.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "什么是真正的朋友？",
+       "pinyin": "Shénme shì zhēnzhèng de péngyou?",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "不同的人会有不同的理解。",
+       "pinyin": "Bù tóng de rén huì yǒu bù tóng de lǐjiě.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "有些人觉得朋友就是能和自己一起快乐的人；有些人觉得朋友应该像镜子，能帮自己看到缺点。",
+       "pinyin": "Yǒuxiē rén juéde péngyou jiù shì néng hé zìjǐ yìqǐ kuàilè de rén; yǒuxiē rén juéde péngyou yīnggāi xiàng jìngzi, néng bāng zìjǐ kàndào quēdiǎn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "而我的理解是：当你遇到困难的时候，真正的朋友会站出来，及时给你帮助；当你无聊或者难过的时候，真正的朋友会陪在你身边，想办法让你感到幸福。",
+       "pinyin": "Ér wǒ de lǐjiě shì: Dāng nǐ yùdào kùnnan de shíhou, zhēnzhèng de péngyou huì zhàn chulai, jíshí gěi nǐ bāngzhù; dāng nǐ wúliáo huòzhě nánguò de shíhou, zhēnzhèng de péngyou huì péi zài nǐ shēnbiān, xiǎng bànfǎ ràng nǐ gǎndào xìngfú.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "理解",
+       "pinyin": "lǐjiě",
+       "pos": "đgt.",
+       "vi": "hiểu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "镜子",
+       "pinyin": "jìngzi",
+       "pos": "dt.",
+       "vi": "gương, gương soi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "而",
+       "pinyin": "ér",
+       "pos": "liên.",
+       "vi": "(chỉ sự tương phản) trong khi đó, mà",
+       "supplementary": false
+      },
+      {
+       "hanzi": "当",
+       "pinyin": "dāng",
+       "pos": "giới.",
+       "vi": "khi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "困难",
+       "pinyin": "kùnnan",
+       "pos": "dt.",
+       "vi": "khó khăn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "及时",
+       "pinyin": "jíshí",
+       "pos": "phó.",
+       "vi": "đúng lúc, kịp thời",
+       "supplementary": false
+      },
+      {
+       "hanzi": "陪",
+       "pinyin": "péi",
+       "pos": "đgt.",
+       "vi": "đi cùng, ở bên cạnh",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "正好",
+     "titleVi": "正好",
+     "page": 25,
+     "bodyVi": "正好 có thể được dùng làm tính từ và mang nghĩa là vừa vặn, diễn tả đối tượng được đề cập (thời gian, vị trí, thể tích, số lượng, mức độ...) thỏa mãn điều kiện nào đó (không sớm không muộn, không trước không sau, không lớn không nhỏ, không nhiều không ít, không cao không thấp...).\n正好 cũng có thể được dùng làm phó từ và mang nghĩa là đúng lúc, gặp được dịp nào đó để thực hiện việc gì.",
+     "examples": [
+      {
+       "zh": "苹果八块五，西瓜十一块五，正好二十块。"
+      },
+      {
+       "zh": "你来得正好，我的钱包不见了，借我点儿钱吧。"
+      },
+      {
+       "zh": "我们下午要去踢足球，正好一起去吧。"
+      },
+      {
+       "zh": "我妹妹出生那天，正好下雪，所以爸爸妈妈叫她“小雪”。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "李老师来了，____。（正好）",
+       "A: 今天开会来了多少人？ B: ____。（正好）",
+       "A: 明天的球赛你想不想去看？ B: 我当然想去，可惜票早就卖光了。 A: ____，到时候一起去吧。（正好）"
+      ]
+     }
+    },
+    {
+     "titleZh": "差不多",
+     "titleVi": "差不多",
+     "page": 25,
+     "bodyVi": "差不多 có thể được dùng làm tính từ và mang nghĩa là xấp xỉ, khác biệt rất nhỏ.\n差不多 cũng có thể được dùng làm phó từ để diễn tả rằng các đối tượng được đề cập là xấp xỉ, gần như nhau xét về các mặt như mức độ, phạm vi, thời gian, khoảng cách, số lượng...",
+     "examples": [
+      {
+       "zh": "这两个电子词典看上去差不多，左边这个怎么这么贵？"
+      },
+      {
+       "zh": "他们俩是在国外旅游的时候认识的，性格差不多，所以很快就成了好朋友。"
+      },
+      {
+       "zh": "A：班里同学你联系得怎么样了？来多少人？B：差不多一半儿吧。"
+      },
+      {
+       "zh": "女儿上中学后，个子长得特别快，现在都快一米七了，差不多跟我一样高了。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 照片中间这个男孩儿是你吗？ B: 对，左边这个是我哥哥。 A: ____。（差不多）",
+       "A: 下个星期就要考试了，你复习得怎么样了？ B: ____。（差不多）",
+       "A: 你来中国多长时间了？ B: ____。（差不多）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：差不多—几乎",
+     "titleVi": "比一比：差不多—几乎",
+     "page": 26,
+     "bodyVi": "Điểm giống nhau: 差不多 và 几乎 đều là phó từ, được dùng để diễn tả rằng các đối tượng được đề cập là xấp xỉ, gần như nhau. Cả hai từ này đều có thể làm trạng ngữ (★).\nĐiểm khác nhau:\n1. Trong trường hợp ★, ta có thể dùng 差不多 ngay trước tính từ có một âm tiết. Trong khi đó, ta phải thêm các từ ngữ khác phía trước hoặc sau tính từ theo sau 几乎.\n2. 差不多 có thể được dùng trước từ chỉ số để diễn tả ý gần bằng số đó. 几乎 không được dùng cho trường hợp này.\n3. 差不多 cũng có thể là tính từ, được dùng làm vị ngữ để chỉ các đối tượng được đề cập rất giống nhau và không có nhiều sự khác biệt. 几乎 không được dùng cho trường hợp này.\n4. 几乎 có thể được dùng để diễn tả một việc gì đó (ngoài ý muốn của người nói) suýt xảy ra nhưng cuối cùng lại không xảy ra. 差不多 không được dùng cho trường hợp này.",
+     "examples": [
+      {
+       "zh": "他汉语说得很好，差不多/几乎跟中国人一样。"
+      },
+      {
+       "zh": "他们俩差不多高。"
+      },
+      {
+       "zh": "他们俩几乎一样高。"
+      },
+      {
+       "zh": "他比我几乎高了一头。"
+      },
+      {
+       "zh": "李老师差不多六十岁了。"
+      },
+      {
+       "zh": "姐妹俩性格差不多。"
+      },
+      {
+       "zh": "这件事我几乎忘了告诉你了。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (差不多/几乎) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 差不多.",
+      "items": [
+       "这件事我们班____人人都知道。",
+       "这次考试他们俩的成绩____。",
+       "今天早上起床晚了，上课____迟到了。",
+       "我的房间跟这个教室____大。",
+       "要不是你给我打电话，我____忘了咱俩见面的事。"
+      ]
+     }
+    },
+    {
+     "titleZh": "尽管",
+     "titleVi": "尽管",
+     "page": 27,
+     "bodyVi": "Liên từ 尽管 thường được dùng ở vế thứ nhất của câu phức để đưa ra một sự thật. Vế câu thứ hai cho biết kết quả (vốn không xảy ra trong tình huống thông thường), được dùng kết hợp với các từ ngữ biểu thị sự chuyển ý như 但是/可是/却/还是.",
+     "examples": [
+      {
+       "zh": "尽管已经毕业这么多年，我们还是经常联系的。"
+      },
+      {
+       "zh": "男朋友送给我的这份礼物尽管不贵，但却让我非常感动。"
+      },
+      {
+       "zh": "叔叔最大的爱好就是打篮球，大学时他还多次参加校篮球比赛。尽管现在工作很忙，可到了周末他还是会跟朋友去打球。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "他尽管写得比较慢，____。（但）",
+       "A: 你们俩才认识不到一个月吧？ B: ____。（尽管）",
+       "A: 你对这儿的生活习惯了吗？ B: ____。（尽管）"
+      ]
+     }
+    },
+    {
+     "titleZh": "却",
+     "titleVi": "却",
+     "page": 30,
+     "bodyVi": "Phó từ 却 được dùng sau chủ ngữ, trước động từ để chỉ sự chuyển ý với ngữ khí tương đối nhẹ nhàng.",
+     "examples": [
+      {
+       "zh": "有人觉得有房子和汽车就是幸福，有人却认为找到真正的爱情才是幸福。"
+      },
+      {
+       "zh": "一个脾气不好的人虽然不一定让人讨厌，但是却很难跟人交朋友。"
+      },
+      {
+       "zh": "现在很多人虽然住在同一个楼里，但是却从来没说过话。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "他喜欢锻炼身体，他弟弟____。（却）",
+       "虽然她俩是姐妹，____。（却）",
+       "____；有的人吃得很少，但不瘦。（却）"
+      ]
+     }
+    },
+    {
+     "titleZh": "而",
+     "titleVi": "而",
+     "page": 30,
+     "bodyVi": "Liên từ 而 được dùng trong câu phức để nối hai vế câu, có thể biểu thị quan hệ đồng đẳng.\n而 cũng có thể được dùng để biểu thị quan hệ chuyển ý.",
+     "examples": [
+      {
+       "zh": "“明”字，左边的“日”意思是太阳，而右边的“月”意思是月亮。"
+      },
+      {
+       "zh": "结婚前，我们都要清楚自己想要的是什么，而不要被别人对幸福的看法影响。"
+      },
+      {
+       "zh": "在工作中遇到了问题，男人回到家不喜欢跟妻子说，而女人喜欢跟丈夫说。"
+      },
+      {
+       "zh": "有些人觉得朋友就是能和自己一起快乐的人，而我的理解是：当你遇到困难的时候，真正的朋友会站出来，及时给你帮助。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "现在越来越多的年轻人愿意旅行结婚，____。（而）",
+       "老年人喜欢往回看，想一想过去的事情；____。（而）",
+       "有的地方一年四季都可以见到雪，____。（而）"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 3,
+   "titleZh": "经理对我印象不错。",
+   "titlePinyin": "Jīnglǐ duì wǒ yìnxiàng búcuò.",
+   "titleVi": "Giám đốc có ấn tượng tốt về tôi.",
+   "bookPage": 34,
+   "texts": [
+    {
+     "n": 1,
+     "page": 35,
+     "sceneZh": "小夏和小雨聊小雨面试的情况",
+     "scenePinyin": "Xiǎo Xià hé Xiǎoyǔ liáo Xiǎoyǔ miànshì de qíngkuàng",
+     "audio": "audio/hsk4/03-1.mp3",
+     "lines": [
+      {
+       "speaker": "小夏",
+       "zh": "你上午的面试怎么样？",
+       "pinyin": "Nǐ shàngwǔ de miànshì zěnmeyàng?",
+       "vi": null
+      },
+      {
+       "speaker": "小雨",
+       "zh": "还可以，他们问的问题都挺容易的，就是我有点儿紧张。",
+       "pinyin": "Hái kěyǐ, tāmen wèn de wèntí dōu tǐng róngyì de, jiù shì wǒ yǒudiǎnr jǐnzhāng.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "面试的时候，一定要对自己有信心，要相信自己的能力。",
+       "pinyin": "Miànshì de shíhou, yídìng yào duì zìjǐ yǒu xìnxīn, yào xiāngxìn zìjǐ de nénglì.",
+       "vi": null
+      },
+      {
+       "speaker": "小雨",
+       "zh": "你说得对！3月15号上午8点在学校体育馆还有一个招聘会，你去吗？",
+       "pinyin": "Nǐ shuō de duì! Sānyuè shíwǔ hào shàngwǔ bā diǎn zài xuéxiào tǐyùguǎn hái yǒu yí ge zhāopìnhuì, nǐ qù ma?",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "我还没决定呢。",
+       "pinyin": "Wǒ hái méi juédìng ne.",
+       "vi": null
+      },
+      {
+       "speaker": "小雨",
+       "zh": "听说这次招聘会提供的工作机会很多，我们一起去看看吧。",
+       "pinyin": "Tīngshuō zhè cì zhāopìnhuì tígōng de gōngzuò jīhuì hěn duō, wǒmen yìqǐ qù kànkan ba.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "挺",
+       "pinyin": "tǐng",
+       "pos": "phó.",
+       "vi": "rất",
+       "supplementary": false
+      },
+      {
+       "hanzi": "紧张",
+       "pinyin": "jǐnzhāng",
+       "pos": "tt.",
+       "vi": "hồi hộp, căng thẳng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "信心",
+       "pinyin": "xìnxīn",
+       "pos": "dt.",
+       "vi": "lòng tin, sự tự tin",
+       "supplementary": false
+      },
+      {
+       "hanzi": "能力",
+       "pinyin": "nénglì",
+       "pos": "dt.",
+       "vi": "năng lực, khả năng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "招聘",
+       "pinyin": "zhāopìn",
+       "pos": "đgt.",
+       "vi": "tuyển dụng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "提供",
+       "pinyin": "tígōng",
+       "pos": "đgt.",
+       "vi": "cung cấp",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "小雨",
+       "pinyin": "Xiǎoyǔ",
+       "vi": "Tiểu Vũ (tên người)"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "page": 35,
+     "sceneZh": "马经理和小林聊招聘的事情",
+     "scenePinyin": "Mǎ jīnglǐ hé Xiǎo Lín liáo zhāopìn de shìqing",
+     "audio": "audio/hsk4/03-2.mp3",
+     "lines": [
+      {
+       "speaker": "马经理",
+       "zh": "小林，这次招聘不是小李负责吗？",
+       "pinyin": "Xiǎo Lín, zhè cì zhāopìn bú shì Xiǎo Lǐ fùzé ma?",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "本来是小李负责的，但是他突然生病住院了，所以就交给我来做了。",
+       "pinyin": "Běnlái shì Xiǎo Lǐ fùzé de, dànshì tā tūrán shēng bìng zhù yuàn le, suǒyǐ jiù jiāogěi wǒ lái zuò le.",
+       "vi": null
+      },
+      {
+       "speaker": "马经理",
+       "zh": "哦，这次应聘的人多吗？",
+       "pinyin": "Ò, zhè cì yìngpìn de rén duō ma?",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "经理，这次来应聘的一共有15人。经过笔试和面试，有两个不错。这是他们的材料，您看看。",
+       "pinyin": "Jīnglǐ, zhè cì lái yìngpìn de yígòng yǒu shíwǔ rén. Jīngguò bǐshì hé miànshì, yǒu liǎng ge búcuò. Zhè shì tāmen de cáiliào, nín kànkan.",
+       "vi": null
+      },
+      {
+       "speaker": "马经理",
+       "zh": "这两个人的能力都比较符合我们的要求。你通知他们下周一上午九点来我办公室吧。",
+       "pinyin": "Zhè liǎng ge rén de nénglì dōu bǐjiào fúhé wǒmen de yāoqiú. Nǐ tōngzhī tāmen xià zhōuyī shàngwǔ jiǔ diǎn lái wǒ bàngōngshì ba.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "好的，那我马上跟他们联系。",
+       "pinyin": "Hǎo de, nà wǒ mǎshàng gēn tāmen liánxì.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "负责",
+       "pinyin": "fùzé",
+       "pos": "đgt.",
+       "vi": "phụ trách, chịu trách nhiệm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "本来",
+       "pinyin": "běnlái",
+       "pos": "phó.",
+       "vi": "lúc đầu, trước đây",
+       "supplementary": false
+      },
+      {
+       "hanzi": "应聘",
+       "pinyin": "yìngpìn",
+       "pos": "đgt.",
+       "vi": "xin việc",
+       "supplementary": false
+      },
+      {
+       "hanzi": "材料",
+       "pinyin": "cáiliào",
+       "pos": "dt.",
+       "vi": "tư liệu, tài liệu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "符合",
+       "pinyin": "fúhé",
+       "pos": "đgt.",
+       "vi": "phù hợp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "通知",
+       "pinyin": "tōngzhī",
+       "pos": "đgt.",
+       "vi": "báo tin, thông báo",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "马",
+       "pinyin": "Mǎ",
+       "vi": "Mã (họ)"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "page": 36,
+     "sceneZh": "小林和王静聊王静的工作情况",
+     "scenePinyin": "Xiǎo Lín hé Wáng Jìng liáo Wáng Jìng de gōngzuò qíngkuàng",
+     "audio": "audio/hsk4/03-3.mp3",
+     "lines": [
+      {
+       "speaker": "小林",
+       "zh": "王静，好久不见了！大学毕业后就没联系了，你现在在哪儿工作呢？",
+       "pinyin": "Wáng Jìng, hǎojiǔ bú jiàn le! Dàxué bì yè hòu jiù méi liánxì le, nǐ xiànzài zài nǎr gōngzuò ne?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "我一毕业就去上海当律师了。",
+       "pinyin": "Wǒ yí bì yè jiù qù Shànghǎi dāng lǜshī le.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "你对现在的工作一定非常满意吧？",
+       "pinyin": "Nǐ duì xiànzài de gōngzuò yídìng fēicháng mǎnyì ba?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "我很喜欢现在的工作，因为我学的就是法律专业，而且同事们都很喜欢我。另外，收入也不错。",
+       "pinyin": "Wǒ hěn xǐhuan xiànzài de gōngzuò, yīnwèi wǒ xué de jiù shì fǎlǜ zhuānyè, érqiě tóngshìmen dōu hěn xǐhuan wǒ. Lìngwài, shōurù yě búcuò.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "星期天咱们同学聚会，你能来参加吗？",
+       "pinyin": "Xīngqītiān zánmen tóngxué jùhuì, nǐ néng lái cānjiā ma?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "能来。虽然这次来北京，时间安排得很紧张，但我一定借这次机会去跟大家见见面。",
+       "pinyin": "Néng lái. Suīrán zhè cì lái Běijīng, shíjiān ānpái de hěn jǐnzhāng, dàn wǒ yídìng jiè zhè cì jīhuì qù gēn dàjiā jiànjian miàn.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "律师",
+       "pinyin": "lǜshī",
+       "pos": "dt.",
+       "vi": "luật sư",
+       "supplementary": false
+      },
+      {
+       "hanzi": "专业",
+       "pinyin": "zhuānyè",
+       "pos": "dt.",
+       "vi": "chuyên ngành",
+       "supplementary": false
+      },
+      {
+       "hanzi": "另外",
+       "pinyin": "lìngwài",
+       "pos": "liên.",
+       "vi": "ngoài ra",
+       "supplementary": false
+      },
+      {
+       "hanzi": "收入",
+       "pinyin": "shōurù",
+       "pos": "dt.",
+       "vi": "thu nhập",
+       "supplementary": false
+      },
+      {
+       "hanzi": "咱们",
+       "pinyin": "zánmen",
+       "pos": "đt.",
+       "vi": "chúng ta, chúng mình",
+       "supplementary": false
+      },
+      {
+       "hanzi": "安排",
+       "pinyin": "ānpái",
+       "pos": "đgt.",
+       "vi": "sắp xếp",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 4,
+     "page": 41,
+     "audio": "audio/hsk4/03-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "面试的时候，经理对我印象不错，还通知我明天就可以上班了。",
+       "pinyin": "Miànshì de shíhou, jīnglǐ duì wǒ yìnxiàng búcuò, hái tōngzhī wǒ míngtiān jiù kěyǐ shàng bān le.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "真没想到，找工作这么顺利。",
+       "pinyin": "Zhēn méi xiǎngdào, zhǎo gōngzuò zhème shùnlì.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "你想知道面试需要注意什么吗？",
+       "pinyin": "Nǐ xiǎng zhīdào miànshì xūyào zhùyì shénme ma?",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "首先，要穿正式的衣服，这会给面试者留下一个好的印象，让他觉得你是一个认真的人。",
+       "pinyin": "Shǒuxiān, yào chuān zhèngshì de yīfu, zhè huì gěi miànshìzhě liúxià yí ge hǎo de yìnxiàng, ràng tā juéde nǐ shì yí ge rènzhēn de rén.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "其次，应聘时不要紧张。",
+       "pinyin": "Qícì, yìngpìn shí búyào jǐnzhāng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "回答问题时，说得不要太快，声音也不要太小，要相信自己有能力做好。",
+       "pinyin": "Huídá wèntí shí, shuō de búyào tài kuài, shēngyīn yě búyào tài xiǎo, yào xiāngxìn zìjǐ yǒu nénglì zuòhǎo.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "当然，最重要的是回答问题要诚实。",
+       "pinyin": "Dāngrán, zuì zhòngyào de shì huídá wèntí yào chéngshí.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "首先",
+       "pinyin": "shǒuxiān",
+       "pos": "đt.",
+       "vi": "trước hết, trước tiên",
+       "supplementary": false
+      },
+      {
+       "hanzi": "正式",
+       "pinyin": "zhèngshì",
+       "pos": "tt.",
+       "vi": "chính thức, trang trọng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "留",
+       "pinyin": "liú",
+       "pos": "đgt.",
+       "vi": "để lại",
+       "supplementary": false
+      },
+      {
+       "hanzi": "其次",
+       "pinyin": "qícì",
+       "pos": "đt.",
+       "vi": "thứ hai, sau đó",
+       "supplementary": false
+      },
+      {
+       "hanzi": "诚实",
+       "pinyin": "chéngshí",
+       "pos": "tt.",
+       "vi": "thành thật",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 41,
+     "audio": "audio/hsk4/03-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "第一印象就是在第一次见面时给别人留下的印象。",
+       "pinyin": "Dì yī yìnxiàng jiù shì zài dì yī cì jiàn miàn shí gěi biérén liúxià de yìnxiàng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "虽然第一印象不总是对的，但如果想改变却很困难。",
+       "pinyin": "Suīrán dì yī yìnxiàng bù zǒng shì duì de, dàn rúguǒ xiǎng gǎibiàn què hěn kùnnan.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "你给别人的第一印象会影响他们以后对你的感觉和判断。",
+       "pinyin": "Nǐ gěi biérén de dì yī yìnxiàng huì yǐngxiǎng tāmen yǐhòu duì nǐ de gǎnjué hé pànduàn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "所以，给第一次见面的同事留下好的印象，以后的工作可能会更顺利；给第一次见面的顾客留下好的印象，你可能会卖出更多的东西。",
+       "pinyin": "Suǒyǐ, gěi dì yī cì jiàn miàn de tóngshì liúxià hǎo de yìnxiàng, yǐhòu de gōngzuò kěnéng huì gèng shùnlì; gěi dì yī cì jiàn miàn de gùkè liúxià hǎo de yìnxiàng, nǐ kěnéng huì màichū gèng duō de dōngxi.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "但是，如果第一次见面给别人留下像不准时这样的坏印象，那么以后就很难让别人相信你。",
+       "pinyin": "Dànshì, rúguǒ dì yī cì jiàn miàn gěi biérén liúxià xiàng bù zhǔnshí zhèyàng de huài yìnxiàng, nàme yǐhòu jiù hěn nán ràng biérén xiāngxìn nǐ.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "所以不管是上课、上班，还是与别人约会，准时都非常重要。",
+       "pinyin": "Suǒyǐ bùguǎn shì shàng kè, shàng bān, háishi yǔ biérén yuēhuì, zhǔnshí dōu fēicháng zhòngyào.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "改变",
+       "pinyin": "gǎibiàn",
+       "pos": "đgt.",
+       "vi": "thay đổi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "感觉",
+       "pinyin": "gǎnjué",
+       "pos": "dt.",
+       "vi": "cảm giác, cảm nghĩ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "判断",
+       "pinyin": "pànduàn",
+       "pos": "đgt.",
+       "vi": "nhận xét, đánh giá",
+       "supplementary": false
+      },
+      {
+       "hanzi": "顾客",
+       "pinyin": "gùkè",
+       "pos": "dt.",
+       "vi": "khách hàng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "准时",
+       "pinyin": "zhǔnshí",
+       "pos": "tt.",
+       "vi": "đúng giờ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "不管",
+       "pinyin": "bùguǎn",
+       "pos": "liên.",
+       "vi": "bất kể, bất luận",
+       "supplementary": false
+      },
+      {
+       "hanzi": "与",
+       "pinyin": "yǔ",
+       "pos": "giới.",
+       "vi": "với, và",
+       "supplementary": false
+      },
+      {
+       "hanzi": "约会",
+       "pinyin": "yuēhuì",
+       "pos": "đgt.",
+       "vi": "hẹn gặp, hẹn hò",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "挺",
+     "titleVi": "挺",
+     "page": 37,
+     "bodyVi": "Phó từ 挺 có nghĩa là rất, thường được dùng trong cấu trúc 挺……的.",
+     "examples": [
+      {
+       "zh": "他们问的问题都挺容易的。"
+      },
+      {
+       "zh": "这家店的东西挺好的，我经常来这儿买东西。"
+      },
+      {
+       "zh": "我挺喜欢这个地方的，周围环境比以前住的地方安静很多。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "这几天____，你不用穿这么多衣服。（挺）",
+       "那个房间又安静又干净，____。（挺）",
+       "他们俩的性格差不多，____。（挺）"
+      ]
+     }
+    },
+    {
+     "titleZh": "本来",
+     "titleVi": "本来",
+     "page": 37,
+     "bodyVi": "Phó từ 本来 diễn tả rằng tình huống/sự việc nào đó đáng lẽ phải như vậy. 本来 cũng mang nghĩa là lúc đầu, trước đây.",
+     "examples": [
+      {
+       "zh": "这件事本来应该听他的。"
+      },
+      {
+       "zh": "我本来不会开车，但现在开得特别好。"
+      },
+      {
+       "zh": "（这次招聘）本来是小李负责的。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 你怎么没去爬山呢？ B: ____。（本来）",
+       "A: 附近那家银行5点就下班了！ B: 那我不去了，____。（本来）",
+       "A: ____。（本来） B: 没关系，我从那儿打车回来很方便。"
+      ]
+     }
+    },
+    {
+     "titleZh": "另外",
+     "titleVi": "另外",
+     "page": 38,
+     "bodyVi": "Đại từ 另外 chỉ người hay sự vật bên ngoài phạm vi đã được đề cập trước đó, thường được dùng trong cấu trúc “另外 (+ 的) + Số lượng (+ Danh từ)” hay “另外 + 的 (+ Danh từ)”.\nPhó từ 另外 diễn tả ý bên ngoài phạm vi đã được đề cập trước đó, thường được dùng kết hợp với 还/再/又.\nLiên từ 另外 có nghĩa là ngoài ra, được dùng để nối các vế câu hoặc các câu.",
+     "examples": [
+      {
+       "zh": "前面车有点儿多，我们走另外一条路，不会迟到的。"
+      },
+      {
+       "zh": "这件衣服有点儿大，你试试另外的那件吧。"
+      },
+      {
+       "zh": "除了她说的，我另外又补充了几条意见。"
+      },
+      {
+       "zh": "家里的空调坏了，咱们另外再买一个吧。"
+      },
+      {
+       "zh": "我学的就是法律专业，而且同事们都很喜欢我。另外，收入也不错。"
+      },
+      {
+       "zh": "现在上网买东西很方便，卖家可以把你买的东西送到你办公室或者家里。另外，还比较便宜。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 同学们在体育馆做什么？ B: ____。（另外）",
+       "A: 你通知小王明天开会的时间了吗？ B: 我让小夏告诉他了，____。（另外）",
+       "A: 你最近怎么总是生病呢？ B: ____。（另外）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：另外—另",
+     "titleVi": "比一比：另外—另",
+     "page": 39,
+     "bodyVi": "Điểm giống nhau:\n1. 另外 và 另 đều có thể làm đại từ, chỉ người hay sự vật bên ngoài phạm vi đã được đề cập trước đó (①).\n2. Cả 另外 và 另 cũng đều có thể được dùng làm phó từ, diễn tả ý bên ngoài phạm vi đã được đề cập trước đó (②).\nĐiểm khác nhau:\n1. Trong trường hợp ①, 另外 thường được dùng trong cấu trúc “另外 (+ 的) + Số lượng (+ Danh từ)” hay “另外 + 的 (+ Danh từ)”, cấu trúc thứ nhất có thể có hoặc không có 的; còn 另 thường được dùng trong cấu trúc “另 + Số lượng (+ Danh từ)”, cấu trúc này không có 的.\n2. Trong trường hợp ②, 另 thường bổ nghĩa cho động từ có một âm tiết, 另外 không có sự hạn chế này.\n3. 另外 có thể được dùng làm liên từ. 另 không được dùng cho trường hợp này.",
+     "examples": [
+      {
+       "zh": "他一边说谢谢，一边从手里拿出另外/另一本书。"
+      },
+      {
+       "zh": "我今天晚上另外/另有安排，我们明天再一起吃饭吧。"
+      },
+      {
+       "zh": "刚才马克把车借走了，你骑另外/另一辆吧。"
+      },
+      {
+       "zh": "刚才马克把车借走了，你骑另外的一辆吧。"
+      },
+      {
+       "zh": "刚才马克把车借走了，你骑另外的车吧。"
+      },
+      {
+       "zh": "最近小雨太忙了，没时间帮你，你还是另外/另找别人吧。"
+      },
+      {
+       "zh": "他这次来参加会议，不但帮我们解决了现在的问题，还另外提供了不少新的材料。"
+      },
+      {
+       "zh": "冬季应该注意多吃水果。另外，还要记得多喝水。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (另外/另) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 另外.",
+      "items": [
+       "他叫马克，____一个同学叫安娜。",
+       "这次聚会需要买一些水果，____再准备一些啤酒。",
+       "上个月经理去上海参加了____的一个重要会议。",
+       "等一会儿吧，我先看看菜单。____，给我来杯绿茶。",
+       "衬衫没问题，但是裤子颜色不太好，你____换一条吧。"
+      ]
+     }
+    },
+    {
+     "titleZh": "首先……其次……",
+     "titleVi": "首先……其次……",
+     "page": 42,
+     "bodyVi": "首先 và 其次 là đại từ, thường được dùng kết hợp trong văn viết để liệt kê các sự việc theo trình tự nào đó.\n首先 cũng có thể được dùng làm phó từ với nghĩa là đầu tiên, sớm nhất.",
+     "examples": [
+      {
+       "zh": "不管做什么事情，首先应该明白你为什么要做，其次要知道怎么做。"
+      },
+      {
+       "zh": "首先，要穿正式的衣服，这会给面试者留下一个好的印象，让他觉得你是一个认真的人。其次，应聘时不要紧张。"
+      },
+      {
+       "zh": "不管以后做什么工作，你首先应该有一个好身体。"
+      },
+      {
+       "zh": "很多人遇到不明白的地方，首先想到的是上网查一查。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "要想学好汉语，____，其次，应该常常复习。（首先）",
+       "我不同意你这么做，首先你不了解他，____。（其次）",
+       "每次游泳前____。（首先）"
+      ]
+     }
+    },
+    {
+     "titleZh": "不管",
+     "titleVi": "不管",
+     "page": 43,
+     "bodyVi": "Liên từ 不管 chỉ kết luận hay kết quả sẽ không thay đổi trong mọi tình huống được giả định, thường được dùng chung với các đại từ nghi vấn như 什么, 怎么, 谁, 哪儿 và 多(么). Người ta cũng thường sử dụng 不管 kết hợp với 还是 hay mẫu câu chính phản, khi đó vế câu thứ hai thường có 都 hoặc các từ khác.",
+     "examples": [
+      {
+       "zh": "山本不管做什么事都非常认真。"
+      },
+      {
+       "zh": "不管是上课、上班，还是与别人约会，准时都非常重要。"
+      },
+      {
+       "zh": "不管忙不忙，他每天都要锻炼一个小时身体。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "____，他每天都去打篮球。（不管、还是）",
+       "A: 这次你一定要帮我！ B: 放心吧，____。（不管、多）",
+       "A: 小林这个人真好！每次他都热情地帮助我。 B: ____。（不管、Động từ + 不 + Động từ）"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 4,
+   "titleZh": "不要太着急赚钱。",
+   "titlePinyin": "Búyào tài zháojí zhuàn qián.",
+   "titleVi": "Đừng quá nôn nóng kiếm tiền.",
+   "bookPage": 48,
+   "texts": [
+    {
+     "n": 1,
+     "page": 49,
+     "sceneZh": "小林和小李聊小李的工作",
+     "scenePinyin": "Xiǎo Lín hé Xiǎo Lǐ liáo Xiǎo Lǐ de gōngzuò",
+     "audio": "audio/hsk4/04-1.mp3",
+     "lines": [
+      {
+       "speaker": "小林",
+       "zh": "听说你又换工作了？今年已经换了三次工作了吧？",
+       "pinyin": "Tīngshuō nǐ yòu huàn gōngzuò le? Jīnnián yǐjīng huànle sān cì gōngzuò le ba?",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "别提了！我以为新工作比以前的好，没想到还没有以前好呢。",
+       "pinyin": "Bié tí le! Wǒ yǐwéi xīn gōngzuò bǐ yǐqián de hǎo, méi xiǎngdào hái méiyǒu yǐqián hǎo ne.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "上次那份工作你只做了两个月就离开了，其实，完全适应一个新的工作需要一年时间，所以，经常换工作不一定好。",
+       "pinyin": "Shàng cì nà fèn gōngzuò nǐ zhǐ zuòle liǎng ge yuè jiù líkāi le, qíshí, wánquán shìyìng yí ge xīn de gōngzuò xūyào yì nián shíjiān, suǒyǐ, jīngcháng huàn gōngzuò bù yídìng hǎo.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "我也明白。但是那份工作的收入太少了！",
+       "pinyin": "Wǒ yě míngbai. Dànshì nà fèn gōngzuò de shōurù tài shǎo le!",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "你才到新公司，不要太急着赚钱，多学习才是最重要的。",
+       "pinyin": "Nǐ cái dào xīn gōngsī, búyào tài jízhe zhuàn qián, duō xuéxí cái shì zuì zhòngyào de.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "好。我一定会努力把现在这份工作做好。",
+       "pinyin": "Hǎo. Wǒ yídìng huì nǔlì bǎ xiànzài zhè fèn gōngzuò zuòhǎo.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "提",
+       "pinyin": "tí",
+       "pos": "đgt.",
+       "vi": "nhắc đến",
+       "supplementary": false
+      },
+      {
+       "hanzi": "以为",
+       "pinyin": "yǐwéi",
+       "pos": "đgt.",
+       "vi": "cho rằng, tưởng là",
+       "supplementary": false
+      },
+      {
+       "hanzi": "份",
+       "pinyin": "fèn",
+       "pos": "lượng.",
+       "vi": "(được dùng cho công việc, báo chí...) tờ, bản",
+       "supplementary": false
+      },
+      {
+       "hanzi": "完全",
+       "pinyin": "wánquán",
+       "pos": "phó.",
+       "vi": "hoàn toàn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "赚",
+       "pinyin": "zhuàn",
+       "pos": "đgt.",
+       "vi": "kiếm (tiền)",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "page": 49,
+     "sceneZh": "王经理和小李在说工作",
+     "scenePinyin": "Wáng jīnglǐ hé Xiǎo Lǐ zài shuō gōngzuò",
+     "audio": "audio/hsk4/04-2.mp3",
+     "lines": [
+      {
+       "speaker": "王经理",
+       "zh": "那份调查还要多长时间才能做完？",
+       "pinyin": "Nà fèn diàochá hái yào duō cháng shíjiān cái néng zuòwán?",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "按原来的计划应该是两周，但是我们可以提前完成，周末保证做完。",
+       "pinyin": "Àn yuánlái de jìhuà yīnggāi shì liǎng zhōu, dànshì wǒmen kěyǐ tíqián wánchéng, zhōumò bǎozhèng zuòwán.",
+       "vi": null
+      },
+      {
+       "speaker": "王经理",
+       "zh": "虽然最近工作很忙，但你们也要注意身体啊。",
+       "pinyin": "Suīrán zuìjìn gōngzuò hěn máng, dàn nǐmen yě yào zhùyì shēntǐ a.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "谢谢您！现在有很多事情等着我做，真不知道该先做哪个好。",
+       "pinyin": "Xièxie nín! Xiànzài yǒu hěn duō shìqing děngzhe wǒ zuò, zhēn bù zhīdào gāi xiān zuò nǎge hǎo.",
+       "vi": null
+      },
+      {
+       "speaker": "王经理",
+       "zh": "每天早上我都把当天计划要做的事情写在笔记本上，提醒自己安排好时间。你也可以试试这样做。",
+       "pinyin": "Měi tiān zǎoshang wǒ dōu bǎ dàngtiān jìhuà yào zuò de shìqing xiě zài bǐjìběn shang, tíxǐng zìjǐ ānpái hǎo shíjiān. Nǐ yě kěyǐ shìshi zhèyàng zuò.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "这个办法真不错！这样我就不会手忙脚乱了。",
+       "pinyin": "Zhège bànfǎ zhēn búcuò! Zhèyàng wǒ jiù bú huì shǒumáng-jiǎoluàn le.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "调查",
+       "pinyin": "diàochá",
+       "pos": "đgt.",
+       "vi": "điều tra, khảo sát",
+       "supplementary": false
+      },
+      {
+       "hanzi": "原来",
+       "pinyin": "yuánlái",
+       "pos": "tt.",
+       "vi": "ban đầu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "计划",
+       "pinyin": "jìhuà",
+       "pos": "dt./đgt.",
+       "vi": "kế hoạch; vạch kế hoạch",
+       "supplementary": false
+      },
+      {
+       "hanzi": "提前",
+       "pinyin": "tíqián",
+       "pos": "đgt.",
+       "vi": "làm việc gì đó sớm hơn quy định/trước thời hạn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "保证",
+       "pinyin": "bǎozhèng",
+       "pos": "đgt.",
+       "vi": "cam đoan, bảo đảm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "提醒",
+       "pinyin": "tí xǐng",
+       "pos": "đgt.",
+       "vi": "nhắc nhở",
+       "supplementary": false
+      },
+      {
+       "hanzi": "乱",
+       "pinyin": "luàn",
+       "pos": "tt.",
+       "vi": "lộn xộn, lúng túng",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "王",
+       "pinyin": "Wáng",
+       "vi": "Vương (họ)"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "page": 50,
+     "sceneZh": "王经理和马经理在说工作",
+     "scenePinyin": "Wáng jīnglǐ hé Mǎ jīnglǐ zài shuō gōngzuò",
+     "audio": "audio/hsk4/04-3.mp3",
+     "lines": [
+      {
+       "speaker": "王经理",
+       "zh": "什么事让你这么高兴啊？",
+       "pinyin": "Shénme shì ràng nǐ zhème gāoxìng a?",
+       "vi": null
+      },
+      {
+       "speaker": "马经理",
+       "zh": "我们和上次那个公司的生意终于谈成了。",
+       "pinyin": "Wǒmen hé shàng cì nàge gōngsī de shēngyi zhōngyú tánchéng le.",
+       "vi": null
+      },
+      {
+       "speaker": "王经理",
+       "zh": "太好了！你工作那么努力，公司会越来越好的。",
+       "pinyin": "Tài hǎo le! Nǐ gōngzuò nàme nǔlì, gōngsī huì yuè lái yuè hǎo de.",
+       "vi": null
+      },
+      {
+       "speaker": "马经理",
+       "zh": "我原来以为做生意很简单，后来才发现其实并不容易，现在赚钱越来越难了。",
+       "pinyin": "Wǒ yuánlái yǐwéi zuò shēngyi hěn jiǎndān, hòulái cái fāxiàn qíshí bìng bù róngyì, xiànzài zhuàn qián yuè lái yuè nán le.",
+       "vi": null
+      },
+      {
+       "speaker": "王经理",
+       "zh": "慢慢来，万事开头难，重要的是要多积累经验。",
+       "pinyin": "Mànmàn lái, wànshì kāitóu nán, zhòngyào de shì yào duō jīlěi jīngyàn.",
+       "vi": null
+      },
+      {
+       "speaker": "马经理",
+       "zh": "我相信经过我们大家的努力，公司的生意会越做越大，一切都会好的。",
+       "pinyin": "Wǒ xiāngxìn jīngguò wǒmen dàjiā de nǔlì, gōngsī de shēngyi huì yuè zuò yuè dà, yíqiè dōu huì hǎo de.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "生意",
+       "pinyin": "shēngyi",
+       "pos": "dt.",
+       "vi": "việc kinh doanh/buôn bán",
+       "supplementary": false
+      },
+      {
+       "hanzi": "谈",
+       "pinyin": "tán",
+       "pos": "đgt.",
+       "vi": "nói chuyện, thảo luận",
+       "supplementary": false
+      },
+      {
+       "hanzi": "并",
+       "pinyin": "bìng",
+       "pos": "phó.",
+       "vi": "được dùng trước từ phủ định để nhấn mạnh",
+       "supplementary": true
+      },
+      {
+       "hanzi": "积累",
+       "pinyin": "jīlěi",
+       "pos": "đgt.",
+       "vi": "tích lũy",
+       "supplementary": false
+      },
+      {
+       "hanzi": "经验",
+       "pinyin": "jīngyàn",
+       "pos": "dt.",
+       "vi": "kinh nghiệm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "一切",
+       "pinyin": "yíqiè",
+       "pos": "đt.",
+       "vi": "tất cả",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 4,
+     "page": 54,
+     "audio": "audio/hsk4/04-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "我们今年的工作都已经按照计划完成了。",
+       "pinyin": "Wǒmen jīnnián de gōngzuò dōu yǐjīng ànzhào jìhuà wánchéng le.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "这一段时间，尽管工作很紧张，中间也遇到了很多困难，但是因为有大家的努力，我们成功地解决了问题，顺利地完成了工作，非常感谢大家对我的帮助！",
+       "pinyin": "Zhè yí duàn shíjiān, jǐnguǎn gōngzuò hěn jǐnzhāng, zhōngjiān yě yùdàole hěn duō kùnnan, dànshì yīnwèi yǒu dàjiā de nǔlì, wǒmen chénggōng de jiějuéle wèntí, shùnlì de wánchéngle gōngzuò, fēicháng gǎnxiè dàjiā duì wǒ de bāngzhù!",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "另外，马经理让我告诉大家一个好消息，因为大家按时完成了工作，公司决定这个月给每人多发三千元奖金。",
+       "pinyin": "Lìngwài, Mǎ jīnglǐ ràng wǒ gàosu dàjiā yí ge hǎo xiāoxi, yīnwèi dàjiā ànshí wánchéngle gōngzuò, gōngsī juédìng zhège yuè gěi měi rén duō fā sānqiān yuán jiǎngjīn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "感谢大家这三个多月的努力工作，希望明年能有更大的成绩！",
+       "pinyin": "Gǎnxiè dàjiā zhè sān ge duō yuè de nǔlì gōngzuò, xīwàng míngnián néng yǒu gèng dà de chéngjì!",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "按照",
+       "pinyin": "ànzhào",
+       "pos": "giới.",
+       "vi": "theo",
+       "supplementary": false
+      },
+      {
+       "hanzi": "成功",
+       "pinyin": "chénggōng",
+       "pos": "tt.",
+       "vi": "thành công",
+       "supplementary": false
+      },
+      {
+       "hanzi": "顺利",
+       "pinyin": "shùnlì",
+       "pos": "tt.",
+       "vi": "thuận lợi, suôn sẻ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "感谢",
+       "pinyin": "gǎnxiè",
+       "pos": "đgt.",
+       "vi": "cảm ơn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "消息",
+       "pinyin": "xiāoxi",
+       "pos": "dt.",
+       "vi": "tin tức",
+       "supplementary": false
+      },
+      {
+       "hanzi": "按时",
+       "pinyin": "ànshí",
+       "pos": "phó.",
+       "vi": "đúng hạn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "奖金",
+       "pinyin": "jiǎngjīn",
+       "pos": "dt.",
+       "vi": "tiền thưởng",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 55,
+     "audio": "audio/hsk4/04-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "年轻人刚开始工作的时候，不要太急着赚钱，不要眼睛里只有工资和奖金。",
+       "pinyin": "Niánqīng rén gāng kāishǐ gōngzuò de shíhou, búyào tài jízhe zhuàn qián, búyào yǎnjing li zhǐyǒu gōngzī hé jiǎngjīn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "在工作的前几年，重要的是丰富自己的工作经验，学习与同事交流的方法，积累专业知识，这些比收入重要多了。",
+       "pinyin": "Zài gōngzuò de qián jǐ nián, zhòngyào de shì fēngfù zìjǐ de gōngzuò jīngyàn, xuéxí yǔ tóngshì jiāoliú de fāngfǎ, jīlěi zhuānyè zhīshi, zhèxiē bǐ shōurù zhòngyào duō le.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "但是很多时候，我们不得不去做一些自己不愿意做甚至是非常不喜欢的工作。",
+       "pinyin": "Dànshì hěn duō shíhou, wǒmen bù dé bú qù zuò yìxiē zìjǐ bú yuànyì zuò shènzhì shì fēicháng bù xǐhuan de gōngzuò.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "这时，我们最需要的就是对工作的责任心。",
+       "pinyin": "Zhè shí, wǒmen zuì xūyào de jiù shì duì gōngzuò de zérènxīn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "一个人即使能力再高，经验再丰富，如果对工作没有责任心，也很难把工作做好。",
+       "pinyin": "Yí ge rén jíshǐ nénglì zài gāo, jīngyàn zài fēngfù, rúguǒ duì gōngzuò méiyǒu zérènxīn, yě hěn nán bǎ gōngzuò zuòhǎo.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "工资",
+       "pinyin": "gōngzī",
+       "pos": "dt.",
+       "vi": "tiền lương",
+       "supplementary": false
+      },
+      {
+       "hanzi": "方法",
+       "pinyin": "fāngfǎ",
+       "pos": "dt.",
+       "vi": "phương pháp, cách thức",
+       "supplementary": false
+      },
+      {
+       "hanzi": "知识",
+       "pinyin": "zhīshi",
+       "pos": "dt.",
+       "vi": "kiến thức",
+       "supplementary": false
+      },
+      {
+       "hanzi": "不得不",
+       "pinyin": "bù dé bù",
+       "pos": null,
+       "vi": "phải, không thể không",
+       "supplementary": false
+      },
+      {
+       "hanzi": "甚至",
+       "pinyin": "shènzhì",
+       "pos": "liên.",
+       "vi": "thậm chí",
+       "supplementary": false
+      },
+      {
+       "hanzi": "责任",
+       "pinyin": "zérèn",
+       "pos": "dt.",
+       "vi": "trách nhiệm",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "以为",
+     "titleVi": "以为",
+     "page": 51,
+     "bodyVi": "Động từ 以为 thường được dùng để chỉ việc gì đó không phải là sự thật.",
+     "examples": [
+      {
+       "zh": "她汉语说得那么好，我还以为她是中国人。"
+      },
+      {
+       "zh": "马克以为今天是星期一，到了学校一看，没人来上课，才发现今天是星期天。"
+      },
+      {
+       "zh": "我以为新工作比以前的好，没想到还没有以前好呢。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "还有半小时就到了，____。（以为）",
+       "____，其实很容易。（以为）",
+       "____，没想到他们一直留在北京。（以为）"
+      ]
+     }
+    },
+    {
+     "titleZh": "原来",
+     "titleVi": "原来",
+     "page": 51,
+     "bodyVi": "原来 có thể được dùng làm danh từ với nghĩa là ban đầu, trước đây, chỉ tình huống được miêu tả trong vế câu hay câu theo sau nó khác với tình huống trước đây.\n原来 có thể được dùng làm tính từ với nghĩa là đầu tiên, không thay đổi. Nó không thể đứng một mình làm vị ngữ. Khi 原来 bổ nghĩa cho danh từ, sau nó phải có 的.\n原来 cũng có thể được dùng làm phó từ để chỉ một khoảng thời gian nào đó trước đây, hàm ý người/sự vật nào đó hiện giờ không còn giống như trước.\nKhi làm phó từ, 原来 còn chỉ việc phát hiện ra tình huống mà trước đây không biết. 原来 có thể đứng trước hoặc sau chủ ngữ.",
+     "examples": [
+      {
+       "zh": "坐火车从北京到上海，原来最快差不多需要12个小时，现在有了高铁，5个小时就能到。"
+      },
+      {
+       "zh": "按原来的计划应该是两周，但是我们可以提前完成。"
+      },
+      {
+       "zh": "她原来是汉语老师，现在已经成了一名律师。"
+      },
+      {
+       "zh": "马克一直等李明回电话，可是电话一晚上都没来，原来李明把马克的电话号码记错了。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "____，我几乎没认出来。（原来）",
+       "____，不过后来发现新闻专业更适合他。（原来）",
+       "今天晚上怎么这么冷？____。（原来）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：原来—本来",
+     "titleVi": "比一比：原来—本来",
+     "page": 52,
+     "bodyVi": "Điểm giống nhau:\n1. 原来 và 本来 đều có thể được dùng làm tính từ với nghĩa là đầu tiên, không thay đổi.\n2. Cả hai từ này đều có thể được dùng làm phó từ để diễn tả ý tình huống trước đây không giống với tình huống hiện nay.\nĐiểm khác nhau:\nKhi làm phó từ, 原来 chỉ việc phát hiện ra tình huống mà trước đây người nào đó không biết. Khi làm phó từ, 本来 diễn tả ý tình huống/sự việc nào đó lẽ ra phải như vậy.",
+     "examples": [
+      {
+       "zh": "这是它原来/本来的颜色，不过现在已经穿了好几年，颜色都变了。"
+      },
+      {
+       "zh": "我家原来/本来住这儿附近，不过这里以前不像现在有这么多楼房。"
+      },
+      {
+       "zh": "我还以为是谁帮我打扫房间呢，原来是你啊！"
+      },
+      {
+       "zh": "这本书本来应该昨天还给你，真不好意思。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (原来/本来) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 原来.",
+      "items": [
+       "事情总是变化着的，我们需要及时对____的计划做出改变。",
+       "____是你啊，我差点儿没认出来。",
+       "____我大学是学中文专业的，只是后来当了律师。",
+       "我____星期二就能回来，但是公司让我再调查一下，所以我就留下继续工作了。",
+       "我在后面叫她，可她一直没回头。等到了她身边，才发现____我认错人了。"
+      ]
+     }
+    },
+    {
+     "titleZh": "并",
+     "titleVi": "并",
+     "page": 53,
+     "bodyVi": "Phó từ 并 được dùng trước các từ phủ định như 不/没(有) để nhấn mạnh ngữ khí phủ định. Người ta thường sử dụng từ này trong các câu chỉ sự chuyển ý nhằm phủ định quan điểm nào đó và giải thích tình hình thực tế.",
+     "examples": [
+      {
+       "zh": "其实，人们将来做什么工作可能和上学学的专业并没有太大关系。"
+      },
+      {
+       "zh": "我原来以为做生意很简单，后来才发现其实并不容易。"
+      },
+      {
+       "zh": "根据调查，人每天晚上最少应该睡7个小时，但是这并不适合每一个人。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 咱们明天下午两点去看电影，马克没告诉你吗？ B: ____。（并）",
+       "A: 不管是冬天还是夏天，我都习惯在早上锻炼身体。 B: ____。（并）",
+       "A: 我跟你的学习方法差不多，为什么我的汉语水平没有提高呢？ B: ____。（并）"
+      ]
+     }
+    },
+    {
+     "titleZh": "按照",
+     "titleVi": "按照",
+     "page": 56,
+     "bodyVi": "Giới từ 按照 có nghĩa là theo, dựa vào, căn cứ vào.",
+     "examples": [
+      {
+       "zh": "我们今年的工作都已经按照计划完成了。"
+      },
+      {
+       "zh": "这回材料都按照银行的要求准备好了吧？"
+      },
+      {
+       "zh": "按照经验，这个问题应该可以很快解决，请大家放心。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "____别再写错了。（按照）",
+       "____，我们可能完不成今年的工作了。（按照）",
+       "经理说得对，____。（按照）"
+      ]
+     }
+    },
+    {
+     "titleZh": "甚至",
+     "titleVi": "甚至",
+     "page": 56,
+     "bodyVi": "Phó từ 甚至 nhấn mạnh một ví dụ nổi bật, có thể được đặt trước mục cuối cùng của các danh từ, động từ hay vế câu đồng đẳng để làm nổi bật mục này.",
+     "examples": [
+      {
+       "zh": "这个房子离您公司也不远，您可以坐公共汽车甚至可以骑自行车上班。"
+      },
+      {
+       "zh": "很多时候，我们不得不去做一些自己不愿意做甚至是非常不喜欢的工作。"
+      },
+      {
+       "zh": "迟到会让别人觉得你没有责任心，使你错过重要的机会，甚至会让别人不再相信你。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "她们俩长得太像了，____。（甚至）",
+       "你怎么可能不认识他呢？____。（甚至）",
+       "A: 马克怎么这么早就睡觉了？ B: ____。（甚至）"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 5,
+   "titleZh": "只买对的，不买贵的。",
+   "titlePinyin": "Zhǐ mǎi duì de, bù mǎi guì de.",
+   "titleVi": "Chỉ mua cái đúng, không mua cái đắt.",
+   "bookPage": 60,
+   "texts": [
+    {
+     "n": 1,
+     "page": 61,
+     "sceneZh": "王静在家具店买沙发",
+     "scenePinyin": "Wáng Jìng zài jiājùdiàn mǎi shāfā",
+     "audio": "audio/hsk4/05-1.mp3",
+     "lines": [
+      {
+       "speaker": "售货员",
+       "zh": "小姐，您好！您想买什么家具？需要我为您介绍一下吗？",
+       "pinyin": "Xiǎojiě, nín hǎo! Nín xiǎng mǎi shénme jiājù? Xūyào wǒ wèi nín jièshào yíxià ma?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "谢谢，我想买沙发。",
+       "pinyin": "Xièxie, wǒ xiǎng mǎi shāfā.",
+       "vi": null
+      },
+      {
+       "speaker": "售货员",
+       "zh": "您看这个沙发怎么样？现在正在打折，比平时便宜了一千块。",
+       "pinyin": "Nín kàn zhège shāfā zěnmeyàng? Xiànzài zhèngzài dǎ zhé, bǐ píngshí piányile yìqiān kuài.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "价格还可以，就是不知道质量有没有保证。",
+       "pinyin": "Jiàgé hái kěyǐ, jiùshì bù zhīdào zhìliàng yǒu méiyǒu bǎozhèng.",
+       "vi": null
+      },
+      {
+       "speaker": "售货员",
+       "zh": "您放心，质量肯定不“打折”，这种沙发是今年最流行的。有很多种颜色可以选择，您可以看一下。",
+       "pinyin": "Nín fàng xīn, zhìliàng kěndìng bù “dǎ zhé”, zhè zhǒng shāfā shì jīnnián zuì liúxíng de. Yǒu hěn duō zhǒng yánsè kěyǐ xuǎnzé, nín kěyǐ kàn yíxià.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "这个蓝色的看上去不错，就要这个吧。",
+       "pinyin": "Zhège lánsè de kàn shangqu búcuò, jiù yào zhège ba.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "家具",
+       "pinyin": "jiājù",
+       "pos": "dt.",
+       "vi": "đồ dùng trong nhà",
+       "supplementary": false
+      },
+      {
+       "hanzi": "沙发",
+       "pinyin": "shāfā",
+       "pos": "dt.",
+       "vi": "ghế sôpha",
+       "supplementary": false
+      },
+      {
+       "hanzi": "打折",
+       "pinyin": "dǎ zhé",
+       "pos": "đgt.",
+       "vi": "giảm giá",
+       "supplementary": false
+      },
+      {
+       "hanzi": "价格",
+       "pinyin": "jiàgé",
+       "pos": "dt.",
+       "vi": "giá cả",
+       "supplementary": false
+      },
+      {
+       "hanzi": "质量",
+       "pinyin": "zhìliàng",
+       "pos": "dt.",
+       "vi": "chất lượng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "肯定",
+       "pinyin": "kěndìng",
+       "pos": "phó.",
+       "vi": "chắc chắn, nhất định",
+       "supplementary": false
+      },
+      {
+       "hanzi": "流行",
+       "pinyin": "liúxíng",
+       "pos": "đgt.",
+       "vi": "được nhiều người ưa chuộng",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "page": 61,
+     "sceneZh": "王静和李进在商场买东西",
+     "scenePinyin": "Wáng Jìng hé Lǐ Jìn zài shāngchǎng mǎi dōngxi",
+     "audio": "audio/hsk4/05-2.mp3",
+     "lines": [
+      {
+       "speaker": "王静",
+       "zh": "咱家的冰箱太旧了，商场正好打折，我们顺便也买一台吧。",
+       "pinyin": "Zán jiā de bīngxiāng tài jiù le, shāngchǎng zhènghǎo dǎ zhé, wǒmen shùnbiàn yě mǎi yì tái ba.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "今天买的东西太多了。再说，这个月家里已经花了五千多了。",
+       "pinyin": "Jīntiān mǎi de dōngxi tài duō le. Zàishuō, zhège yuè jiā li yǐjīng huāle wǔqiān duō le.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "这么多？你不会是记错了吧？",
+       "pinyin": "Zhème duō? Nǐ bú huì shì jìcuò le ba?",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "没错。上个星期光买沙发就花了两千多。",
+       "pinyin": "Méi cuò. Shàng ge xīngqī guāng mǎi shāfā jiù huāle liǎngqiān duō.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "但是咱家的冰箱实在太旧了，制冷效果也不太好了，还是买个新的吧。",
+       "pinyin": "Dànshì zán jiā de bīngxiāng shízài tài jiù le, zhìlěng xiàoguǒ yě bú tài hǎo le, háishi mǎi ge xīn de ba.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "那好吧，我带的现金不够，用你的信用卡吧。",
+       "pinyin": "Nà hǎo ba, wǒ dài de xiànjīn bú gòu, yòng nǐ de xìnyòngkǎ ba.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "顺便",
+       "pinyin": "shùnbiàn",
+       "pos": "phó.",
+       "vi": "nhân tiện",
+       "supplementary": false
+      },
+      {
+       "hanzi": "台",
+       "pinyin": "tái",
+       "pos": "lượng.",
+       "vi": "(được dùng cho máy móc) cái, chiếc",
+       "supplementary": false
+      },
+      {
+       "hanzi": "光",
+       "pinyin": "guāng",
+       "pos": "phó.",
+       "vi": "chỉ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "实在",
+       "pinyin": "shízài",
+       "pos": "phó.",
+       "vi": "kỳ thực, quả thực",
+       "supplementary": false
+      },
+      {
+       "hanzi": "制冷",
+       "pinyin": "zhìlěng",
+       "pos": "đgt.",
+       "vi": "làm lạnh, ướp lạnh",
+       "supplementary": true
+      },
+      {
+       "hanzi": "效果",
+       "pinyin": "xiàoguǒ",
+       "pos": "dt.",
+       "vi": "hiệu quả",
+       "supplementary": false
+      },
+      {
+       "hanzi": "现金",
+       "pinyin": "xiànjīn",
+       "pos": "dt.",
+       "vi": "tiền mặt",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "page": 62,
+     "sceneZh": "李进和王静在超市买礼物",
+     "scenePinyin": "Lǐ Jìn hé Wáng Jìng zài chāoshì mǎi lǐwù",
+     "audio": "audio/hsk4/05-3.mp3",
+     "lines": [
+      {
+       "speaker": "李进",
+       "zh": "李老师邀请咱们去他家做客，给他带点儿什么礼物好呢？",
+       "pinyin": "Lǐ lǎoshī yāoqǐng zánmen qù tā jiā zuò kè, gěi tā dài diǎnr shénme lǐwù hǎo ne?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "他很喜欢葡萄酒，我们就给他买两瓶葡萄酒吧。",
+       "pinyin": "Tā hěn xǐhuan pútaojiǔ, wǒmen jiù gěi tā mǎi liǎng píng pútaojiǔ ba.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "可是这里有这么多种，你知道哪种好吗？",
+       "pinyin": "Kěshì zhèli yǒu zhème duō zhǒng, nǐ zhīdào nǎ zhǒng hǎo ma?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "我觉得这种不错，你看它酒瓶做得都这么艺术。而且电视上经常有它的广告，我想味道应该不错。",
+       "pinyin": "Wǒ juéde zhè zhǒng búcuò, nǐ kàn tā jiǔpíng zuò de dōu zhème yìshù. Érqiě diànshì shang jīngcháng yǒu tā de guǎnggào, wǒ xiǎng wèidào yīnggāi búcuò.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "广告只会介绍优点，却不会说它的缺点。实际上，很多东西并不像广告上说的那么好，所以不能完全相信广告。",
+       "pinyin": "Guǎnggào zhǐ huì jièshào yōudiǎn, què bú huì shuō tā de quēdiǎn. Shíjìshang, hěn duō dōngxi bìng bú xiàng guǎnggào shang shuō de nàme hǎo, suǒyǐ bù néng wánquán xiāngxìn guǎnggào.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "你说的也对。",
+       "pinyin": "Nǐ shuō de yě duì.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "邀请",
+       "pinyin": "yāoqǐng",
+       "pos": "đgt.",
+       "vi": "mời",
+       "supplementary": false
+      },
+      {
+       "hanzi": "葡萄",
+       "pinyin": "pútao",
+       "pos": "dt.",
+       "vi": "quả nho",
+       "supplementary": false
+      },
+      {
+       "hanzi": "艺术",
+       "pinyin": "yìshù",
+       "pos": "dt./tt.",
+       "vi": "nghệ thuật; có tính nghệ thuật",
+       "supplementary": false
+      },
+      {
+       "hanzi": "广告",
+       "pinyin": "guǎnggào",
+       "pos": "dt.",
+       "vi": "quảng cáo",
+       "supplementary": false
+      },
+      {
+       "hanzi": "味道",
+       "pinyin": "wèidào",
+       "pos": "dt.",
+       "vi": "mùi vị",
+       "supplementary": false
+      },
+      {
+       "hanzi": "优点",
+       "pinyin": "yōudiǎn",
+       "pos": "dt.",
+       "vi": "ưu điểm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "实际",
+       "pinyin": "shíjì",
+       "pos": "dt.",
+       "vi": "thực tế",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 4,
+     "page": 66,
+     "audio": "audio/hsk4/05-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "买衣服只考虑价格当然不好，但是只考虑买好看的也不一定对。",
+       "pinyin": "Mǎi yīfu zhǐ kǎolǜ jiàgé dāngrán bù hǎo, dànshì zhǐ kǎolǜ mǎi hǎokàn de yě bù yídìng duì.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "我买衣服的标准是“只买对的，不买贵的”。",
+       "pinyin": "Wǒ mǎi yīfu de biāozhǔn shì “zhǐ mǎi duì de, bù mǎi guì de”.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "第一，自己穿着舒服；第二，衣服的质量要好，而且又不能太贵。",
+       "pinyin": "Dì yī, zìjǐ chuānzhe shūfu; dì èr, yīfu de zhìliàng yào hǎo, érqiě yòu bù néng tài guì.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "对我来说，衣服的样子流行不流行并不是很重要。",
+       "pinyin": "Duì wǒ lái shuō, yīfu de yàngzi liúxíng bu liúxíng bìng bú shì hěn zhòngyào.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "很多年龄大的人喜欢在打折的时候买便宜的衣服，但对那些衣服是不是适合自己却考虑得不多。",
+       "pinyin": "Hěn duō niánlíng dà de rén xǐhuan zài dǎ zhé de shíhou mǎi piányi de yīfu, dàn duì nàxiē yīfu shì bu shì shìhé zìjǐ què kǎolǜ de bù duō.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "这点是我理解不了的，因为如果不适合自己，即使花钱很少，也是一种浪费。",
+       "pinyin": "Zhè diǎn shì wǒ lǐjiě bu liǎo de, yīnwèi rúguǒ bú shìhé zìjǐ, jíshǐ huā qián hěn shǎo, yě shì yì zhǒng làngfèi.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "考虑",
+       "pinyin": "kǎolǜ",
+       "pos": "đgt.",
+       "vi": "suy xét, cân nhắc",
+       "supplementary": false
+      },
+      {
+       "hanzi": "标准",
+       "pinyin": "biāozhǔn",
+       "pos": "dt.",
+       "vi": "tiêu chuẩn, chuẩn mực",
+       "supplementary": false
+      },
+      {
+       "hanzi": "样子",
+       "pinyin": "yàngzi",
+       "pos": "dt.",
+       "vi": "kiểu dáng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "年龄",
+       "pinyin": "niánlíng",
+       "pos": "dt.",
+       "vi": "tuổi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "浪费",
+       "pinyin": "làngfèi",
+       "pos": "đgt.",
+       "vi": "lãng phí, hoang phí",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 66,
+     "audio": "audio/hsk4/05-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "现在网上购物变得越来越流行了，年轻人尤其喜欢在网上买东西。",
+       "pinyin": "Xiànzài wǎng shang gòu wù biàn de yuè lái yuè liúxíng le, niánqīng rén yóuqí xǐhuan zài wǎng shang mǎi dōngxi.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "在网上几乎什么都可以买到，你可以上网买书、买衣服、买包，还可以买家具、买手机。",
+       "pinyin": "Zài wǎng shang jīhū shénme dōu kěyǐ mǎidào, nǐ kěyǐ shàng wǎng mǎi shū, mǎi yīfu, mǎi bāo, hái kěyǐ mǎi jiājù, mǎi shǒujī.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "网上购物能够受到人们的喜爱，原因主要有两个：首先，网上的东西很多，而且比去商店买便宜，这是吸引人们购买的主要原因。",
+       "pinyin": "Wǎng shang gòu wù nénggòu shòudào rénmen de xǐ'ài, yuányīn zhǔyào yǒu liǎng ge: Shǒuxiān, wǎng shang de dōngxi hěn duō, érqiě bǐ qù shāngdiàn mǎi piányi, zhè shì xīyǐn rénmen gòumǎi de zhǔyào yuányīn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "其次，人们可以在任何时间上网购买自己喜欢的东西，卖家可以把你买的东西寄到你办公室或者家里，非常方便。",
+       "pinyin": "Qícì, rénmen kěyǐ zài rènhé shíjiān shàng wǎng gòumǎi zìjǐ xǐhuan de dōngxi, màijiā kěyǐ bǎ nǐ mǎi de dōngxi jìdào nǐ bàngōngshì huòzhě jiā li, fēicháng fāngbiàn.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "购物",
+       "pinyin": "gòu wù",
+       "pos": null,
+       "vi": "mua sắm, mua hàng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "尤其",
+       "pinyin": "yóuqí",
+       "pos": "phó.",
+       "vi": "đặc biệt là, nhất là",
+       "supplementary": false
+      },
+      {
+       "hanzi": "受到",
+       "pinyin": "shòudào",
+       "pos": "đgt.",
+       "vi": "nhận được",
+       "supplementary": false
+      },
+      {
+       "hanzi": "任何",
+       "pinyin": "rènhé",
+       "pos": "đt.",
+       "vi": "bất cứ, bất kỳ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "寄",
+       "pinyin": "jì",
+       "pos": "đgt.",
+       "vi": "gửi",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "肯定",
+     "titleVi": "肯定",
+     "page": 63,
+     "bodyVi": "肯定 có thể được dùng làm phó từ với nghĩa là nhất định, không nghi ngờ.\n肯定 cũng có thể được dùng làm tính từ và mang nghĩa là chắc chắn, rõ ràng.\nKhi làm tính từ, 肯定 còn có nghĩa là thừa nhận, đúng.",
+     "examples": [
+      {
+       "zh": "您放心，质量肯定不“打折”。"
+      },
+      {
+       "zh": "每天喝一点儿葡萄酒，对身体是有好处的。但是不能喝太多，喝太多酒肯定对身体不好。"
+      },
+      {
+       "zh": "不能肯定的事、没发生过的事，最好不要说。"
+      },
+      {
+       "zh": "“你羡慕浪漫的爱情吗？”相信大部分人的回答都是肯定的。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 那个公园几点关门？ B: 可能是六点，也可能是六点半，____。（肯定）",
+       "A: 快点儿，不早了，咱们别迟到了。 B: 你放心，____。（肯定）",
+       "A: 那份调查下个月能完成吗？ B: 没问题，____。（肯定）"
+      ]
+     }
+    },
+    {
+     "titleZh": "再说",
+     "titleVi": "再说",
+     "page": 64,
+     "bodyVi": "再说 có thể được dùng làm động từ, diễn tả ý gác lại (việc gì) để giải quyết hay suy xét sau.\n再说 cũng có thể được dùng làm liên từ để bổ sung một tình huống nữa cho những điều đã được đề cập trước đó.",
+     "examples": [
+      {
+       "zh": "现在的事，做了再说；以后的事，以后再说。"
+      },
+      {
+       "zh": "A：你不是很喜欢那件大衣吗？怎么不买了呢？B：我真的很喜欢，不过没我的号了，下次再说吧。"
+      },
+      {
+       "zh": "今天买的东西太多了。再说，这个月家里已经花了五千多了。"
+      },
+      {
+       "zh": "A：你飞机几点的？怎么还不准备？B：晚上八点的，不用急，再说，我就去几天，不用带多少东西。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "你身体不好，____你就别去了。（再说）",
+       "A: 这个商场的衣服正在打折，咱们多买几件吧。 B: 钱不够了，____。（再说）",
+       "A: 这次旅行你参加吗？ B: 我不想参加，因为我最近比较忙，____。（再说）"
+      ]
+     }
+    },
+    {
+     "titleZh": "实际",
+     "titleVi": "实际",
+     "page": 64,
+     "bodyVi": "实际 có thể được dùng làm danh từ để chỉ sự vật hay tình huống tồn tại khách quan.\n实际 cũng có thể được dùng làm tính từ và mang nghĩa là thực tế, cụ thể.\nPhó từ 实际上 có nghĩa là trong thực tế, thường được dùng để chuyển ý.",
+     "examples": [
+      {
+       "zh": "你们做计划应该联系实际。"
+      },
+      {
+       "zh": "A：听说你大学二年级的时候就开始在广告公司工作了。这样做不会影响你的学习吗？B：我认为不会，实际工作能让我更理解书本上的知识。"
+      },
+      {
+       "zh": "要想别人对你好，你得先对别人好。实际上，我们很多人做不到这一点。"
+      },
+      {
+       "zh": "广告只会介绍优点，却不会说它的缺点。实际上，很多东西并不像广告上说的那么好，所以不能完全相信广告。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "A: 小说里的爱情总是很吸引人，男的很帅，女的很漂亮，他们经常唱歌跳舞，一起去世界各地旅游。 B: 但这到底只是故事，____。（实际）",
+       "“光说不练”的意思是有些人只是嘴上说说，____。（实际上）",
+       "有些人喜欢不停地换工作，他们总以为新工作一定比现在的好。____。（实际上）"
+      ]
+     }
+    },
+    {
+     "titleZh": "对……来说",
+     "titleVi": "对……来说",
+     "page": 67,
+     "bodyVi": "对…来说 diễn tả ý nhìn nhận vấn đề từ góc độ nào đó.",
+     "examples": [
+      {
+       "zh": "对我来说，衣服的样子流行不流行并不是很重要。"
+      },
+      {
+       "zh": "对一个女人来说，漂亮、聪明都很重要，但其实更重要的是快乐。"
+      },
+      {
+       "zh": "一杯水，对一条小鱼来说，可能很有帮助，它可以在里面游得很好。但是，对一条大鱼来说，一杯水是没有什么帮助的，它需要的是一条河。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "出国留学____。（对……来说）",
+       "北京是个不错的地方，特别是____。（对……来说）",
+       "妈妈总是为我结婚的事情着急，但是我觉得自己还很年轻，不想这么早结婚。____。（对……来说）"
+      ]
+     }
+    },
+    {
+     "titleZh": "尤其",
+     "titleVi": "尤其",
+     "page": 68,
+     "bodyVi": "Phó từ 尤其 chỉ mức độ tăng thêm. Vế câu thứ nhất thường đưa ra một tình huống tổng thể, vế câu thứ hai dùng 尤其 để chỉ ra khía cạnh nổi bật nhất trong tình huống tổng thể đó.",
+     "examples": [
+      {
+       "zh": "您女儿真可爱，长得真像您，尤其是眼睛。"
+      },
+      {
+       "zh": "现在网上购物变得越来越流行了，年轻人尤其喜欢在网上买东西。"
+      },
+      {
+       "zh": "为了健康，我们应该每年都去医院做一次身体检查，尤其是那些四五十岁的人，这样可以早一些发现问题。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "我特别喜欢运动，____。（尤其）",
+       "这家店的面条做得很不错，____。（尤其）",
+       "无论做什么事情，都要注意方法，____。（尤其）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：尤其—特别",
+     "titleVi": "比一比：尤其—特别",
+     "page": 68,
+     "bodyVi": "Điểm giống nhau: 尤其 và 特别 đều có thể được dùng làm phó từ để chỉ khía cạnh nổi bật nhất trong tổng thể hoặc nổi bật nhất khi so sánh với các sự vật khác. Cả hai từ này thường đứng ở phần sau của câu (★).\nĐiểm khác nhau:\n1. Trong trường hợp ★, sau 尤其 có thể có hoặc không có 是, sau 特别 thường có 是.\n2. Khi làm phó từ, 特别 còn có nghĩa là vô cùng, rất; 尤其 không có nghĩa này.\n3. 特别 có thể được dùng làm tính từ với nghĩa là không giống những thứ còn lại, không bình thường; 尤其 không được dùng cho trường hợp này.",
+     "examples": [
+      {
+       "zh": "我对音乐很感兴趣，尤其/特别是贝多芬（Bèiduōfēn, Beethoven）的音乐，我喜欢极了。"
+      },
+      {
+       "zh": "这次活动办得很不错，尤其王老师讲的那个故事，给我留下很深的印象。"
+      },
+      {
+       "zh": "这次活动办得很不错，尤其/特别是王老师讲的那个故事，给我留下很深的印象。"
+      },
+      {
+       "zh": "那本小说讲了一个爱情故事，很浪漫，让人特别感动。"
+      },
+      {
+       "zh": "如果您有什么特别要求或任何不清楚的地方，请和我们联系。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (尤其/特别) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 特别.",
+      "items": [
+       "考试做题前首先要想清楚问题的意思，____是在做数学题的时候。",
+       "她从来没有见过这么大的雪，____高兴，所以在外边玩儿了很长时间。",
+       "这家饭馆的面味道很____，在当地非常受欢迎。",
+       "她换上了新买的那双鞋，穿了一条裙子，看上去____好看，又说又笑，好像变了一个人。",
+       "现在对历史感兴趣的人越来越少了，所以我写了几本书，希望能引起人们的注意，____年轻人。"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 6,
+   "titleZh": "一分钱一分货。",
+   "titlePinyin": "Yì fēn qián yì fēn huò.",
+   "titleVi": "Tiền nào của nấy.",
+   "bookPage": 74,
+   "texts": [
+    {
+     "n": 1,
+     "page": 75,
+     "sceneZh": "张远和李进聊李进昨晚的购物经历",
+     "scenePinyin": "Zhāng Yuǎn hé Lǐ Jìn liáo Lǐ Jìn zuó wǎn de gòuwù jīnglì",
+     "audio": "audio/hsk4/06-1.mp3",
+     "lines": [
+      {
+       "speaker": "张远",
+       "zh": "昨天晚上我给你打电话一直没人接，你忙什么呢？",
+       "pinyin": "Zuótiān wǎnshang wǒ gěi nǐ dǎ diànhuà yìzhí méi rén jiē, nǐ máng shénme ne?",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "昨天妻子让我陪她去超市买果汁。我把手机忘在家里了。",
+       "pinyin": "Zuótiān qīzi ràng wǒ péi tā qù chāoshì mǎi guǒzhī. Wǒ bǎ shǒujī wàng zài jiā li le.",
+       "vi": null
+      },
+      {
+       "speaker": "张远",
+       "zh": "买这么点儿东西也用不了那么长时间啊！",
+       "pinyin": "Mǎi zhème diǎnr dōngxi yě yòng bu liǎo nàme cháng shíjiān a!",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "我们先去逛了会儿商场。一进门，售货员就热情地为我们介绍这、介绍那，她买了一条裤子、一件衬衫、两双袜子，然后我们就高高兴兴地回家了。",
+       "pinyin": "Wǒmen xiān qù guàngle huìr shāngchǎng. Yí jìn mén, shòuhuòyuán jiù rèqíng de wèi wǒmen jièshào zhè, jièshào nà, tā mǎile yì tiáo kùzi, yí jiàn chènshān, liǎng shuāng wàzi, ránhòu wǒmen jiù gāogāoxìngxìng de huí jiā le.",
+       "vi": null
+      },
+      {
+       "speaker": "张远",
+       "zh": "买东西时我只看自己想买的，而且喜欢自己看、自己选，不希望被别人打扰。",
+       "pinyin": "Mǎi dōngxi shí wǒ zhǐ kàn zìjǐ xiǎng mǎi de, érqiě xǐhuan zìjǐ kàn, zìjǐ xuǎn, bù xīwàng bèi biérén dǎrǎo.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "是啊！回家以后，我才发现，竟然忘了去商场的超市买果汁！",
+       "pinyin": "Shì a! Huí jiā yǐhòu, wǒ cái fāxiàn, jìngrán wàngle qù shāngchǎng de chāoshì mǎi guǒzhī!",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "果汁",
+       "pinyin": "guǒzhī",
+       "pos": "dt.",
+       "vi": "nước trái cây",
+       "supplementary": false
+      },
+      {
+       "hanzi": "售货员",
+       "pinyin": "shòuhuòyuán",
+       "pos": "dt.",
+       "vi": "nhân viên bán hàng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "袜子",
+       "pinyin": "wàzi",
+       "pos": "dt.",
+       "vi": "tất, vớ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "打扰",
+       "pinyin": "dǎrǎo",
+       "pos": "đgt.",
+       "vi": "quấy rầy, làm phiền",
+       "supplementary": false
+      },
+      {
+       "hanzi": "竟然",
+       "pinyin": "jìngrán",
+       "pos": "phó.",
+       "vi": "(diễn tả sự bất ngờ) không ngờ, mà, vậy mà",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "page": 75,
+     "sceneZh": "王静在商店买西红柿",
+     "scenePinyin": "Wáng Jìng zài shāngdiàn mǎi xīhóngshì",
+     "audio": "audio/hsk4/06-2.mp3",
+     "lines": [
+      {
+       "speaker": "王静",
+       "zh": "西红柿新鲜吗？怎么卖？",
+       "pinyin": "Xīhóngshì xīnxiān ma? Zěnme mài?",
+       "vi": null
+      },
+      {
+       "speaker": "售货员",
+       "zh": "七块钱一斤，您放心，保证百分之百新鲜。",
+       "pinyin": "Qī kuài qián yì jīn, nín fàng xīn, bǎozhèng bǎi fēn zhī bǎi xīnxiān.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "怎么这么贵啊！我记得昨天才三块五一斤，今天的价格是昨天的两倍。",
+       "pinyin": "Zěnme zhème guì a! Wǒ jìde zuótiān cái sān kuài wǔ yì jīn, jīntiān de jiàgé shì zuótiān de liǎng bèi.",
+       "vi": null
+      },
+      {
+       "speaker": "售货员",
+       "zh": "您问的这种是“绿色”的。一分钱一分货。每天吃一两个这种新鲜的西红柿，对皮肤有好处。",
+       "pinyin": "Nín wèn de zhè zhǒng shì “lǜsè” de. Yì fēn qián yì fēn huò. Měi tiān chī yì liǎng ge zhè zhǒng xīnxiān de xīhóngshì, duì pífū yǒu hǎochù.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "好，那我先买几个尝尝。",
+       "pinyin": "Hǎo, nà wǒ xiān mǎi jǐ ge chángchang.",
+       "vi": null
+      },
+      {
+       "speaker": "售货员",
+       "zh": "好的，给您西红柿，一共两斤，十四块。",
+       "pinyin": "Hǎo de, gěi nín xīhóngshì, yígòng liǎng jīn, shísì kuài.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "西红柿",
+       "pinyin": "xīhóngshì",
+       "pos": "dt.",
+       "vi": "cà chua",
+       "supplementary": false
+      },
+      {
+       "hanzi": "百分之",
+       "pinyin": "bǎi fēn zhī",
+       "pos": null,
+       "vi": "phần trăm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "倍",
+       "pinyin": "bèi",
+       "pos": "lượng.",
+       "vi": "lần",
+       "supplementary": false
+      },
+      {
+       "hanzi": "皮肤",
+       "pinyin": "pífū",
+       "pos": "dt.",
+       "vi": "da",
+       "supplementary": false
+      },
+      {
+       "hanzi": "好处",
+       "pinyin": "hǎochù",
+       "pos": "dt.",
+       "vi": "lợi ích, điều tốt",
+       "supplementary": false
+      },
+      {
+       "hanzi": "尝",
+       "pinyin": "cháng",
+       "pos": "đgt.",
+       "vi": "thưởng thức, nếm",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "page": 76,
+     "sceneZh": "李进在商场买行李箱",
+     "scenePinyin": "Lǐ Jìn zài shāngchǎng mǎi xínglixiāng",
+     "audio": "audio/hsk4/06-3.mp3",
+     "lines": [
+      {
+       "speaker": "售货员",
+       "zh": "先生，我们店的行李箱都在这里，请问您要什么样的？",
+       "pinyin": "Xiānsheng, wǒmen diàn de xínglixiāng dōu zài zhèli, qǐngwèn nín yào shénme yàng de?",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "我想买一个轻一点儿的。",
+       "pinyin": "Wǒ xiǎng mǎi yí ge qīng yìdiǎnr de.",
+       "vi": null
+      },
+      {
+       "speaker": "售货员",
+       "zh": "您看看这个，不管从价格方面看，还是从质量上看，都是值得考虑的。",
+       "pinyin": "Nín kànkan zhège, bùguǎn cóng jiàgé fāngmiàn kàn, háishi cóng zhìliàng shang kàn, dōu shì zhídé kǎolǜ de.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "质量是不错。请问这个多少钱？",
+       "pinyin": "Zhìliàng shì búcuò. Qǐngwèn zhège duōshao qián?",
+       "vi": null
+      },
+      {
+       "speaker": "售货员",
+       "zh": "现在我们商场正好有打折活动，打完折是999。另外，一年内我们都负责免费修理。",
+       "pinyin": "Xiànzài wǒmen shāngchǎng zhènghǎo yǒu dǎ zhé huódòng, dǎwán zhé shì jiǔbǎi jiǔshí jiǔ. Lìngwài, yì nián nèi wǒmen dōu fùzé miǎn fèi xiūlǐ.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "你们的服务不错，价格也可以，就买这个吧。",
+       "pinyin": "Nǐmen de fúwù búcuò, jiàgé yě kěyǐ, jiù mǎi zhège ba.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "轻",
+       "pinyin": "qīng",
+       "pos": "tt.",
+       "vi": "nhẹ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "方面",
+       "pinyin": "fāngmiàn",
+       "pos": "dt.",
+       "vi": "khía cạnh, phương diện",
+       "supplementary": false
+      },
+      {
+       "hanzi": "值得",
+       "pinyin": "zhídé",
+       "pos": "đgt.",
+       "vi": "đáng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "活动",
+       "pinyin": "huódòng",
+       "pos": "dt.",
+       "vi": "hoạt động",
+       "supplementary": false
+      },
+      {
+       "hanzi": "内",
+       "pinyin": "nèi",
+       "pos": "dt.",
+       "vi": "(bên) trong",
+       "supplementary": false
+      },
+      {
+       "hanzi": "免费",
+       "pinyin": "miǎn fèi",
+       "pos": "đgt.",
+       "vi": "miễn phí",
+       "supplementary": false
+      },
+      {
+       "hanzi": "修理",
+       "pinyin": "xiūlǐ",
+       "pos": "đgt.",
+       "vi": "sửa chữa",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 4,
+     "page": 80,
+     "audio": "audio/hsk4/06-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "顾客朋友们，为了感谢大家的支持，我们书店今天举行“购书送好礼”活动，购书满100元送一个笔记本，满200元送一本词典。",
+       "pinyin": "Gùkè péngyoumen, wèile gǎnxiè dàjiā de zhīchí, wǒmen shūdiàn jīntiān jǔxíng “Gòu shū sòng hǎo lǐ” huódòng, gòu shū mǎn yìbǎi yuán sòng yí ge bǐjìběn, mǎn èrbǎi yuán sòng yì běn cídiǎn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "另外，一些图书还有打折活动，其中，小说7.5折，地图8折，留学考试用书6折。",
+       "pinyin": "Lìngwài, yìxiē túshū hái yǒu dǎ zhé huódòng, qízhōng, xiǎoshuō qīwǔ zhé, dìtú bā zhé, liúxué kǎoshì yòngshū liù zhé.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "如果购书满500元可免费办会员卡，以后购书可打8折。",
+       "pinyin": "Rúguǒ gòu shū mǎn wǔbǎi yuán kě miǎn fèi bàn huìyuánkǎ, yǐhòu gòu shū kě dǎ bā zhé.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "今天过生日的朋友和所有的小朋友还可以获得一份小礼物。",
+       "pinyin": "Jīntiān guò shēngrì de péngyou hé suǒyǒu de xiǎopéngyou hái kěyǐ huòdé yí fèn xiǎo lǐwù.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "欢迎大家选购！",
+       "pinyin": "Huānyíng dàjiā xuǎngòu!",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "支持",
+       "pinyin": "zhīchí",
+       "pos": "đgt.",
+       "vi": "ủng hộ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "举行",
+       "pinyin": "jǔxíng",
+       "pos": "đgt.",
+       "vi": "tổ chức (hội họp, thi đấu...)",
+       "supplementary": false
+      },
+      {
+       "hanzi": "满",
+       "pinyin": "mǎn",
+       "pos": "đgt.",
+       "vi": "(đạt đến một chỉ tiêu hay giới hạn) đủ, đầy, tròn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "其中",
+       "pinyin": "qízhōng",
+       "pos": "dt.",
+       "vi": "trong đó",
+       "supplementary": false
+      },
+      {
+       "hanzi": "小说",
+       "pinyin": "xiǎoshuō",
+       "pos": "dt.",
+       "vi": "tiểu thuyết",
+       "supplementary": false
+      },
+      {
+       "hanzi": "会员卡",
+       "pinyin": "huìyuánkǎ",
+       "pos": "dt.",
+       "vi": "thẻ hội viên",
+       "supplementary": true
+      },
+      {
+       "hanzi": "所有",
+       "pinyin": "suǒyǒu",
+       "pos": "tt.",
+       "vi": "tất cả, toàn bộ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "获得",
+       "pinyin": "huòdé",
+       "pos": "đgt.",
+       "vi": "được, lấy được",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 80,
+     "audio": "audio/hsk4/06-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "人们常说“一分钱一分货”，意思是东西的质量和价格有很大的关系，也可以说“便宜没好货，好货不便宜”，一般情况下，你花的钱越多，买的东西也就越好。",
+       "pinyin": "Rénmen cháng shuō “yì fēn qián yì fēn huò”, yìsi shì dōngxi de zhìliàng hé jiàgé yǒu hěn dà de guānxi, yě kěyǐ shuō “piányi méi hǎo huò, hǎo huò bù piányi”, yìbān qíngkuàng xia, nǐ huā de qián yuè duō, mǎi de dōngxi yě jiù yuè hǎo.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "其实也不一定都是这样的。",
+       "pinyin": "Qíshí yě bù yídìng dōu shì zhèyàng de.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "有的时候，质量很好的东西也会很便宜。",
+       "pinyin": "Yǒu de shíhou, zhìliàng hěn hǎo de dōngxi yě huì hěn piányi.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "例如，春天来了，冬天的衣服就会打折，质量很好，还很便宜，花很少的钱就可以买到。",
+       "pinyin": "Lìrú, chūntiān lái le, dōngtiān de yīfu jiù huì dǎ zhé, zhìliàng hěn hǎo, hái hěn piányi, huā hěn shǎo de qián jiù kěyǐ mǎidào.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "一到节日，商场也会举办各种各样的活动，降低价格，这个时候我们也可以买到又便宜又好的东西。",
+       "pinyin": "Yí dào jiérì, shāngchǎng yě huì jǔbàn gè zhǒng gè yàng de huódòng, jiàngdī jiàgé, zhège shíhou wǒmen yě kěyǐ mǎidào yòu piányi yòu hǎo de dōngxi.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "情况",
+       "pinyin": "qíngkuàng",
+       "pos": "dt.",
+       "vi": "tình hình, tình huống",
+       "supplementary": false
+      },
+      {
+       "hanzi": "例如",
+       "pinyin": "lìrú",
+       "pos": "đgt.",
+       "vi": "lấy ví dụ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "举办",
+       "pinyin": "jǔbàn",
+       "pos": "đgt.",
+       "vi": "tổ chức, tiến hành",
+       "supplementary": false
+      },
+      {
+       "hanzi": "各",
+       "pinyin": "gè",
+       "pos": "đt.",
+       "vi": "các, mọi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "降低",
+       "pinyin": "jiàngdī",
+       "pos": "đgt.",
+       "vi": "giảm, hạ",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "竟然",
+     "titleVi": "竟然",
+     "page": 77,
+     "bodyVi": "Phó từ 竟然 được dùng trước động từ hoặc tính từ để chỉ sự việc không ngờ, nằm ngoài dự đoán.",
+     "examples": [
+      {
+       "zh": "这个歌特别好听，最近很流行，你竟然没听过？"
+      },
+      {
+       "zh": "来这家饭馆吃饭的人竟然这么多，排队都排到门口外边去了！"
+      },
+      {
+       "zh": "回家以后，我才发现，竟然忘了去商场的超市买果汁！"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "在我听来，上海话和北京话几乎完全不同，____。（竟然）",
+       "真是没想到，____，我几乎没认出你来。（竟然）",
+       "A: 这么远的路，____？（竟然） B: 今天天气好，而且我喜欢骑自行车，又能锻炼身体，不好吗？"
+      ]
+     }
+    },
+    {
+     "titleZh": "倍",
+     "titleVi": "倍",
+     "page": 77,
+     "bodyVi": "Lượng từ 倍 chỉ số lần. Đây là lượng từ độc lập. Thông thường, theo sau 倍 không có danh từ.",
+     "examples": [
+      {
+       "zh": "二的五倍是十。"
+      },
+      {
+       "zh": "我的工资是每月5000块，他的工资是我的两倍。"
+      },
+      {
+       "zh": "我记得昨天才三块五一斤，今天的价格是昨天的两倍。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "200是____。（倍）",
+       "每年七八月，有很多游客来这儿玩儿，最多的时候____。（倍）",
+       "A: 今年咱们公司的收入怎么样？ B: ____。（倍）"
+      ]
+     }
+    },
+    {
+     "titleZh": "值得",
+     "titleVi": "值得",
+     "page": 78,
+     "bodyVi": "Động từ 值得 diễn tả rằng việc gì đó đáng thực hiện và sẽ mang lại kết quả tốt.",
+     "examples": [
+      {
+       "zh": "您看看这个，不管从价格方面看，还是从质量上看，都是值得考虑的。"
+      },
+      {
+       "zh": "你应该改改自己的脾气，别总是为一点儿小事生气，不值得。"
+      },
+      {
+       "zh": "我们总是很容易看到一个人的缺点，但是别忘了，他身上的优点更值得我们去发现、去学习。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "这件衣服____。（值得）",
+       "A: 你觉得这个办法怎么样？会有效果吗？ B: ____。（值得）",
+       "A: 你学法律一定很苦很累吧？ B: 是，不过____。（值得）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：值得—值",
+     "titleVi": "比一比：值得—值",
+     "page": 78,
+     "bodyVi": "Điểm giống nhau: 值得 và 值 đều có thể được dùng để diễn tả rằng làm việc gì đó là có ý nghĩa hay cho biết việc gì đó đáng thực hiện (★).\nĐiểm khác nhau:\n1. Trong trường hợp ★, 值得 là động từ, theo sau nó có thể là động từ hay một vế câu; còn 值 là tính từ, thông thường theo sau nó không có thành phần khác.\n2. 值得 và 值 đều có thể được dùng làm động từ nhưng mang nghĩa khác nhau. 值得 có nghĩa là giá tiền hợp lý, theo sau nó là động từ hay cụm động từ; còn 值 có nghĩa là hàng hóa tương đương với giá tiền, theo sau nó là số tiền.",
+     "examples": [
+      {
+       "zh": "这个调查对今后的工作很有用，花再多时间也值得/值。"
+      },
+      {
+       "zh": "别生气了，咱们不值得为这么点儿小事生气。"
+      },
+      {
+       "zh": "为这么点儿小事生气，一点儿也不值。"
+      },
+      {
+       "zh": "这个沙发价钱不贵，质量又好，值得买。"
+      },
+      {
+       "zh": "这个手机值五千块。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (值得/值) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 值得.",
+      "items": [
+       "花了两个小时看这么个没意思的电影，你说____吗？",
+       "这本书____一看。",
+       "这瓶葡萄酒____一千块。",
+       "这个问题____大家注意。",
+       "一件毛衣不____花两千块。"
+      ]
+     }
+    },
+    {
+     "titleZh": "其中",
+     "titleVi": "其中",
+     "page": 81,
+     "bodyVi": "Danh từ 其中 có nghĩa là trong đó, trong số đó, được dùng để chỉ phạm vi hay vị trí.",
+     "examples": [
+      {
+       "zh": "我们不仅要会读书，还要会选择其中的好书来读。"
+      },
+      {
+       "zh": "虽然妻子工作很忙，但是她忙在其中也乐在其中。"
+      },
+      {
+       "zh": "一些图书还有打折活动，其中，小说7.5折，地图8折，留学考试用书6折。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "很多人能取得成功，____。（其中）",
+       "我有很多爱好，____。（其中）",
+       "虽然联系老同学聚会比较麻烦，____。（其中）"
+      ]
+     }
+    },
+    {
+     "titleZh": "（在）……下",
+     "titleVi": "（在）……下",
+     "page": 82,
+     "bodyVi": "Thành phần đứng giữa “(在)…下” thường là một danh từ hay động từ có hai âm tiết kèm theo từ bổ nghĩa đứng trước nó. Cấu trúc này được dùng để chỉ một điều kiện, tình huống.",
+     "examples": [
+      {
+       "zh": "一般情况下，你花的钱越多，买的东西也就越好。"
+      },
+      {
+       "zh": "在冬天比较冷的情况下，吃碗热面条会让人觉得很舒服。"
+      },
+      {
+       "zh": "在老师和同学们的帮助下，他的汉语提高得非常快。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "考试时别紧张，____。（在……下）",
+       "A: 我今年已经换了三次工作了。 B: ____。（……下）",
+       "A: 游戏教学不仅让学生学到了知识，更重要的是提供了快乐的学习环境。 B: 是啊，____。（在……下）"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 7,
+   "titleZh": "最好的医生是自己。",
+   "titlePinyin": "Zuì hǎo de yīshēng shì zìjǐ.",
+   "titleVi": "Bác sĩ tốt nhất là bản thân.",
+   "bookPage": 86,
+   "texts": [
+    {
+     "n": 1,
+     "page": 87,
+     "sceneZh": "小李和小林聊天气和身体情况",
+     "scenePinyin": "Xiǎo Lǐ hé Xiǎo Lín liáo tiānqì hé shēntǐ qíngkuàng",
+     "audio": "audio/hsk4/07-1.mp3",
+     "lines": [
+      {
+       "speaker": "小李",
+       "zh": "你的鼻子怎么流血了？快用纸擦擦。",
+       "pinyin": "Nǐ de bízi zěnme liú xiě le? Kuài yòng zhǐ cāca.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "我还不习惯北方的气候，估计是天气太干。今天天气不是很冷，你怎么穿这么多？",
+       "pinyin": "Wǒ hái bù xíguàn běifāng de qìhòu, gūjì shì tiānqì tài gān. Jīntiān tiānqì bú shì hěn lěng, nǐ zěnme chuān zhème duō?",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "就是因为昨天穿得太少，我都感冒了。",
+       "pinyin": "Jiù shì yīnwèi zuótiān chuān de tài shǎo, wǒ dōu gǎnmào le.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "最近感冒的人特别多。你去看医生了吗？",
+       "pinyin": "Zuìjìn gǎnmào de rén tèbié duō. Nǐ qù kàn yīshēng le ma?",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "没有，我只是咳嗽，有点儿头疼，不严重，多喝点儿水就好了。",
+       "pinyin": "Méiyǒu, wǒ zhǐ shì késou, yǒudiǎnr tóu téng, bù yánzhòng, duō hē diǎnr shuǐ jiù hǎo le.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "春天天气时冷时热，特别容易感冒。这时候一定要多注意保暖，另外，最好经常打开窗户换换空气。",
+       "pinyin": "Chūntiān tiānqì shí lěng shí rè, tèbié róngyì gǎnmào. Zhè shíhou yídìng yào duō zhùyì bǎo nuǎn, lìngwài, zuìhǎo jīngcháng dǎkāi chuānghu huànhuan kōngqì.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "流血",
+       "pinyin": "liú xiě",
+       "pos": "đgt.",
+       "vi": "chảy máu",
+       "supplementary": true
+      },
+      {
+       "hanzi": "擦",
+       "pinyin": "cā",
+       "pos": "đgt.",
+       "vi": "lau, chùi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "气候",
+       "pinyin": "qìhòu",
+       "pos": "dt.",
+       "vi": "khí hậu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "估计",
+       "pinyin": "gūjì",
+       "pos": "đgt.",
+       "vi": "đoán chừng, dự đoán",
+       "supplementary": false
+      },
+      {
+       "hanzi": "咳嗽",
+       "pinyin": "késou",
+       "pos": "đgt.",
+       "vi": "ho",
+       "supplementary": false
+      },
+      {
+       "hanzi": "严重",
+       "pinyin": "yánzhòng",
+       "pos": "tt.",
+       "vi": "nghiêm trọng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "窗户",
+       "pinyin": "chuānghu",
+       "pos": "dt.",
+       "vi": "cửa sổ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "空气",
+       "pinyin": "kōngqì",
+       "pos": "dt.",
+       "vi": "không khí",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "page": 87,
+     "sceneZh": "小夏和小雨聊小雨抽烟的事情",
+     "scenePinyin": "Xiǎo Xià hé Xiǎoyǔ liáo Xiǎoyǔ chōu yān de shìqing",
+     "audio": "audio/hsk4/07-2.mp3",
+     "lines": [
+      {
+       "speaker": "小夏",
+       "zh": "你咳嗽好点儿了吗？医生怎么说的？",
+       "pinyin": "Nǐ késou hǎo diǎnr le ma? Yīshēng zěnme shuō de?",
+       "vi": null
+      },
+      {
+       "speaker": "小雨",
+       "zh": "还是老样子，他让我以后不要再抽烟了。",
+       "pinyin": "Hái shì lǎo yàngzi, tā ràng wǒ yǐhòu búyào zài chōu yān le.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "抽烟对身体一点儿好处也没有。",
+       "pinyin": "Chōu yān duì shēntǐ yìdiǎnr hǎochù yě méiyǒu.",
+       "vi": null
+      },
+      {
+       "speaker": "小雨",
+       "zh": "我也知道，可是我觉得抽烟这个动作看上去很帅。",
+       "pinyin": "Wǒ yě zhīdào, kěshì wǒ juéde chōu yān zhège dòngzuò kàn shangqu hěn shuài.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "等你身体出现问题了，后悔就来不及了。",
+       "pinyin": "Děng nǐ shēntǐ chūxiàn wèntí le, hòuhuǐ jiù láibují le.",
+       "vi": null
+      },
+      {
+       "speaker": "小雨",
+       "zh": "其实家人也一直反对我抽烟，我自己却觉得没什么。但最近总是咳嗽，所以我有些担心了。",
+       "pinyin": "Qíshí jiārén yě yìzhí fǎnduì wǒ chōu yān, wǒ zìjǐ què juéde méi shénme. Dàn zuìjìn zǒngshì késou, suǒyǐ wǒ yǒuxiē dān xīn le.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "抽烟不仅对自己没好处，还会影响周围人的身体健康。为了你和你的家人，别再抽了。",
+       "pinyin": "Chōu yān bùjǐn duì zìjǐ méi hǎochù, hái huì yǐngxiǎng zhōuwéi rén de shēntǐ jiànkāng. Wèile nǐ hé nǐ de jiārén, bié zài chōu le.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "抽烟",
+       "pinyin": "chōu yān",
+       "pos": null,
+       "vi": "hút thuốc",
+       "supplementary": false
+      },
+      {
+       "hanzi": "动作",
+       "pinyin": "dòngzuò",
+       "pos": "dt.",
+       "vi": "động tác, hành động",
+       "supplementary": false
+      },
+      {
+       "hanzi": "帅",
+       "pinyin": "shuài",
+       "pos": "tt.",
+       "vi": "đẹp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "出现",
+       "pinyin": "chūxiàn",
+       "pos": "đgt.",
+       "vi": "xuất hiện, nảy sinh",
+       "supplementary": false
+      },
+      {
+       "hanzi": "后悔",
+       "pinyin": "hòuhuǐ",
+       "pos": "đgt.",
+       "vi": "ân hận",
+       "supplementary": false
+      },
+      {
+       "hanzi": "来不及",
+       "pinyin": "láibují",
+       "pos": "đgt.",
+       "vi": "không kịp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "反对",
+       "pinyin": "fǎnduì",
+       "pos": "đgt.",
+       "vi": "phản đối",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "page": 88,
+     "sceneZh": "小李和小林聊电脑对身体的影响",
+     "scenePinyin": "Xiǎo Lǐ hé Xiǎo Lín liáo diànnǎo duì shēntǐ de yǐngxiǎng",
+     "audio": "audio/hsk4/07-3.mp3",
+     "lines": [
+      {
+       "speaker": "小李",
+       "zh": "我最近眼睛总是跳，大夫说是因为我长时间看电脑，眼睛太累。",
+       "pinyin": "Wǒ zuìjìn yǎnjing zǒngshì tiào, dàifu shuō shì yīnwèi wǒ cháng shíjiān kàn diànnǎo, yǎnjing tài lèi.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "长时间坐在电脑前面工作，眼睛很容易累。最好是每过一小时就休息休息，然后再开始工作。",
+       "pinyin": "Cháng shíjiān zuò zài diànnǎo qiánmian gōngzuò, yǎnjing hěn róngyì lèi. Zuìhǎo shì měi guò yì xiǎoshí jiù xiūxi xiūxi, ránhòu zài kāishǐ gōngzuò.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "医生也这么说，他还告诉我要多向远处看看，尤其是多看看绿色的植物。",
+       "pinyin": "Yīshēng yě zhème shuō, tā hái gàosu wǒ yào duō xiàng yuǎn chù kànkan, yóuqí shì duō kànkan lǜsè de zhíwù.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "长时间对着电脑不仅对眼睛不好，身体也会不舒服。研究发现，如果人一天静坐超过6小时，就会影响身体健康。",
+       "pinyin": "Cháng shíjiān duìzhe diànnǎo bùjǐn duì yǎnjing bù hǎo, shēntǐ yě huì bù shūfu. Yánjiū fāxiàn, rúguǒ rén yì tiān jìng zuò chāoguò liù xiǎoshí, jiù huì yǐngxiǎng shēntǐ jiànkāng.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "是啊！像咱们这些久坐办公室的人要注意，有时间应该多站起来活动活动。",
+       "pinyin": "Shì a! Xiàng zánmen zhèxiē jiǔ zuò bàngōngshì de rén yào zhùyì, yǒu shíjiān yīnggāi duō zhàn qilai huódòng huódòng.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "好，咱们午饭后就去附近的公园散散步吧。",
+       "pinyin": "Hǎo, zánmen wǔfàn hòu jiù qù fùjìn de gōngyuán sànsan bù ba.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "大夫",
+       "pinyin": "dàifu",
+       "pos": "dt.",
+       "vi": "bác sĩ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "植物",
+       "pinyin": "zhíwù",
+       "pos": "dt.",
+       "vi": "thực vật",
+       "supplementary": false
+      },
+      {
+       "hanzi": "研究",
+       "pinyin": "yánjiū",
+       "pos": "đgt.",
+       "vi": "nghiên cứu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "超过",
+       "pinyin": "chāoguò",
+       "pos": "đgt.",
+       "vi": "vượt quá",
+       "supplementary": false
+      },
+      {
+       "hanzi": "散步",
+       "pinyin": "sàn bù",
+       "pos": "đgt.",
+       "vi": "đi dạo",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 4,
+     "page": 92,
+     "audio": "audio/hsk4/07-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "每个人都希望自己健康，那么什么才是健康呢？",
+       "pinyin": "Měi ge rén dōu xīwàng zìjǐ jiànkāng, nàme shénme cái shì jiànkāng ne?",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "过去，人们认为健康就是指身体不生病。",
+       "pinyin": "Guòqù, rénmen rènwéi jiànkāng jiù shì zhǐ shēntǐ bù shēng bìng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "但是，现在人们认识到，健康还指精神上的健康。",
+       "pinyin": "Dànshì, xiànzài rénmen rènshi dào, jiànkāng hái zhǐ jīngshén shang de jiànkāng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "只有身体和精神都健康，才算是真正的健康。",
+       "pinyin": "Zhǐyǒu shēntǐ hé jīngshén dōu jiànkāng, cái suàn shì zhēnzhèng de jiànkāng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "有一位教授用数字来说明健康有多么重要：要是健康是1，其他都是1后面的0；如果没有1，不管有多少0也没用。",
+       "pinyin": "Yǒu yí wèi jiàoshòu yòng shùzì lái shuōmíng jiànkāng yǒu duōme zhòngyào: Yàoshi jiànkāng shì yī, qítā dōu shì yī hòumian de líng; rúguǒ méiyǒu yī, bùguǎn yǒu duōshao líng yě méi yòng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "所以我们平时一定要注意锻炼，别等健康出问题了才后悔。",
+       "pinyin": "Suǒyǐ wǒmen píngshí yídìng yào zhùyì duànliàn, bié děng jiànkāng chū wèntí le cái hòuhuǐ.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "指",
+       "pinyin": "zhǐ",
+       "pos": "đgt.",
+       "vi": "chỉ về, nói đến",
+       "supplementary": false
+      },
+      {
+       "hanzi": "精神",
+       "pinyin": "jīngshén",
+       "pos": "dt.",
+       "vi": "tinh thần",
+       "supplementary": true
+      },
+      {
+       "hanzi": "教授",
+       "pinyin": "jiàoshòu",
+       "pos": "dt.",
+       "vi": "giáo sư",
+       "supplementary": false
+      },
+      {
+       "hanzi": "数字",
+       "pinyin": "shùzì",
+       "pos": "dt.",
+       "vi": "con số",
+       "supplementary": false
+      },
+      {
+       "hanzi": "说明",
+       "pinyin": "shuōmíng",
+       "pos": "đgt.",
+       "vi": "giải thích rõ, nói rõ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "要是",
+       "pinyin": "yàoshi",
+       "pos": "liên.",
+       "vi": "nếu như, nếu",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 92,
+     "audio": "audio/hsk4/07-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "我听一位医生说过一句话：“最好的医生是自己，最好的药是时间，最好的运动是散步。”",
+       "pinyin": "Wǒ tīng yí wèi yīshēng shuōguo yí jù huà: “Zuì hǎo de yīshēng shì zìjǐ, zuì hǎo de yào shì shíjiān, zuì hǎo de yùndòng shì sàn bù.”",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "前两条我理解得不深，最后一条我完全同意。",
+       "pinyin": "Qián liǎng tiáo wǒ lǐjiě de bù shēn, zuìhòu yì tiáo wǒ wánquán tóngyì.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "散步是生活中最简单的锻炼方法，既可以活动身体，又可以减肥，而且不会像跑步那样辛苦。",
+       "pinyin": "Sàn bù shì shēnghuó zhōng zuì jiǎndān de duànliàn fāngfǎ, jì kěyǐ huódòng shēntǐ, yòu kěyǐ jiǎn féi, érqiě bú huì xiàng pǎo bù nàyàng xīnkǔ.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "晚饭后，一家人一起出去散散步，是一件很幸福的事情。",
+       "pinyin": "Wǎnfàn hòu, yì jiā rén yìqǐ chūqu sànsan bù, shì yí jiàn hěn xìngfú de shìqing.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "肚子吃饱了需要活动，家人忙了一天需要交流，夫妻说说一天的工作能加深感情，听孩子谈谈学校里有意思的事，一天的烦恼就都跑掉了。",
+       "pinyin": "Dùzi chībǎo le xūyào huódòng, jiārén mángle yì tiān xūyào jiāoliú, fūqī shuōshuo yì tiān de gōngzuò néng jiāshēn gǎnqíng, tīng háizi tántan xuéxiào li yǒu yìsi de shì, yì tiān de fánnǎo jiù dōu pǎodiào le.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "既",
+       "pinyin": "jì",
+       "pos": "phó.",
+       "vi": "(được dùng kết hợp với 又) đã... lại..., vừa... vừa...",
+       "supplementary": true
+      },
+      {
+       "hanzi": "减肥",
+       "pinyin": "jiǎn féi",
+       "pos": "đgt.",
+       "vi": "giảm cân",
+       "supplementary": false
+      },
+      {
+       "hanzi": "辛苦",
+       "pinyin": "xīnkǔ",
+       "pos": "tt.",
+       "vi": "vất vả, cực nhọc",
+       "supplementary": false
+      },
+      {
+       "hanzi": "肚子",
+       "pinyin": "dùzi",
+       "pos": "dt.",
+       "vi": "bụng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "感情",
+       "pinyin": "gǎnqíng",
+       "pos": "dt.",
+       "vi": "tình cảm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "烦恼",
+       "pinyin": "fánnǎo",
+       "pos": "tt.",
+       "vi": "phiền muộn, buồn phiền",
+       "supplementary": false
+      },
+      {
+       "hanzi": "掉",
+       "pinyin": "diào",
+       "pos": "đgt.",
+       "vi": "(được dùng sau một số động từ để chỉ kết quả của hành động) mất, đi, hết",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "估计",
+     "titleVi": "估计",
+     "page": 89,
+     "bodyVi": "Động từ 估计 có nghĩa là đưa ra suy đoán chung chung về sự vật dựa vào những điều kiện nào đó.",
+     "examples": [
+      {
+       "zh": "我还不习惯北方的气候，估计是天气太干。"
+      },
+      {
+       "zh": "你有没有去问问小王？估计他应该有办法。"
+      },
+      {
+       "zh": "机场通知飞机晚点一个小时，估计他下午六点才能到上海。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "____，我们还是下次再去吧。（估计）",
+       "我现在就过去，____。（估计）",
+       "你可以上网买书，____。（估计）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：估计—可能",
+     "titleVi": "比一比：估计—可能",
+     "page": 89,
+     "bodyVi": "Điểm giống nhau: 估计 và 可能 đều có nghĩa là đưa ra suy đoán chung chung về sự vật dựa vào những điều kiện nào đó (★).\nĐiểm khác nhau:\n1. Trong trường hợp ★, 估计 là động từ, có thể được dùng trực tiếp làm vị ngữ, theo sau nó có thể là động từ hay vế câu; còn 可能 là động từ năng nguyện, chỉ được dùng trước động từ để bổ nghĩa cho động từ (động từ theo sau 可能 mới là vị ngữ).\n2. 可能 có thể được dùng làm tính từ để chỉ điều gì đó có thể được thực hiện hoặc trở thành sự thật; 估计 không được dùng cho trường hợp này.\n3. Ta có thể thêm 很 vào trước 可能 để tạo thành 很可能 nhằm nhấn mạnh, khẳng định sự phỏng đoán, 很可能 có thể đứng trước hoặc sau chủ ngữ; 估计 không được dùng cho trường hợp này.",
+     "examples": [
+      {
+       "zh": "今天的工作估计/可能完不成了，因为出了点儿问题。"
+      },
+      {
+       "zh": "明天就可以上网查成绩了，我估计这次考试考得不错。"
+      },
+      {
+       "zh": "明天就可以上网查成绩了，我这次考试估计/可能考得不错。"
+      },
+      {
+       "zh": "他这么多天没来上课，最可能的原因就是他回国了。"
+      },
+      {
+       "zh": "很可能他还不知道这件事。"
+      },
+      {
+       "zh": "他很可能还不知道这件事。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (估计/可能) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 估计.",
+      "items": [
+       "那个饭馆儿去晚了人特别多，要等很长时间，这会儿去____来不及了。",
+       "还有一分钟比赛就结束了，我____他们没机会再进球了。",
+       "已经这么晚了，老师____休息了，你别打电话了。",
+       "我看这是不____的事情，网上的消息可不能全信。",
+       "你看，那个人最____想做什么？"
+      ]
+     }
+    },
+    {
+     "titleZh": "来不及",
+     "titleVi": "来不及",
+     "page": 90,
+     "bodyVi": "Động từ 来不及 diễn tả rằng do thời gian ngắn nên người nào đó không kịp làm việc gì. 来不及 có thể được dùng độc lập hoặc có thể có động từ theo sau.",
+     "examples": [
+      {
+       "zh": "等你身体出现问题了，后悔就来不及了。"
+      },
+      {
+       "zh": "今天来不及开会了，明天我们再找时间说这个问题吧。"
+      },
+      {
+       "zh": "你不是和同学约了下午两点见面吗？再不走就来不及了。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "节目8点开始，____。（来不及）",
+       "我本来打算去图书馆还书，____。（来不及）",
+       "____，原来飞机10点才起飞。（来不及）"
+      ]
+     }
+    },
+    {
+     "titleZh": "离合词重叠",
+     "titleVi": "离合词重叠",
+     "page": 91,
+     "bodyVi": "Sự lặp lại của từ ly hợp diễn tả các ý như thời gian ngắn, việc làm thử, sự nhẹ nhàng, tùy tiện. Hình thức lặp lại là “AAB”, chẳng hạn: 散散步, 帮帮忙, 睡睡觉, 游游泳.",
+     "examples": [
+      {
+       "zh": "咱们午饭后就去附近的公园散散步吧。"
+      },
+      {
+       "zh": "行李箱怎么这么重啊！你快来帮帮我的忙。"
+      },
+      {
+       "zh": "周末马克一般在宿舍看看书、听听音乐、睡睡觉。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "你有时间应该多回家看看爸妈，____。（聊天儿）",
+       "____，对身体特别好。（游泳）",
+       "我帮你跟小李联系好了，____。（见面）"
+      ]
+     }
+    },
+    {
+     "titleZh": "要是",
+     "titleVi": "要是",
+     "page": 93,
+     "bodyVi": "Liên từ 要是 có nghĩa là nếu, nếu như, thường được dùng trong cấu trúc “要是…(的话), 就…”. Vế câu sử dụng 要是 đưa ra một giả thuyết, vế câu sử dụng 就 chỉ hành động được thực hiện hay kết quả xuất hiện trong tình huống xảy ra giả thuyết đó.",
+     "examples": [
+      {
+       "zh": "要是健康是1，其他都是1后面的0。"
+      },
+      {
+       "zh": "要是你想来中国的大学留学，和中国学生一起学习专业课，那么就需要做好这些准备。"
+      },
+      {
+       "zh": "要是质量比别人的好的话，那么价格贵一点儿也是可以接受的。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "____，20分钟就能到。（要是）",
+       "____，可能不够，再买两瓶吧。（要是……的话）",
+       "你要是有时间，____。（就）"
+      ]
+     }
+    },
+    {
+     "titleZh": "既……又/也/还……",
+     "titleVi": "既……又/也/还……",
+     "page": 94,
+     "bodyVi": "“既…又/也/还…” được dùng để nối hai cấu trúc mang đặc điểm của động từ hoặc tính từ (hai cấu trúc thường giống nhau) nhằm diễn tả hai tình huống (đều mang nghĩa tích cực hoặc đều mang nghĩa tiêu cực) tồn tại cùng lúc.",
+     "examples": [
+      {
+       "zh": "散步是生活中最简单的锻炼方法，既可以活动身体，又可以减肥。"
+      },
+      {
+       "zh": "成功离不开交流，交流自然需要说话。会说话的人既容易交到朋友，也容易获得成功。"
+      },
+      {
+       "zh": "他那个人做事既不认真，动作还慢，这个工作这么重要，还是让别人做吧。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "A: 这两件衣服太漂亮了，你打算买哪件？ B: ____。（既……又……）",
+       "来中国学习汉语，____。（既……也……）",
+       "我们都愿意跟他交朋友，____。（既……还……）"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 8,
+   "titleZh": "生活中不缺少美。",
+   "titlePinyin": "Shēnghuó zhōng bù quēshǎo měi.",
+   "titleVi": "Cuộc sống không thiếu cái đẹp.",
+   "bookPage": 98,
+   "texts": [
+    {
+     "n": 1,
+     "page": 99,
+     "sceneZh": "李老师和高老师聊关于巧克力的事情",
+     "scenePinyin": "Lǐ lǎoshī hé Gāo lǎoshī liáo guānyú qiǎokèlì de shìqing",
+     "audio": "audio/hsk4/08-1.mp3",
+     "lines": [
+      {
+       "speaker": "李老师",
+       "zh": "这种巧克力味道不错，你在哪儿买的？",
+       "pinyin": "Zhè zhǒng qiǎokèlì wèidào búcuò, nǐ zài nǎr mǎi de?",
+       "vi": null
+      },
+      {
+       "speaker": "高老师",
+       "zh": "不是我买的，是我女儿给我从国外带回来的礼物。",
+       "pinyin": "Bú shì wǒ mǎi de, shì wǒ nǚ'ér gěi wǒ cóng guówài dài huilai de lǐwù.",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "很多人出国后常常会买外国的巧克力，回来送给亲戚朋友。",
+       "pinyin": "Hěn duō rén chū guó hòu chángcháng huì mǎi wàiguó de qiǎokèlì, huílai sònggěi qīnqi péngyou.",
+       "vi": null
+      },
+      {
+       "speaker": "高老师",
+       "zh": "是啊，因为很多人都爱吃巧克力，尤其是女性。",
+       "pinyin": "Shì a, yīnwèi hěn duō rén dōu ài chī qiǎokèlì, yóuqí shì nǚxìng.",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "这是为什么呢？",
+       "pinyin": "Zhè shì wèi shénme ne?",
+       "vi": null
+      },
+      {
+       "speaker": "高老师",
+       "zh": "巧克力大多是甜的，而很多女性都喜欢吃甜的。而且，听说伤心难过的时候吃块儿巧克力，还能使人的心情变得愉快。",
+       "pinyin": "Qiǎokèlì dàduō shì tián de, ér hěn duō nǚxìng dōu xǐhuan chī tián de. Érqiě, tīngshuō shāng xīn nánguò de shíhou chī kuàir qiǎokèlì, hái néng shǐ rén de xīnqíng biàn de yúkuài.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "巧克力",
+       "pinyin": "qiǎokèlì",
+       "pos": "dt.",
+       "vi": "sôcôla",
+       "supplementary": false
+      },
+      {
+       "hanzi": "亲戚",
+       "pinyin": "qīnqi",
+       "pos": "dt.",
+       "vi": "họ hàng thân thích",
+       "supplementary": false
+      },
+      {
+       "hanzi": "伤心",
+       "pinyin": "shāng xīn",
+       "pos": "tt.",
+       "vi": "đau lòng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "使",
+       "pinyin": "shǐ",
+       "pos": "đgt.",
+       "vi": "khiến cho, làm cho",
+       "supplementary": false
+      },
+      {
+       "hanzi": "心情",
+       "pinyin": "xīnqíng",
+       "pos": "dt.",
+       "vi": "tâm trạng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "愉快",
+       "pinyin": "yúkuài",
+       "pos": "tt.",
+       "vi": "vui vẻ",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "page": 99,
+     "sceneZh": "小夏和马克聊关于上次足球比赛的事情",
+     "scenePinyin": "Xiǎo Xià hé Mǎkè liáo guānyú shàng cì zúqiú bǐsài de shìqing",
+     "audio": "audio/hsk4/08-2.mp3",
+     "lines": [
+      {
+       "speaker": "小夏",
+       "zh": "这里的景色真美，空气也好。",
+       "pinyin": "Zhèli de jǐngsè zhēn měi, kōngqì yě hǎo.",
+       "vi": null
+      },
+      {
+       "speaker": "马克",
+       "zh": "怎么样，心情好些了吗？",
+       "pinyin": "Zěnmeyàng, xīnqíng hǎoxiē le ma?",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "好多了，上次足球比赛后，好久都没这么放松了。",
+       "pinyin": "Hǎoduō le, shàng cì zúqiú bǐsài hòu, hǎojiǔ dōu méi zhème fàngsōng le.",
+       "vi": null
+      },
+      {
+       "speaker": "马克",
+       "zh": "你不要有压力，好好儿准备下次比赛就好了。",
+       "pinyin": "Nǐ búyào yǒu yālì, hǎohāor zhǔnbèi xià cì bǐsài jiù hǎo le.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "这段时间我总是一个人坐在房间里回忆那次比赛。如果我们能再努力一点儿，就一定会多进一个球。",
+       "pinyin": "Zhè duàn shíjiān wǒ zǒngshì yí ge rén zuò zài fángjiān li huíyì nà cì bǐsài. Rúguǒ wǒmen néng zài nǔlì yìdiǎnr, jiù yídìng huì duō jìn yí ge qiú.",
+       "vi": null
+      },
+      {
+       "speaker": "马克",
+       "zh": "事情已经发生了，过去的就让它成为过去吧。只要这次你好好儿准备，一定能把比赛踢好。",
+       "pinyin": "Shìqing yǐjīng fāshēng le, guòqù de jiù ràng tā chéngwéi guòqù ba. Zhǐyào zhè cì nǐ hǎohāor zhǔnbèi, yídìng néng bǎ bǐsài tīhǎo.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "景色",
+       "pinyin": "jǐngsè",
+       "pos": "dt.",
+       "vi": "phong cảnh, cảnh vật",
+       "supplementary": false
+      },
+      {
+       "hanzi": "放松",
+       "pinyin": "fàngsōng",
+       "pos": "đgt.",
+       "vi": "thả lỏng, thư giãn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "压力",
+       "pinyin": "yālì",
+       "pos": "dt.",
+       "vi": "áp lực",
+       "supplementary": false
+      },
+      {
+       "hanzi": "回忆",
+       "pinyin": "huíyì",
+       "pos": "đgt.",
+       "vi": "nhớ lại",
+       "supplementary": false
+      },
+      {
+       "hanzi": "发生",
+       "pinyin": "fāshēng",
+       "pos": "đgt.",
+       "vi": "xảy ra",
+       "supplementary": false
+      },
+      {
+       "hanzi": "成为",
+       "pinyin": "chéngwéi",
+       "pos": "đgt.",
+       "vi": "trở thành",
+       "supplementary": false
+      },
+      {
+       "hanzi": "只要",
+       "pinyin": "zhǐyào",
+       "pos": "liên.",
+       "vi": "chỉ cần, miễn là",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "page": 100,
+     "sceneZh": "马克和司机聊关于堵车的事情",
+     "scenePinyin": "Mǎkè hé sījī liáo guānyú dǔ chē de shìqing",
+     "audio": "audio/hsk4/08-3.mp3",
+     "lines": [
+      {
+       "speaker": "马克",
+       "zh": "师傅，我去大使馆，你是不是走错了？",
+       "pinyin": "Shīfu, wǒ qù dàshǐguǎn, nǐ shì bu shì zǒucuò le?",
+       "vi": null
+      },
+      {
+       "speaker": "师傅",
+       "zh": "现在是上班时间，前面有点儿堵车，我们走另外一条路，距离差不多。",
+       "pinyin": "Xiànzài shì shàng bān shíjiān, qiánmian yǒudiǎnr dǔ chē, wǒmen zǒu lìngwài yì tiáo lù, jùlí chàbuduō.",
+       "vi": null
+      },
+      {
+       "speaker": "马克",
+       "zh": "那就好，堵车浪费时间，遇到堵车，心情也“堵”。",
+       "pinyin": "Nà jiù hǎo, dǔ chē làngfèi shíjiān, yùdào dǔ chē, xīnqíng yě “dǔ”.",
+       "vi": null
+      },
+      {
+       "speaker": "师傅",
+       "zh": "可不是！上班堵车怕迟到，下班堵车怕回家晚。每天在马路上开车，要想不遇到堵车，还真难。",
+       "pinyin": "Kěbúshì! Shàng bān dǔ chē pà chídào, xià bān dǔ chē pà huí jiā wǎn. Měi tiān zài mǎlù shang kāi chē, yào xiǎng bú yùdào dǔ chē, hái zhēn nán.",
+       "vi": null
+      },
+      {
+       "speaker": "马克",
+       "zh": "一遇到堵车，人们就容易变得没有耐心。长期这样，还会影响脾气甚至性格。但是您的心情为什么这么好呢？",
+       "pinyin": "Yí yùdào dǔ chē, rénmen jiù róngyì biàn de méiyǒu nàixīn. Chángqī zhèyàng, hái huì yǐngxiǎng píqi shènzhì xìnggé. Dànshì nín de xīnqíng wèi shénme zhème hǎo ne?",
+       "vi": null
+      },
+      {
+       "speaker": "师傅",
+       "zh": "我们改变不了堵车，但是可以试着改变自己的心情。堵车时正好可以休息一下，还可以听听自己喜欢的音乐。",
+       "pinyin": "Wǒmen gǎibiàn bu liǎo dǔ chē, dànshì kěyǐ shìzhe gǎibiàn zìjǐ de xīnqíng. Dǔ chē shí zhènghǎo kěyǐ xiūxi yíxià, hái kěyǐ tīngting zìjǐ xǐhuan de yīnyuè.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "师傅",
+       "pinyin": "shīfu",
+       "pos": "dt.",
+       "vi": "sư phụ (cách gọi kính trọng dành cho những người có tay nghề)",
+       "supplementary": false
+      },
+      {
+       "hanzi": "大使馆",
+       "pinyin": "dàshǐguǎn",
+       "pos": "dt.",
+       "vi": "đại sứ quán",
+       "supplementary": false
+      },
+      {
+       "hanzi": "堵车",
+       "pinyin": "dǔ chē",
+       "pos": "đgt.",
+       "vi": "kẹt xe",
+       "supplementary": false
+      },
+      {
+       "hanzi": "距离",
+       "pinyin": "jùlí",
+       "pos": "dt.",
+       "vi": "khoảng cách",
+       "supplementary": false
+      },
+      {
+       "hanzi": "耐心",
+       "pinyin": "nàixīn",
+       "pos": "dt.",
+       "vi": "lòng kiên nhẫn, sự nhẫn nại",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 4,
+     "page": 103,
+     "audio": "audio/hsk4/08-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "草绿了，那是生命的颜色；花开了，那是大自然的礼物。",
+       "pinyin": "Cǎo lǜ le, nà shì shēngmìng de yánsè; huā kāi le, nà shì dàzìrán de lǐwù.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "生活中不缺少美，缺少的是发现美的眼睛。",
+       "pinyin": "Shēnghuó zhōng bù quēshǎo měi, quēshǎo de shì fāxiàn měi de yǎnjing.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "只要有心，生活中的美到处都是。",
+       "pinyin": "Zhǐyào yǒuxīn, shēnghuó zhōng de měi dàochù dōu shì.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "生活的态度要自己选择，因此，遇到烦恼时，你应该想一些办法让自己从不高兴的心情中走出来。",
+       "pinyin": "Shēnghuó de tàidù yào zìjǐ xuǎnzé, yīncǐ, yùdào fánnǎo shí, nǐ yīnggāi xiǎng yìxiē bànfǎ ràng zìjǐ cóng bù gāoxìng de xīnqíng zhōng zǒu chulai.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "窗外是什么样子，我们无法改变，但我们可以选择站在哪个窗户前。",
+       "pinyin": "Chuāng wài shì shénme yàngzi, wǒmen wúfǎ gǎibiàn, dàn wǒmen kěyǐ xuǎnzé zhàn zài nǎ ge chuānghu qián.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "选择一个能够带给我们快乐的窗户，这样才能选对心情，选对生活的态度。",
+       "pinyin": "Xuǎnzé yí ge nénggòu dàigěi wǒmen kuàilè de chuānghu, zhèyàng cái néng xuǎnduì xīnqíng, xuǎnduì shēnghuó de tàidù.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "生命",
+       "pinyin": "shēngmìng",
+       "pos": "dt.",
+       "vi": "sự sống, tính mệnh",
+       "supplementary": false
+      },
+      {
+       "hanzi": "缺少",
+       "pinyin": "quēshǎo",
+       "pos": "đgt.",
+       "vi": "thiếu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "到处",
+       "pinyin": "dàochù",
+       "pos": "phó.",
+       "vi": "khắp nơi, đâu đâu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "态度",
+       "pinyin": "tàidù",
+       "pos": "dt.",
+       "vi": "thái độ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "因此",
+       "pinyin": "yīncǐ",
+       "pos": "liên.",
+       "vi": "do đó, vì vậy",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 103,
+     "audio": "audio/hsk4/08-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "科学研究证明，女孩子对衣服颜色的选择往往与她们的性格有关。",
+       "pinyin": "Kēxué yánjiū zhèngmíng, nǚháizi duì yīfu yánsè de xuǎnzé wǎngwǎng yǔ tāmen de xìnggé yǒuguān.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "喜欢穿白色衣服的女孩子性格比较阳光，生活态度积极向上是她们的共同特点；而喜欢穿红色衣服的女孩子性格比较浪漫。",
+       "pinyin": "Xǐhuan chuān báisè yīfu de nǚháizi xìnggé bǐjiào yángguāng, shēnghuó tàidù jījí xiàngshàng shì tāmen de gòngtóng tèdiǎn; ér xǐhuan chuān hóngsè yīfu de nǚháizi xìnggé bǐjiào làngmàn.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "颜色也会影响人的心情，不同的颜色会给我们带来不同的感情变化。",
+       "pinyin": "Yánsè yě huì yǐngxiǎng rén de xīnqíng, bù tóng de yánsè huì gěi wǒmen dàilái bù tóng de gǎnqíng biànhuà.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "红色让人变得热情；黄色和白色让人心情愉快；黑色却容易让人感到伤心；人们在看到蓝色时会觉得很舒服，变得安静下来；绿色让我们的眼睛得到休息。",
+       "pinyin": "Hóngsè ràng rén biàn de rèqíng; huángsè hé báisè ràng rén xīnqíng yúkuài; hēisè què róngyì ràng rén gǎndào shāng xīn; rénmen zài kàndào lánsè shí huì juéde hěn shūfu, biàn de ānjìng xialai; lǜsè ràng wǒmen de yǎnjing dédào xiūxi.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "科学",
+       "pinyin": "kēxué",
+       "pos": "dt.",
+       "vi": "khoa học",
+       "supplementary": false
+      },
+      {
+       "hanzi": "证明",
+       "pinyin": "zhèngmíng",
+       "pos": "đgt.",
+       "vi": "chứng minh",
+       "supplementary": false
+      },
+      {
+       "hanzi": "往往",
+       "pinyin": "wǎngwǎng",
+       "pos": "phó.",
+       "vi": "thường thường",
+       "supplementary": false
+      },
+      {
+       "hanzi": "阳光",
+       "pinyin": "yángguāng",
+       "pos": "tt.",
+       "vi": "lạc quan, vui vẻ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "积极",
+       "pinyin": "jījí",
+       "pos": "tt.",
+       "vi": "tích cực",
+       "supplementary": false
+      },
+      {
+       "hanzi": "特点",
+       "pinyin": "tèdiǎn",
+       "pos": "dt.",
+       "vi": "đặc điểm",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "使",
+     "titleVi": "使",
+     "page": 101,
+     "bodyVi": "Động từ 使 có nghĩa là khiến cho, làm cho (tương tự 让), thường được dùng trong văn viết.",
+     "examples": [
+      {
+       "zh": "她看都没看过我一眼，怎么样才能使她喜欢我呢？"
+      },
+      {
+       "zh": "在中国生活的三年使他在音乐方面有了很多新的想法。"
+      },
+      {
+       "zh": "听说伤心难过的时候吃块儿巧克力，还能使人的心情变得愉快。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "房间里应该多放一些绿色植物，____。（使）",
+       "听完这件事，____。（使）",
+       "在你烦恼的时候，____。（使）"
+      ]
+     }
+    },
+    {
+     "titleZh": "只要",
+     "titleVi": "只要",
+     "page": 101,
+     "bodyVi": "Liên từ 只要 thường được dùng trong cấu trúc “只要…就…”. Vế câu đứng sau 只要 đưa ra một điều kiện cần thiết, vế câu đứng sau 就 chỉ kết quả của điều kiện này.",
+     "examples": [
+      {
+       "zh": "只要这次你好好儿准备，一定能把比赛踢好。"
+      },
+      {
+       "zh": "只要你用心就会发现，身边有那么多有意思的事情，有那么多不一样的生活。"
+      },
+      {
+       "zh": "每个人对幸福有不同的理解，对我来说，只要能做自己喜欢的事，就是幸福。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "____，爸妈一定会支持你。（只要）",
+       "____，就一定会参加。（只要）",
+       "只要能取得好的成绩，____。（就）"
+      ]
+     }
+    },
+    {
+     "titleZh": "可不是",
+     "titleVi": "可不是",
+     "page": 102,
+     "bodyVi": "Phó từ 可不是 được sử dụng để bày tỏ sự tán thành hoặc đồng cảm với những điều người khác nói, thường đứng độc lập tạo thành một câu (cũng có thể dùng 可不).",
+     "examples": [
+      {
+       "zh": "A：没想到咱们毕业都已经十年了。B：可不是！时间过得太快了，真想大家。"
+      },
+      {
+       "zh": "A：遇到堵车，心情也“堵”。B：可不是！上班堵车怕迟到，下班堵车怕回家晚。"
+      },
+      {
+       "zh": "A：这家网球馆的服务不错，给我的印象很好。B：可不是！这儿不仅环境好，还免费提供吃的和水，打球打累的时候，可以吃点儿东西休息一下。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các đoạn đối thoại sau.",
+      "items": [
+       "A: 他每天穿这么少，能不感冒吗？ B: 可不是，____。",
+       "A: 最近天气怎么这么干呢！ B: 可不，____。",
+       "A: 马克的性格真好，大家遇到问题都愿意找他帮忙。 B: 可不是，____。"
+      ]
+     }
+    },
+    {
+     "titleZh": "因此",
+     "titleVi": "因此",
+     "page": 104,
+     "bodyVi": "Liên từ 因此 có nghĩa là vì vậy, gần nghĩa với 所以 nhưng không được dùng kết hợp với 因为.",
+     "examples": [
+      {
+       "zh": "我认识他很多年，因此，很了解他的性格。"
+      },
+      {
+       "zh": "每个学生的性格、能力不同，因此，老师要根据学生的特点，用不同的方法。"
+      },
+      {
+       "zh": "生活的态度要自己选择，因此，遇到烦恼时，你应该想一些办法让自己从不高兴的心情中走出来。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "小雨最近心情不好，____。（因此）",
+       "做好小事是完成大事的第一步，____。（因此）",
+       "没人能知道以后会发生什么事，____。（因此）"
+      ]
+     }
+    },
+    {
+     "titleZh": "往往",
+     "titleVi": "往往",
+     "page": 105,
+     "bodyVi": "Phó từ 往往 chỉ tình huống nào đó thường xảy ra trong điều kiện nhất định, thường được dùng để nói về những sự việc có tính quy luật.",
+     "examples": [
+      {
+       "zh": "女孩子对衣服颜色的选择往往与她们的性格有关。"
+      },
+      {
+       "zh": "有经验的出租车司机往往对道路情况都非常熟悉，他们知道一天的每个时段什么地方可能堵车。"
+      },
+      {
+       "zh": "除了正式的名字，中国人一般都有个小名。在家里，父母往往只叫孩子的小名。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "眼睛看到的不一定是真的，但是____。（往往）",
+       "一到节日，____。（往往）",
+       "你最好先听听别人的想法，____。（往往）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：往往—经常",
+     "titleVi": "比一比：往往—经常",
+     "page": 105,
+     "bodyVi": "Điểm giống nhau: 往往 và 经常 đều có thể được dùng làm phó từ để chỉ tình huống nào đó xuất hiện nhiều lần (★).\nĐiểm khác nhau:\n1. Trong trường hợp ★, 往往 là sự tổng kết tình huống tính đến thời điểm hiện tại, diễn tả sự việc có tính quy luật chứ không mang tính chủ quan nên chỉ có thể được dùng cho các tình huống đã xảy ra. 经常 chỉ nói về một hành động xuất hiện nhiều lần, không nhất thiết có tính quy luật và có thể được dùng cho nguyện vọng chủ quan, do đó có thể diễn tả các tình huống chưa từng xảy ra nhưng có khả năng xuất hiện nhiều lần.\n2. Trong trường hợp ★, câu có 往往 thường nêu rõ tình huống, điều kiện hay kết quả có liên quan đến hành động được đề cập. Còn với câu có 经常, ta không cần nêu thông tin này.\n3. 经常 thường tương đương với 常. Còn với 往往, ta không thể rút gọn thành 往.",
+     "examples": [
+      {
+       "zh": "要是缺少调查、不听别人说明情况，不理解往往/经常就可能发生。"
+      },
+      {
+       "zh": "吃完晚饭，他们一家往往去附近的公园散步。"
+      },
+      {
+       "zh": "长时间对着电脑工作对身体不好，我们以后也经常去公园散散步吧。"
+      },
+      {
+       "zh": "上大学时我很喜欢运动，往往/经常在周末打篮球、踢足球。"
+      },
+      {
+       "zh": "上大学时我很喜欢运动，经常打篮球、踢足球。"
+      },
+      {
+       "zh": "在商家打折的时候，有的人（经）常会买一些自己本来不需要，甚至很可能一直都用不到的东西。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (往往/经常) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 经常.",
+      "items": [
+       "中国人____会请重要的客人去饭店吃饭。",
+       "爷爷____告诉我不管什么事情都应该认真。",
+       "那个饭馆的菜不仅好吃，而且价格不贵，以后咱们可以____去。",
+       "这个工作____要加班，几乎没时间陪孩子，这个让我受不了。",
+       "很多30岁左右的年轻人，平时工作紧张，他们____是饿了才吃饭，渴了才喝水。"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 9,
+   "titleZh": "阳光总在风雨后。",
+   "titlePinyin": "Yángguāng zǒng zài fēngyǔ hòu.",
+   "titleVi": "Sau cơn mưa trời lại sáng.",
+   "bookPage": 110,
+   "texts": [
+    {
+     "n": 1,
+     "page": 111,
+     "sceneZh": "王静和孙月聊孙月减肥的事情",
+     "scenePinyin": "Wáng Jìng hé Sūn Yuè liáo Sūn Yuè jiǎn féi de shìqing",
+     "audio": "audio/hsk4/09-1.mp3",
+     "lines": [
+      {
+       "speaker": "王静",
+       "zh": "怎么又买了这么多饼干和巧克力？难道你不减肥了？",
+       "pinyin": "Zěnme yòu mǎile zhème duō bǐnggān hé qiǎokèlì? Nándào nǐ bù jiǎn féi le?",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "减了一个月都没瘦下来，我实在没有信心了。",
+       "pinyin": "Jiǎnle yí ge yuè dōu méi shòu xialai, wǒ shízài méiyǒu xìnxīn le.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "如果你想减肥，就得少吃东西，而且要多运动。",
+       "pinyin": "Rúguǒ nǐ xiǎng jiǎn féi, jiù děi shǎo chī dōngxi, érqiě yào duō yùndòng.",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "我就是这么做的，但这一个月下来，我只轻了一公斤。",
+       "pinyin": "Wǒ jiù shì zhème zuò de, dàn zhè yí ge yuè xialai, wǒ zhǐ qīngle yì gōngjīn.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "一个月太短了。要想减肥成功，只能坚持，才会慢慢有效果。",
+       "pinyin": "Yí ge yuè tài duǎn le. Yào xiǎng jiǎn féi chénggōng, zhǐ néng jiānchí, cái huì mànmàn yǒu xiàoguǒ.",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "我本来已经打算放弃了，但是你刚才的话让我改变了主意。这些饼干和巧克力送给你了。",
+       "pinyin": "Wǒ běnlái yǐjīng dǎsuàn fàngqì le, dànshì nǐ gāngcái de huà ràng wǒ gǎibiànle zhǔyi. Zhèxiē bǐnggān hé qiǎokèlì sònggěi nǐ le.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "饼干",
+       "pinyin": "bǐnggān",
+       "pos": "dt.",
+       "vi": "bánh quy",
+       "supplementary": false
+      },
+      {
+       "hanzi": "难道",
+       "pinyin": "nándào",
+       "pos": "phó.",
+       "vi": "được dùng trong câu hỏi tu từ để nhấn mạnh",
+       "supplementary": false
+      },
+      {
+       "hanzi": "得",
+       "pinyin": "děi",
+       "pos": "đtnn.",
+       "vi": "phải",
+       "supplementary": false
+      },
+      {
+       "hanzi": "坚持",
+       "pinyin": "jiānchí",
+       "pos": "đgt.",
+       "vi": "kiên trì, khăng khăng giữ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "放弃",
+       "pinyin": "fàngqì",
+       "pos": "đgt.",
+       "vi": "từ bỏ, bỏ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "主意",
+       "pinyin": "zhǔyi",
+       "pos": "dt.",
+       "vi": "ý định, ý kiến",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "page": 111,
+     "sceneZh": "李进和张远聊张远的成功经历",
+     "scenePinyin": "Lǐ Jìn hé Zhāng Yuǎn liáo Zhāng Yuǎn de chénggōng jīnglì",
+     "audio": "audio/hsk4/09-2.mp3",
+     "lines": [
+      {
+       "speaker": "李进",
+       "zh": "你网球打得真好，还得过那么多国际大奖！每次看你比赛，感觉你轻轻松松就赢了。",
+       "pinyin": "Nǐ wǎngqiú dǎ de zhēn hǎo, hái déguo nàme duō guójì dà jiǎng! Měi cì kàn nǐ bǐsài, gǎnjué nǐ qīngqīngsōngsōng jiù yíng le.",
+       "vi": null
+      },
+      {
+       "speaker": "张远",
+       "zh": "哪里啊！那是你没看到我辛苦练习的一面，没有人随随便便就能成功的。",
+       "pinyin": "Nǎli a! Nà shì nǐ méi kàndào wǒ xīnkǔ liànxí de yí miàn, méiyǒu rén suísuíbiànbiàn jiù néng chénggōng de.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "我从小也对网球感兴趣，但是到现在还是打得不怎么样。",
+       "pinyin": "Wǒ cóngxiǎo yě duì wǎngqiú gǎn xìngqù, dànshì dào xiànzài hái shì dǎ de bù zěnmeyàng.",
+       "vi": null
+      },
+      {
+       "speaker": "张远",
+       "zh": "你知道吗？不管春夏秋冬，我练球从来没有休息过一天。",
+       "pinyin": "Nǐ zhīdào ma? Bùguǎn chūn xià qiū dōng, wǒ liàn qiú cónglái méiyǒu xiūxiguo yì tiān.",
+       "vi": null
+      },
+      {
+       "speaker": "李进",
+       "zh": "真是不容易啊！看来我只看到了你成功时获得的鲜花，却没注意到你成功前流下的汗水。",
+       "pinyin": "Zhēn shì bù róngyì a! Kànlái wǒ zhǐ kàndàole nǐ chénggōng shí huòdé de xiānhuā, què méi zhùyì dào nǐ chénggōng qián liúxia de hànshuǐ.",
+       "vi": null
+      },
+      {
+       "speaker": "张远",
+       "zh": "任何成功都要通过努力才能得到。只要你坚持练习，我相信你也会越打越好的。",
+       "pinyin": "Rènhé chénggōng dōu yào tōngguò nǔlì cái néng dédào. Zhǐyào nǐ jiānchí liànxí, wǒ xiāngxìn nǐ yě huì yuè dǎ yuè hǎo de.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "网球",
+       "pinyin": "wǎngqiú",
+       "pos": "dt.",
+       "vi": "quần vợt",
+       "supplementary": false
+      },
+      {
+       "hanzi": "国际",
+       "pinyin": "guójì",
+       "pos": "dt.",
+       "vi": "quốc tế",
+       "supplementary": false
+      },
+      {
+       "hanzi": "轻松",
+       "pinyin": "qīngsōng",
+       "pos": "tt.",
+       "vi": "nhẹ nhàng, dễ dàng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "赢",
+       "pinyin": "yíng",
+       "pos": "đgt.",
+       "vi": "thắng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "随便",
+       "pinyin": "suíbiàn",
+       "pos": "tt.",
+       "vi": "tình cờ, tùy tiện",
+       "supplementary": false
+      },
+      {
+       "hanzi": "汗",
+       "pinyin": "hàn",
+       "pos": "dt.",
+       "vi": "mồ hôi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "通过",
+       "pinyin": "tōngguò",
+       "pos": "giới.",
+       "vi": "qua, nhờ vào",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "page": 112,
+     "sceneZh": "小林和小李谈王红的成功经历",
+     "scenePinyin": "Xiǎo Lín hé Xiǎo Lǐ tán Wáng Hóng de chénggōng jīnglì",
+     "audio": "audio/hsk4/09-3.mp3",
+     "lines": [
+      {
+       "speaker": "小林",
+       "zh": "你还记得王红吗？我在报纸上看到一篇关于她的新闻，她现在已经是一个有名的作家了。",
+       "pinyin": "Nǐ hái jìde Wáng Hóng ma? Wǒ zài bàozhǐ shang kàndào yì piān guānyú tā de xīnwén, tā xiànzài yǐjīng shì yí ge yǒumíng de zuòjiā le.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "听说她毕业后放弃了律师的工作，开始专门写小说，没想到她竟然成功了。",
+       "pinyin": "Tīngshuō tā bì yè hòu fàngqìle lǜshī de gōngzuò, kāishǐ zhuānmén xiě xiǎoshuō, méi xiǎngdào tā jìngrán chénggōng le.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "当时她的父母和亲戚都不支持她，可是她坚持自己的选择，现在终于向所有人证明了她的选择是正确的。",
+       "pinyin": "Dāngshí tā de fùmǔ hé qīnqi dōu bù zhīchí tā, kěshì tā jiānchí zìjǐ de xuǎnzé, xiànzài zhōngyú xiàng suǒyǒu rén zhèngmíngle tā de xuǎnzé shì zhèngquè de.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "看来为了自己的理想，放弃一些东西也是值得的。",
+       "pinyin": "Kànlái wèile zìjǐ de lǐxiǎng, fàngqì yìxiē dōngxi yě shì zhídé de.",
+       "vi": null
+      },
+      {
+       "speaker": "小林",
+       "zh": "一个人只有两只手，不可能得到所有想要的东西，所以有时候放弃是一种聪明的选择。",
+       "pinyin": "Yí ge rén zhǐyǒu liǎng zhī shǒu, bù kěnéng dédào suǒyǒu xiǎng yào de dōngxi, suǒyǐ yǒu shíhou fàngqì shì yì zhǒng cōngming de xuǎnzé.",
+       "vi": null
+      },
+      {
+       "speaker": "小李",
+       "zh": "是啊，只有学会放弃，才能把自己的能力用到最该做的事情上，最后获得成功。",
+       "pinyin": "Shì a, zhǐyǒu xuéhuì fàngqì, cái néng bǎ zìjǐ de nénglì yòngdào zuì gāi zuò de shìqing shang, zuìhòu huòdé chénggōng.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "篇",
+       "pinyin": "piān",
+       "pos": "lượng.",
+       "vi": "(được dùng cho bài văn, giấy...) bài, tờ...",
+       "supplementary": false
+      },
+      {
+       "hanzi": "作家",
+       "pinyin": "zuòjiā",
+       "pos": "dt.",
+       "vi": "nhà văn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "当时",
+       "pinyin": "dāngshí",
+       "pos": "dt.",
+       "vi": "lúc đó",
+       "supplementary": false
+      },
+      {
+       "hanzi": "可是",
+       "pinyin": "kěshì",
+       "pos": "liên.",
+       "vi": "nhưng",
+       "supplementary": false
+      },
+      {
+       "hanzi": "正确",
+       "pinyin": "zhèngquè",
+       "pos": "tt.",
+       "vi": "đúng, chính xác",
+       "supplementary": false
+      },
+      {
+       "hanzi": "理想",
+       "pinyin": "lǐxiǎng",
+       "pos": "dt.",
+       "vi": "lý tưởng",
+       "supplementary": false
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "王红",
+       "pinyin": "Wáng Hóng",
+       "vi": "Vương Hồng (tên người)"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "page": 117,
+     "audio": "audio/hsk4/09-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "如果你想做什么事情，那就勇敢地去做，不要担心结果，不要考虑会不会失败。",
+       "pinyin": "Rúguǒ nǐ xiǎng zuò shénme shìqing, nà jiù yǒnggǎn de qù zuò, búyào dān xīn jiéguǒ, búyào kǎolǜ huì bu huì shībài.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "要是太看重结果，失败就会给人们带来很多烦恼。",
+       "pinyin": "Yàoshi tài kànzhòng jiéguǒ, shībài jiù huì gěi rénmen dàilái hěn duō fánnǎo.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "我们应该把注意力放在做事情的过程上，这样你会在做的过程中发现解决问题的快乐，这是其他任何东西都给不了的。",
+       "pinyin": "Wǒmen yīnggāi bǎ zhùyìlì fàngzài zuò shìqing de guòchéng shang, zhèyàng nǐ huì zài zuò de guòchéng zhōng fāxiàn jiějué wèntí de kuàilè, zhè shì qítā rènhé dōngxi dōu gěi bu liǎo de.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "即使最后失败了也没有关系，因为至少你已经努力过，而且我们还可以从失败中总结出有用的经验，有了这些积累，成功自然离我们越来越近。",
+       "pinyin": "Jíshǐ zuìhòu shībàile yě méiyǒu guānxi, yīnwèi zhìshǎo nǐ yǐjīng nǔlìguo, érqiě wǒmen hái kěyǐ cóng shībài zhōng zǒngjié chū yǒuyòng de jīngyàn, yǒule zhèxiē jīlěi, chénggōng zìrán lí wǒmen yuè lái yuè jìn.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "勇敢",
+       "pinyin": "yǒnggǎn",
+       "pos": "tt.",
+       "vi": "dũng cảm, gan dạ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "结果",
+       "pinyin": "jiéguǒ",
+       "pos": "dt.",
+       "vi": "kết quả",
+       "supplementary": false
+      },
+      {
+       "hanzi": "失败",
+       "pinyin": "shībài",
+       "pos": "đgt.",
+       "vi": "thất bại",
+       "supplementary": false
+      },
+      {
+       "hanzi": "过程",
+       "pinyin": "guòchéng",
+       "pos": "dt.",
+       "vi": "quá trình",
+       "supplementary": false
+      },
+      {
+       "hanzi": "至少",
+       "pinyin": "zhìshǎo",
+       "pos": "phó.",
+       "vi": "ít nhất",
+       "supplementary": false
+      },
+      {
+       "hanzi": "总结",
+       "pinyin": "zǒngjié",
+       "pos": "đgt.",
+       "vi": "tổng kết",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 117,
+     "audio": "audio/hsk4/09-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "每一个人都希望成功，可是很多时候，在成功之前会遇到很多困难。",
+       "pinyin": "Měi yí ge rén dōu xīwàng chénggōng, kěshì hěn duō shíhou, zài chénggōng zhīqián huì yùdào hěn duō kùnnan.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "有些人遇到困难就放弃，而有些人遇到困难却想办法解决它。",
+       "pinyin": "Yǒuxiē rén yùdào kùnnan jiù fàngqì, ér yǒuxiē rén yùdào kùnnan què xiǎng bànfǎ jiějué tā.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "对困难的态度不同，结果也是不一样的。",
+       "pinyin": "Duì kùnnan de tàidù bù tóng, jiéguǒ yě shì bù yíyàng de.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "爱迪生就是在找了上千种材料后才找到了能点亮电灯的材料。",
+       "pinyin": "Àidíshēng jiù shì zài zhǎole shàng qiān zhǒng cáiliào hòu cái zhǎodàole néng diǎnliàng diàndēng de cáiliào.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "取得成功的人往往都经历过许多失败，他们和普通人的区别就是他们都坚持了下来。",
+       "pinyin": "Qǔdé chénggōng de rén wǎngwǎng dōu jīnglìguo xǔduō shībài, tāmen hé pǔtōng rén de qūbié jiù shì tāmen dōu jiānchíle xialai.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "所以就算只有1%的希望，我们也要做出100%的努力。",
+       "pinyin": "Suǒyǐ jiùsuàn zhǐyǒu bǎi fēn zhī yī de xīwàng, wǒmen yě yào zuòchu bǎi fēn zhī bǎi de nǔlì.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "困难只是暂时的，“阳光总在风雨后”，只有我们勇敢地面对困难，才能有希望取得成功。",
+       "pinyin": "Kùnnan zhǐ shì zànshí de, “Yángguāng zǒng zài fēngyǔ hòu”, zhǐyǒu wǒmen yǒnggǎn de miànduì kùnnan, cái néng yǒu xīwàng qǔdé chénggōng.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "取",
+       "pinyin": "qǔ",
+       "pos": "đgt.",
+       "vi": "đạt được",
+       "supplementary": false
+      },
+      {
+       "hanzi": "经历",
+       "pinyin": "jīnglì",
+       "pos": "đgt.",
+       "vi": "trải qua",
+       "supplementary": false
+      },
+      {
+       "hanzi": "许多",
+       "pinyin": "xǔduō",
+       "pos": "số.",
+       "vi": "rất nhiều",
+       "supplementary": false
+      },
+      {
+       "hanzi": "区别",
+       "pinyin": "qūbié",
+       "pos": "dt.",
+       "vi": "sự khác biệt",
+       "supplementary": false
+      },
+      {
+       "hanzi": "暂时",
+       "pinyin": "zànshí",
+       "pos": "dt.",
+       "vi": "tạm thời, nhất thời",
+       "supplementary": false
+      },
+      {
+       "hanzi": "面对",
+       "pinyin": "miànduì",
+       "pos": "đgt.",
+       "vi": "đương đầu, đối mặt",
+       "supplementary": true
+      }
+     ],
+     "proper": [
+      {
+       "hanzi": "爱迪生",
+       "pinyin": "Àidíshēng",
+       "vi": "Thomas Alva Edison (1847–1931), nhà phát minh người Mỹ"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "难道",
+     "titleVi": "难道",
+     "page": 113,
+     "bodyVi": "Phó từ 难道 nhấn mạnh ngữ khí của câu hỏi tu từ. Khi 难道 được dùng trong câu hỏi tu từ khẳng định, cả câu mang nghĩa phủ định và ngược lại, chẳng hạn câu 难道汉语真的这么难吗? có hàm ý người nói nhấn mạnh tiếng Trung Quốc không khó.",
+     "examples": [
+      {
+       "zh": "怎么又买了这么多饼干和巧克力？难道你不减肥了？"
+      },
+      {
+       "zh": "A：喂，都十点了，你怎么还不来？B：难道你没看短信？我今天有事去不了了。"
+      },
+      {
+       "zh": "A：你不是两点就出发了吗？难道路上花了两个多小时？B：我那辆车出了点儿问题，刚才把车送去修了。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "你别再喝这么多酒了！____？（难道）",
+       "A: 你又咳嗽了？____？（难道） B: 感冒早好了，我咳嗽是因为空气太干。",
+       "A: 喂，都十点了，你怎么还不来教室？ B: ____？（难道）"
+      ]
+     }
+    },
+    {
+     "titleZh": "通过",
+     "titleVi": "通过",
+     "page": 114,
+     "bodyVi": "通过 có thể được dùng làm giới từ để diễn tả ý đạt được mục đích nhất định nhờ người nào đó hay bằng phương tiện/cách thức nào đó.\n通过 cũng có thể được dùng làm động từ để chỉ việc đi qua nơi nào đó từ đầu này/phía này đến đầu kia/phía kia.\nĐộng từ 通过 cũng mang nghĩa là phù hợp với một tiêu chuẩn nhất định hay đạt được yêu cầu nào đó.",
+     "examples": [
+      {
+       "zh": "任何成功都要通过努力才能得到。"
+      },
+      {
+       "zh": "这个节目我一直在看，它介绍了很多生活中的小知识。很多以前我没有注意到的问题，现在通过它了解了不少。"
+      },
+      {
+       "zh": "这条街只能步行通过。"
+      },
+      {
+       "zh": "我通过那家公司的面试了。经理对我印象不错，他要我明天就正式去上班。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "《人与自然》这个节目一直很受欢迎，____。（通过）",
+       "A: 这次HSK考试你考得怎么样？ B: ____。（通过）",
+       "A: 您为什么会写这本书呢？ B: ____。（通过）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：通过—经过",
+     "titleVi": "比一比：通过—经过",
+     "page": 114,
+     "bodyVi": "Điểm giống nhau: 通过 và 经过 đều có thể được dùng để diễn tả ý đạt được mục đích nhất định nhờ người nào đó hay bằng phương tiện/cách thức nào đó (★).\nĐiểm khác nhau:\n1. Trong trường hợp ★, 通过 là giới từ còn 经过 là động từ. Về mặt nghĩa, 通过 nhấn mạnh cách thức hay phương tiện còn 经过 nhấn mạnh quá trình diễn ra sự việc.\n2. Khi được dùng làm động từ, 通过 có nghĩa là đi qua nơi nào đó từ đầu này/phía này đến đầu kia/phía kia, còn 经过 chỉ việc đi ngang qua nơi nào đó nhưng không mang nghĩa là đi từ đầu này đến đầu kia.\n3. 经过 cũng có thể được dùng làm danh từ để chỉ diễn biến của sự việc, 通过 không được dùng cho trường hợp này.",
+     "examples": [
+      {
+       "zh": "通过/经过大家的努力，公司的生意越做越大。"
+      },
+      {
+       "zh": "希望通过这次活动引起大家的兴趣，让大家更了解我们公司。"
+      },
+      {
+       "zh": "经过一次次失败之后，他终于成功了。"
+      },
+      {
+       "zh": "这里正在修路，汽车无法通过。"
+      },
+      {
+       "zh": "我正好经过这儿，顺便过来看看你。"
+      },
+      {
+       "zh": "小王把事情的经过告诉我了，原来这件事真的跟你没关系。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (通过/经过) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 通过.",
+      "items": [
+       "____调查我们发现，客人住宾馆最关心的是干净不干净。",
+       "这是保修卡，遇到什么问题，您可以____上面的电话联系我们。",
+       "我不了解这件事情的____，你问问其他人吧。",
+       "____这段时间的学习，他的汉语水平提高了不少。",
+       "有些人____节食的方法来减肥，虽然有效，但是时间长了对身体没有好处。"
+      ]
+     }
+    },
+    {
+     "titleZh": "可是",
+     "titleVi": "可是",
+     "page": 116,
+     "bodyVi": "Liên từ 可是 được dùng ở vế sau của câu phức để chỉ sự chuyển ý. 虽然 thường được dùng ở vế câu trước để kết hợp với 可是.",
+     "examples": [
+      {
+       "zh": "A：你怎么又想换工作了，这儿的收入不是挺高的吗？B：虽然收入高，可是经常要加班，很少有时间和家人在一起。"
+      },
+      {
+       "zh": "小时候，大家都说我像我妈，尤其是性格。可是长大后，他们说我更像爸爸。"
+      },
+      {
+       "zh": "当时她的父母和亲戚都不支持她，可是她坚持自己的选择，现在终于向所有人证明了她的选择是正确的。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "他虽然写得比较慢，____。（可是）",
+       "A: 你为什么不喜欢小王？他不是挺诚实的吗？ B: ____。（可是）",
+       "A: 我约了几个同学星期六上午去打网球，你也去吧。 B: ____。（可是）"
+      ]
+     }
+    },
+    {
+     "titleZh": "结果",
+     "titleVi": "结果",
+     "page": 118,
+     "bodyVi": "结果 có thể được dùng làm danh từ để chỉ trạng thái cuối cùng trong diễn biến của sự việc.\n结果 cũng có thể được sử dụng làm liên từ chỉ quan hệ nhân quả. Người ta dùng 结果 ở vế câu sau để diễn tả kết quả của tình huống được đề cập ở vế câu trước.",
+     "examples": [
+      {
+       "zh": "小张，你这份计划书写得不错，就按照这个计划去做市场调查吧。下个月把调查结果交上来。"
+      },
+      {
+       "zh": "如果你想做什么事情，那就勇敢地去做，不要担心结果，不要考虑会不会失败。"
+      },
+      {
+       "zh": "我妻子想减肥，所以她每天早上都去骑马。结果马竟然在一个月之内瘦了二十斤。"
+      },
+      {
+       "zh": "有些人爱说“差不多”。例如，每天的工作都是完成得差不多，结果，积累下来，就变成差很多了。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "没有人能随随便便成功，成功都是____。（结果）",
+       "昨天晚上我一直工作到很晚才睡，____。（结果）",
+       "A: 昨天的面试____？（结果） B: 明天或者后天吧，他们会打电话通知。"
+      ]
+     }
+    },
+    {
+     "titleZh": "上",
+     "titleVi": "上",
+     "page": 119,
+     "bodyVi": "Động từ 上 diễn tả ý đạt đến hoặc đủ (số lượng hay mức độ nhất định), theo sau nó thường là tân ngữ chỉ số lượng.",
+     "examples": [
+      {
+       "zh": "这个城市的地铁已经有上百年的历史了。"
+      },
+      {
+       "zh": "每年有成千上万的高中毕业生参加艺术考试。"
+      },
+      {
+       "zh": "爱迪生就是在找了上千种材料后才找到了能点亮电灯的材料。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "这件事发生在1914年，____。（上）",
+       "这张本来值两三毛钱的旧报纸可以卖出两三百元的高价，____。（上）",
+       "这个电影很有名，____。（上）"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  },
+  {
+   "lesson": 10,
+   "titleZh": "幸福的标准",
+   "titlePinyin": "Xìngfú de biāozhǔn",
+   "titleVi": "Tiêu chuẩn của hạnh phúc",
+   "bookPage": 124,
+   "texts": [
+    {
+     "n": 1,
+     "page": 125,
+     "sceneZh": "孙月和王静聊王静的生活情况",
+     "scenePinyin": "Sūn Yuè hé Wáng Jìng liáo Wáng Jìng de shēnghuó qíngkuàng",
+     "audio": "audio/hsk4/10-1.mp3",
+     "lines": [
+      {
+       "speaker": "孙月",
+       "zh": "礼拜天有空儿吗？陪我去逛街怎么样？我想去给丈夫买个生日礼物。",
+       "pinyin": "Lǐbàitiān yǒu kòngr ma? Péi wǒ qù guàng jiē zěnmeyàng? Wǒ xiǎng qù gěi zhàngfu mǎi ge shēngrì lǐwù.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "我可能去不了，最近事情多。",
+       "pinyin": "Wǒ kěnéng qù bu liǎo, zuìjìn shìqing duō.",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "你最近是不是工作特别忙？",
+       "pinyin": "Nǐ zuìjìn shì bu shì gōngzuò tèbié máng?",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "我现在上有老，下有小。除了工作以外，家里还有母亲和儿子需要照顾。",
+       "pinyin": "Wǒ xiànzài shàng yǒu lǎo, xià yǒu xiǎo. Chúle gōngzuò yǐwài, jiā li hái yǒu mǔqīn hé érzi xūyào zhàogù.",
+       "vi": null
+      },
+      {
+       "speaker": "孙月",
+       "zh": "真是辛苦啊！你最近脸色不太好，是不是哪儿不舒服？要注意身体啊。",
+       "pinyin": "Zhēn shì xīnkǔ a! Nǐ zuìjìn liǎnsè bú tài hǎo, shì bu shì nǎr bù shūfu? Yào zhùyì shēntǐ a.",
+       "vi": null
+      },
+      {
+       "speaker": "王静",
+       "zh": "没事儿，谢谢！不过现在我很幸福，因为在母亲面前我可以做一个永远长不大的孩子；在孩子面前我又是个能照顾他的母亲，这让我有了努力的方向。",
+       "pinyin": "Méi shìr, xièxie! Búguò xiànzài wǒ hěn xìngfú, yīnwèi zài mǔqīn miànqián wǒ kěyǐ zuò yí ge yǒngyuǎn zhǎng bu dà de háizi; zài háizi miànqián wǒ yòu shì ge néng zhàogù tā de mǔqīn, zhè ràng wǒ yǒule nǔlì de fāngxiàng.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "礼拜天",
+       "pinyin": "lǐbàitiān",
+       "pos": "dt.",
+       "vi": "chủ nhật",
+       "supplementary": false
+      },
+      {
+       "hanzi": "空儿",
+       "pinyin": "kòngr",
+       "pos": "dt.",
+       "vi": "thời gian rỗi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "母亲",
+       "pinyin": "mǔqīn",
+       "pos": "dt.",
+       "vi": "mẹ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "不过",
+       "pinyin": "búguò",
+       "pos": "liên.",
+       "vi": "nhưng, song",
+       "supplementary": false
+      },
+      {
+       "hanzi": "永远",
+       "pinyin": "yǒngyuǎn",
+       "pos": "phó.",
+       "vi": "vĩnh viễn, mãi mãi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "方向",
+       "pinyin": "fāngxiàng",
+       "pos": "dt.",
+       "vi": "phương hướng, sự định hướng",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 2,
+     "page": 125,
+     "sceneZh": "高老师和李老师在谈幸福",
+     "scenePinyin": "Gāo lǎoshī hé Lǐ lǎoshī zài tán xìngfú",
+     "audio": "audio/hsk4/10-2.mp3",
+     "lines": [
+      {
+       "speaker": "高老师",
+       "zh": "你看人家王老师，刚来这儿工作三年就当了教授，还有个好妻子，真让人羡慕！",
+       "pinyin": "Nǐ kàn rénjia Wáng lǎoshī, gāng lái zhèr gōngzuò sān nián jiù dāngle jiàoshòu, hái yǒu ge hǎo qīzi, zhēn ràng rén xiànmù!",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "其实，你在别人眼中也是很幸福的，只是你自己没有发现。",
+       "pinyin": "Qíshí, nǐ zài biérén yǎn zhōng yě shì hěn xìngfú de, zhǐshì nǐ zìjǐ méiyǒu fāxiàn.",
+       "vi": null
+      },
+      {
+       "speaker": "高老师",
+       "zh": "是吗？我哪能跟王老师比啊？",
+       "pinyin": "Shì ma? Wǒ nǎ néng gēn Wáng lǎoshī bǐ a?",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "你有一个漂亮的女儿，还那么优秀，硕士毕业后就当了翻译。",
+       "pinyin": "Nǐ yǒu yí ge piàoliang de nǚ'ér, hái nàme yōuxiù, shuòshì bì yè hòu jiù dāngle fānyì.",
+       "vi": null
+      },
+      {
+       "speaker": "高老师",
+       "zh": "我女儿确实不错，记得她刚拿到第一个月工资时，就兴奋地拉着我和她爸俩去商场，给我们买礼物，那时我和她爸心里别提多美了！",
+       "pinyin": "Wǒ nǚ'ér quèshí búcuò, jìde tā gāng nádào dì yī ge yuè gōngzī shí, jiù xīngfèn de lāzhe wǒ hé tā bà liǎ qù shāngchǎng, gěi wǒmen mǎi lǐwù, nà shí wǒ hé tā bà xīn li biétí duō měi le!",
+       "vi": null
+      },
+      {
+       "speaker": "李老师",
+       "zh": "所以说每个人有每个人的生活，不用羡慕别人。你羡慕别人的时候，他们可能也正在羡慕你呢。",
+       "pinyin": "Suǒyǐ shuō měi ge rén yǒu měi ge rén de shēnghuó, bú yòng xiànmù biérén. Nǐ xiànmù biérén de shíhou, tāmen kěnéng yě zhèngzài xiànmù nǐ ne.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "优秀",
+       "pinyin": "yōuxiù",
+       "pos": "tt.",
+       "vi": "xuất sắc, ưu tú",
+       "supplementary": false
+      },
+      {
+       "hanzi": "硕士",
+       "pinyin": "shuòshì",
+       "pos": "dt.",
+       "vi": "thạc sĩ",
+       "supplementary": false
+      },
+      {
+       "hanzi": "翻译",
+       "pinyin": "fānyì",
+       "pos": "dt.",
+       "vi": "phiên dịch viên",
+       "supplementary": false
+      },
+      {
+       "hanzi": "确实",
+       "pinyin": "quèshí",
+       "pos": "phó.",
+       "vi": "thực sự",
+       "supplementary": false
+      },
+      {
+       "hanzi": "兴奋",
+       "pinyin": "xīngfèn",
+       "pos": "tt.",
+       "vi": "hăng hái, phấn khởi",
+       "supplementary": false
+      },
+      {
+       "hanzi": "拉",
+       "pinyin": "lā",
+       "pos": "đgt.",
+       "vi": "kéo, lôi, dắt",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 3,
+     "page": 126,
+     "sceneZh": "小雨和小夏聊找工作的事情",
+     "scenePinyin": "Xiǎoyǔ hé Xiǎo Xià liáo zhǎo gōngzuò de shìqing",
+     "audio": "audio/hsk4/10-3.mp3",
+     "lines": [
+      {
+       "speaker": "小雨",
+       "zh": "时间过得真快，马上就要毕业了。毕业后你打算做什么？",
+       "pinyin": "Shíjiān guò de zhēn kuài, mǎshàng jiù yào bì yè le. Bì yè hòu nǐ dǎsuàn zuò shénme?",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "我还没想好呢，正想听听你的建议。你觉得在选择职业时，收入重要吗？",
+       "pinyin": "Wǒ hái méi xiǎnghǎo ne, zhèng xiǎng tīngting nǐ de jiànyì. Nǐ juéde zài xuǎnzé zhíyè shí, shōurù zhòngyào ma?",
+       "vi": null
+      },
+      {
+       "speaker": "小雨",
+       "zh": "在我看来，赚钱多少不是最重要的，兴趣才是关键。只有做自己喜欢的事，才会觉得幸福，将来也会有更好的发展。",
+       "pinyin": "Zài wǒ kànlái, zhuàn qián duōshǎo bú shì zuì zhòngyào de, xìngqù cái shì guānjiàn. Zhǐyǒu zuò zìjǐ xǐhuan de shì, cái huì juéde xìngfú, jiānglái yě huì yǒu gèng hǎo de fāzhǎn.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "我也这么想。如果我带着热情去做自己喜欢的工作，就不会感到累。不过，现在什么东西都那么贵，生活压力太大了，没有钱也不会过得幸福啊！",
+       "pinyin": "Wǒ yě zhème xiǎng. Rúguǒ wǒ dàizhe rèqíng qù zuò zìjǐ xǐhuan de gōngzuò, jiù bú huì gǎndào lèi. Búguò, xiànzài shénme dōngxi dōu nàme guì, shēnghuó yālì tài dà le, méiyǒu qián yě bú huì guò de xìngfú a!",
+       "vi": null
+      },
+      {
+       "speaker": "小雨",
+       "zh": "幸福其实很简单，它不是只要有钱就能买到的。我觉得工作结束回家后，洗个热水澡，然后躺在床上看看书、听听音乐，困了睡睡觉，就很幸福。",
+       "pinyin": "Xìngfú qíshí hěn jiǎndān, tā bú shì zhǐyào yǒu qián jiù néng mǎidào de. Wǒ juéde gōngzuò jiéshù huí jiā hòu, xǐ ge rè shuǐ zǎo, ránhòu tǎng zài chuáng shang kànkan shū, tīngting yīnyuè, kùnle shuìshui jiào, jiù hěn xìngfú.",
+       "vi": null
+      },
+      {
+       "speaker": "小夏",
+       "zh": "你说的也对。如果能找到一份自己既感兴趣，收入又不错的工作，那就最好了。",
+       "pinyin": "Nǐ shuō de yě duì. Rúguǒ néng zhǎodào yí fèn zìjǐ jì gǎn xìngqù, shōurù yòu búcuò de gōngzuò, nà jiù zuì hǎo le.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "建议",
+       "pinyin": "jiànyì",
+       "pos": "dt.",
+       "vi": "kiến nghị, sự đề nghị",
+       "supplementary": false
+      },
+      {
+       "hanzi": "职业",
+       "pinyin": "zhíyè",
+       "pos": "dt.",
+       "vi": "nghề nghiệp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "关键",
+       "pinyin": "guānjiàn",
+       "pos": "dt.",
+       "vi": "điều quan trọng, điểm mấu chốt",
+       "supplementary": false
+      },
+      {
+       "hanzi": "将来",
+       "pinyin": "jiānglái",
+       "pos": "dt.",
+       "vi": "tương lai",
+       "supplementary": false
+      },
+      {
+       "hanzi": "发展",
+       "pinyin": "fāzhǎn",
+       "pos": "đgt.",
+       "vi": "phát triển",
+       "supplementary": false
+      },
+      {
+       "hanzi": "躺",
+       "pinyin": "tǎng",
+       "pos": "đgt.",
+       "vi": "nằm",
+       "supplementary": false
+      },
+      {
+       "hanzi": "困",
+       "pinyin": "kùn",
+       "pos": "tt.",
+       "vi": "buồn ngủ",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 4,
+     "page": 130,
+     "audio": "audio/hsk4/10-4.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "有的人希望穿得再好一些，房子再大一些，认为经济条件越好人就越幸福。",
+       "pinyin": "Yǒude rén xīwàng chuān de zài hǎo yìxiē, fángzi zài dà yìxiē, rènwéi jīngjì tiáojiàn yuè hǎo rén jiù yuè xìngfú.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "其实有很多富人过得并不愉快，而有些穷人却过得很快乐。",
+       "pinyin": "Qíshí yǒu hěn duō fù rén guò de bìng bù yúkuài, ér yǒuxiē qióng rén què guò de hěn kuàilè.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "有钱不一定幸福，因为很多东西都是不能用钱买到的，例如时间、感情、生活经历等。",
+       "pinyin": "Yǒu qián bù yídìng xìngfú, yīnwèi hěn duō dōngxi dōu shì bù néng yòng qián mǎidào de, lìrú shíjiān, gǎnqíng, shēnghuó jīnglì děng.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "但是，从另外一个方面看，如果没钱，也很难过得幸福。",
+       "pinyin": "Dànshì, cóng lìngwài yí ge fāngmiàn kàn, rúguǒ méi qián, yě hěn nán guò de xìngfú.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "当你生病了，如果由于缺钱而不能及时去看医生，你的健康都很难得到保证，就更别说幸福了。",
+       "pinyin": "Dāng nǐ shēng bìng le, rúguǒ yóuyú quē qián ér bù néng jíshí qù kàn yīshēng, nǐ de jiànkāng dōu hěn nán dédào bǎozhèng, jiù gèng biéshuō xìngfú le.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "经济",
+       "pinyin": "jīngjì",
+       "pos": "dt.",
+       "vi": "kinh tế",
+       "supplementary": false
+      },
+      {
+       "hanzi": "条件",
+       "pinyin": "tiáojiàn",
+       "pos": "dt.",
+       "vi": "điều kiện",
+       "supplementary": false
+      },
+      {
+       "hanzi": "富",
+       "pinyin": "fù",
+       "pos": "tt.",
+       "vi": "giàu",
+       "supplementary": false
+      },
+      {
+       "hanzi": "穷",
+       "pinyin": "qióng",
+       "pos": "tt.",
+       "vi": "nghèo",
+       "supplementary": false
+      },
+      {
+       "hanzi": "等",
+       "pinyin": "děng",
+       "pos": "trợ.",
+       "vi": "vân vân",
+       "supplementary": false
+      },
+      {
+       "hanzi": "由于",
+       "pinyin": "yóuyú",
+       "pos": "liên.",
+       "vi": "vì, bởi vì",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    },
+    {
+     "n": 5,
+     "page": 131,
+     "audio": "audio/hsk4/10-5.mp3",
+     "lines": [
+      {
+       "speaker": null,
+       "zh": "什么是幸福？",
+       "pinyin": "Shénme shì xìngfú?",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "有的人认为，工资高、能赚钱就是幸福；有的人认为，心情放松、身体健康才是幸福；也有人认为，能帮助别人就是一种幸福。",
+       "pinyin": "Yǒude rén rènwéi, gōngzī gāo, néng zhuàn qián jiù shì xìngfú; yǒude rén rènwéi, xīnqíng fàngsōng, shēntǐ jiànkāng cái shì xìngfú; yě yǒu rén rènwéi, néng bāngzhù biérén jiù shì yì zhǒng xìngfú.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "还有人说，小时候幸福是一件东西，比如一块橡皮、一块糖，得到了就很幸福；长大后幸福是一种态度，生活的态度决定了我们幸福感的高低。",
+       "pinyin": "Hái yǒu rén shuō, xiǎo shíhou xìngfú shì yí jiàn dōngxi, bǐrú yí kuài xiàngpí, yí kuài táng, dédàole jiù hěn xìngfú; zhǎngdà hòu xìngfú shì yì zhǒng tàidù, shēnghuó de tàidù juédìngle wǒmen xìngfúgǎn de gāodī.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "那怎样才算是真正的幸福？",
+       "pinyin": "Nà zěnyàng cái suàn shì zhēnzhèng de xìngfú?",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "其实，幸福并没有一个标准答案，每个人对幸福都有不同的理解。",
+       "pinyin": "Qíshí, xìngfú bìng méiyǒu yí ge biāozhǔn dá'àn, měi ge rén duì xìngfú dōu yǒu bù tóng de lǐjiě.",
+       "vi": null
+      },
+      {
+       "speaker": null,
+       "zh": "不管你认为幸福是什么，只要你用心去找，就一定能发现它。",
+       "pinyin": "Bùguǎn nǐ rènwéi xìngfú shì shénme, zhǐyào nǐ yòng xīn qù zhǎo, jiù yídìng néng fāxiàn tā.",
+       "vi": null
+      }
+     ],
+     "words": [
+      {
+       "hanzi": "比如",
+       "pinyin": "bǐrú",
+       "pos": "đgt.",
+       "vi": "ví dụ, chẳng hạn",
+       "supplementary": false
+      },
+      {
+       "hanzi": "橡皮",
+       "pinyin": "xiàngpí",
+       "pos": "dt.",
+       "vi": "(cục) gôm, tẩy",
+       "supplementary": false
+      },
+      {
+       "hanzi": "糖",
+       "pinyin": "táng",
+       "pos": "dt.",
+       "vi": "kẹo",
+       "supplementary": false
+      },
+      {
+       "hanzi": "低",
+       "pinyin": "dī",
+       "pos": "tt.",
+       "vi": "thấp",
+       "supplementary": false
+      },
+      {
+       "hanzi": "答案",
+       "pinyin": "dá'àn",
+       "pos": "dt.",
+       "vi": "đáp án, câu trả lời, lời giải",
+       "supplementary": false
+      }
+     ],
+     "proper": []
+    }
+   ],
+   "notes": [
+    {
+     "titleZh": "不过",
+     "titleVi": "不过",
+     "page": 127,
+     "bodyVi": "不过 có thể được dùng làm liên từ và được đặt ở đầu vế câu sau để chỉ sự chuyển ý, bổ sung và điều chỉnh ý của vế câu trước.\n不过 cũng có thể được dùng làm phó từ với nghĩa là chỉ để nhấn mạnh số lượng hay phạm vi nhỏ.",
+     "examples": [
+      {
+       "zh": "我现在上有老，下有小。除了工作以外，家里还有母亲和儿子需要照顾。不过现在我很幸福。"
+      },
+      {
+       "zh": "你再早来一会儿就好了，那辆车刚开走，你只能等下一辆了。不过也不用多长时间，估计十几分钟就来了。"
+      },
+      {
+       "zh": "我们不过谈了点儿工作方面的问题，别的都没谈。"
+      },
+      {
+       "zh": "A：没有你的帮助，我们肯定不能按时完成任务，真是太谢谢你了。B：你太客气了，我不过是给了些建议，这一切都是你们辛苦努力的结果。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "这么漂亮的衣服____，买一件吧。（不过）",
+       "A: 中午吃西红柿鸡蛋面怎么样？ B: 可以，____。（不过）",
+       "A: 你知道怎么去世界公园吗？我明天要去那儿附近办点儿事。 B: 我对那儿也不太熟悉，____。（不过）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比一比：不过—但是",
+     "titleVi": "比一比：不过—但是",
+     "page": 128,
+     "bodyVi": "Điểm giống nhau: 不过 và 但是 đều được dùng ở đầu vế câu sau để chỉ sự chuyển ý (★).\nĐiểm khác nhau:\n1. Trong trường hợp ★, 不过 thường được dùng trong văn nói để đưa ra ý kiến hay lời từ chối một cách nhẹ nhàng, lịch sự; còn 但是 có ngữ khí mạnh hơn.\n2. 不过 cũng có thể được dùng làm phó từ và mang nghĩa là chỉ, theo sau nó thường là con số; 但是 không được dùng cho trường hợp này.",
+     "examples": [
+      {
+       "zh": "我本来想当律师，不过/但是后来我发现自己对新闻更感兴趣。"
+      },
+      {
+       "zh": "对不起，先生，那种蛋糕已经卖完了，不过，您可以尝一下这种饼干，味道也很不错。"
+      },
+      {
+       "zh": "别人的方法也许很有效，但是并不一定适合你。"
+      },
+      {
+       "zh": "去年我不过50公斤，今年怎么这么胖了？"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Thực hành: Chọn từ thích hợp (不过/但是) để điền vào chỗ trống. Sách làm mẫu hai câu đầu: câu 1 dùng được cả hai; câu 2 chỉ dùng 不过.",
+      "items": [
+       "每天喝一点儿葡萄酒，对身体是有好处的。____不能喝太多。",
+       "他结婚的时候____20岁。",
+       "大部分人每天晚上至少应该睡7个小时，____这个标准并不适合每一个人。",
+       "对不起，先生，我们店的刷卡机坏了，只能用现金。____商场附近有家银行，您出了门右转，走到头儿就能看到。",
+       "这次亲戚来北京____住两三天，就让他来家里住吧，不用住宾馆了。"
+      ]
+     }
+    },
+    {
+     "titleZh": "确实",
+     "titleVi": "确实",
+     "page": 129,
+     "bodyVi": "Phó từ 确实 được dùng để khẳng định tính xác thực của một tình huống khách quan.",
+     "examples": [
+      {
+       "zh": "爱情确实是结婚的重要原因，但仅有爱情是不够的。"
+      },
+      {
+       "zh": "A：好几年没见，你还是这么爱开玩笑，我哪儿有你说的那么年轻。B：我说的是真的，你确实比以前更年轻、更漂亮了。"
+      },
+      {
+       "zh": "我女儿确实不错，记得她刚拿到第一个月工资时，就兴奋地拉着我和她爸俩去商场，给我们买礼物，那时我和她爸心里别提多美了！"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "A: 终于爬上来了，累死我了，这山太高了！ B: ____。（确实）",
+       "A: 教室里太热了，把窗户打开吧。 B: ____。（确实）",
+       "有一句歌词是这样写的：“我能想到最浪漫的事，就是和你一起慢慢变老。”世界那么大，两个人相识已经不容易，还要互相了解、互相喜欢，一起生活，一直到生命的最后，____。（确实）"
+      ]
+     }
+    },
+    {
+     "titleZh": "在……看来",
+     "titleVi": "在……看来",
+     "page": 129,
+     "bodyVi": "在…看来 là thành phần được dùng để chỉ ra rằng nội dung kế tiếp là lời phát biểu ý kiến hay quan điểm.",
+     "examples": [
+      {
+       "zh": "在很多人看来，听流行音乐仅仅是年轻人的爱好，其实现在不少中老年人对流行歌曲也很感兴趣。"
+      },
+      {
+       "zh": "在我看来，比赛结果并不是最重要的，在参加比赛的过程中使自己获得提高更重要。"
+      },
+      {
+       "zh": "A：你觉得在选择职业时，收入重要吗？B：在我看来，赚钱多少不是最重要的，兴趣才是关键。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "有人说时间就是金钱，____。（在……看来）",
+       "邓亚萍（Dèng Yàpíng）是中国的乒乓球运动员，她的身高只有一米五五，____。（在……看来）",
+       "A: 你觉得男人和女人在性格上有什么区别？ B: ____。（在……看来）"
+      ]
+     }
+    },
+    {
+     "titleZh": "由于",
+     "titleVi": "由于",
+     "page": 132,
+     "bodyVi": "由于 có thể được dùng làm liên từ để chỉ nguyên nhân, theo sau nó là một câu. 由于 thường được đặt ở vế đầu của câu.\n由于 cũng có thể được dùng làm giới từ để chỉ nguyên nhân, theo sau nó là cụm danh từ.",
+     "examples": [
+      {
+       "zh": "今年春节他们本来打算出国去逛逛，但是由于家里的老人突然生病了，所以他们只好放弃了这个计划。"
+      },
+      {
+       "zh": "当你生病了，如果由于缺钱而不能及时去看医生，你的健康都很难得到保证，就更别说幸福了。"
+      },
+      {
+       "zh": "由于种种原因，我们不得不改变原来的计划。"
+      },
+      {
+       "zh": "由于工作的需要，我去年十月去了趟上海，跟一家公司去谈生意。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành câu/đoạn đối thoại sau.",
+      "items": [
+       "____，今天考得不怎么样。（由于）",
+       "____，这次活动的举办时间不得不改到下周。（由于）",
+       "A: 飞机怎么还没起飞？ B: ____。（由于）"
+      ]
+     }
+    },
+    {
+     "titleZh": "比如",
+     "titleVi": "比如",
+     "page": 132,
+     "bodyVi": "Động từ 比如 dẫn ra các ví dụ để giải thích sự vật hay tình huống nào đó.",
+     "examples": [
+      {
+       "zh": "还有人说，小时候幸福是一件东西，比如一块橡皮、一块糖，得到了就很幸福。"
+      },
+      {
+       "zh": "每个人都有自己特别感兴趣的东西，比如，作家爱写小说，画家爱画画儿。我们只有了解了自己的兴趣爱好后，才能更好地发展自己。"
+      },
+      {
+       "zh": "旅游前最好做个计划，比如要去几个地方，怎么坐车，带哪些东西，一共要玩儿多少天等。把这些都提前想好，旅游时才会更轻松。"
+      }
+     ],
+     "tables": [],
+     "glossary": [],
+     "practice": {
+      "vi": "Hoàn thành các câu sau.",
+      "items": [
+       "有时候，质量很好的东西也会很便宜。____。（比如）",
+       "刚到一个新环境，有很多种方法来使自己快一点儿适应。____。（比如）",
+       "在汉语里，我们把“海”、“江”、“河”这些字左边的部分叫作“三点水”。如果一个字中有这个部分，说明这个字的意思可能和水有关系。这样的汉字还有很多，____。（比如）"
+      ]
+     }
+    }
+   ],
+   "readingList": [],
+   "questions": [],
+   "sections": []
+  }
+ ]
+}

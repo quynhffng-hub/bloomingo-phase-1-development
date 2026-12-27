@@ -176,6 +176,18 @@ function Table({ card }: { card: TableCard }) {
   )
 }
 
+/** The textbook's own recording of a whole text (public/audio/…); loaded only when played. */
+function TextRecording({ src, title }: { src: string; title: string }) {
+  return (
+    <div className="mt-3 rounded-2xl bg-lilac-100 px-4 py-3 ring-1 ring-line">
+      <p className="text-xs font-semibold text-lilac-700">File nghe của sách</p>
+      <audio controls preload="none" src={`${import.meta.env.BASE_URL}${src}`} aria-label={`File nghe: ${title}`} className="mt-2 w-full">
+        Trình duyệt không phát được file nghe.
+      </audio>
+    </div>
+  )
+}
+
 function Dialogue({ card, hideMeaning = false }: { card: DialogueCard; hideMeaning?: boolean }) {
   return (
     <div>
@@ -185,6 +197,8 @@ function Dialogue({ card, hideMeaning = false }: { card: DialogueCard; hideMeani
           {card.subtitle}
         </p>
       )}
+      {card.subtitlePinyin && <Py>{card.subtitlePinyin}</Py>}
+      {card.audioSrc && <TextRecording src={card.audioSrc} title={card.title} />}
       <ol className="mt-4 grid gap-2" aria-label={card.title}>
         {card.lines.map((l, i) => (
           <li key={`${l.hanzi}-${i}`} className="flex items-start gap-3 rounded-2xl bg-cream px-4 py-3 ring-1 ring-line">

@@ -3,14 +3,15 @@ import lessonsJson from '../../../data/lessons_stage0.json'
 import lessonsStage1Json from '../../../data/lessons_stage1.json'
 import lessonsStage2Json from '../../../data/lessons_stage2.json'
 import lessonsStage3Json from '../../../data/lessons_stage3.json'
+import lessonsStage4Json from '../../../data/lessons_stage4.json'
 import { SECTION_KINDS } from '../content/hsk1Textbook'
 
 export const LIFE_SECTIONS = ['time', 'age', 'prices', 'dates', 'digits', 'moneyUnits', 'rooms', 'decimals', 'fractions', 'percent', 'ordinals'] as const
 export type LifeSection = (typeof LIFE_SECTIONS)[number]
 
 /** Where a "cards" step takes its content from. Lessons never embed knowledge themselves. */
-/** Giáo trình chuẩn HSK 1 (default), HSK 2 or HSK 3. */
-const textbookBook = z.union([z.literal(1), z.literal(2), z.literal(3)]).optional()
+/** Giáo trình chuẩn HSK 1 (default), HSK 2, HSK 3 or HSK 4 (Tập 1). */
+const textbookBook = z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]).optional()
 
 const selectorSchema = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('initials'), groups: z.array(z.string()).min(1) }),
@@ -125,7 +126,7 @@ const quizStepSchema = z.object({
   topic: z.enum(['initials', 'finals', 'tones', 'numbers', 'strokes', 'hanzi']).optional(),
   /** Dialogue generators: Giáo trình chuẩn lesson number. */
   lesson: z.number().int().min(1).max(20).optional(),
-  /** Dialogue generators: which Giáo trình chuẩn (1 = HSK 1, default; 2 = HSK 2; 3 = HSK 3). */
+  /** Dialogue generators: which Giáo trình chuẩn (1 = HSK 1, default; 2 = HSK 2; 3 = HSK 3; 4 = HSK 4 Tập 1). */
   book: textbookBook,
 })
 
@@ -149,8 +150,9 @@ const parsed = fileSchema.parse(lessonsJson)
 const parsedStage1 = fileSchema.parse(lessonsStage1Json)
 const parsedStage2 = fileSchema.parse(lessonsStage2Json)
 const parsedStage3 = fileSchema.parse(lessonsStage3Json)
+const parsedStage4 = fileSchema.parse(lessonsStage4Json)
 
-export const lessons: Lesson[] = [...parsed.lessons, ...parsedStage1.lessons, ...parsedStage2.lessons, ...parsedStage3.lessons]
+export const lessons: Lesson[] = [...parsed.lessons, ...parsedStage1.lessons, ...parsedStage2.lessons, ...parsedStage3.lessons, ...parsedStage4.lessons]
 export const XP_PER_FIRST_COMPLETION = parsed.meta.xpPerFirstCompletion
 
 export function findLesson(id: string | undefined): Lesson | undefined {

@@ -14,7 +14,7 @@ import { hasLineTranslations, readingCards, roadmapLessonId } from './textbookSk
 
 export const READING_MODULE_ID = 'reading'
 
-/** Đọc: the textbook dialogues of HSK 1, HSK 2 and HSK 3, readable with or without Pinyin and translation, plus comprehension practice. */
+/** Đọc: the textbook dialogues of HSK 1–3 and HSK 4 Tập 1, readable with or without Pinyin and translation, plus comprehension practice. */
 export function ReadingStudioPage() {
   const { book, lesson, set } = useBookLesson()
   const [hideMeaning, setHideMeaning] = useState(false)
@@ -23,7 +23,7 @@ export function ReadingStudioPage() {
   const translated = hasLineTranslations(book)
   const options = useMemo<PracticeOption[]>(
     () => [
-      // Giáo trình chuẩn HSK 3 prints no translation of its dialogues, so meaning questions are replaced by listening.
+      // Giáo trình chuẩn HSK 3 and HSK 4 print no translation of its dialogues, so meaning questions are replaced by listening.
       translated
         ? { id: 'meaning', title: 'Hiểu nghĩa câu', body: 'Đọc câu trong bài khóa, chọn nghĩa đúng (8 câu).', build: (rng) => buildQuiz({ type: 'quiz', generator: 'dialogue-meaning', count: 8, lesson, book }, rng) }
         : { id: 'listen', title: 'Nghe và chọn câu', body: 'Nghe một câu trong bài khóa, chọn câu bạn nghe được (8 câu).', build: (rng) => buildQuiz({ type: 'quiz', generator: 'dialogue-listen', count: 8, lesson, book }, rng) },
@@ -36,7 +36,7 @@ export function ReadingStudioPage() {
   return (
     <SkillPage
       title="Đọc"
-      description="Đọc các bài khóa của Giáo trình chuẩn HSK 1, HSK 2 và HSK 3: bật/tắt Pinyin và bản dịch (HSK 3 không in bản dịch) để tự kiểm tra, nghe từng câu, rồi luyện đọc hiểu. Đoạn văn phân cấp sẽ có khi có tài liệu nguồn."
+      description="Đọc các bài khóa của Giáo trình chuẩn HSK 1, HSK 2, HSK 3 và HSK 4 (Tập 1): bật/tắt Pinyin và bản dịch (HSK 3, HSK 4 không in bản dịch) để tự kiểm tra, nghe từng câu (HSK 4 có file nghe của sách), rồi luyện đọc hiểu. Đoạn văn phân cấp sẽ có khi có tài liệu nguồn."
     >
       <SpeechSupportNotice />
       <Card className="flex flex-col gap-4">

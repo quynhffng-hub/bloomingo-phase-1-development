@@ -299,6 +299,13 @@ Chặng 0 đủ 10 đơn vị (25 bài): Pinyin, Thanh điệu, Số đếm, Ch�
 - Triển khai: `.github/workflows/deploy.yml` build với `GITHUB_PAGES=true` (base `/bloomingo-phase-1-development/`, router dùng `BASE_URL`, `404.html` cho link sâu). Chạy local không đổi.
 - Cần bật Settings → Pages → Source: GitHub Actions. Địa chỉ: https://quynhffng-hub.github.io/bloomingo-phase-1-development/
 
+## Chặng 4 theo Giáo trình chuẩn HSK 4 (Tập 1) + file nghe — 2026-12-27
+- Chép tay 10 bài (tr.10–136) từ ảnh trang: 5 bài khóa/bài (Pinyin chép từ khung «拼音课文», căn CC-CEDICT 655/656 khớp, 0 sai; câu «1%…100%» giữ như sách), 309 từ mới, 60 chú thích (gồm 比一比) + 练一练/做一做 tự luyện. Nguồn `references/09-hsk4/bai_khoa/` → `build_hsk4.py` → `data/hsk4_textbook.json`.
+- 50 file nghe của sách nén 48 kbps vào `public/audio/hsk4/NN-K.mp3`; thẻ bài khóa có trình phát (`TextRecording` trong `LessonCards.tsx`), tải khi bấm phát.
+- Chặng 4: s4-u1…u10 × 3 bài (từ mới, bài khóa, chú thích) = 30 bài (`data/lessons_stage4.json`; tổng 331). Thêm HSK 4 vào thư viện từ vựng, Đọc, Ngữ pháp, Viết.
+- Không dịch bài khóa (sách không in); câu hỏi đọc hiểu chưa đưa vào (sách không in Pinyin). Chưa chép: 热身, 练习, 扩展, 运用, 文化, bảng từ tổng (tr.137–161).
+- Test: 38 file, 617 test qua (thêm `stage4Textbook.test.tsx`); build qua.
+
 ## Not yet implemented
 - s0-u1 (Tiếng Phổ thông là gì?) và s0-u10 (Chào hỏi) — chưa có tài liệu nguồn.
 - Chặng 3: không có đáp án bài tập (trang nhantriviet.com bị chặn mạng); bài khóa không có bản dịch tiếng Việt. Chặng 4 trở đi chưa có nguồn.

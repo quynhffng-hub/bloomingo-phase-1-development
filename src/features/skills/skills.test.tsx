@@ -30,9 +30,9 @@ describe('skill modules data', () => {
   it('every textbook lesson yields reading-comprehension questions from its own dialogues', () => {
     for (const { book, l } of lessons) {
       const zh = new Set(l.texts.flatMap((t) => t.lines.map((x) => x.zh)))
-      // HSK 3 prints no translation of its dialogues: listening replaces meaning there.
-      const first = book === 3 ? ('dialogue-listen' as const) : ('dialogue-meaning' as const)
-      expect(buildQuiz({ type: 'quiz', generator: 'dialogue-meaning', count: 5, lesson: l.lesson, book }, createRng(3)).length > 0).toBe(book !== 3)
+      // HSK 3 and HSK 4 print no translation of their dialogues: listening replaces meaning there.
+      const first = book >= 3 ? ('dialogue-listen' as const) : ('dialogue-meaning' as const)
+      expect(buildQuiz({ type: 'quiz', generator: 'dialogue-meaning', count: 5, lesson: l.lesson, book }, createRng(3)).length > 0).toBe(book < 3)
       for (const generator of [first, 'dialogue-reply', 'dialogue-pinyin'] as const) {
         const qs = buildQuiz({ type: 'quiz', generator, count: 5, lesson: l.lesson, book }, createRng(3))
         expect(qs.length, `HSK${book} bài ${l.lesson} ${generator}`).toBeGreaterThan(0)

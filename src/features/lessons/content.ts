@@ -71,12 +71,16 @@ export interface DialogueCard {
   id: string
   title: string
   subtitle?: string
+  /** Pinyin of a Chinese subtitle, as printed (HSK 4). */
+  subtitlePinyin?: string
   /** speaker null: a narrative paragraph (HSK 3 text 4 of lessons 11–20). */
   lines: Array<{ speaker: string | null; hanzi: string; pinyin: string; meaningVi: string | null; note?: string }>
   /** New words introduced with the dialogue. */
   words: CardExample[]
   /** Shown under the lines (a footnote of the book, or why there is no translation). */
   footnote?: string
+  /** Recording of the whole text, a path under public/ (HSK 4). */
+  audioSrc?: string
   sources: string[]
 }
 export type LessonCard = ItemCard | RuleCard | TableCard | DialogueCard
@@ -93,6 +97,7 @@ const SOURCE_LABEL: Record<string, string> = {
   'GTC-HSK1': 'Giáo trình chuẩn HSK 1',
   'GTC-HSK2': 'Giáo trình chuẩn HSK 2',
   'GTC-HSK3': 'Giáo trình chuẩn HSK 3',
+  'GTC-HSK4': 'Giáo trình chuẩn HSK 4 (Tập 1)',
   'SBT-HSK2': 'Sách bài tập HSK 2',
   ONBU: '3000 câu giao tiếp tiếng Trung thường ngày',
   'HSK3.1': 'Đề cương HSK 3.1 (cấp 2)',
@@ -633,6 +638,8 @@ function hsk1DialogueCards(n: number, book: TextbookBook = 1): LessonCard[] {
     id: `${pre}-text-${t.n}`,
     title: `Bài khóa ${t.n}${t.sceneVi ? ` · ${t.sceneVi}` : ''}`,
     subtitle: t.sceneZh,
+    ...(t.scenePinyin ? { subtitlePinyin: t.scenePinyin } : {}),
+    ...(t.audio ? { audioSrc: t.audio } : {}),
     lines: t.lines.map((x) => ({ speaker: x.speaker, hanzi: x.zh, pinyin: x.pinyin, meaningVi: x.vi })),
     words: [
       ...t.words.map((w) => ({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.vi, note: [w.pos, w.supplementary ? 'từ bổ sung' : ''].filter(Boolean).join(' · ') || undefined })),
