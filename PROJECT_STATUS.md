@@ -323,7 +323,7 @@ Chặng 0 đủ 10 đơn vị (25 bài): Pinyin, Thanh điệu, Số đếm, Ch�
 - Chặng 3: không có đáp án bài tập (trang nhantriviet.com bị chặn mạng); bài khóa không có bản dịch tiếng Việt. Chặng 4 trở đi chưa có nguồn.
 - Từ vựng theo chủ đề / HSK 2+: cần nghĩa tiếng Việt có nguồn (HSK 1 đã có từ giáo trình)
 - Chú thích bài 5 (thiếu trang scan, người dùng chọn bỏ qua); bài tập nghe của sách (cần audio gốc); tranh minh họa của bài tập tranh (chỉ có câu khung).
-- Mục Nghe, Nói, Tiếng Trung sinh tồn vẫn «Sắp có»; Đọc chưa có đoạn văn phân cấp (chờ nguồn).
+- Mục Nghe, Tiếng Trung sinh tồn vẫn «Sắp có» (Nói đã mở 2026-12-28); Đọc chưa có đoạn văn phân cấp (chờ nguồn).
 - Dialogue Café/Sentence Builder còn ít câu (chỉ câu đã đối chiếu)
 - Phần thưởng, tủ đồ, khu vườn, huy hiệu cho Tiểu Ái
 - Audio đã kiểm duyệt (hiện dùng giọng đọc của thiết bị)
@@ -351,3 +351,9 @@ Bổ sung tr. 44–45 (bài 5) nếu có bản đầy đủ; tài liệu giải 
 - Onboarding lưu trong hồ sơ (một nguồn dữ liệu duy nhất cho thời gian học mỗi ngày), không tách key riêng
 - Mascot: Tiểu Ái, mèo hoa nguyên bản; tương tác chỉ mang tính trang trí, không cộng điểm
 - URL tiếng Việt không dấu (`/hoc-tap`, `/lo-trinh`, …)
+
+## Mục Nói: luyện nhại câu theo bài khóa — 2026-12-28
+- Mở mục «Nói» (`/hoc-tap/speaking`, `SpeakingStudioPage.tsx`, dữ liệu `shadowing.ts`): chọn sách HSK 1–4, bài, bài khóa; từng câu: nghe mẫu (giọng đọc thiết bị) → ghi âm → nghe lại / «Mẫu rồi giọng bạn»; danh sách câu, đánh dấu câu đã ghi; HSK 4 có thêm file nghe cả bài của sách.
+- Ghi âm (`services/audio/recorder.ts`): chỉ xin micro khi bấm «Ghi âm», tự dừng sau 20 giây, bản ghi chỉ ở bộ nhớ trang (không lưu, không gửi đi). Có thông báo khi trình duyệt không hỗ trợ, bị chặn micro hoặc không có giọng đọc.
+- Không chấm điểm phát âm (chưa có dịch vụ thật). Mục «Nghe» vẫn «Sắp có».
+- Test: 39 file, 647 test qua; build qua; thử trên Chromium với micro giả (máy tính và điện thoại), không lỗi, không tràn ngang.

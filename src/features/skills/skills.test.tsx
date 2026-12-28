@@ -22,9 +22,9 @@ function renderAt(path: string) {
 }
 
 describe('skill modules data', () => {
-  it('Đọc, Viết and Ngữ pháp are open; Nghe and Nói stay coming-soon', () => {
-    for (const id of ['reading', 'writing', 'grammar']) expect(findLearnModule(id)?.status).toBe('available')
-    for (const id of ['listening', 'speaking']) expect(findLearnModule(id)?.status).toBe('coming-soon')
+  it('Đọc, Viết, Ngữ pháp and Nói are open; Nghe stays coming-soon', () => {
+    for (const id of ['reading', 'writing', 'grammar', 'speaking']) expect(findLearnModule(id)?.status).toBe('available')
+    expect(findLearnModule('listening')?.status).toBe('coming-soon')
   })
 
   it('every textbook lesson yields reading-comprehension questions from its own dialogues', () => {

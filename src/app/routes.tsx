@@ -14,6 +14,7 @@ import { LazyHanziStudio } from './LazyHanziStudio'
 import { LazyVocabularyStudio } from './LazyVocabularyStudio'
 import { LazyGrammarStudio } from './LazyGrammarStudio'
 import { LazyReadingStudio } from './LazyReadingStudio'
+import { LazySpeakingStudio } from './LazySpeakingStudio'
 import { LazyWritingStudio } from './LazyWritingStudio'
 import { PlacementPage } from '@/features/placement/PlacementPage'
 import { LazyGameRoute } from './LazyGameRoute'
@@ -53,6 +54,7 @@ export const appRoutes: RouteObject[] = [
       { path: 'hoc-tap/hanzi', element: <LazyHanziStudio /> },
       { path: 'hoc-tap/vocabulary', element: <LazyVocabularyStudio /> },
       { path: 'hoc-tap/reading', element: <LazyReadingStudio /> },
+      { path: 'hoc-tap/speaking', element: <LazySpeakingStudio /> },
       { path: 'hoc-tap/writing', element: <LazyWritingStudio /> },
       { path: 'hoc-tap/grammar', element: <LazyGrammarStudio /> },
       { path: 'hoc-tap/xep-lop', element: <PlacementPage /> },
