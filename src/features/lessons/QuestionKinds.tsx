@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { Py } from '@/features/pinyin-toggle/PinyinToggle'
 import { Check, Undo2 } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
+import { AudioButton } from '@/features/practice/AudioButton'
 import { cn } from '@/utils/cn'
 import { createRng, shuffle, type Question } from './quiz'
 
@@ -35,6 +36,7 @@ export function OrderView({ question, answered, onAnswer, label = 'Luyện tập
     <fieldset>
       <legend className="text-sm font-semibold text-blossom-700">{label} · Sắp xếp</legend>
       <p className="mt-1 text-xl font-extrabold text-ink">{question.prompt}</p>
+      {question.audio && <AudioButton className="mt-3" text={question.audio} label="đoạn cần nghe" />}
       {question.promptZh && (
         <p lang="zh-CN" className="mt-3 font-hanzi text-5xl text-ink">
           {question.promptZh}

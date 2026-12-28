@@ -95,6 +95,40 @@ describe('Nói page', () => {
     expect(screen.queryByLabelText('Nghe lại giọng bạn')).not.toBeInTheDocument()
   })
 
+  it('scores what the browser recognised against the sentence, character by character', async () => {
+    const zh = textbookOf(1)[0]!.texts[0]!.lines[0]!.zh
+    class FakeRecognition {
+      lang = ''
+      interimResults = false
+      maxAlternatives = 1
+      onresult: ((e: unknown) => void) | null = null
+      onerror = null
+      onend: (() => void) | null = null
+      start() {
+        // Best guess is wrong; the second alternative is the sentence without punctuation.
+        const alts = [{ transcript: '错' }, { transcript: zh.replace(/[，。！？、]/g, '') }]
+        setTimeout(() => {
+          this.onresult?.({ results: [Object.assign(alts, { length: 2 })] })
+          this.onend?.()
+        })
+      }
+      abort() {}
+    }
+    vi.stubGlobal('webkitSpeechRecognition', FakeRecognition)
+    renderAt('/hoc-tap/speaking?sach=1&bai=1')
+    await userEvent.click(await screen.findByRole('button', { name: /Nói để chấm điểm/ }))
+    expect(await screen.findByText('100')).toBeInTheDocument()
+    expect(screen.getByText(/Rất tốt/)).toBeInTheDocument()
+    expect(screen.getByText(/Điểm TB 100/)).toBeInTheDocument()
+    expect(screen.getByText('100 điểm')).toBeInTheDocument()
+  })
+
+  it('says scoring needs another browser when speech recognition is missing', async () => {
+    renderAt('/hoc-tap/speaking?sach=1&bai=1')
+    expect(await screen.findByRole('button', { name: /Nói để chấm điểm/ })).toBeDisabled()
+    expect(screen.getByText(/không có nhận dạng giọng nói/)).toBeInTheDocument()
+  })
+
   it('explains how to allow the microphone when permission is refused', async () => {
     vi.stubGlobal('MediaRecorder', FakeRecorder)
     Object.defineProperty(navigator, 'mediaDevices', {

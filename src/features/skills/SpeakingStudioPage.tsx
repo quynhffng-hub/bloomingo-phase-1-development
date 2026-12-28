@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react'
-import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Eye, EyeOff, Mic, Repeat, Square } from 'lucide-react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { ArrowLeft, ArrowRight, AudioLines, BookOpenCheck, Check, Eye, EyeOff, Mic, Repeat, Square } from 'lucide-react'
 import { paths } from '@/app/navigation'
 import { Button, ButtonLink } from '@/components/ui/Button'
 import { Card } from '@/components/ui/Card'
@@ -9,7 +9,9 @@ import { AudioButton } from '@/features/practice/AudioButton'
 import { SpeechSupportNotice } from '@/features/practice/SpeechSettings'
 import { canSpeak, speak, useSpeechPrefs, useSpeechVoices } from '@/services/audio/speech'
 import { MAX_RECORDING_MS, useRecorder, type RecorderStatus } from '@/services/audio/recorder'
+import { useSpeechInput } from '@/features/conversation/useSpeechInput'
 import { cn } from '@/utils/cn'
+import { scoreHan, scoreLabel, type CharScore } from '@/utils/textMatch'
 import { BookLessonPicker, SkillPage } from './SkillPage'
 import { useBookLesson } from './useBookLesson'
 import { clampIndex, shadowingTexts } from './shadowing'
@@ -35,6 +37,9 @@ export function SpeakingStudioPage() {
   const [prefs] = useSpeechPrefs()
   useSpeechVoices() // re-render when voices load
   const rec = useRecorder()
+  /** Automatic scores of this visit, by sentence key (best attempt kept). */
+  const [scores, setScores] = useState<Record<string, number>>({})
+  const [result, setResult] = useState<{ key: string; r: CharScore } | null>(null)
   const translated = hasLineTranslations(book)
 
   const text = texts.find((t) => t.n === textN) ?? texts[0]
@@ -43,9 +48,24 @@ export function SpeakingStudioPage() {
   const sentence = text?.sentences[i]
   const key = `${book}-${lesson}-${text?.n}-${i}`
   const { reset } = rec
+  const onHeard = useCallback(
+    (_: string, alternatives: string[]) => {
+      if (!sentence) return
+      const r = scoreHan(sentence.zh, alternatives)
+      setResult({ key, r })
+      setScores((s) => ({ ...s, [key]: Math.max(s[key] ?? 0, r.score) }))
+    },
+    [sentence, key],
+  )
+  const asr = useSpeechInput(onHeard, 5)
+  const shown = result?.key === key ? result.r : null
+  const stopAsr = asr.stop
+  // A new sentence starts without the previous recording or a pending recognition.
+  useEffect(() => {
+    reset()
+    stopAsr()
+  }, [key, reset, stopAsr])
 
-  // A new sentence starts without the previous recording.
-  useEffect(() => reset(), [key, reset])
 
   const go = (next: number) => setIndex(clampIndex(next, total))
   const compare = async () => {
@@ -54,15 +74,17 @@ export function SpeakingStudioPage() {
     await new Audio(rec.url).play().catch(() => undefined)
   }
   const doneInText = text ? text.sentences.filter((_, j) => done.has(`${book}-${lesson}-${text.n}-${j}`)).length : 0
+  const scored = text ? text.sentences.map((_, j) => scores[`${book}-${lesson}-${text.n}-${j}`]).filter((x): x is number => x !== undefined) : []
+  const average = scored.length ? Math.round(scored.reduce((a, b) => a + b, 0) / scored.length) : null
 
   return (
     <SkillPage
       title="Nói"
-      description="Luyện nhại câu theo bài khóa của Giáo trình chuẩn HSK 1–3 và HSK 4 (Tập 1): nghe mẫu từng câu, đọc to theo, ghi âm giọng mình rồi nghe lại để so sánh. App không chấm điểm phát âm — bạn tự nghe và tự đánh giá."
+      description="Luyện nhại câu theo bài khóa của Giáo trình chuẩn HSK 1–3 và HSK 4 (Tập 1): nghe mẫu từng câu, đọc to theo, ghi âm để nghe lại, và chấm điểm tự động bằng nhận dạng giọng nói của trình duyệt."
     >
       <SpeechSupportNotice />
       <Notice title="Về micro và bản ghi âm">
-        Chỉ khi bạn bấm «Ghi âm», trình duyệt mới hỏi quyền dùng micro. Bản ghi chỉ nằm trên máy này trong lúc trang đang mở: không lưu lại, không gửi đi đâu và mất khi bạn rời trang hoặc chuyển câu.
+        Chỉ khi bạn bấm «Ghi âm» hoặc «Chấm điểm», trình duyệt mới hỏi quyền dùng micro. Bản ghi âm chỉ nằm trên máy này trong lúc trang đang mở: không lưu lại, không gửi đi đâu. Riêng «Chấm điểm» dùng dịch vụ nhận dạng giọng nói có sẵn của trình duyệt — Chrome/Edge gửi giọng nói tới máy chủ của Google/Microsoft để nhận dạng (Bloomingo không nhận hay lưu); bạn không bấm thì không có gì được gửi.
       </Notice>
 
       <Card className="flex flex-col gap-4">
@@ -123,7 +145,7 @@ export function SpeakingStudioPage() {
                 {text.title} · Câu {i + 1}/{total}
               </h2>
               <p className="text-xs text-ink-muted">
-                Đã ghi âm {doneInText}/{total} câu · Nguồn: GTC-HSK{book}{text.page ? ` tr.${text.page}` : ''}
+                Đã ghi âm {doneInText}/{total} câu{average !== null ? ` · Điểm TB ${average} (${scored.length} câu)` : ''} · Nguồn: GTC-HSK{book}{text.page ? ` tr.${text.page}` : ''}
               </p>
             </div>
             <div className="rounded-2xl bg-cream px-5 py-4 ring-1 ring-line">
@@ -135,7 +157,7 @@ export function SpeakingStudioPage() {
               {sentence.vi && !hideMeaning && <p className="mt-2 text-sm text-ink-muted">{sentence.vi}</p>}
             </div>
 
-            <ol className="grid gap-2 text-sm sm:grid-cols-3" aria-label="Các bước">
+            <ol className="grid gap-2 text-sm sm:grid-cols-2" aria-label="Các bước">
               <li className="flex items-center gap-2 rounded-2xl bg-sky-100 px-3 py-2 ring-1 ring-line">
                 <span className="font-semibold">1. Nghe mẫu</span>
                 {canSpeak(sentence.zh) ? (
@@ -152,7 +174,7 @@ export function SpeakingStudioPage() {
                     Dừng
                   </Button>
                 ) : (
-                  <Button size="sm" onClick={() => void rec.start(() => setDone((d) => (d.has(key) ? d : new Set(d).add(key))))} disabled={rec.status === 'unsupported' || rec.status === 'requesting'}>
+                  <Button size="sm" onClick={() => void rec.start(() => setDone((d) => (d.has(key) ? d : new Set(d).add(key))))} disabled={rec.status === 'unsupported' || rec.status === 'requesting' || asr.listening}>
                     <Mic className="size-4" aria-hidden="true" />
                     {rec.url ? 'Ghi lại' : 'Ghi âm'}
                   </Button>
@@ -165,7 +187,55 @@ export function SpeakingStudioPage() {
                   Mẫu rồi giọng bạn
                 </Button>
               </li>
+              <li className="flex flex-wrap items-center gap-2 rounded-2xl bg-butter-100 px-3 py-2 ring-1 ring-line">
+                <span className="font-semibold">4. Chấm điểm</span>
+                {asr.listening ? (
+                  <Button size="sm" variant="danger" onClick={asr.stop}>
+                    <Square className="size-4" aria-hidden="true" />
+                    Hủy
+                  </Button>
+                ) : (
+                  <Button size="sm" variant="soft" onClick={asr.start} disabled={!asr.supported || rec.status === 'recording'}>
+                    <AudioLines className="size-4" aria-hidden="true" />
+                    Nói để chấm điểm
+                  </Button>
+                )}
+              </li>
             </ol>
+
+            {!asr.supported && <p className="text-sm text-ink-muted">Trình duyệt này không có nhận dạng giọng nói nên chưa chấm điểm được. Hãy mở bằng Chrome, Edge hoặc Safari.</p>}
+            {asr.listening && (
+              <p role="status" className="text-sm text-ink-muted">
+                Đang nghe — đọc to câu trên. Máy tự dừng khi bạn ngừng nói.
+              </p>
+            )}
+            {asr.error && (
+              <p role="alert" className="text-sm text-ink-muted">
+                {asr.error}
+              </p>
+            )}
+            {shown && (
+              <div className="rounded-2xl bg-butter-100 px-4 py-3 ring-1 ring-line" aria-live="polite">
+                <p className="flex flex-wrap items-baseline gap-2">
+                  <span className="font-display text-3xl font-extrabold">{shown.score}</span>
+                  <span className="text-sm text-ink-muted">/100 · {scoreLabel(shown.score)}</span>
+                  {scores[key] !== undefined && scores[key] > shown.score && <span className="text-xs text-ink-muted">(tốt nhất: {scores[key]})</span>}
+                </p>
+                <p lang="zh-CN" className="mt-2 font-hanzi text-2xl leading-relaxed" aria-label="Chữ máy nghe đúng và chưa đúng">
+                  {shown.marks.map((m, k) => (
+                    <span key={k} className={m.ok ? 'text-mint-700' : 'text-[#B5434F] underline decoration-wavy'}>
+                      {m.char}
+                    </span>
+                  ))}
+                </p>
+                <p className="mt-1 text-sm">
+                  Máy nghe được: <span lang="zh-CN" className="font-hanzi">{shown.heard || '(không có)'}</span>
+                </p>
+                <p className="mt-2 text-xs text-ink-muted">
+                  Chữ xanh: máy nhận ra đúng; chữ đỏ: máy không nghe ra — hãy nghe mẫu và đọc lại chữ đó rõ hơn. Điểm tính theo số chữ máy nhận ra, không chấm riêng thanh điệu, nên chỉ để tham khảo.
+                </p>
+              </div>
+            )}
 
             {STATUS_TEXT[rec.status] && (
               <p role={rec.status === 'recording' || rec.status === 'requesting' ? 'status' : 'alert'} className="text-sm text-ink-muted">
@@ -222,6 +292,9 @@ export function SpeakingStudioPage() {
                       <span lang="zh-CN" className="flex-1 font-hanzi text-lg">
                         {s.zh}
                       </span>
+                      {scores[`${book}-${lesson}-${text.n}-${j}`] !== undefined && (
+                        <span className="text-xs font-semibold text-ink-muted">{scores[`${book}-${lesson}-${text.n}-${j}`]} điểm</span>
+                      )}
                       {recorded && (
                         <span className="inline-flex items-center gap-1 text-xs font-semibold text-mint-700">
                           <Check className="size-4" aria-hidden="true" />

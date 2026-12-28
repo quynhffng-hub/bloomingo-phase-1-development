@@ -323,7 +323,7 @@ Chặng 0 đủ 10 đơn vị (25 bài): Pinyin, Thanh điệu, Số đếm, Ch�
 - Chặng 3: không có đáp án bài tập (trang nhantriviet.com bị chặn mạng); bài khóa không có bản dịch tiếng Việt. Chặng 4 trở đi chưa có nguồn.
 - Từ vựng theo chủ đề / HSK 2+: cần nghĩa tiếng Việt có nguồn (HSK 1 đã có từ giáo trình)
 - Chú thích bài 5 (thiếu trang scan, người dùng chọn bỏ qua); bài tập nghe của sách (cần audio gốc); tranh minh họa của bài tập tranh (chỉ có câu khung).
-- Mục Nghe, Tiếng Trung sinh tồn vẫn «Sắp có» (Nói đã mở 2026-12-28); Đọc chưa có đoạn văn phân cấp (chờ nguồn).
+- Mục Tiếng Trung sinh tồn vẫn «Sắp có» (Nói, Nghe đã mở 2026-12-28); Đọc chưa có đoạn văn phân cấp (chờ nguồn).
 - Dialogue Café/Sentence Builder còn ít câu (chỉ câu đã đối chiếu)
 - Phần thưởng, tủ đồ, khu vườn, huy hiệu cho Tiểu Ái
 - Audio đã kiểm duyệt (hiện dùng giọng đọc của thiết bị)
@@ -357,3 +357,11 @@ Bổ sung tr. 44–45 (bài 5) nếu có bản đầy đủ; tài liệu giải 
 - Ghi âm (`services/audio/recorder.ts`): chỉ xin micro khi bấm «Ghi âm», tự dừng sau 20 giây, bản ghi chỉ ở bộ nhớ trang (không lưu, không gửi đi). Có thông báo khi trình duyệt không hỗ trợ, bị chặn micro hoặc không có giọng đọc.
 - Không chấm điểm phát âm (chưa có dịch vụ thật). Mục «Nghe» vẫn «Sắp có».
 - Test: 39 file, 647 test qua; build qua; thử trên Chromium với micro giả (máy tính và điện thoại), không lỗi, không tràn ngang.
+
+## Mục Nghe + tự chấm điểm (Nghe, Nói) — 2026-12-28
+- Mở mục «Nghe» (`/hoc-tap/listening`, `ListeningStudioPage.tsx`, dữ liệu `listening.ts`), sách HSK 1–4:
+  - Trắc nghiệm nghe: nghe chọn từ, nghe chọn nghĩa, nghe chọn câu, nghe xếp thứ tự câu (thẻ sắp xếp nay có nút nghe). Lưu kết quả luyện tập như các mục khác.
+  - Nghe viết lại: gõ chữ Hán hoặc Pinyin không dấu, chấm 0–100 theo chữ/chữ cái đúng thứ tự, tô màu chữ đúng/sai, hiện đáp án, điểm trung bình cuối bài.
+  - HSK 4: file nghe của sách, lời ẩn đến khi bấm «Nghe xong, hiện lời».
+- Mục «Nói» thêm bước 4 «Chấm điểm»: dùng nhận dạng giọng nói của trình duyệt (Web Speech, lấy tới 5 phương án), so từng chữ với câu của sách (`utils/textMatch.ts`, đổi số Ả Rập sang chữ), điểm 0–100, chữ đúng xanh/sai đỏ, điểm tốt nhất và trung bình theo bài khóa (chỉ trong phiên). Có ghi rõ: Chrome/Edge gửi giọng nói tới máy chủ nhận dạng của Google/Microsoft; điểm không chấm riêng thanh điệu, chỉ để tham khảo. Trình duyệt không hỗ trợ (vd. Firefox) → nút tắt kèm hướng dẫn.
+- Test: 41 file, 658 test qua; build qua; thử Chromium máy tính + điện thoại, không lỗi, không tràn ngang.

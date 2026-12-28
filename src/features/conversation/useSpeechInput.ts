@@ -22,8 +22,11 @@ function recognitionCtor(): RecognitionCtor | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null
 }
 
-/** Speak a reply in Mandarin (zh-CN) through the browser's speech recognition, when the browser has it. */
-export function useSpeechInput(onText: (text: string) => void) {
+/**
+ * Speak a reply in Mandarin (zh-CN) through the browser's speech recognition, when the browser has it.
+ * `onText` also receives every alternative the recogniser offers (up to `maxAlternatives`), best first.
+ */
+export function useSpeechInput(onText: (text: string, alternatives: string[]) => void, maxAlternatives = 1) {
   const Ctor = recognitionCtor()
   const [listening, setListening] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -35,17 +38,27 @@ export function useSpeechInput(onText: (text: string) => void) {
     const r = new Ctor()
     r.lang = 'zh-CN'
     r.interimResults = false
-    r.maxAlternatives = 1
+    r.maxAlternatives = maxAlternatives
     r.onresult = (e) => {
-      const text = e.results[0]?.[0]?.transcript ?? ''
-      if (text) onText(text)
+      const first = e.results[0]
+      const alternatives = first ? Array.from({ length: first.length }, (_, k) => first[k]?.transcript ?? '').filter(Boolean) : []
+      if (alternatives[0]) onText(alternatives[0], alternatives)
     }
-    r.onerror = (e) => setError(e.error === 'not-allowed' ? 'Trình duyệt chưa cho phép dùng micro.' : 'Không nhận được giọng nói, hãy thử lại.')
+    r.onerror = (e) =>
+      setError(
+        e.error === 'not-allowed' || e.error === 'service-not-allowed'
+          ? 'Trình duyệt chưa cho phép dùng micro.'
+          : e.error === 'network'
+            ? 'Không kết nối được dịch vụ nhận dạng giọng nói của trình duyệt (cần mạng).'
+            : e.error === 'aborted'
+              ? null
+              : 'Không nghe rõ giọng nói, hãy thử lại.',
+      )
     r.onend = () => setListening(false)
     rec.current = r
     setListening(true)
     r.start()
-  }, [Ctor, onText])
+  }, [Ctor, onText, maxAlternatives])
   const stop = useCallback(() => rec.current?.abort(), [])
   return { supported: !!Ctor, listening, error, start, stop }
 }
