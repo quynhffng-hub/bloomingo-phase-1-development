@@ -380,3 +380,7 @@ Bổ sung tr. 44–45 (bài 5) nếu có bản đầy đủ; tài liệu giải 
 - `data/vi_smooth.json` (tạo bởi `references/10-ban-dich/build_vi_smooth.py`): 357 câu — HSK 1 bài khóa 52, 课堂用语 5, HSK 2 bài khóa 82, «3000 câu giao tiếp» 218 (277 câu sửa tay; phần còn lại là quy tắc chính tả/văn phong cho sách «3000 câu»: cô ta→cô ấy, Tiếng Trung→tiếng Trung, Hàng ngày→Hằng ngày, mầu/tầu/café…). Chữ Hán, Pinyin không đổi.
 - Áp dụng tại tầng dữ liệu (`viSmooth.ts` → `hsk1Textbook.ts`, `stage2Phrases.ts`, `conversation.ts`) nên bài học, Đọc, luyện tập, trò chơi, Tiếng Trung sinh tồn dùng chung một bản dịch; bản dịch gốc giữ ở `viSource` và hiện trong chú thích thẻ («Sách dịch: …»). Mục sinh tồn bỏ bảng riêng, dùng chung tệp này.
 - Test: 44 file, 669 test qua; build qua; kiểm tra trên trình duyệt.
+
+## Chỉnh nghĩa từ mới (HSK 1–2) — 2026-12-28
+- `references/10-ban-dich/word_smooth.py` → mục `words` của `data/vi_smooth.json`: 72 nghĩa từ (khóa «chữ Hán|nghĩa sách in»), áp dụng cho danh sách từ mới trong bài, bảng từ vựng HSK 1 (`vocabulary_hsk1.json`) và phụ lục HSK 2. Bỏ lối dịch sát chữ («có màu trắng» → «trắng»), rút gọn giải thích hư từ, sửa nghĩa hẹp («tên (là)» → «gọi; tên là»). Nghĩa sách in giữ ở `viSource`/`meaningViSource`, hiện trong ghi chú từ («sách: …»).
+- Test: 670 qua; build qua; kiểm tra trên trình duyệt.

@@ -47,3 +47,25 @@ describe('lesson cards show which translations were smoothed', () => {
     expect(untouched.kind === 'dialogue' && untouched.footnote).toBeFalsy()
   })
 })
+
+describe('smoothed word meanings', () => {
+  it('every entry matches a printed meaning and is applied everywhere that meaning appears', async () => {
+    const { viSmoothWords } = await import('./viSmooth')
+    const { hsk1Vocabulary } = await import('./vocabulary')
+    const { hsk2Appendix } = await import('./hsk2Appendix')
+    const words = [...hsk1Textbook, ...hsk2Textbook].flatMap((l) => l.texts.flatMap((t) => t.words))
+    for (const [key, vi] of Object.entries(viSmoothWords)) {
+      const [hanzi, printed] = key.split('|') as [string, string]
+      const hits = [
+        ...words.filter((w) => w.hanzi === hanzi && w.viSource === printed).map((w) => w.vi),
+        ...hsk1Vocabulary.filter((w) => w.hanzi === hanzi && w.meaningViSource === printed).map((w) => w.meaningVi),
+      ]
+      expect(hits.length + hsk2Appendix.words.filter((w) => w.hanzi === hanzi && w.vi === vi).length, key).toBeGreaterThan(0)
+      for (const h of hits) expect(h, key).toBe(vi)
+      expect(vi).not.toBe(printed)
+    }
+    expect(hsk1Vocabulary.find((w) => w.hanzi === '白' || w.hanzi === '椅子')).toMatchObject({ meaningVi: 'ghế', meaningViSource: 'ghế dựa' })
+    expect(words.find((w) => w.hanzi === '白')).toMatchObject({ vi: 'trắng', viSource: 'có màu trắng' })
+    expect(words.find((w) => w.hanzi === '茶')!.viSource).toBeUndefined()
+  })
+})

@@ -3,7 +3,7 @@ import textbookJson from '../../../data/hsk1_textbook.json'
 import textbook2Json from '../../../data/hsk2_textbook.json'
 import textbook3Json from '../../../data/hsk3_textbook.json'
 import textbook4Json from '../../../data/hsk4_textbook.json'
-import { smoothVi } from './viSmooth'
+import { smoothVi, smoothWord } from './viSmooth'
 
 /**
  * Giáo trình chuẩn HSK 1 (data/hsk1_textbook.json), HSK 2 (data/hsk2_textbook.json) and HSK 3 (data/hsk3_textbook.json): dialogues, grammar notes, questions and the
@@ -52,7 +52,17 @@ const lessonSchema = z.object({
             }),
           )
           .min(1),
-        words: z.array(z.object({ hanzi: z.string().min(1), pinyin: z.string().min(1), pos: z.string().nullable(), vi: z.string().min(1), supplementary: z.boolean() })),
+        words: z.array(
+          z.object({
+            hanzi: z.string().min(1),
+            pinyin: z.string().min(1),
+            pos: z.string().nullable(),
+            vi: z.string().min(1),
+            supplementary: z.boolean(),
+            /** The book's own meaning, when `vi` was smoothed (data/vi_smooth.json). */
+            viSource: z.string().min(1).optional(),
+          }),
+        ),
         proper: z.array(entrySchema),
       }),
     )
@@ -126,11 +136,11 @@ const parsed4 = fileSchema('GTC-HSK4', 10).parse(textbook4Json)
 
 export type TextbookLesson = z.infer<typeof lessonSchema>
 
-/** HSK 1–2: apply the smoother Vietnamese of data/vi_smooth.json to dialogue lines and 课堂用语 (book text unchanged). */
+/** HSK 1–2: apply the smoother Vietnamese of data/vi_smooth.json to dialogue lines, new words and 课堂用语 (book text unchanged). */
 function withSmoothVi(lessons: TextbookLesson[], book: 1 | 2): TextbookLesson[] {
   return lessons.map((l) => ({
     ...l,
-    texts: l.texts.map((t) => ({ ...t, lines: t.lines.map((x, i) => smoothVi(`hsk${book}:${l.lesson}-${t.n}-${i}`, x)) })),
+    texts: l.texts.map((t) => ({ ...t, lines: t.lines.map((x, i) => smoothVi(`hsk${book}:${l.lesson}-${t.n}-${i}`, x)), words: t.words.map(smoothWord) })),
     sections: l.sections.map((s) => (book === 1 && s.kind === 'classroom' ? { ...s, items: s.items.map((it, i) => smoothVi(`class:${l.lesson}-${i}`, it)) } : s)),
   }))
 }

@@ -5,7 +5,9 @@ Chinese and Pinyin are never touched. The app keeps the source translation as `v
   2. MANUAL: sentence-by-sentence rewrites, reviewed by hand (wins over RULES).
 Run: python3 references/10-ban-dich/build_vi_smooth.py
 """
-import json, re, pathlib
+import json, re, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from word_smooth import WORDS
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 RULES = [
@@ -152,8 +154,9 @@ out = dict(sorted(out.items(), key=lambda kv: (kv[0].split(':')[0], [int(n) if n
 (ROOT / 'data/vi_smooth.json').write_text(json.dumps({
     'meta': {'title': 'Bản dịch tiếng Việt đã chỉnh cho tự nhiên', 'updatedAt': '2026-12-28',
              'note': 'Chỉ thay phần tiếng Việt; chữ Hán và Pinyin giữ nguyên. App giữ bản dịch gốc của sách (viSource). Tạo bởi references/10-ban-dich/build_vi_smooth.py.',
-             'scope': 'GTC HSK 1, HSK 2 (bài khóa, 课堂用语) và "3000 câu giao tiếp" (Chặng 2, câu giao tiếp hằng ngày).'},
-    'items': out}, ensure_ascii=False, indent=1) + '\n')
+             'scope': 'GTC HSK 1, HSK 2 (bài khóa, 课堂用语, nghĩa từ mới) và "3000 câu giao tiếp" (Chặng 2, câu giao tiếp hằng ngày). words: khóa "chữ Hán|nghĩa sách in".'},
+    'items': out,
+    'words': WORDS}, ensure_ascii=False, indent=1) + '\n')
 by = {}
 for k in out: by[k.split(':')[0]] = by.get(k.split(':')[0], 0) + 1
-print(len(out), by, 'manual', len(MANUAL))
+print(len(out), by, 'manual', len(MANUAL), 'words', len(WORDS))

@@ -650,7 +650,7 @@ function hsk1DialogueCards(n: number, book: TextbookBook = 1): LessonCard[] {
     ...(t.audio ? { audioSrc: t.audio } : {}),
     lines: t.lines.map((x) => ({ speaker: x.speaker, hanzi: x.zh, pinyin: x.pinyin, meaningVi: x.vi })),
     words: [
-      ...t.words.map((w) => ({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.vi, note: [w.pos, w.supplementary ? 'từ bổ sung' : ''].filter(Boolean).join(' · ') || undefined })),
+      ...t.words.map((w) => ({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.vi, note: [w.pos, w.supplementary ? 'từ bổ sung' : '', w.viSource ? `sách: ${w.viSource}` : ''].filter(Boolean).join(' · ') || undefined })),
       ...t.proper.map((p) => ({ hanzi: p.hanzi, pinyin: p.pinyin, meaningVi: p.vi, note: 'danh từ riêng' })),
     ],
     ...(() => {

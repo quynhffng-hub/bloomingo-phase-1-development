@@ -1,5 +1,6 @@
 import { z } from 'zod'
 import appendixJson from '../../../data/hsk2_appendix.json'
+import { smoothWordVi } from './viSmooth'
 
 /**
  * Giáo trình chuẩn HSK 2 — appendix (book pages 135–143): part-of-speech abbreviations, the word list,
@@ -25,5 +26,7 @@ const appendixSchema = z.object({
   radicals: z.array(z.object({ radical: z.string().length(1), lesson })),
 })
 
-export const hsk2Appendix = appendixSchema.parse(appendixJson)
+const parsedAppendix = appendixSchema.parse(appendixJson)
+/** Word list meanings use the app's smoother wording (data/vi_smooth.json), like the lesson word lists. */
+export const hsk2Appendix = { ...parsedAppendix, words: parsedAppendix.words.map((w) => ({ ...w, vi: smoothWordVi(w.hanzi, w.vi) })) }
 export type Hsk2Appendix = typeof hsk2Appendix
