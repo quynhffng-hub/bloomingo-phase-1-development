@@ -3,6 +3,7 @@ import textbookJson from '../../../data/hsk1_textbook.json'
 import textbook2Json from '../../../data/hsk2_textbook.json'
 import textbook3Json from '../../../data/hsk3_textbook.json'
 import textbook4Json from '../../../data/hsk4_textbook.json'
+import { smoothVi } from './viSmooth'
 
 /**
  * Giáo trình chuẩn HSK 1 (data/hsk1_textbook.json), HSK 2 (data/hsk2_textbook.json) and HSK 3 (data/hsk3_textbook.json): dialogues, grammar notes, questions and the
@@ -39,7 +40,18 @@ const lessonSchema = z.object({
         scenePinyin: z.string().min(1).optional(),
         /** Recording of the whole text, a path under public/ (HSK 4). */
         audio: z.string().regex(/^audio\/[\w/-]+\.mp3$/).optional(),
-        lines: z.array(z.object({ speaker: z.string().min(1).nullable(), zh: z.string().min(1), pinyin: z.string().min(1), vi: z.string().min(1).nullable() })).min(1),
+        lines: z
+          .array(
+            z.object({
+              speaker: z.string().min(1).nullable(),
+              zh: z.string().min(1),
+              pinyin: z.string().min(1),
+              vi: z.string().min(1).nullable(),
+              /** The book's own translation, when `vi` was smoothed (data/vi_smooth.json). */
+              viSource: z.string().min(1).optional(),
+            }),
+          )
+          .min(1),
         words: z.array(z.object({ hanzi: z.string().min(1), pinyin: z.string().min(1), pos: z.string().nullable(), vi: z.string().min(1), supplementary: z.boolean() })),
         proper: z.array(entrySchema),
       }),
@@ -91,6 +103,8 @@ const lessonSchema = z.object({
           label: z.string().min(1).optional(),
           /** Correction of a misprint. */
           note: z.string().min(1).optional(),
+          /** The book's own translation, when `vi` was smoothed (data/vi_smooth.json). */
+          viSource: z.string().min(1).optional(),
         }),
       ),
       tables: z.array(tableSchema),
@@ -111,13 +125,22 @@ const parsed3 = fileSchema('GTC-HSK3', 20).parse(textbook3Json)
 const parsed4 = fileSchema('GTC-HSK4', 10).parse(textbook4Json)
 
 export type TextbookLesson = z.infer<typeof lessonSchema>
+
+/** HSK 1–2: apply the smoother Vietnamese of data/vi_smooth.json to dialogue lines and 课堂用语 (book text unchanged). */
+function withSmoothVi(lessons: TextbookLesson[], book: 1 | 2): TextbookLesson[] {
+  return lessons.map((l) => ({
+    ...l,
+    texts: l.texts.map((t) => ({ ...t, lines: t.lines.map((x, i) => smoothVi(`hsk${book}:${l.lesson}-${t.n}-${i}`, x)) })),
+    sections: l.sections.map((s) => (book === 1 && s.kind === 'classroom' ? { ...s, items: s.items.map((it, i) => smoothVi(`class:${l.lesson}-${i}`, it)) } : s)),
+  }))
+}
 export type TextbookSection = TextbookLesson['sections'][number]
 export type DialogueLine = TextbookLesson['texts'][number]['lines'][number]
 /** Which Giáo trình chuẩn: 1 = HSK 1 (Chặng 1), 2 = HSK 2 (Chặng 2), 3 = HSK 3 (Chặng 3), 4 = HSK 4 Tập 1 (Chặng 4). */
 export type TextbookBook = 1 | 2 | 3 | 4
-export const hsk1Textbook: TextbookLesson[] = parsed.lessons
+export const hsk1Textbook: TextbookLesson[] = withSmoothVi(parsed.lessons, 1)
 export const hsk1TextbookMeta = parsed.meta
-export const hsk2Textbook: TextbookLesson[] = parsed2.lessons
+export const hsk2Textbook: TextbookLesson[] = withSmoothVi(parsed2.lessons, 2)
 export const hsk2TextbookMeta = parsed2.meta
 export const hsk3Textbook: TextbookLesson[] = parsed3.lessons
 export const hsk3TextbookMeta = parsed3.meta

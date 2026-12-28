@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { smoothVi } from './viSmooth'
 import json from '../../../data/stage2_phrases.json'
 
 /**
@@ -30,6 +31,8 @@ const lineSchema = z.object({
   check: z.enum(['pinyin-matches-cedict', 'pinyin-matches-cedict-neutral-tone']),
   /** The question this line answers (the row right before it in the book). */
   replyTo: z.string().optional(),
+  /** The book's own translation, when `vi` was smoothed (data/vi_smooth.json). */
+  viSource: z.string().min(1).optional(),
 })
 const parsed = z
   .object({
@@ -48,7 +51,7 @@ export type Stage2Unit = z.infer<typeof unitSchema>
 export type PhraseLine = z.infer<typeof lineSchema>
 export const stage2Meta = parsed.meta
 export const stage2Units: Stage2Unit[] = parsed.units
-export const stage2Lines: PhraseLine[] = parsed.items
+export const stage2Lines: PhraseLine[] = parsed.items.map((i) => smoothVi(`onbu:${i.id}`, i))
 const byId = new Map(stage2Lines.map((l) => [l.id, l]))
 export const findPhrase = (id: string) => byId.get(id) ?? null
 export const stage2Unit = (id: string) => stage2Units.find((u) => u.id === id)

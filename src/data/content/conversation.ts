@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { smoothVi } from './viSmooth'
 import json from '../../../data/daily_conversation.json'
 
 /**
@@ -19,6 +20,8 @@ const itemSchema = z.object({
   page: z.number().int().positive(),
   check: z.enum(['pinyin-matches-cedict', 'pinyin-matches-cedict-neutral-tone']),
   replyTo: z.string().optional(),
+  /** The book's own translation, when `vi` was smoothed (data/vi_smooth.json). */
+  viSource: z.string().min(1).optional(),
 })
 const parsed = z
   .object({
@@ -31,6 +34,6 @@ const parsed = z
 export type ConversationTopic = (typeof TOPIC_IDS)[number]
 export type ConversationLine = z.infer<typeof itemSchema>
 export const conversationTopics = parsed.topics
-export const conversationLines: ConversationLine[] = parsed.items
+export const conversationLines: ConversationLine[] = parsed.items.map((i) => smoothVi(`onbu:${i.id}`, i))
 export const conversationMeta = parsed.meta
 export const findLine = (id: string) => conversationLines.find((l) => l.id === id)

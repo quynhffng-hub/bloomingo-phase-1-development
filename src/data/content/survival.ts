@@ -87,108 +87,6 @@ export const SURVIVAL_SITUATIONS: SurvivalSituation[] = [
   },
 ]
 
-/**
- * Smoother Vietnamese for this module only (reviewed by hand): the sources' translations are often word-for-word,
- * keep a speaker's pronoun from a picture, or leave 块/斤 unexplained. The Chinese and Pinyin are never changed,
- * and the source's own translation stays available as `viSource`.
- */
-export const SMOOTH_VI: Record<string, string> = {
-  'hsk1:1-1-0': 'Xin chào!',
-  'hsk1:1-1-1': 'Xin chào!',
-  'hsk1:1-2-0': 'Chào ông ạ!',
-  'hsk1:1-2-1': 'Chào các anh chị!',
-  'onbu:onbu-235': 'Lâu lắm không gặp! Dạo này bạn thế nào?',
-  'onbu:onbu-202': 'Chào mừng các bạn đến nhà tôi.',
-  'hsk2:15-4-0': 'Trời âm u rồi, anh về đây.',
-  'hsk2:15-4-1': 'Vâng. Sắp mưa rồi, anh đi đường cẩn thận nhé.',
-  'hsk2:15-4-3': 'Vâng. Tạm biệt anh.',
-  'hsk1:2-2-0': 'Cảm ơn bạn!',
-  'hsk2:4-1-3': 'Cảm ơn bạn nhiều lắm!',
-  'onbu:onbu-1589': 'Cảm ơn bạn đã đến đón tôi.',
-  'onbu:onbu-1746': 'Xin lỗi, để bạn đợi lâu rồi.',
-  'hsk2:9-1-1': 'Anh gọi nhầm số rồi, ở đây không có ai tên Trương Hoan cả.',
-  'hsk1:3-1-0': 'Bạn tên là gì?',
-  'hsk1:3-3-1': 'Không, mình không phải người Trung Quốc, mình là người Mỹ.',
-  'hsk1:5-1-0': 'Nhà bạn có mấy người?',
-  'hsk1:15-3-0': 'Rất vui được làm quen với cô, cô Lý!',
-  'hsk1:15-3-1': 'Tôi cũng rất vui được làm quen với anh!',
-  'hsk1:15-3-2': 'Nghe ông Trương nói cô đi máy bay đến Bắc Kinh, phải không?',
-  'hsk1:15-3-3': 'Vâng, đúng vậy.',
-  'class:1-0': 'Bắt đầu giờ học!',
-  'class:1-1': 'Hết giờ học!',
-  'class:2-0': 'Mở sách ra.',
-  'class:2-2': 'Đọc lại một lần nữa.',
-  'class:2-4': 'Có câu hỏi gì không?',
-  'hsk1:6-1-0': 'Em có biết nói tiếng Trung không?',
-  'hsk1:6-1-1': 'Em biết nói tiếng Trung.',
-  'hsk1:6-1-2': 'Mẹ em có biết nói tiếng Trung không?',
-  'hsk1:6-1-3': 'Mẹ em không biết.',
-  'hsk1:6-3-1': 'Tôi biết viết.',
-  'hsk1:6-3-2': 'Chữ này viết thế nào?',
-  'hsk1:6-3-3': 'Xin lỗi, chữ này tôi biết đọc nhưng không biết viết.',
-  'onbu:onbu-2463': 'Xin lỗi, tôi đọc không hiểu tiếng Trung.',
-  'hsk2:9-4-0': 'Bài thi hôm qua thế nào? Phần nghe bạn có hiểu hết không?',
-  'hsk2:9-4-1': 'Mình nghe hiểu hết.',
-  'hsk2:9-4-2': 'Thế bạn có làm hết bài không?',
-  'hsk2:9-4-3': 'Nhiều câu quá, mình chưa làm xong.',
-  'onbu:onbu-285': 'Xin hỏi, đến ngân hàng đi đường nào?',
-  'hsk2:13-4-0': 'Xin hỏi, khách sạn Tân Kinh có xa đây không?',
-  'hsk2:13-4-1': 'Không xa đâu, đi bộ 20 phút là tới.',
-  'hsk2:13-4-2': 'Anh chỉ giúp tôi đường đi được không?',
-  'hsk2:13-4-3': 'Từ đây cứ đi thẳng, đến giao lộ phía trước thì rẽ phải.',
-  'onbu:onbu-1370': 'Chỗ bạn ở có xa đây không?',
-  'onbu:onbu-1358': 'Từ đây đi về phía kia.',
-  'onbu:onbu-1409': 'Tôi đổi xe ở đâu?',
-  'onbu:onbu-392': 'Bạn đi tàu hỏa hay đi máy bay?',
-  'onbu:onbu-393': 'Tôi đi máy bay.',
-  'hsk2:7-3-0': 'Nhà chị có xa công ty không?',
-  'hsk2:7-3-1': 'Xa lắm, đi xe buýt mất hơn một tiếng đấy!',
-  'hsk2:7-3-3': 'Lái xe cũng chẳng nhanh hơn, đường đông xe quá!',
-  'hsk1:15-2-3': 'Ông ấy lái xe đến cùng bạn.',
-  'hsk2:7-2-0': 'Giờ anh đang ở đâu?',
-  'hsk2:7-2-2': 'Em xuống máy bay rồi. Bao lâu nữa anh tới đây?',
-  'hsk2:7-2-3': 'Hai mươi phút nữa là tới.',
-  'hsk1:8-3-1': '28 tệ.',
-  'hsk1:8-3-2': 'Còn cái ly kia bao nhiêu?',
-  'hsk1:8-3-3': 'Cái ly kia 18 tệ.',
-  'hsk2:11-3-0': 'Dưa hấu hôm nay bán bao nhiêu?',
-  'hsk2:11-3-1': 'Ba tệ rưỡi một cân (1 cân Trung Quốc = nửa ký).',
-  'hsk2:11-3-3': 'Vâng, táo cũng rẻ hơn hôm qua một chút. Ông mua ít đi ạ.',
-  'onbu:onbu-1834': 'Cái này không đắt bằng cái kia.',
-  'hsk2:5-2-1': 'Màu thì tạm được, chỉ hơi rộng.',
-  'hsk2:5-2-3': 'Chiếc này được đấy, mua chiếc này đi.',
-  'onbu:onbu-1403': 'Tôi muốn mua hai vé.',
-  'onbu:onbu-91': 'Tôi trả lại bạn 5 tệ.',
-  'hsk2:14-4-1': 'Mua một lần rồi, đồ ở đây cũng được, chỉ là không rẻ.',
-  'hsk2:14-4-3': 'Hai trăm tệ cũng được mà, thích thì mua đi.',
-  'onbu:onbu-238': 'Bạn muốn uống cà phê hay trà?',
-  'hsk2:6-2-3': 'Cho tôi ít mì đi.',
-  'onbu:onbu-2323': 'Nhiều món quá, một mình tôi ăn không hết.',
-  'hsk1:8-1-2': 'Cô muốn ăn gì?',
-  'hsk2:6-2-1': 'Tuần này ngày nào cũng ăn thịt cừu, tôi không muốn ăn nữa.',
-  'hsk2:12-2-1': 'Không ít đâu, hôm nay tôi ăn ngon lắm, cảm ơn chị nhiều.',
-  'hsk2:12-2-3': 'Thường thôi, vợ tôi nấu ngon hơn tôi.',
-  'hsk2:5-1-0': 'Tối nay mình đi ăn nhà hàng nhé, được không em?',
-  'hsk2:5-1-3': 'Nấu món cá anh thích nhé.',
-  'hsk1:11-1-0': 'Bây giờ là mấy giờ?',
-  'hsk1:11-1-1': 'Bây giờ là 10 giờ 10 phút.',
-  'hsk1:11-1-2': 'Mấy giờ ăn trưa?',
-  'hsk1:11-1-3': '12 giờ ăn.',
-  'hsk1:11-2-0': 'Khi nào bố về nhà?',
-  'hsk1:7-1-1': 'Hôm nay ngày 1 tháng 9.',
-  'hsk1:7-1-3': 'Thứ Tư.',
-  'hsk2:8-3-0': 'Anh phục vụ ơi, cửa phòng tôi không mở được.',
-  'hsk2:8-3-3': 'Vâng, tôi sẽ cho người đến xem.',
-  'hsk1:10-3-1': 'Chưa có.',
-  'hsk1:10-3-2': 'Tôi ngồi đây được không?',
-  'hsk1:10-3-3': 'Mời ngồi.',
-  'hsk1:12-3-0': 'Anh thấy trong người thế nào?',
-  'hsk1:12-3-2': 'Anh nên ăn nhiều trái cây, uống nhiều nước.',
-  'onbu:onbu-780': 'Tôi đi bệnh viện rồi.',
-  'hsk2:2-2-1': 'Uống rồi. Giờ đỡ nhiều rồi.',
-  'hsk2:2-2-3': 'Bác sĩ nói tuần sau.',
-}
-
 export interface SurvivalLine {
   ref: string
   zh: string
@@ -221,28 +119,25 @@ function textOf(ref: string) {
   return t ? { book, lesson, t, line: m[4] === undefined ? null : Number(m[4]) } : null
 }
 
+/**
+ * One sentence from its source, with the app's smoothed Vietnamese (data/vi_smooth.json) and the source's own
+ * translation as `viSource`; null when the reference does not exist (caught by tests).
+ */
 export function resolveLine(ref: string): SurvivalLine | null {
-  const l = sourceLine(ref)
-  const smooth = l ? SMOOTH_VI[ref] : undefined
-  return l && smooth && smooth !== l.vi ? { ...l, vi: smooth, viSource: l.vi } : l
-}
-
-/** One sentence exactly as its source gives it; null when the reference does not exist (caught by tests). */
-export function sourceLine(ref: string): SurvivalLine | null {
   if (ref.startsWith('onbu:')) {
     const id = ref.slice(5)
     const l = findLine(id) ?? findPhrase(id)
-    return l ? { ref, zh: l.zh, pinyin: l.pinyin, vi: l.vi, speaker: null, source: `3000 câu giao tiếp, tr.${l.page}` } : null
+    return l ? { ref, zh: l.zh, pinyin: l.pinyin, vi: l.vi, ...(l.viSource ? { viSource: l.viSource } : {}), speaker: null, source: `3000 câu giao tiếp, tr.${l.page}` } : null
   }
   if (ref.startsWith('class:')) {
     const [lesson, i] = ref.slice(6).split('-').map(Number)
     const s = textbookLesson(lesson!, 1)?.sections.find((x) => x.kind === 'classroom')
     const item = s?.items[i!]
-    return item && item.pinyin && item.vi ? { ref, zh: item.zh, pinyin: item.pinyin, vi: item.vi, speaker: null, source: `GTC-HSK1 bài ${lesson} · 课堂用语` } : null
+    return item && item.pinyin && item.vi ? { ref, zh: item.zh, pinyin: item.pinyin, vi: item.vi, ...(item.viSource ? { viSource: item.viSource } : {}), speaker: null, source: `GTC-HSK1 bài ${lesson} · 课堂用语` } : null
   }
   const x = textOf(ref)
   const line = x && x.line !== null ? x.t.lines[x.line] : null
-  return x && line?.vi ? { ref, zh: line.zh, pinyin: line.pinyin, vi: line.vi, speaker: line.speaker, source: `GTC-HSK${x.book} bài ${x.lesson}` } : null
+  return x && line?.vi ? { ref, zh: line.zh, pinyin: line.pinyin, vi: line.vi, ...(line.viSource ? { viSource: line.viSource } : {}), speaker: line.speaker, source: `GTC-HSK${x.book} bài ${x.lesson}` } : null
 }
 
 export function resolveDialogue(ref: string): SurvivalDialogue | null {

@@ -627,6 +627,11 @@ export function resolveCards(selector: CardSelector): LessonCard[] {
 // ---------- Giáo trình chuẩn HSK 1 / HSK 2 / HSK 3 (data/hsk1_textbook.json, data/hsk2_textbook.json, data/hsk3_textbook.json) ----------
 /** HSK 3 texts carry no printed translation; say so instead of leaving the learner guessing. */
 export const NO_TRANSLATION = 'Sách không in bản dịch tiếng Việt của bài khóa — xem nghĩa từ mới bên dưới.'
+/** Footnote for cards with smoothed translations (data/vi_smooth.json); lists the source's own wording. */
+export function smoothedNote(lines: Array<{ zh: string; vi: string | null; viSource?: string }>): string {
+  const changed = lines.filter((x) => x.viSource)
+  return changed.length ? `Bản dịch đã chỉnh cho tự nhiên ở ${changed.length} câu. Sách dịch: ${changed.map((x) => `«${x.viSource}»`).join('; ')}.` : ''
+}
 const HAN_CHAR = /\p{Script=Han}/u
 const bookRef = (page: number, book: TextbookBook = 1) => `GTC-HSK${book} tr.${page}`
 /** Card id prefix: 'hsk1-…' for HSK 1 (unchanged), 'hsk2-…' / 'hsk3-…' for HSK 2 / HSK 3. */
@@ -648,7 +653,10 @@ function hsk1DialogueCards(n: number, book: TextbookBook = 1): LessonCard[] {
       ...t.words.map((w) => ({ hanzi: w.hanzi, pinyin: w.pinyin, meaningVi: w.vi, note: [w.pos, w.supplementary ? 'từ bổ sung' : ''].filter(Boolean).join(' · ') || undefined })),
       ...t.proper.map((p) => ({ hanzi: p.hanzi, pinyin: p.pinyin, meaningVi: p.vi, note: 'danh từ riêng' })),
     ],
-    ...(t.note || t.lines.some((x) => !x.vi) ? { footnote: [t.note, t.lines.some((x) => !x.vi) ? NO_TRANSLATION : ''].filter(Boolean).join('\n') } : {}),
+    ...(() => {
+      const footnote = [t.note, t.lines.some((x) => !x.vi) ? NO_TRANSLATION : '', smoothedNote(t.lines)].filter(Boolean).join('\n')
+      return footnote ? { footnote } : {}
+    })(),
     sources: [bookRef(t.page ?? l.bookPage, book)],
   }))
   if (l.readingList.length)
@@ -773,7 +781,7 @@ function hsk1PracticeCards(n: number, book: TextbookBook = 1, kinds?: readonly T
       return { hanzi: m ? m[2]! : it.zh, pinyin: it.pinyin, meaningVi: it.vi, ...(note ? { note } : {}) }
     })
     const practiceNote = s.answerKey ? ANSWER_KEY_NEXT : SELF_PRACTICE.has(s.kind) ? NO_ANSWER_KEY : undefined
-    const body = [s.bodyZh, s.bodyVi, practiceNote].filter(Boolean).join('\n')
+    const body = [s.bodyZh, s.bodyVi, practiceNote, smoothedNote(s.items)].filter(Boolean).join('\n')
     const cards: LessonCard[] = []
     if (body || examples.length || s.image) cards.push({ kind: 'rule', id, title, body, examples, sources: src, ...(s.image ? { image: s.image } : {}) })
     s.tables.forEach((t, j) =>
@@ -919,6 +927,7 @@ function stage2PhraseCards(unitId: string): LessonCard[] {
       subtitle: 'Đọc to từng câu, bấm nghe để so sánh.',
       lines: chunk.map((l, i) => ({ speaker: String(k * PHRASES_PER_CARD + i + 1), hanzi: l.zh, pinyin: l.pinyin, meaningVi: l.vi })),
       words: [],
+      ...(smoothedNote(chunk) ? { footnote: smoothedNote(chunk) } : {}),
       sources: onbuRef(chunk),
     })
   }
@@ -941,6 +950,7 @@ function stage2DialogueCards(unitId: string): LessonCard[] {
         { speaker: 'B', hanzi: b.zh, pinyin: b.pinyin, meaningVi: b.vi },
       ]),
       words: [],
+      ...(smoothedNote(pairs.flat()) ? { footnote: smoothedNote(pairs.flat()) } : {}),
       sources: onbuRef(pairs.flat()),
     },
   ]

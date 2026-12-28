@@ -375,3 +375,8 @@ Bổ sung tr. 44–45 (bài 5) nếu có bản đầy đủ; tài liệu giải 
 ## Tiếng Trung sinh tồn: chỉnh bản dịch cho tự nhiên — 2026-12-28
 - 94/160 câu của mục được chỉnh bản dịch tiếng Việt (`SMOOTH_VI` trong `src/data/content/survival.ts`): sửa dịch sát chữ, sai thứ tự (vd. 咖啡还是茶), xưng hô theo tranh («Cô tên gì?» → «Bạn tên là gì?»), đổi 块 → tệ, giải thích 斤. Chữ Hán và Pinyin giữ nguyên; bản dịch của sách vẫn hiện bên cạnh («sách dịch: …»). Chỉ áp dụng trong mục này, các bài học khác vẫn dùng bản dịch của sách.
 - Test: 43 file, 666 test qua; build qua.
+
+## Chỉnh bản dịch tiếng Việt cho tự nhiên (HSK 1–2, Chặng 2) — 2026-12-28
+- `data/vi_smooth.json` (tạo bởi `references/10-ban-dich/build_vi_smooth.py`): 357 câu — HSK 1 bài khóa 52, 课堂用语 5, HSK 2 bài khóa 82, «3000 câu giao tiếp» 218 (277 câu sửa tay; phần còn lại là quy tắc chính tả/văn phong cho sách «3000 câu»: cô ta→cô ấy, Tiếng Trung→tiếng Trung, Hàng ngày→Hằng ngày, mầu/tầu/café…). Chữ Hán, Pinyin không đổi.
+- Áp dụng tại tầng dữ liệu (`viSmooth.ts` → `hsk1Textbook.ts`, `stage2Phrases.ts`, `conversation.ts`) nên bài học, Đọc, luyện tập, trò chơi, Tiếng Trung sinh tồn dùng chung một bản dịch; bản dịch gốc giữ ở `viSource` và hiện trong chú thích thẻ («Sách dịch: …»). Mục sinh tồn bỏ bảng riêng, dùng chung tệp này.
+- Test: 44 file, 669 test qua; build qua; kiểm tra trên trình duyệt.
