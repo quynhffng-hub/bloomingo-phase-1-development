@@ -323,7 +323,7 @@ Chặng 0 đủ 10 đơn vị (25 bài): Pinyin, Thanh điệu, Số đếm, Ch�
 - Chặng 3: không có đáp án bài tập (trang nhantriviet.com bị chặn mạng); bài khóa không có bản dịch tiếng Việt. Chặng 4 trở đi chưa có nguồn.
 - Từ vựng theo chủ đề / HSK 2+: cần nghĩa tiếng Việt có nguồn (HSK 1 đã có từ giáo trình)
 - Chú thích bài 5 (thiếu trang scan, người dùng chọn bỏ qua); bài tập nghe của sách (cần audio gốc); tranh minh họa của bài tập tranh (chỉ có câu khung).
-- Mục Tiếng Trung sinh tồn vẫn «Sắp có» (Nói, Nghe đã mở 2026-12-28); Đọc chưa có đoạn văn phân cấp (chờ nguồn).
+- Mọi mục Học tập đã mở (Nói, Nghe, Tiếng Trung sinh tồn: 2026-12-28); Đọc chưa có đoạn văn phân cấp (chờ nguồn).
 - Dialogue Café/Sentence Builder còn ít câu (chỉ câu đã đối chiếu)
 - Phần thưởng, tủ đồ, khu vườn, huy hiệu cho Tiểu Ái
 - Audio đã kiểm duyệt (hiện dùng giọng đọc của thiết bị)
@@ -365,3 +365,9 @@ Bổ sung tr. 44–45 (bài 5) nếu có bản đầy đủ; tài liệu giải 
   - HSK 4: file nghe của sách, lời ẩn đến khi bấm «Nghe xong, hiện lời».
 - Mục «Nói» thêm bước 4 «Chấm điểm»: dùng nhận dạng giọng nói của trình duyệt (Web Speech, lấy tới 5 phương án), so từng chữ với câu của sách (`utils/textMatch.ts`, đổi số Ả Rập sang chữ), điểm 0–100, chữ đúng xanh/sai đỏ, điểm tốt nhất và trung bình theo bài khóa (chỉ trong phiên). Có ghi rõ: Chrome/Edge gửi giọng nói tới máy chủ nhận dạng của Google/Microsoft; điểm không chấm riêng thanh điệu, chỉ để tham khảo. Trình duyệt không hỗ trợ (vd. Firefox) → nút tắt kèm hướng dẫn.
 - Test: 41 file, 658 test qua; build qua; thử Chromium máy tính + điện thoại, không lỗi, không tràn ngang.
+
+## Mục Tiếng Trung sinh tồn — 2026-12-28
+- Mở mục (`/hoc-tap/survival`, `features/survival/`): 9 tình huống (chào hỏi; cảm ơn, xin lỗi; giới thiệu; trong lớp, khi chưa hiểu; hỏi đường, đi lại; mua sắm; ăn uống; hỏi giờ/ngày; nhờ giúp đỡ, ốm đau).
+- Dữ liệu `src/data/content/survival.ts` chỉ chứa tham chiếu: câu, Pinyin, nghĩa đọc thẳng từ GTC HSK 1–2 (bài khóa, 课堂用语) và «3000 câu giao tiếp» (đã khớp CC-CEDICT). Test kiểm tra mọi tham chiếu tồn tại và có bản dịch.
+- Mỗi tình huống: «Câu cần nhớ» (nghe, nói và chấm điểm từng câu bằng nhận dạng giọng nói của trình duyệt), «Hội thoại» (3–4 bài khóa ngắn, nghe từng câu hoặc cả đoạn, ẩn/hiện Pinyin và nghĩa), «Luyện tập» tự chấm (hiểu nghĩa, nói thế nào, nghe chọn câu, chọn câu đáp).
+- Test: 43 file, 665 test qua; build qua; thử Chromium máy tính + điện thoại, không lỗi.

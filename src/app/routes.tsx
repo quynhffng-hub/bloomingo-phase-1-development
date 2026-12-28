@@ -16,6 +16,7 @@ import { LazyGrammarStudio } from './LazyGrammarStudio'
 import { LazyReadingStudio } from './LazyReadingStudio'
 import { LazySpeakingStudio } from './LazySpeakingStudio'
 import { LazyListeningStudio } from './LazyListeningStudio'
+import { LazySurvival } from './LazySurvival'
 import { LazyWritingStudio } from './LazyWritingStudio'
 import { PlacementPage } from '@/features/placement/PlacementPage'
 import { LazyGameRoute } from './LazyGameRoute'
@@ -57,6 +58,7 @@ export const appRoutes: RouteObject[] = [
       { path: 'hoc-tap/reading', element: <LazyReadingStudio /> },
       { path: 'hoc-tap/speaking', element: <LazySpeakingStudio /> },
       { path: 'hoc-tap/listening', element: <LazyListeningStudio /> },
+      { path: 'hoc-tap/survival', element: <LazySurvival /> },
       { path: 'hoc-tap/writing', element: <LazyWritingStudio /> },
       { path: 'hoc-tap/grammar', element: <LazyGrammarStudio /> },
       { path: 'hoc-tap/xep-lop', element: <PlacementPage /> },

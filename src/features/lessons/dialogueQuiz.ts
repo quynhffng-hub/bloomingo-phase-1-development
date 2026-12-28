@@ -9,13 +9,13 @@ import { makeQuestion, type Question, type Rng } from './quizCore'
  * Chặng 2 sentences from "3000 câu giao tiếp".
  */
 type Builder = (step: QuizStep, rng: Rng) => Question[]
-interface Line {
+export interface Line {
   zh: string
   pinyin: string
   /** null for Giáo trình chuẩn HSK 3, whose texts have no printed translation. */
   vi: string | null
 }
-interface LineSource {
+export interface LineSource {
   prefix: string
   /** Lines asked about. */
   lines: (step: QuizStep) => Line[]
@@ -29,7 +29,7 @@ const tail = (vi: string | null) => (vi ? `: ${vi}` : '')
 const hasVi = <T extends { vi: string | null }>(l: T): l is T & { vi: string } => !!l.vi
 const uniqueBy = <T,>(list: T[], key: (x: T) => string) => [...new Map(list.map((x) => [key(x), x])).values()]
 
-function lineBuilders(src: LineSource) {
+export function lineBuilders(src: LineSource) {
   const p = src.prefix
   const meaning: Builder = (step, rng) => {
     const others = src.pool(step).filter(hasVi)
