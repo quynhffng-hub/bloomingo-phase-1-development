@@ -148,7 +148,10 @@ function SituationView({ situation, onBack }: { situation: SurvivalSituation; on
               ))}
             </ol>
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
-              <span>Nguồn: {d.source}</span>
+              <span>
+                Nguồn: {d.source}
+                {d.lines.some((l) => l.viSource) && ' · Một số câu đã chỉnh bản dịch cho tự nhiên (giữ nguyên chữ Hán và Pinyin).'}
+              </span>
               <ButtonLink size="sm" variant="ghost" to={paths.lesson(`s${d.book}-u${d.lesson}-l2`)}>
                 <BookOpenCheck className="size-4" aria-hidden="true" />
                 Mở bài học
@@ -243,7 +246,10 @@ function Phrases({ lines, hideMeaning }: { lines: SurvivalLine[]; hideMeaning: b
                   <span className="font-display text-lg font-extrabold">{r.score}</span>/100 · {scoreLabel(r.score)} · Máy nghe được: <span lang="zh-CN" className="font-hanzi">{r.heard || '(không có)'}</span>
                 </p>
               )}
-              <p className="text-xs text-ink-muted">Nguồn: {l.source}</p>
+              <p className="text-xs text-ink-muted">
+                Nguồn: {l.source}
+                {l.viSource && !hideMeaning && <> · Bản dịch đã chỉnh cho tự nhiên; sách dịch: «{l.viSource}»</>}
+              </p>
             </Card>
           )
         })}

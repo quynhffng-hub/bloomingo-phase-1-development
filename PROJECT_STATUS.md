@@ -371,3 +371,7 @@ Bổ sung tr. 44–45 (bài 5) nếu có bản đầy đủ; tài liệu giải 
 - Dữ liệu `src/data/content/survival.ts` chỉ chứa tham chiếu: câu, Pinyin, nghĩa đọc thẳng từ GTC HSK 1–2 (bài khóa, 课堂用语) và «3000 câu giao tiếp» (đã khớp CC-CEDICT). Test kiểm tra mọi tham chiếu tồn tại và có bản dịch.
 - Mỗi tình huống: «Câu cần nhớ» (nghe, nói và chấm điểm từng câu bằng nhận dạng giọng nói của trình duyệt), «Hội thoại» (3–4 bài khóa ngắn, nghe từng câu hoặc cả đoạn, ẩn/hiện Pinyin và nghĩa), «Luyện tập» tự chấm (hiểu nghĩa, nói thế nào, nghe chọn câu, chọn câu đáp).
 - Test: 43 file, 665 test qua; build qua; thử Chromium máy tính + điện thoại, không lỗi.
+
+## Tiếng Trung sinh tồn: chỉnh bản dịch cho tự nhiên — 2026-12-28
+- 94/160 câu của mục được chỉnh bản dịch tiếng Việt (`SMOOTH_VI` trong `src/data/content/survival.ts`): sửa dịch sát chữ, sai thứ tự (vd. 咖啡还是茶), xưng hô theo tranh («Cô tên gì?» → «Bạn tên là gì?»), đổi 块 → tệ, giải thích 斤. Chữ Hán và Pinyin giữ nguyên; bản dịch của sách vẫn hiện bên cạnh («sách dịch: …»). Chỉ áp dụng trong mục này, các bài học khác vẫn dùng bản dịch của sách.
+- Test: 43 file, 666 test qua; build qua.
